@@ -1,10 +1,9 @@
 [
   {"ticker": "DUK", "level": 132.87, "kind": "range_up, cross up", "set": "2026-11-27"},
-  {"ticker": "MAR", "level": 414.18, "kind": "void, cross down", "set": "2026-11-27"},
-  {"ticker": "NDAQ", "level": 106.75, "kind": "void, cross down", "set": "2026-11-27"},
   {"ticker": "MAR", "level": 433.43, "kind": "trigger, cross up", "set": "2026-11-28"},
   {"ticker": "NDAQ", "level": 111.68, "kind": "trigger, cross up", "set": "2026-11-28"},
-  {"ticker": "MDT", "level": 94.13, "kind": "range_down, cross down", "set": "2026-11-28"},
   {"ticker": "WM", "level": 250.43, "kind": "trigger, cross up", "set": "2026-11-28"},
-  {"ticker": "WM", "level": 241.73, "kind": "void, cross down", "set": "2026-11-28"}
+  {"ticker": "WM", "level": 241.73, "kind": "void, cross down", "set": "2026-11-28"},
+  {"ticker": "MAR", "level": 415.38, "kind": "void, cross down", "set": "2026-11-29"},
+  {"ticker": "NDAQ", "level": 106.83, "kind": "void, cross down", "set": "2026-11-29"}
 ]
