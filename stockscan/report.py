@@ -60,6 +60,13 @@ def table(cols: list[tuple[str, str]], rows: list[dict]) -> str:
     return f'<table border="1" cellpadding="4" cellspacing="0"><tr>{head}</tr>{body}</table>'
 
 
+def principle_parts(p) -> tuple[str, str]:
+    """A brief's principle is {"text", "applied"}; some briefs write it as one string. Accept both."""
+    if isinstance(p, dict):
+        return p.get("text") or "", p.get("applied") or ""
+    return str(p or ""), ""
+
+
 def build(day: str | None = None, previous=_previous) -> str:
     """previous(path, day) returns that data file as of the last snapshot, for the NEW highlights."""
     meta = _read("meta.json", {})
@@ -105,7 +112,8 @@ def build(day: str | None = None, previous=_previous) -> str:
             if cy.get("for_you"):
                 out.append(f"<p style=\"background-color:#E3F3EA\"><b>Why it matters to you:</b> {e(cy['for_you'])}</p>")
             if cy.get("principle"):
-                out.append(f"<p><b>Principle of the day:</b> \"{e(cy['principle'].get('text'))}\" {e(cy['principle'].get('applied'))}</p>")
+                text, applied = principle_parts(cy["principle"])
+                out.append(f"<p><b>Principle of the day:</b> \"{e(text)}\" {e(applied)}</p>")
         levels = b.get("regime", {}).get("levels", [])
         out.append(table([("name", "Level"), ("value", "Value"), ("change_1w", "1 week")], levels))
         inbox = b.get("inbox")

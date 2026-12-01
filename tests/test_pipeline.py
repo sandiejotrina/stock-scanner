@@ -309,3 +309,10 @@ def test_expected_session_skips_market_holidays():
     assert site_data.stale_prices_note(date(2026, 11, 25), fri) is None
     # Monday after Good Friday 2026, before the close: Thursday Apr 2 is the last session.
     assert site_data.expected_session(datetime(2026, 4, 6, 13, 0, tzinfo=timezone.utc)) == date(2026, 4, 2)
+
+
+def test_report_accepts_principle_as_string_or_dict():
+    from stockscan.report import principle_parts
+    assert principle_parts({"text": "a", "applied": "b"}) == ("a", "b")
+    assert principle_parts("Pain plus reflection") == ("Pain plus reflection", "")
+    assert principle_parts(None) == ("", "")

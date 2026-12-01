@@ -172,7 +172,7 @@
         <div class="wn-row"><div class="wn-label small">${esc(h.when)}</div><div class="small">${esc(h.what)} <b>Lesson:</b> ${esc(h.lesson)}${h.source ? ` <a class="muted" href="${esc(h.source.url)}" target="_blank" rel="noopener">source</a>` : ""}</div></div>`).join("")}` : ""}
       ${c.differences ? `<p class="small"><b>What is different this time:</b> ${esc(c.differences)}</p>` : ""}
       ${c.for_you ? `<div class="for-you"><b>Why it matters to you:</b> ${esc(c.for_you)}</div>` : ""}
-      ${c.principle ? `<div class="principle"><b>Principle of the day:</b> "${esc(c.principle.text)}" <span class="muted">Ray Dalio</span><div class="small">${esc(c.principle.applied)}</div></div>` : ""}
+      ${c.principle ? `<div class="principle"><b>Principle of the day:</b> "${esc(c.principle.text ?? c.principle)}" <span class="muted">Ray Dalio</span><div class="small">${esc(c.principle.applied ?? "")}</div></div>` : ""}
     </div>`;
 
   /* ---------- Today ---------- */
