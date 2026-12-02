@@ -50,6 +50,12 @@ news, and write the brief.
      strike. When the gate is red, say "no new puts" and stop there.
    - **Get ready:** one line each for the top 5: what has to happen (the trigger and the shares needed) and whether
      the chart supports it.
+   - **Heads up** (`actions.json` `heads_up`): gate changes, earnings within 7 days on watched names, confirmed break
+     downs on buy zone names. Repeat each item in one line in the brief and the reply. Add any TradingView alert that
+     fired since the last run as a brief `alerts_fired` list: `[{"ticker", "level", "what": "one line"}]`.
+   - **Turning** (`actions.json` `turning`): quality names one step from a buyable chart. On weekdays name the one
+     or two closest in `actions.long_term` with the level that would turn them. When one clears its level on volume,
+     it becomes a Long term buy point card: say so plainly that day.
    - If `actions.json` is missing or its `as_of` is older than the last trading day, say so first and work from
      `setups.json` and `buypoints.json` instead.
    Write all of this into the brief's `gate` and `trade_cards` (schema below). This section comes first in the brief
@@ -259,6 +265,12 @@ news, and write the brief.
    - Say it plainly when the backtest shows no edge (profit factor under 1.1): "this setup has not paid on this stock".
      The backtest bets 100% of the test account per trade, so its drawdown is far worse than her sizing; never quote
      the drawdown as her risk. A backtest is history, never a reason to size up.
+
+9f5b. **Monthly review (first Saturday of each month, added 2026-12-02).** One signal titled "Monthly review: what
+   worked". For each setup type: the live record from `scorecard.json` `by_setup` (allowed and blocked) next to its
+   5 year backtest, the best and worst trade of the month with the lesson, whether the gate kept her out of losers,
+   and exactly one rule change to consider (or "no change", with why). Re-run the setup backtest first (9f6).
+   Plain language: this is the part that teaches.
 
 9f6. **Setup backtests (added 2026-12-02).** `research/setup_backtests.json` holds a 5 year backtest of every swing
    setup type, run the way the cards show them (`python -m stockscan.setup_backtest`, about 5 minutes). Re-run it on

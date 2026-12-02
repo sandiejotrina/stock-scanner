@@ -82,7 +82,8 @@ def trades_for(args) -> list[dict]:
             sim = simulate(df, i, price, stop, target)
             busy_until[setup] = i + sim["days"]
             out.append({"ticker": t, "date": str(d.date()), "setup": setup, "gate": gates.get(d, "unknown"),
-                        "risk_pct": risk_pct, **sim})
+                        "risk_pct": risk_pct, "trigger": round(trigger, 2), "stop": round(stop, 2),
+                        "target": round(target, 2), "fill": round(price, 2), "why": p.get("why"), **sim})
     return out
 
 
@@ -110,6 +111,31 @@ def stats(trades: list[dict]) -> dict | None:
             "enough": len(done) >= MIN_TRADES}
 
 
+def example(trade: dict, df: pd.DataFrame, before: int = 60, after: int = 10) -> dict:
+    """One trade with the chart around it, small enough to draw on the Learn page."""
+    i = df.index.get_loc(pd.Timestamp(trade["date"]))
+    seg = df.iloc[max(0, i - before):min(len(df), i + trade["days"] + after + 1)]
+    r2 = lambda xs: [round(float(x), 2) for x in xs]
+    return {**{k: trade[k] for k in ("ticker", "date", "setup", "result", "r", "days", "trigger", "stop", "target",
+                                      "fill", "gate", "why")},
+            "bars": {"t": [str(x.date()) for x in seg.index], "o": r2(seg["Open"]), "h": r2(seg["High"]),
+                     "l": r2(seg["Low"]), "c": r2(seg["Close"]), "v": [int(x) for x in seg["Volume"]]}}
+
+
+def pick_examples(trades: list[dict], prices: dict) -> dict:
+    """The most recent clean winner (hit the target) and loser (stopped out) for each setup type."""
+    out = {}
+    for s in sorted({x["setup"] for x in trades}):
+        ts = sorted((x for x in trades if x["setup"] == s), key=lambda x: x["date"], reverse=True)
+        picks = []
+        for result in ("win", "loss"):
+            hit = next((x for x in ts if x["result"] == result and x["ticker"] in prices), None)
+            if hit:
+                picks.append(example(hit, prices[hit["ticker"]]))
+        out[s] = picks
+    return out
+
+
 def summarize(trades: list[dict], since: str, until: str, universe: int) -> dict:
     setups = sorted({x["setup"] for x in trades})
     by = {}
@@ -135,7 +161,9 @@ def run(prices: dict[str, pd.DataFrame], spy: pd.DataFrame, qqq: pd.DataFrame | 
     with ProcessPoolExecutor(workers) as ex:
         for res in ex.map(trades_for, jobs, chunksize=4):
             trades.extend(res)
-    return summarize(trades, str(spy.index[WINDOW].date()), str(spy.index[-1].date()), len(jobs)), trades
+    result = summarize(trades, str(spy.index[WINDOW].date()), str(spy.index[-1].date()), len(jobs))
+    result["examples"] = pick_examples(trades, prices)
+    return result, trades
 
 
 def main() -> None:

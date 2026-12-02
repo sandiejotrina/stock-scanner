@@ -21,6 +21,7 @@
     const hex = [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, "0")).join("");
     // Owner mode lives only in this page, so the plain link still shows the signup, even in her browser.
     ownerMode = hex === OWNER_HASH;
+    if (ownerMode) document.getElementById("journal-tab")?.removeAttribute("hidden");
   }
   let ownerMode = false;
   const unlocked = () => { if (!SIGNUP_URL || ownerMode) return true; try { return !!localStorage.getItem(EMAIL_KEY); } catch { return true; } };
@@ -262,6 +263,7 @@
       ${blocked ? `<div class="note" style="margin:6px 0"><b>Why not today:</b> ${c.blocked.map(esc).join(" ")}</div>` : ""}
       <p class="small" style="margin:4px 0"><b>Why this setup:</b> ${esc(c.evidence)} <span class="muted">${esc(c.status)}</span></p>
       ${planLevels(c)}
+      ${sizingLine(c)}
       ${c.history ? `<p class="small muted" style="margin:8px 0 0">${esc(c.history)}</p>` : ""}
       <p class="small" style="margin:10px 0 2px"><b>Option version:</b> ${esc(c.option?.put)}${c.option?.cc ? ` ${esc(c.option.cc)}` : ""}</p>
       <p class="small muted" style="margin:2px 0">Earnings: ${c.earnings ? `${esc(c.earnings)} (${esc(c.earnings_days)} days)` : "no date found, check before trading"}${c.rs_3m != null ? ` · vs S&P 500 over 3 months: ${pct(c.rs_3m)}` : ""}</p>
@@ -273,7 +275,7 @@
     if (!a) return "";
     const notes = Object.fromEntries((brief?.trade_cards || []).map(n => [n.ticker, n]));
     const act = a.act || [], ready = a.ready || [];
-    return `${gateBanner(a.gate)}
+    return `${gateBanner(a.gate)}${headsUpBox(a)}
       <div class="section-head"><div><h2>Act today</h2><span class="muted small">${esc(a.summary)} Data as of ${esc(a.as_of || "n/a")} close.</span></div></div>
       ${act.length ? `<div class="grid g2">${act.map(c => tradeCard(c, "act", notes)).join("")}</div>` : `<div class="card"><p class="muted" style="margin:0">Nothing to act on today. That is a fine answer: no setup fired on the last close.</p></div>`}
       ${(a.more_triggered || []).length ? `<p class="small muted">Also triggered, lower ranked: ${tkList(a.more_triggered)}</p>` : ""}
@@ -281,6 +283,214 @@
         <div class="grid g2" style="margin-top:10px">${ready.map(c => tradeCard(c, "ready", notes)).join("")}</div>
         ${(a.more_ready || []).length ? `<p class="small muted">Also close: ${tkList(a.more_ready)}</p>` : ""}</details>` : ""}
       <p class="small muted">Watching ${esc(a.watching)} other setups that are not close. <a href="#/setups">All setups</a> · <a href="#/scorecard">Scorecard</a></p>`;
+  }
+
+  /* ---------- Position size, Heads up, Turning ---------- */
+  function sizingLine(c) {
+    if (c.kind !== "swing" || c.trigger == null || c.stop == null) return "";
+    const a = getAcct();
+    const sh = sizeShares({ entry: c.trigger, risk_per_share: c.trigger - c.stop }, a);
+    if (!sh) return "";
+    const half = Math.floor(sh / 2);
+    return `<p class="small" style="margin:8px 0 0"><b>Size:</b> ${sh} shares (${money(Math.round(sh * c.trigger))}), risking ${money(Math.round(sh * (c.trigger - c.stop)))} at the stop.
+      ${half ? `Half size in a yellow market: ${half} shares.` : ""} <a href="#/setups" class="muted">Your account settings</a></p>`;
+  }
+  function headsUpBox(a) {
+    const items = a?.heads_up || [];
+    if (!items.length) return "";
+    return `<div class="card" style="margin-bottom:16px"><h4 style="margin-top:0">Heads up</h4>
+      <div class="stack">${items.map(x => `<div class="small">${chip(x.kind === "gate" ? "Market" : x.kind === "earnings" ? "Earnings" : "Break down", x.tone)} ${esc(x.text)}</div>`).join("")}</div></div>`;
+  }
+  function turningBlock(a) {
+    const t = a?.turning || [];
+    if (!t.length) return "";
+    return `<details class="ready-block"><summary><b>Turning (${t.length})</b> <span class="muted small">quality businesses one step from a buyable chart. This is where long term buys at good prices start.</span></summary>
+      <div class="table-wrap" style="margin-top:10px"><table><thead><tr><th>Ticker</th><th class="num">Price</th><th class="num">Level to clear</th><th class="num">Away</th><th>Blocked by</th><th>What turns it</th><th>Fundamentals</th><th>Verdict</th></tr></thead>
+      <tbody>${t.map(r => `<tr><td>${tk(r.ticker)}</td><td class="num">${esc(r.price)}</td><td class="num">${r.level ?? ""}</td><td class="num">${r.dist_pct}%</td><td class="wrap small">${esc(r.blocked_by)}</td><td class="wrap small">${esc(r.needs)}</td><td>${esc(r.quality)}</td><td class="small">${esc(r.verdict || "")}</td></tr>`).join("")}</tbody></table></div></details>`;
+  }
+
+  /* ---------- Candle chart for the Learn page ---------- */
+  function candleChart(ex) {
+    const b = ex.bars, n = b.t.length, w = 640, h = 220, pad = 6;
+    const lo = Math.min(...b.l, ex.stop) * 0.995, hi = Math.max(...b.h, ex.target) * 1.005, span = hi - lo || 1;
+    const y = v => (h - pad - (v - lo) / span * (h - 2 * pad)).toFixed(1), cw = w / n;
+    const vmax = Math.max(...b.v) || 1;
+    const entry = b.t.indexOf(ex.date);
+    const exit = entry >= 0 ? entry + ex.days : -1;
+    const line = (v, color, label) => `<line x1="0" x2="${w}" y1="${y(v)}" y2="${y(v)}" stroke="${color}" stroke-dasharray="4 3" stroke-width="1"/><text x="4" y="${+y(v) - 3}" font-size="11" fill="${color}">${label} ${v}</text>`;
+    const candles = b.t.map((t, i) => {
+      const up = b.c[i] >= b.o[i], x = i * cw + cw / 2, col = up ? "var(--up)" : "var(--down)";
+      return `<line x1="${x}" x2="${x}" y1="${y(b.h[i])}" y2="${y(b.l[i])}" stroke="${col}"/><rect x="${x - cw * 0.35}" y="${Math.min(y(b.o[i]), y(b.c[i]))}" width="${cw * 0.7}" height="${Math.max(1, Math.abs(y(b.o[i]) - y(b.c[i])))}" fill="${col}"/>
+        <rect x="${x - cw * 0.35}" y="${h + 40 - b.v[i] / vmax * 36}" width="${cw * 0.7}" height="${b.v[i] / vmax * 36}" fill="${i === entry ? "var(--accent)" : "var(--line)"}"/>`;
+    }).join("");
+    const mark = (i, label) => i >= 0 && i < n ? `<line x1="${i * cw + cw / 2}" x2="${i * cw + cw / 2}" y1="0" y2="${h + 40}" stroke="var(--accent)" stroke-width="1" opacity=".5"/><text x="${i * cw + cw / 2 + 3}" y="12" font-size="11" fill="var(--accent)">${label}</text>` : "";
+    return `<svg viewBox="0 0 ${w} ${h + 44}" style="width:100%;height:auto" role="img" aria-label="${esc(ex.ticker)} ${esc(ex.setup)} example chart">
+      ${candles}${line(ex.target, "var(--up)", "Target")}${line(ex.trigger, "var(--accent)", "Trigger")}${line(ex.stop, "var(--down)", "Stop")}
+      ${mark(entry, "Entry")}${mark(exit, ex.result === "win" ? "Target hit" : ex.result === "loss" ? "Stopped" : "Exit")}</svg>`;
+  }
+
+  const SETUP_GUIDE = {
+    "Base breakout": { what: "A stock near its highs moves sideways for weeks in a tight range (3 to 15% deep) while volume dries up. Sellers are exhausted. The buy is the first close over the top of that range on at least 1.5x normal volume.", look: "Tight closes near the top of the range, quiet volume inside the base, then one big volume day through the top.", fails: "Breakouts on light volume, breakouts in a weak market, and bases that are loose and deep (more than 15%).", hold: "2 to 8 weeks." },
+    "Range breakout": { what: "A tight 20 day range anywhere in an uptrend. Same idea as a base breakout, shorter and smaller.", look: "A range under 12% deep with shrinking daily ranges, then a close over the top on 1.5x volume.", fails: "Ranges in a downtrend, or a pop over the top that closes back inside the range.", hold: "2 to 6 weeks." },
+    "Drop base breakout": { what: "After a one day drop of 8% or more, the stock builds a box. A close over the box top can start a recovery.", look: "A box of at least 5 sessions, no deeper than 15%, then a close over the top on volume.", fails: "Most of these are bounces inside a downtrend. The backtest says this one has not paid.", hold: "2 to 6 weeks." },
+    "Pullback to support": { what: "A stock in a clear uptrend dips back to its 21 day or 50 day average on light volume. The buy is the first day that closes over the prior day's high.", look: "Rising 50 and 200 day averages, a calm pullback (quiet volume), and a strong close that turns up.", fails: "Pullbacks on heavy selling volume, a third or fourth test of the 50 day, or a market that is not green.", hold: "1 to 3 weeks." },
+    "Bull flag": { what: "A sharp run up (the pole, 15% or more) followed by a short, quiet drift down (the flag). The buy is a close over the flag's top.", look: "The flag gives back less than 12% on volume well under the pole's.", fails: "Most of them. The 5 year backtest lost money on flags, so the cards block them. Watch, do not trade.", hold: "1 to 4 weeks." },
+    "Gap hold": { what: "A stock gaps up 4% or more on earnings with heavy volume and then holds the gap. Big buyers stepped in on news. The buy is a close over the highest high since the gap.", look: "The gap day closes in the upper half of its range on 2x volume, and no close under the gap day's low since.", fails: "A close under the gap day's low: the news is being sold. Also gaps that have already run far.", hold: "2 to 8 weeks." },
+    "Shakeout reclaim": { what: "In an uptrend, the price dips 1 to 8% under a clear prior low, scaring out weak holders, then closes back over that low on an up day with normal or better volume. The strongest setup in the backtest.", look: "A close in the top 40% of the day's range, back over the old low, on rising volume. The stop sits just under the shakeout low, so the risk is small.", fails: "A dip that keeps going (more than 8% is a break down, not a shakeout), or a weak close.", hold: "1 to 3 weeks." },
+  };
+
+  async function renderLearn() {
+    const [bt, sc] = await Promise.all([load("setup_backtests.json", {}), load("scorecard.json", {})]);
+    const live = {};
+    (sc.by_setup || []).forEach(r => { (live[r.setup] ||= []).push(r); });
+    const stat = x => x ? `${x.trades} trades, ${Math.round(100 * x.win_rate)}% made money, average ${x.avg_r}R${x.profit_factor != null ? `, profit factor ${x.profit_factor}` : ""}${x.enough ? "" : " (too few to trust)"}` : "no trades";
+    const setups = Object.keys(SETUP_GUIDE);
+    view.innerHTML = `
+      <div class="section-head"><div><h2>Learn the setups</h2>
+        <p class="muted">Every trade card names one of these setups. Here is what each one is, what to look for on the chart, how it fails, and how it has actually done: over 5 years of history (${esc(bt.universe || "?")} stocks, ${esc(bt.since || "")} to ${esc(bt.until || "")}) and live on this dashboard. A small edge, taken the same way every time with the stop respected, is how this works.</p>
+        <p class="small muted">${esc(bt.rules || "")} ${esc(bt.caveats || "")} R is the result measured in units of risk: +2R means you made twice what you risked, -1R means the stop was hit.</p></div></div>
+      <div class="filters" id="learn-nav">${setups.map(k => `<a href="#/learn" data-jump="${esc(k)}">${esc(k)}</a>`).join("")}</div>
+      ${setups.map(k => {
+        const g = SETUP_GUIDE[k], h = (bt.by_setup || {})[k] || {}, ex = (bt.examples || {})[k] || [];
+        return `<section class="card" id="learn-${esc(k.replace(/\\s+/g, "-"))}" style="margin-bottom:16px">
+          <h3 style="margin-top:0">${esc(k)} ${chip(`Typical hold: ${g.hold}`, "accent")}</h3>
+          <p>${esc(g.what)}</p>
+          <p class="small"><b>What to look for:</b> ${esc(g.look)}</p>
+          <p class="small"><b>How it fails:</b> ${esc(g.fails)}</p>
+          <p class="small"><b>5 year backtest:</b> ${esc(stat(h.all))}. <b>Green markets:</b> ${esc(stat(h.green))}. <b>Red markets:</b> ${esc(stat(h.red))}.</p>
+          <p class="small"><b>Live on this dashboard:</b> ${(live[k] || []).map(r => `${r.allowed ? "allowed" : "blocked"}: ${r.calls} cards, ${r.finished ? `${r.wins} of ${r.finished} hit the target, average ${r.avg_r}R` : "none finished yet"}`).join("; ") || "no cards yet"}.</p>
+          <div class="grid g2">${ex.map(e => `<div><div class="small"><b>${e.result === "win" ? "Worked" : "Failed"}: ${esc(e.ticker)}, ${esc(e.date)}</b> · ${e.r > 0 ? "+" : ""}${e.r}R in ${e.days} sessions · market gate ${esc(e.gate)}</div>
+            ${candleChart(e)}<div class="small muted">${esc(e.why || "")} Fill ${e.fill}, stop ${e.stop}, target ${e.target}.</div></div>`).join("")}</div>
+        </section>`;
+      }).join("")}`;
+    $("#learn-nav").onclick = ev => {
+      const a = ev.target.closest("[data-jump]"); if (!a) return;
+      ev.preventDefault();
+      document.getElementById(`learn-${a.dataset.jump.replace(/\\s+/g, "-")}`)?.scrollIntoView({ behavior: "smooth" });
+    };
+  }
+
+  /* ---------- Journal: private, stored only in this browser ---------- */
+  const JOURNAL_KEY = "moneytrail.journal";
+  const loadJournal = () => { try { return JSON.parse(localStorage.getItem(JOURNAL_KEY) || '{"trades":[]}'); } catch { return { trades: [] }; } };
+  const saveJournal = j => { try { localStorage.setItem(JOURNAL_KEY, JSON.stringify(j)); return true; } catch { return false; } };
+  const daysBetween = (a, b) => Math.round((new Date(b) - new Date(a)) / 864e5);
+  const sessionsSince = d => { let n = 0; const x = new Date(d), end = new Date(); while (x < end) { x.setDate(x.getDate() + 1); if (x.getDay() % 6) n++; } return n; };
+  function coach(tr, px, ctx) {
+    // Exit rules from the playbook, section 6, and the put and call rules from section 4.
+    const out = [], e = ctx.earnings[tr.ticker], eDays = e ? daysBetween(new Date().toISOString().slice(0, 10), e) : null;
+    if (px == null) return [{ tone: "warn", text: "No price for this ticker on the dashboard. Check it yourself." }];
+    if (tr.kind === "stock") {
+      const risk = tr.entry - tr.stop;
+      if (!(risk > 0)) return [{ tone: "warn", text: "Set a stop under your entry so the coach can work." }];
+      const r = (px - tr.entry) / risk, held = sessionsSince(tr.opened);
+      if (px <= tr.stop) out.push({ tone: "down", text: `Closed at ${px}, at or under your stop (${tr.stop}). The plan says exit. Do not hope.` });
+      else {
+        if (r >= 3) out.push({ tone: "up", text: `At +${r.toFixed(1)}R. Sell another third at 3R and trail the rest under the 21 day average. Raise the stop to at least +1R (${(tr.entry + risk).toFixed(2)}).` });
+        else if (r >= 2) out.push({ tone: "up", text: `At +${r.toFixed(1)}R. Sell a third at 2R (${(tr.entry + 2 * risk).toFixed(2)}) and keep the stop at breakeven or better.` });
+        else if (r >= 1.5 && tr.stop < tr.entry) out.push({ tone: "up", text: `At +${r.toFixed(1)}R. Move your stop up to breakeven (${tr.entry}). A winner should never turn into a loser.` });
+        if (held >= 40) out.push({ tone: "warn", text: `${held} sessions in. The playbook's hard limit is 40: exit or turn it into a long term holding on purpose.` });
+        else if (held >= 15 && r < 1) out.push({ tone: "warn", text: `${held} sessions and not yet +1R. Time stop: the money is better used elsewhere.` });
+        if (ctx.gate === "red" && r < 3) out.push({ tone: "warn", text: "The market gate is red: tighten the stop to the 21 day average minus 1 ATR." });
+        if (!out.length) out.push({ tone: "", text: `Hold. ${r >= 0 ? "+" : ""}${r.toFixed(2)}R now. Stop ${tr.stop}. Next step: breakeven stop at +1.5R (${(tr.entry + 1.5 * risk).toFixed(2)}).` });
+      }
+      if (eDays != null && eDays >= 0 && eDays <= 10) out.push({ tone: "warn", text: `Earnings in ${eDays} days (${e}). Decide before the report: take some off, or hold only with a profit cushion.` });
+    } else {
+      const dte = tr.expiry ? daysBetween(new Date().toISOString().slice(0, 10), tr.expiry) : null;
+      if (tr.kind === "put") {
+        if (px < tr.strike) out.push({ tone: "down", text: `The stock (${px}) is under your ${tr.strike} strike. Roll out for a net credit only if the business still passes, or take assignment as planned.` });
+        if (tr.premium) out.push({ tone: "", text: `Take profit at 50%: buy it back near ${(tr.premium / 2).toFixed(2)} per share.` });
+      } else if (tr.kind === "call") {
+        if (px > tr.strike) out.push({ tone: "warn", text: `The stock (${px}) is over your ${tr.strike} call. Expect the shares to be called away, or roll up and out for a credit.` });
+        else if (tr.premium) out.push({ tone: "", text: `Take profit at 50%: buy it back near ${(tr.premium / 2).toFixed(2)} and sell the next month.` });
+      }
+      if (dte != null && dte <= 21 && dte >= 0) out.push({ tone: "warn", text: `${dte} days to expiry. At 21 days the playbook closes or rolls, whatever the profit.` });
+      if (eDays != null && tr.expiry && eDays >= 0 && e <= tr.expiry) out.push({ tone: "down", text: `Earnings (${e}) land before your ${tr.expiry} expiry. Close or roll before the report.` });
+      if (!out.length) out.push({ tone: "", text: `Hold. ${dte != null ? `${dte} days to expiry.` : ""}` });
+    }
+    return out;
+  }
+  async function journalContext() {
+    const [market, acts] = await Promise.all([load("market.json", {}), load("actions.json", null)]);
+    return { market, earnings: acts?.earnings || {}, gate: acts?.gate?.color };
+  }
+  function journalSummary(j, ctx) {
+    const open = j.trades.filter(t => !t.closed);
+    if (!open.length) return "";
+    const need = open.filter(t => coach(t, ctx.market[t.ticker]?.price, ctx).some(c => c.tone && c.tone !== "up" || /Sell|Move/.test(c.text)));
+    return `<div class="card" style="margin-bottom:16px"><h4 style="margin-top:0">Your positions</h4>
+      <p class="small" style="margin:0">${open.length} open. ${need.length ? `<b>${need.length} need a decision:</b> ${need.map(t => esc(t.ticker)).join(", ")}.` : "Nothing needs a decision today."} <a href="#/journal">Open the journal</a></p>
+      <p class="small muted" style="margin:4px 0 0">Private: stored only in this browser, never on the site.</p></div>`;
+  }
+  async function renderJournal() {
+    if (!ownerMode) { view.innerHTML = `<div class="empty">The journal is on your private link only.</div>`; return; }
+    const ctx = await journalContext();
+    const j = loadJournal();
+    const open = j.trades.filter(t => !t.closed), closed = j.trades.filter(t => t.closed);
+    const rOf = t => t.kind === "stock" && t.entry > t.stop ? (t.closed.price - t.entry) / (t.entry - t.stop) : null;
+    const done = closed.map(rOf).filter(x => x != null);
+    const avg = done.length ? (done.reduce((a, b) => a + b, 0) / done.length).toFixed(2) : null;
+    view.innerHTML = `
+      <div class="section-head"><div><h2>Trade journal</h2>
+        <p class="muted">Log every trade. The coach checks each open one against the playbook's exit rules every day: breakeven stop at +1.5R, sell a third at 2R and 3R, time stop at 15 sessions, earnings before the report, and for options the 50% profit and 21 day rules. <b>Private:</b> this lives only in this browser. Use Export to back it up or move it to another device.</p></div></div>
+      ${done.length ? `<div class="card" style="margin-bottom:16px"><p style="margin:0"><b>Closed stock trades:</b> ${done.length}, ${done.filter(x => x > 0).length} winners, average ${avg}R. ${done.length < 20 ? "Under 20 trades is too few to judge." : ""}</p></div>` : ""}
+      <div class="section-head"><h3>Open (${open.length})</h3></div>
+      ${open.length ? `<div class="grid g2">${open.map(t => {
+        const px = ctx.market[t.ticker]?.price;
+        return `<div class="card"><div class="chips">${chip(t.kind === "stock" ? "Shares" : t.kind === "put" ? "Cash secured put" : "Covered call", "accent")} ${t.setup ? chip(t.setup) : ""}</div>
+          <h3 style="margin:8px 0 4px">${tk(t.ticker)} <span class="small muted">now ${px ?? "n/a"} · opened ${esc(t.opened)}</span></h3>
+          <p class="small muted" style="margin:0">${t.kind === "stock" ? `${t.shares} shares at ${t.entry}, stop ${t.stop}` : `${t.contracts || 1} contract(s), ${t.strike} strike, expires ${esc(t.expiry)}, premium ${t.premium ?? "?"}`}${t.notes ? ` · ${esc(t.notes)}` : ""}</p>
+          <div class="stack" style="margin-top:8px">${coach(t, px, ctx).map(c => `<div class="small">${c.tone ? chip(c.tone === "up" ? "Act" : c.tone === "down" ? "Now" : "Watch", c.tone) : ""} ${esc(c.text)}</div>`).join("")}</div>
+          <div class="filters" style="margin-top:10px"><button data-close="${t.id}">Close trade</button>${t.kind === "stock" ? `<button data-stop="${t.id}">Move stop</button>` : ""}<button data-del="${t.id}">Delete</button></div></div>`;
+      }).join("")}</div>` : `<p class="muted">No open trades. Add one below when you take a trade.</p>`}
+      <div class="section-head"><h3>Add a trade</h3></div>
+      <form id="jform" class="card filters" style="align-items:flex-end">
+        <label class="small">Type <select name="kind"><option value="stock">Shares</option><option value="put">Cash secured put</option><option value="call">Covered call</option></select></label>
+        <label class="small">Ticker <input name="ticker" required maxlength="10" style="width:80px"></label>
+        <label class="small">Setup <select name="setup"><option value="">None</option>${Object.keys(SETUP_GUIDE).concat(["Long term buy point"]).map(k => `<option>${esc(k)}</option>`).join("")}</select></label>
+        <label class="small">Date <input name="opened" type="date" value="${new Date().toISOString().slice(0, 10)}"></label>
+        <label class="small">Entry <input name="entry" type="number" step="0.01" style="width:90px"></label>
+        <label class="small">Stop <input name="stop" type="number" step="0.01" style="width:90px"></label>
+        <label class="small">Shares <input name="shares" type="number" step="1" style="width:80px"></label>
+        <label class="small">Strike <input name="strike" type="number" step="0.5" style="width:80px"></label>
+        <label class="small">Expiry <input name="expiry" type="date"></label>
+        <label class="small">Premium / share <input name="premium" type="number" step="0.01" style="width:80px"></label>
+        <label class="small">Contracts <input name="contracts" type="number" step="1" value="1" style="width:60px"></label>
+        <label class="small" style="flex:1 1 200px">Why I took it <input name="notes" maxlength="300" style="width:100%"></label>
+        <button type="submit">Add</button></form>
+      ${closed.length ? `<div class="section-head"><h3>Closed (${closed.length})</h3></div>
+        <div class="table-wrap"><table><thead><tr><th>Ticker</th><th>Type</th><th>Setup</th><th>Opened</th><th>Closed</th><th class="num">Entry</th><th class="num">Exit</th><th class="num">R</th><th>Notes</th></tr></thead><tbody>
+        ${closed.map(t => `<tr><td>${esc(t.ticker)}</td><td>${esc(t.kind)}</td><td class="small">${esc(t.setup || "")}</td><td>${esc(t.opened)}</td><td>${esc(t.closed.date)}</td><td class="num">${t.entry ?? t.strike ?? ""}</td><td class="num">${t.closed.price}</td><td class="num">${rOf(t) != null ? rOf(t).toFixed(2) : ""}</td><td class="wrap small">${esc(t.closed.lesson || "")}</td></tr>`).join("")}</tbody></table></div>` : ""}
+      <div class="filters" style="margin-top:16px"><button id="jexport">Export (backup)</button><label class="small">Import <input id="jimport" type="file" accept="application/json"></label></div>`;
+    const redraw = () => renderJournal();
+    $("#jform").onsubmit = ev => {
+      ev.preventDefault();
+      const f = Object.fromEntries(new FormData(ev.target));
+      const num = k => f[k] === "" ? null : +f[k];
+      j.trades.push({ id: Date.now().toString(36), kind: f.kind, ticker: f.ticker.trim().toUpperCase(), setup: f.setup, opened: f.opened,
+        entry: num("entry"), stop: num("stop"), shares: num("shares"), strike: num("strike"), expiry: f.expiry || null,
+        premium: num("premium"), contracts: num("contracts"), notes: f.notes, closed: null });
+      saveJournal(j); redraw();
+    };
+    view.onclick = ev => {
+      const id = ev.target.dataset?.close || ev.target.dataset?.stop || ev.target.dataset?.del; if (!id) return;
+      const t = j.trades.find(x => x.id === id); if (!t) return;
+      if (ev.target.dataset.del) { if (!confirm(`Delete ${t.ticker}?`)) return; j.trades = j.trades.filter(x => x.id !== id); }
+      else if (ev.target.dataset.stop) { const v = prompt(`New stop for ${t.ticker}`, t.stop); if (v === null || isNaN(+v)) return; t.stop = +v; }
+      else { const price = prompt(`Exit price for ${t.ticker}`, ctx.market[t.ticker]?.price ?? ""); if (price === null || isNaN(+price)) return;
+        const lesson = prompt("One line: what did this trade teach you?", "") || "";
+        t.closed = { date: new Date().toISOString().slice(0, 10), price: +price, lesson }; }
+      saveJournal(j); redraw();
+    };
+    $("#jexport").onclick = () => {
+      const blob = new Blob([JSON.stringify(j, null, 1)], { type: "application/json" });
+      const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = `money-trail-journal-${new Date().toISOString().slice(0, 10)}.json`; a.click();
+    };
+    $("#jimport").onchange = async ev => {
+      const file = ev.target.files[0]; if (!file) return;
+      try { const data = JSON.parse(await file.text()); if (!Array.isArray(data.trades)) throw new Error("no trades"); saveJournal(data); redraw(); }
+      catch { alert("That file is not a Money Trail journal export."); }
+    };
   }
 
   async function renderToday(date) {
@@ -294,6 +504,7 @@
     const prevDate = dates[dates.indexOf(d) + 1];
     const prev = prevDate ? await load(`briefs/${prevDate}.json`, null) : null;
     const acts = d === dates[0] ? await load("actions.json", null) : null;
+    const jctx = ownerMode && d === dates[0] ? await journalContext() : null;
     if (!b) { view.innerHTML = `<div class="empty">Could not load the brief for ${esc(d)}.</div>`; return; }
     const cats = [...new Set(b.signals.map(s => s.category))];
     const stanceTone = { "risk on": "up", "risk off": "down" }[b.regime?.stance] || "warn";
@@ -301,6 +512,8 @@
     view.innerHTML = `
       ${(meta.errors || []).length ? `<div class="note"><b>Data problems on the last refresh:</b> ${meta.errors.map(esc).join(" · ")}</div>` : ""}
       ${acts ? (unlocked() ? actionsBlock(acts, b) : gateBanner(acts.gate)) : ""}
+      ${ownerMode && jctx ? journalSummary(loadJournal(), jctx) : ""}
+      ${acts && unlocked() ? turningBlock(acts) : ""}
       <div class="section-head"><div><h2>Daily brief</h2><span class="muted small">${esc(d)}</span></div>
         <div class="filters">${dates.slice(0, 7).map(x => `<button data-date="${x}" class="${x === d ? "on" : ""}">${x.slice(5)}</button>`).join("")}</div></div>
       ${whatsNew(changes)}
@@ -1319,8 +1532,9 @@
     const [, tab = "today", arg] = location.hash.split("/");
     const active = tab === "theme" ? "themes" : tab === "country" ? "world" : tab === "legends" ? "smart" : (tab === "industry" || tab === "method") ? "innovation" : tab;
     document.querySelectorAll(".tabs a").forEach(a => a.classList.toggle("active", a.dataset.tab === active));
+    view.onclick = null;  // page handlers (the journal's buttons) never leak into other pages
     view.innerHTML = `<div class="empty">Loading…</div>`;
-    const pages = { today: () => renderToday(arg), themes: renderThemes, theme: () => renderTheme(arg), innovation: renderInnovation, industry: () => renderIndustry(arg), method: async () => renderMethod(), lineup: renderLineup, smart: renderSmart, setups: renderSetups, world: renderWorld, country: () => renderCountry(arg), legends: renderLegends, longterm: renderLongterm, scorecard: renderScorecard };
+    const pages = { today: () => renderToday(arg), themes: renderThemes, theme: () => renderTheme(arg), innovation: renderInnovation, industry: () => renderIndustry(arg), method: async () => renderMethod(), lineup: renderLineup, smart: renderSmart, setups: renderSetups, world: renderWorld, country: () => renderCountry(arg), legends: renderLegends, longterm: renderLongterm, scorecard: renderScorecard, learn: renderLearn, journal: renderJournal };
     await (pages[tab] || pages.today)();
     const open = unlocked();
     if (!open && tab in pages && tab !== "today") {
@@ -1328,10 +1542,10 @@
         lineup: "See the stocks where the theme, smart money and the chart line up", smart: "See what insiders and Congress are buying",
         setups: "See today's swing and put setups with entries and stops", innovation: "See the Innovation radar across 12 industries",
         industry: "See every innovation and the stocks that ride it", method: "See how the buy zone verdicts work",
-        world: "See what is happening outside the US and which stocks feel it", legends: "See what Buffett, Dalio and other great investors are buying", longterm: "See the long term buys where the price and the chart are both ready", scorecard: "See how the dashboard's calls actually did", country: "See which stocks this country's news hits" }[tab]);
+        world: "See what is happening outside the US and which stocks feel it", learn: "Learn every setup with real examples", journal: "Your private trade journal", legends: "See what Buffett, Dalio and other great investors are buying", longterm: "See the long term buys where the price and the chart are both ready", scorecard: "See how the dashboard's calls actually did", country: "See which stocks this country's news hits" }[tab]);
     }
     $("#pdf-btn").style.display = open ? "" : "none";
-    const names = { today: "Daily brief", themes: "Themes", theme: "Theme", innovation: "Innovation radar", industry: "Innovation", method: "How verdicts work", lineup: "Lineup", smart: "Smart money", setups: "Setups", world: "World", country: "Country", legends: "Great minds", longterm: "Long term", scorecard: "Scorecard" };
+    const names = { today: "Daily brief", themes: "Themes", theme: "Theme", innovation: "Innovation radar", industry: "Innovation", method: "How verdicts work", lineup: "Lineup", smart: "Smart money", setups: "Setups", world: "World", country: "Country", legends: "Great minds", longterm: "Long term", scorecard: "Scorecard", learn: "Learn", journal: "Journal" };
     const title = (tab === "theme" || tab === "industry" || tab === "country") ? ($("#view h2")?.textContent || "Theme") : (names[tab] || "Daily brief");
     currentPage = { tab: tab in pages ? tab : "today", title, arg };
     $("#page-title").textContent = `${title} · ${new Date().toLocaleDateString([], { dateStyle: "medium" })}`;
