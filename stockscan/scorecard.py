@@ -88,6 +88,8 @@ def grade_swing(c: dict, df: pd.DataFrame) -> dict:
                     "closed": str(ts.date()), "triggered": str(trig.date()), "fill": round(fill, 2)}
     if trig is None:
         return {**base, "status": "waiting"}
+    if bars.empty:  # filled on the newest close: nothing to grade yet
+        return {**base, "status": "open", "triggered": str(trig.date()), "fill": round(fill, 2), "result_r": 0.0}
     last = float(bars["Close"].iloc[-1])
     return {**base, "status": "open", "triggered": str(trig.date()), "fill": round(fill, 2),
             "result_r": round((last - fill) / (fill - c["stop"]), 2)}
@@ -138,14 +140,17 @@ def grade(log: list[dict], prices: dict, spy: pd.DataFrame | None, today: date) 
         if c.get("status") not in ("open", "waiting") or df is None or len(df) == 0:
             out.append(c)
             continue
-        if c["type"] in ("swing", "card"):
-            out.append(grade_swing(c, df))
-        elif c["type"] == "put":
-            out.append(grade_put(c, df, today))
-        elif spy is not None:
-            out.append(grade_horizons(c, df, spy, LONG_HORIZONS if c["type"] == "long" else SIGNAL_HORIZONS))
-        else:
-            out.append(c)
+        try:  # one bad call must never stop the grading of the rest
+            if c["type"] in ("swing", "card"):
+                out.append(grade_swing(c, df))
+            elif c["type"] == "put":
+                out.append(grade_put(c, df, today))
+            elif spy is not None:
+                out.append(grade_horizons(c, df, spy, LONG_HORIZONS if c["type"] == "long" else SIGNAL_HORIZONS))
+            else:
+                out.append(c)
+        except (IndexError, KeyError, ValueError, ZeroDivisionError) as e:
+            out.append({**c, "grade_error": str(e)[:120]})
     return out
 
 

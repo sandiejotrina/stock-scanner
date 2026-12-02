@@ -100,3 +100,11 @@ def test_act_today_card_is_filled_on_its_log_day_and_recorded_by_setup():
     assert x["status"] == "win" and x["fill"] == 101.5
     rows = {(r["setup"], r["allowed"]): r for r in by_setup(g)}
     assert rows[("Bull flag", True)]["wins"] == 1 and rows[("Base breakout", False)]["calls"] == 1
+
+
+def test_card_filled_on_the_newest_close_grades_as_open_without_crashing():
+    df = swing_bars([(100, 102, 99, 101.5, 2e6)])
+    c = {"type": "card", "ticker": "X", "side": "Base breakout", "date": str(df.index[-1].date()), "entry": 101,
+         "stop": 98, "target_2r": 107, "entry_fill": 101.5}
+    g = grade(log_calls([], [c]), {"X": df}, None, date(2026, 10, 7))[0]
+    assert g["status"] == "open" and g["fill"] == 101.5 and "grade_error" not in g
