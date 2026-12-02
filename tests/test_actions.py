@@ -106,7 +106,7 @@ def test_setup_that_lost_money_in_the_backtest_is_blocked_and_history_shown():
     a = actions.build(bp, GREEN, {}, {"AAA": {"vs_spy_3m": 5}, "BBB": {"vs_spy_3m": 5}}, {}, [], [], [], {},
                       date(2026, 12, 2), "2026-12-01", bt)
     by = {c["ticker"]: c for c in a["act"]}
-    assert any("lost money" in b for b in by["AAA"]["blocked"]) and not by["BBB"]["blocked"]
+    assert any("no real edge" in b for b in by["AAA"]["blocked"]) and not by["BBB"]["blocked"]
     assert "1147 trades" in by["BBB"]["history"] and "In green markets: 45 trades" in by["AAA"]["history"]
 
 
@@ -185,3 +185,10 @@ def test_card_stop_moves_into_the_2_to_3_atr_band_and_shows_it():
                                 "points": [pt("Shakeout reclaim", 100, 99.5, ready=True)]}}}
     c = actions.build(bp, GREEN, {}, {"AAA": {"vs_spy_3m": 5}}, {}, [], [], [], {}, date(2026, 12, 2), "2026-12-01")["act"][0]
     assert c["stop"] == 98.0 and c["stop_atr"] == 2.0 and c["structure_stop"] == 99.5 and c["target_2r"] == 104.0
+
+
+def test_setup_with_a_tiny_edge_is_blocked_too():
+    bt = {"by_setup": {"Bull flag": {"all": {"trades": 78, "win_rate": 0.45, "avg_r": 0.01, "profit_factor": 1.01, "enough": True}}}}
+    bp = {"by_ticker": {"AAA": {"price": 101, "points": [pt("Bull flag", 100, 95, ready=True)], "avg_volume": 2e6}}}
+    c = actions.build(bp, GREEN, {}, {"AAA": {"vs_spy_3m": 5}}, {}, [], [], [], {}, date(2026, 12, 2), "2026-12-01", bt)["act"][0]
+    assert any("no real edge" in b for b in c["blocked"])

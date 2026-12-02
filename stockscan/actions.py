@@ -27,6 +27,7 @@ ACT_LONG = 3
 READY_MAX = 10
 READY_PCT = 2.0
 MAX_STOP_PCT = 8.0
+NO_EDGE_PF = 1.1           # a setup whose backtest profit factor is under 1.1 has no edge worth the risk
 MIN_PRICE = 15.0          # her swing rules (settings.json): no swings under $15
 MIN_AVG_VOLUME = 500_000  # or under 500,000 shares a day (CHEOY traded about 10,000, Dec 2026)
 SWING_EARNINGS_DAYS = 14
@@ -163,9 +164,9 @@ def swing_card(t: str, p: dict, price: float, ctx: dict, a: float | None = None)
         blocks.append("Already too far over the trigger (past 5% or the 2R target): do not chase.")
     hist = (ctx.get("backtests") or {}).get(p["setup"]) or {}
     allh = hist.get("all") or {}
-    if allh.get("enough") and (allh.get("avg_r") or 0) <= 0:
-        blocks.append(f"This setup lost money in the 5 year backtest ({allh['trades']} trades, average "
-                      f"{allh['avg_r']}R). Watch it, do not trade it.")
+    if allh.get("enough") and ((allh.get("avg_r") or 0) <= 0 or (allh.get("profit_factor") or 0) < NO_EDGE_PF):
+        blocks.append(f"This setup has no real edge in the 5 year backtest ({allh['trades']} trades, average "
+                      f"{allh['avg_r']}R, profit factor {allh.get('profit_factor')}). Watch it, do not trade it.")
     if (p.get("risk_pct") or 99) > 6:
         blocks.append(f"Stop is {p['risk_pct']}% away, over the 6% swing limit: smaller size or skip.")
     smart = _smart(t, ctx["insiders"], ctx["congress"])
@@ -414,7 +415,7 @@ def todo_list(out: dict, gate: dict) -> list[dict]:
                        "text": f"Open {r['ticker']}: quality business ({r['quality']}) one step from a buyable chart. "
                                f"It needs to {lvl}. {r['needs']}"})
     items += charts[:TODO_CHARTS]
-    alerts = [c for c in out.get("ready", []) if not any("lost money" in b for b in c.get("blocked", []))][:3]
+    alerts = [c for c in out.get("ready", []) if not any("no real edge" in b for b in c.get("blocked", []))][:3]
     for c in alerts:
         items.append({"kind": "alert", "ticker": c["ticker"],
                       "text": f"Alert: set one at {c['trigger']} on {c['ticker']} ({c['setup']}, {c.get('distance_pct')}% away)"

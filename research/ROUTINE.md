@@ -299,7 +299,7 @@ news, and write the brief.
 
 9f6. **Setup backtests (added 2026-12-02).** `research/setup_backtests.json` holds a 5 year backtest of every swing
    setup type, run the way the cards show them (`python -m stockscan.setup_backtest`, about 5 minutes). Re-run it on
-   the first Saturday of each month and commit the file. Each card shows its setup's line, and a setup that lost money
+   the first Saturday of each month and commit the file. Each card shows its setup's line, and a setup with no real edge (profit factor under 1.1)
    over 20 or more trades is blocked automatically. In the Saturday scorecard signal, compare the live record by setup
    (`scorecard.json` `by_setup`) with the backtest, and say plainly when a setup stops working live.
 
