@@ -67,10 +67,11 @@ def principle_parts(p) -> tuple[str, str]:
     return str(p or ""), ""
 
 
-def act_today_html(a: dict | None) -> list[str]:
-    """The market gate, then Act today and Get ready, before anything else."""
+def act_today_html(a: dict | None, brief: dict | None = None) -> list[str]:
+    """The market gate, then Act today and Get ready, before anything else, with the brief's desk check."""
     if not a:
         return []
+    notes = {n.get("ticker"): n for n in (brief or {}).get("trade_cards") or []}
     g = a.get("gate") or {}
     out = [f"<h2>Market gate: {e(str(g.get('color', 'n/a')).upper())}</h2>", f"<p><b>{e(g.get('text'))}</b> "
            f"{e(' '.join(g.get('why') or []))}</p>", f"<h2>Act today</h2><p>{e(a.get('summary'))} "
@@ -83,6 +84,9 @@ def act_today_html(a: dict | None) -> list[str]:
                 f"trigger {e(c.get('trigger'))}, stop {e(c.get('stop'))} ({e(c.get('risk_pct'))}%), "
                 f"targets {e(c.get('target_2r'))} and {e(c.get('target_3r'))}, hold {e(c.get('hold'))}")
         blocked = f" <b>Blocked:</b> {e(' '.join(c['blocked']))}" if c.get("blocked") else ""
+        if n := notes.get(c["ticker"]):
+            blocked += (f" <b>Desk check: {e(n.get('decision'))}.</b> {e(n.get('why'))}"
+                        + (f" Chart (TradingView): {e(n.get('chart_read'))}" if n.get("chart_read") else ""))
         return (f"<li><b>{e(c['ticker'])}</b>, {e(c['setup'])}: {e(c['action'])}{blocked}<br>"
                 f"Why: {e(c.get('evidence'))} Plan: {plan}. Option: {e((c.get('option') or {}).get('put'))} "
                 f"Fundamentals: {e((c.get('fundamentals') or {}).get('summary'))}. "
@@ -122,7 +126,7 @@ def build(day: str | None = None, previous=_previous) -> str:
            "<p><b>Research, not advice.</b> AI assisted research. Free data can be late or wrong.</p>"]
     whats_new_at = len(out)  # filled in at the end, once every section knows what changed
     news = []
-    out += act_today_html(_read("actions.json", None))
+    out += act_today_html(_read("actions.json", None), b)
 
     if b:
         out += [f"<h2>Brief: {e(b.get('headline'))}</h2>",

@@ -19,11 +19,37 @@ news, and write the brief.
    - `site/data/congress.json`: leader trades first, then net buyers
    - `site/data/setups.json`: swing and put candidates
    - The most recent file in `research/briefs/` so you don't repeat yourself.
+2a. **Trade desk first (she asked for it 2026-12-02).** The brief is a trade desk, not a newsletter. Read
+   `research/PLAYBOOK.md` (the rules) and `site/data/actions.json` (built by the evening refresh): the market `gate`
+   (green, yellow, red, with what each allows), `act` (Act today cards: a trigger fired on the last close, a long term
+   name at its buy point, or a broken void level), `ready` (Get ready: within 2% of a trigger) and `watching` (a count).
+   Every card already names its setup type (Base breakout, Range breakout, Drop base breakout, Pullback to support,
+   Bull flag, Gap hold, Shakeout reclaim, Long term buy point) and carries the plan, the option version and a
+   fundamentals check. Your job is to check them, not to invent new ones:
+   - **Confirm each Act today card on TradingView** (budget: about 10 TradingView calls a day in total). One
+     `mcp-tv-get-symbol-data-batch` call for all Act today and the top 5 Get ready names, one
+     `mcp-tv-get-earnings-calendar` call for the same names, and `mcp-tv-get-ohlcv` (1D, last 60 bars) for each Act
+     today name when budget allows. Read the candles with the PLAYBOOK section 7 checklist: closing range, upper wick,
+     gap, volume bar against the 50 day, overhead supply within 10%, the weekly close. Write what you saw in plain words.
+   - **Decide each Act today card:** "Take it", "Pass" or "Wait", with one line why. A card the gate blocks is "Pass"
+     unless the gate itself is wrong (then say so and why). Earnings inside the hold is "Pass". A chart that fails a
+     must-have line in the checklist is "Pass" or "Wait".
+   - **Option version:** when the gate allows puts and the name passes, run the put screen (9g) for that name's put
+     strike. When the gate is red, say "no new puts" and stop there.
+   - **Get ready:** one line each for the top 5: what has to happen (the trigger and the shares needed) and whether
+     the chart supports it.
+   - If `actions.json` is missing or its `as_of` is older than the last trading day, say so first and work from
+     `setups.json` and `buypoints.json` instead.
+   Write all of this into the brief's `gate` and `trade_cards` (schema below). This section comes first in the brief
+   and in the reply. News only matters when it changes a card, the gate or a theme.
 3. Search the news from the last 24 to 72 hours with WebSearch. Cover markets and rates, AI and
    semis, power and energy, geopolitics and trade, policy (executive orders, government equity
    stakes, legislation, export controls), healthcare and medtech (she is a clinician, go deep),
    and every theme in `research/themes/`. Search for notable insider buys and congressional or
    executive branch trades too.
+3a. **Cut the news.** Weekdays: at most 3 signals, and each must change a trade card, the gate, a put idea or a
+   theme. Everything else goes into the theme, innovation or country `changes` logs, not the brief. Saturday's week in
+   review can have up to 6. No macro recap for its own sake: the gate already says what the market allows.
 4. Think in second and third order. For every story ask: who pays, who gets paid, what becomes
    scarce, who owns the scarce thing, and what would make this wrong. Connect stories to the
    smart money data: an insider cluster buy or a leader's trade in a chokepoint name is the most
@@ -171,12 +197,13 @@ news, and write the brief.
 
 9f3. **Phone alerts (TradingView, through the Finviz connector), added 2026-11-14.** Weekdays, after the data check:
    - List alerts with `mcp-tv-list-alerts`. Ours are the ones named "Money Trail: ...". Never touch any other alert.
-   - For every swing setup in `site/data/setups.json`: one `cross_up` alert at the entry (the pivot) and one
-     `cross_down` alert at the stop, `auto_deactivate` true, mobile push on, expiring in 30 days. Name them
+   - For every Get ready card in `site/data/actions.json` (top 5 by distance, since 2026-12-02; before that it was
+     every swing in `setups.json`): one `cross_up` alert at the card's `trigger` and one `cross_down` alert at its `stop`, `auto_deactivate` true, mobile push on, expiring in 30 days. Name them
      "Money Trail: TICKER swing trigger 123.45" and "Money Trail: TICKER setup void under 123.45".
    - Message text says plainly that a cross is a reason to look, not a buy: the trade counts only on a CLOSE over the
      pivot on 1.5x the 50 day volume (give the share count), plus the stop, target and next report date.
-   - Delete our alerts whose setup is gone from setups.json or whose levels changed, then create the new ones.
+   - Delete our alerts whose card is gone from actions.json (act or ready) or whose levels changed, then create the
+     new ones. A broken void level shows up as an Act today card: delete that setup's trigger alert.
      Never create a duplicate: one alert per ticker per level.
    - Record our live alerts in `research/alerts.json` as `[{"ticker", "level", "kind", "set"}]` (no alert ids), so
      the decision cards show them.
@@ -210,8 +237,8 @@ news, and write the brief.
 9f5. **Buy points (she asked for all four kinds 2026-11-16).** `site/data/buypoints.json` comes from the evening
    refresh (`stockscan/buypoints.py`): Breakout, Pullback, Long term, or No buy point (lower highs and lower lows, or
    under a falling 200 day, with what would change it).
-   - In the brief, list every buy point marked `ready`, plus any within 3% on the long term scan buy list, with the
-     level, the stop and the confirm line. List long term scan names that have no buy point, with what would change it.
+   - Ready buy points reach the brief through the trade cards (2a), not as a separate list. On Saturdays, list long
+     term scan names that have no buy point, with what would change it.
    - Weekdays, backtest each ready Breakout or Pullback, and each long term scan name at its Long term point, with
      `mcp-tv-run-pine-backtest` (timeframe 1D, EXCHANGE:TICKER), pasting the code from `research/pine/breakout.pine`,
      `pullback.pine` or `longterm.pine` unchanged. Write `research/backtests.json` as
@@ -298,8 +325,13 @@ news, and write the brief.
   rule, and the worst case in plain words (the long call can lose about twice the stock's percentage drop).
   Most days the right answer is no PMCC. Keep a list of the days a candidate passed in the brief text so she can
   review the examples after two weeks and decide whether to build a Setups screen.
-- Keep the reply to her short: the headline, the three most important signals, her filtered inbox items, then the
-  links. Lead with what to do, not with process.
+- Keep the reply to her short and lead with action: "Act today" first (each card's ticker, setup type, decision and
+  levels, or "Nothing to act on today"), then the market gate in one line, then the headline, the three most
+  important signals, her filtered inbox items, then the links (her private link and the repo). Lead with what to do,
+  not with process.
+- **Long term list is weekly.** Weekdays mention long term names only when one is an Act today card (at its buy
+  point with a "Buy zone now" verdict). Saturday's brief reviews the whole long term buy list in `actions.long_term`:
+  what moved into or out of the buy zone this week, and which names have a put strike worth selling next week.
 - EW appears only as a company tile inside a chain. Never use it as a theme anchor, a signal,
   a beneficiary or hurt ticker, a smart money note, or a second order idea.
 
@@ -320,6 +352,17 @@ news, and write the brief.
 {
   "date": "YYYY-MM-DD",
   "headline": "one sentence take on the market right now",
+  "gate": {"color": "green | yellow | red (copy from actions.json)", "text": "what it allows today, one line",
+           "agree": "yes, or no and why (for example a follow through day the data missed)"},
+  "trade_cards": [{
+    "ticker": "TICKER", "setup": "the card's setup type", "tier": "act | ready",
+    "decision": "Take it | Pass | Wait",
+    "why": "one line: the reason for the decision",
+    "chart_read": "what the candles show on TradingView: closing range, wick, volume bar, overhead supply",
+    "earnings": "YYYY-MM-DD (TradingView, confirmed or unconfirmed) or not found",
+    "option": "the put or covered call line, or no new puts while the gate is red",
+    "sources": [{"title": "", "url": ""}]
+  }],
   "summary": "4-6 sentences",
   "regime": {
     "stance": "risk on | mixed | risk off",

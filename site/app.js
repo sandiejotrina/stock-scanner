@@ -190,17 +190,27 @@
     if (c.kind === "long") return `<div class="levels">${cell("Buy point", c.trigger)}${cell("Zone", `${c.zone_low} to ${c.zone_high}`)}${cell("Thesis breaks under", c.stop)}${cell("Price", c.price)}</div>`;
     return `<div class="levels">${cell("Trigger", c.trigger)}${cell("Stop", c.stop != null ? `${c.stop} (${c.risk_pct}%)` : null)}${cell("Target 2R", c.target_2r)}${cell("Target 3R", c.target_3r)}${cell("Hold", c.hold)}${cell("Price", c.price)}</div>`;
   }
-  function tradeCard(c, tier) {
+  const DECISION_TONE = { "Take it": "up", "Pass": "down", "Wait": "warn" };
+  function deskNote(n) {
+    if (!n) return "";
+    return `<div class="for-you" style="margin:8px 0"><b>Desk check${n.decision ? `: ${esc(n.decision)}` : ""}.</b> ${esc(n.why || "")}
+      ${n.chart_read ? `<div class="small" style="margin-top:4px"><b>Chart (TradingView):</b> ${esc(n.chart_read)}</div>` : ""}
+      ${n.earnings ? `<div class="small muted">Earnings: ${esc(n.earnings)}</div>` : ""}</div>`;
+  }
+  function tradeCard(c, tier, notes = {}) {
     if (c.kind === "alert") return `<div class="card trade"><div class="chips">${chip("Act", "down")} ${chip(c.setup, "accent")}</div>
       <p style="margin:8px 0 0"><b>${tk(c.ticker)}</b> ${esc(c.action)}</p></div>`;
     const blocked = (c.blocked || []).length;
-    const state = blocked ? chip("Blocked", "down") : tier === "act" ? chip("Act today", "up") : chip("Get ready", "warn");
+    const n = notes[c.ticker];
+    const state = (blocked ? chip("Blocked", "down") : tier === "act" ? chip("Act today", "up") : chip("Get ready", "warn"))
+      + (n?.decision ? ` ${chip(n.decision, DECISION_TONE[n.decision] || "warn")}` : "");
     const f = c.fundamentals || {};
     const fl = (f.lines || []).map(x => `<li>${x.ok === null ? "?" : x.ok ? "✓" : "✗"} ${esc(x.name)}: <span class="muted">${esc(x.value ?? "unknown")}</span></li>`).join("");
     return `<div class="card trade${blocked ? " is-blocked" : ""}">
       <div class="chips">${state} ${chip(c.setup, "accent")}${(c.also_fits || []).length ? ` <span class="small muted">also fits: ${esc(c.also_fits.join(", "))}</span>` : ""}</div>
       <h3 style="margin:8px 0 4px">${tk(c.ticker)} <span class="small muted">${c.verdict ? `Long term verdict: ${esc(c.verdict)}` : ""}</span></h3>
       <p style="margin:0 0 6px"><b>${esc(c.action)}</b></p>
+      ${deskNote(notes[c.ticker])}
       ${blocked ? `<div class="note" style="margin:6px 0"><b>Why not today:</b> ${c.blocked.map(esc).join(" ")}</div>` : ""}
       <p class="small" style="margin:4px 0"><b>Why this setup:</b> ${esc(c.evidence)} <span class="muted">${esc(c.status)}</span></p>
       ${planLevels(c)}
@@ -210,15 +220,16 @@
       <details class="small"><summary>Fundamentals: ${esc(f.summary || "n/a")}</summary><ul class="checks">${fl}</ul></details>
     </div>`;
   }
-  function actionsBlock(a) {
+  function actionsBlock(a, brief) {
     if (!a) return "";
+    const notes = Object.fromEntries((brief?.trade_cards || []).map(n => [n.ticker, n]));
     const act = a.act || [], ready = a.ready || [];
     return `${gateBanner(a.gate)}
       <div class="section-head"><div><h2>Act today</h2><span class="muted small">${esc(a.summary)} Data as of ${esc(a.as_of || "n/a")} close.</span></div></div>
-      ${act.length ? `<div class="grid g2">${act.map(c => tradeCard(c, "act")).join("")}</div>` : `<div class="card"><p class="muted" style="margin:0">Nothing to act on today. That is a fine answer: no setup fired on the last close.</p></div>`}
+      ${act.length ? `<div class="grid g2">${act.map(c => tradeCard(c, "act", notes)).join("")}</div>` : `<div class="card"><p class="muted" style="margin:0">Nothing to act on today. That is a fine answer: no setup fired on the last close.</p></div>`}
       ${(a.more_triggered || []).length ? `<p class="small muted">Also triggered, lower ranked: ${tkList(a.more_triggered)}</p>` : ""}
       ${ready.length ? `<details class="ready-block" ${act.length ? "" : "open"}><summary><b>Get ready (${ready.length})</b> <span class="muted small">within 2% of a trigger. Set alerts, no action yet.</span></summary>
-        <div class="grid g2" style="margin-top:10px">${ready.map(c => tradeCard(c, "ready")).join("")}</div>
+        <div class="grid g2" style="margin-top:10px">${ready.map(c => tradeCard(c, "ready", notes)).join("")}</div>
         ${(a.more_ready || []).length ? `<p class="small muted">Also close: ${tkList(a.more_ready)}</p>` : ""}</details>` : ""}
       <p class="small muted">Watching ${esc(a.watching)} other setups that are not close. <a href="#/setups">All setups</a> · <a href="#/scorecard">Scorecard</a></p>`;
   }
@@ -240,7 +251,7 @@
 
     view.innerHTML = `
       ${(meta.errors || []).length ? `<div class="note"><b>Data problems on the last refresh:</b> ${meta.errors.map(esc).join(" · ")}</div>` : ""}
-      ${acts ? (unlocked() ? actionsBlock(acts) : gateBanner(acts.gate)) : ""}
+      ${acts ? (unlocked() ? actionsBlock(acts, b) : gateBanner(acts.gate)) : ""}
       <div class="section-head"><div><h2>Daily brief</h2><span class="muted small">${esc(d)}</span></div>
         <div class="filters">${dates.slice(0, 7).map(x => `<button data-date="${x}" class="${x === d ? "on" : ""}">${x.slice(5)}</button>`).join("")}</div></div>
       ${whatsNew(changes)}
