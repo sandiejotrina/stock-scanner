@@ -133,14 +133,14 @@ def test_loose_setups_are_skipped():
     assert run_swing(PRICES, spy(), cfg, FakeSource(), TODAY).empty
 
 
-def test_stop_uses_the_tighter_of_base_and_atr():
+def test_stop_sits_2_to_3_atr_under_the_entry():
+    # Her rule since 2026-12-02: start from the base low, keep the stop between 2 and 3 ATR under the entry.
     from stockscan.scans import swing_plan
     acct = CFG["account"]
-    s = {"high50": 100, "base_low": 90, "atr14": 2}
-    plan = swing_plan(s, acct, {"atr_mult": 2})
-    assert plan["stop"] == round(100 * 1.002 + 0.01 - 4, 2)  # ATR stop (about 96) beats base stop (90)
-    s = {"high50": 100, "base_low": 97, "atr14": 2}
-    assert swing_plan(s, acct, {"atr_mult": 2})["stop"] == 96.99  # base stop is tighter here
+    entry = round(100 * 1.002 + 0.01, 2)
+    assert swing_plan({"high50": 100, "base_low": 90, "atr14": 2}, acct)["stop"] == round(entry - 6, 2)  # too far: 3 ATR
+    assert swing_plan({"high50": 100, "base_low": 97, "atr14": 2}, acct)["stop"] == round(entry - 4, 2)  # too close: 2 ATR
+    assert swing_plan({"high50": 100, "base_low": 95.5, "atr14": 2}, acct)["stop"] == 95.49  # inside the band: base
 
 
 def test_swing_rows_carry_volume_and_momentum():

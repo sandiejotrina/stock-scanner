@@ -45,7 +45,20 @@ news, and write the brief.
      6. Alerts (9f3), plus: a `cross_up` alert at the level for the top 3 Turning names ("Money Trail: TICKER turning,
         clears LEVEL"), and a `cross_down` alert at the new floor for the top 3 good-business Breakouts holding names
         ("Money Trail: TICKER pullback to floor LEVEL"). Delete ours that left the lists.
-     7. `mcp-tv-run-screener` presets `breakout_with_volume` and `pullback_with_reversal` as the scanner second opinion.
+     7. **Her three saved screens (added 2026-12-02)** as extra scanner inputs. The connector cannot open saved
+        screens, so run these screener filters as the wide net, every weekday, and write the symbols to
+        `research/screen_hits.json` as `{"date", "source", "screens": {"Long Swing - Stage 2 Leaders": [...],
+        "Long Swing - Early Stage 2": [...], "Long Swing - Squeeze Setups": [...]}}` (plain tickers, no exchange):
+        - Stage 2 Leaders: close 15+, average_volume_10d_calc 500000+, Perf.6M 40+, Perf.3M 0+, MARating_1D Buy or
+          StrongBuy, is_primary, type stock; sort Perf.6M, limit 300.
+        - Early Stage 2: same liquidity, Perf.6M -15 to 40, Perf.3M 10+, Perf.1M 0+, MARating_1D Buy or StrongBuy;
+          sort Perf.3M, limit 200.
+        - Squeeze Setups: same liquidity, Perf.6M 10+, ATRP 2.5 or less, ADX 20 or less, MARating_1D Buy or StrongBuy.
+        If she sends the exact filters of her saved screens, use hers instead. The evening refresh downloads these names,
+        checks the exact definitions in `stockscan/screens.py`, and runs every dashboard rule and the gate. A screen
+        match is a candidate only: it is a trade only when its card says so. Say in the brief which screen matches are
+        Act today or Get ready cards, and which are close.
+     8. `mcp-tv-run-screener` presets `breakout_with_volume` and `pullback_with_reversal` as a second opinion.
    - **Earnings dates** come from `actions.json` (Yahoo, looked up for every card by the refresh). The connector's
      earnings calendar is gone (checked 2026-12-02) and Alpha Vantage returned nothing. For any card you mark "Take it",
      confirm the date with one web search (the company's investor relations page or Nasdaq) and say the source.
@@ -375,6 +388,11 @@ news, and write the brief.
   checks pass) or it reaches a Long term buy point. Lower highs and lower lows, or a falling 200 day, means wait, and
   the card says what would change it (a higher low, then a close over the last swing high). Say the group's trend as
   context in the brief, not as a rule.
+- **Stops (her rule, 2026-12-02).** A swing stop sits 2 to 3 ATR(14) under the entry: start from the setup's
+  structure stop and move it into that band. A stop more than 6% away still blocks the trade. Cards show the stop in
+  ATRs. Use the same rule for any stop the brief names.
+- **Her calls.** On her private link she logs Take, Wait or Pass on each Act today card before the desk check shows,
+  and the Journal scores her calls weekly. That data stays in her browser. Write the desk check exactly as usual.
 - **Index read every day.** The gate in `actions.json` carries each index's trend, distance from its high and the
   levels to watch (200 day, 50 day, correction low, last swing high). Use those numbers in the gate line.
 - **Long term list is weekly.** Weekdays mention long term names only when one is an Act today card (at its buy

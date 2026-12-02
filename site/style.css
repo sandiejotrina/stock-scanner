@@ -387,3 +387,6 @@ ul.plain li { margin: 4px 0; }
 .todo-list li label { cursor: pointer; }
 .todo-list li input { margin-right: 6px; vertical-align: -2px; }
 .todo-list li.done span { text-decoration: line-through; color: var(--ink-3); }
+
+.your-call { margin: 8px 0; padding: 8px 10px; border: 1px dashed var(--line); border-radius: 10px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.your-call button { padding: 4px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel-2); color: var(--ink); cursor: pointer; }

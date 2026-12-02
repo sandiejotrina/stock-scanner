@@ -223,6 +223,69 @@
     </div>`;
 
   /* ---------- Today ---------- */
+  /* ---------- Your call: log a read before seeing the desk check, scored weekly ---------- */
+  const CALLS_KEY = "moneytrail.calls";
+  const loadCalls = () => { try { return JSON.parse(localStorage.getItem(CALLS_KEY) || "[]"); } catch { return []; } };
+  const saveCalls = c => { try { localStorage.setItem(CALLS_KEY, JSON.stringify(c)); } catch { /* private mode */ } };
+  let callDay = null;  // the close the Act today cards are from
+  const findCall = (day, t) => loadCalls().find(x => x.date === day && x.ticker === t);
+  function callBox(c, n) {
+    if (!ownerMode || !callDay || c.kind === "alert") return null;
+    const mine = findCall(callDay, c.ticker);
+    if (mine && n?.decision && mine.desk !== n.decision) {  // remember the desk's answer next to hers
+      const all = loadCalls(); const x = all.find(y => y.date === callDay && y.ticker === c.ticker); x.desk = n.decision; saveCalls(all);
+    }
+    if (mine) return { html: `<div class="small" style="margin:8px 0 0">${chip(`Your call: ${mine.call}`, mine.call === "Take" ? "up" : mine.call === "Pass" ? "down" : "warn")}
+      ${n?.decision ? (n.decision === mine.call ? `<span class="muted">Same as the desk.</span>` : `<span class="muted">The desk said ${esc(n.decision)}.</span>`) : ""}</div>`, reveal: true };
+    return { html: `<div class="your-call" data-call-ticker="${esc(c.ticker)}" data-call-setup="${esc(c.setup)}" data-call-price="${esc(c.price)}"
+      data-call-trigger="${esc(c.trigger ?? "")}" data-call-stop="${esc(c.stop ?? "")}" data-call-kind="${esc(c.kind)}">
+      <b class="small">Your call first:</b> <button data-call="Take">Take</button><button data-call="Wait">Wait</button><button data-call="Pass">Pass</button>
+      <span class="small muted">The desk check shows after you log your read.</span></div>`, reveal: false };
+  }
+  function wireCalls(brief) {
+    view.addEventListener("click", e => {
+      const b = e.target.closest("[data-call]"); if (!b) return;
+      const box = b.closest(".your-call"); if (!box || !callDay) return;
+      const d = box.dataset, note = (brief?.trade_cards || []).find(x => x.ticker === d.callTicker);
+      const all = loadCalls().filter(x => !(x.date === callDay && x.ticker === d.callTicker));
+      all.push({ date: callDay, ticker: d.callTicker, setup: d.callSetup, kind: d.callKind, call: b.dataset.call,
+        desk: note?.decision || null, price: +d.callPrice, trigger: d.callTrigger ? +d.callTrigger : null,
+        stop: d.callStop ? +d.callStop : null, logged: new Date().toISOString() });
+      saveCalls(all);
+      route();
+    });
+  }
+  const isoWeek = d => { const x = new Date(d + "T12:00:00Z"); const day = (x.getUTCDay() + 6) % 7; x.setUTCDate(x.getUTCDate() - day + 3);
+    const first = new Date(Date.UTC(x.getUTCFullYear(), 0, 4)); return `${x.getUTCFullYear()}-W${String(1 + Math.round(((x - first) / 864e5 - 3 + ((first.getUTCDay() + 6) % 7)) / 7)).padStart(2, "0")}`; };
+  function callOutcome(cl, sc, market) {
+    // Swings: the scorecard grades every Act today card by her rule. Long term: the move since the call.
+    const g = (sc.calls || []).find(x => x.type === "card" && x.ticker === cl.ticker && x.date === cl.date);
+    if (g && ["win", "loss"].includes(g.status)) return { done: true, r: g.result_r, won: g.status === "win", text: `${g.status}, ${g.result_r}R` };
+    if (g && g.status === "never_triggered") return { done: true, r: 0, won: false, text: "never triggered" };
+    const px = market[cl.ticker]?.price;
+    if (cl.kind === "long" && px && cl.price) { const m = 100 * (px / cl.price - 1); return { done: false, move: m, text: `${m >= 0 ? "+" : ""}${m.toFixed(1)}% since` }; }
+    return { done: false, text: g ? "open" : "not graded yet" };
+  }
+  async function callsSection() {
+    const calls = loadCalls();
+    if (!calls.length) return `<div class="section-head"><h3>Your calls</h3></div><p class="muted">No calls logged yet. On the Today page, each Act today card asks for your read (Take, Wait or Pass) before it shows the desk check.</p>`;
+    const [sc, market] = await Promise.all([load("scorecard.json", { calls: [] }), load("market.json", {})]);
+    const weeks = {};
+    calls.forEach(c => { (weeks[isoWeek(c.date)] ||= []).push({ ...c, out: callOutcome(c, sc, market) }); });
+    const rows = Object.entries(weeks).sort((a, b) => b[0].localeCompare(a[0])).map(([w, cs]) => {
+      const withDesk = cs.filter(c => c.desk), agree = withDesk.filter(c => c.desk === c.call).length;
+      const takes = cs.filter(c => c.call === "Take" && c.out.done), takeR = takes.length ? (takes.reduce((a, c) => a + (c.out.r || 0), 0) / takes.length).toFixed(2) : null;
+      const passes = cs.filter(c => c.call !== "Take" && c.out.done), saved = passes.filter(c => !c.out.won).length, missed = passes.filter(c => c.out.won).length;
+      return `<tr><td>${esc(w)}</td><td class="num">${cs.length}</td><td class="num">${withDesk.length ? `${agree} of ${withDesk.length}` : "n/a"}</td>
+        <td class="num">${takes.length ? `${takes.length}, ${takeR}R avg` : "none finished"}</td><td class="num">${passes.length ? `${saved} kept you out, ${missed} missed a winner` : "none finished"}</td></tr>`;
+    }).join("");
+    const recent = [...calls].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 20).map(c => { const o = callOutcome(c, sc, market); return `<tr><td>${esc(c.date)}</td><td>${tk(c.ticker)}</td><td class="small">${esc(c.setup)}</td><td>${chip(c.call, c.call === "Take" ? "up" : c.call === "Pass" ? "down" : "warn")}</td><td>${esc(c.desk || "n/a")}</td><td class="small">${esc(o.text)}</td></tr>`; }).join("");
+    return `<div class="section-head"><h3>Your calls, scored weekly</h3></div>
+      <p class="small muted">Agreement with the desk shows whether you read charts the same way. The outcome is what decides who was right: Take calls are graded by her swing rule (R from the fill); Wait and Pass calls score when the trade lost or never triggered, and count as a missed winner when it hit the target. Long term calls show the move since the call.</p>
+      <div class="table-wrap"><table><thead><tr><th>Week</th><th class="num">Calls</th><th class="num">Agreed with desk</th><th class="num">Your Takes</th><th class="num">Your Waits and Passes</th></tr></thead><tbody>${rows}</tbody></table></div>
+      <div class="table-wrap" style="margin-top:10px"><table><thead><tr><th>Date</th><th>Ticker</th><th>Setup</th><th>You</th><th>Desk</th><th>Outcome</th></tr></thead><tbody>${recent}</tbody></table></div>`;
+  }
+
   /* ---------- Act today: the market gate and trade cards ---------- */
   const GATE_TONE = { green: "up", yellow: "warn", red: "down" };
   function gateBanner(g) {
@@ -237,13 +300,13 @@
   function planLevels(c) {
     const cell = (n, v) => v == null ? "" : `<div class="level"><div class="n">${esc(n)}</div><div class="v">${esc(v)}</div></div>`;
     if (c.kind === "long") return `<div class="levels">${cell("Buy point", c.trigger)}${cell("Zone", `${c.zone_low} to ${c.zone_high}`)}${cell("Thesis breaks under", c.stop)}${cell("Price", c.price)}</div>`;
-    return `<div class="levels">${cell("Trigger", c.trigger)}${cell("Stop", c.stop != null ? `${c.stop} (${c.risk_pct}%)` : null)}${cell("Target 2R", c.target_2r)}${cell("Target 3R", c.target_3r)}${cell("Hold", c.hold)}${cell("Price", c.price)}</div>`;
+    return `<div class="levels">${cell("Trigger", c.trigger)}${cell("Stop", c.stop != null ? `${c.stop} (${c.risk_pct}%${c.stop_atr != null ? `, ${c.stop_atr} ATR` : ""})` : null)}${cell("Target 2R", c.target_2r)}${cell("Target 3R", c.target_3r)}${cell("Hold", c.hold)}${cell("Price", c.price)}</div>`;
   }
   const DECISION_TONE = { "Take it": "up", "Pass": "down", "Wait": "warn" };
   function deskNote(n) {
     if (!n) return "";
     return `<div class="for-you" style="margin:8px 0"><b>Desk check${n.decision ? `: ${esc(n.decision)}` : ""}.</b> ${esc(n.why || "")}
-      ${n.chart_read ? `<div class="small" style="margin-top:4px"><b>Chart (TradingView):</b> ${esc(n.chart_read)}</div>` : ""}
+      ${n.chart_read ? `<div class="small" style="margin-top:4px"><b>Chart read:</b> ${esc(n.chart_read)}</div>` : ""}
       ${n.earnings ? `<div class="small muted">Earnings: ${esc(n.earnings)}</div>` : ""}</div>`;
   }
   function tradeCard(c, tier, notes = {}) {
@@ -251,18 +314,20 @@
       <p style="margin:8px 0 0"><b>${tk(c.ticker)}</b> ${esc(c.action)}</p></div>`;
     const blocked = (c.blocked || []).length;
     const n = notes[c.ticker];
+    const hidden = ownerMode && tier === "act" && callDay && c.kind !== "alert" && !findCall(callDay, c.ticker);
     const state = (blocked ? chip("Blocked", "down") : tier === "act" ? chip("Act today", "up") : chip("Get ready", "warn"))
-      + (n?.decision ? ` ${chip(n.decision, DECISION_TONE[n.decision] || "warn")}` : "");
+      + (n?.decision && !hidden ? ` ${chip(n.decision, DECISION_TONE[n.decision] || "warn")}` : "");
     const f = c.fundamentals || {};
     const fl = (f.lines || []).map(x => `<li>${x.ok === null ? "?" : x.ok ? "✓" : "✗"} ${esc(x.name)}: <span class="muted">${esc(x.value ?? "unknown")}</span></li>`).join("");
     return `<div class="card trade${blocked ? " is-blocked" : ""}">
       <div class="chips">${state} ${chip(c.setup, "accent")}${(c.also_fits || []).length ? ` <span class="small muted">also fits: ${esc(c.also_fits.join(", "))}</span>` : ""}</div>
       <h3 style="margin:8px 0 4px">${tk(c.ticker)} ${tvLink(c.ticker)} <span class="small muted">${c.verdict ? `Long term verdict: ${esc(c.verdict)}` : ""}</span></h3>
       <p style="margin:0 0 6px"><b>${esc(c.action)}</b></p>
-      ${deskNote(notes[c.ticker])}
+      ${(() => { const cb = tier === "act" ? callBox(c, notes[c.ticker]) : null; return cb ? cb.html + (cb.reveal ? deskNote(notes[c.ticker]) : "") : deskNote(notes[c.ticker]); })()}
       ${blocked ? `<div class="note" style="margin:6px 0"><b>Why not today:</b> ${c.blocked.map(esc).join(" ")}</div>` : ""}
       <p class="small" style="margin:4px 0"><b>Why this setup:</b> ${esc(c.evidence)} <span class="muted">${esc(c.status)}</span></p>
       ${planLevels(c)}
+      ${c.stop_note ? `<p class="small muted" style="margin:6px 0 0"><b>Stop rule:</b> 2 to 3 ATR under the entry. ${esc(c.stop_note)} Over 6% away blocks the trade.</p>` : ""}
       ${sizingLine(c)}
       ${c.history ? `<p class="small muted" style="margin:8px 0 0">${esc(c.history)}</p>` : ""}
       <p class="small" style="margin:10px 0 2px"><b>Option version:</b> ${esc(c.option?.put)}${c.option?.cc ? ` ${esc(c.option.cc)}` : ""}</p>
@@ -274,6 +339,7 @@
   }
   function actionsBlock(a, brief) {
     if (!a) return "";
+    callDay = a.as_of;
     const notes = Object.fromEntries((brief?.trade_cards || []).map(n => [n.ticker, n]));
     const act = a.act || [], ready = a.ready || [];
     return `${gateBanner(a.gate)}${headsUpBox(a)}
@@ -302,7 +368,7 @@
       });
     }
     a.todo.forEach(i => {
-      const n = i.kind === "decide" && notes[i.ticker];
+      const n = i.kind === "decide" && notes[i.ticker] && !(ownerMode && !findCall(a.as_of, i.ticker)) && notes[i.ticker];
       items.push(n ? { ...i, text: `${i.ticker}: the desk check says ${n.decision}. ${n.why}` } : i);
     });
     const done = todoDone(a.as_of);
@@ -322,6 +388,17 @@
       try { localStorage.setItem(TODO_KEY(d), JSON.stringify([...done])); } catch { /* private mode */ }
       e.target.closest("li").classList.toggle("done", e.target.checked);
     });
+  }
+  function screensBlock(a) {
+    const sc = a?.screens; if (!sc) return "";
+    const names = Object.keys(sc); if (!names.length) return "";
+    const total = names.reduce((n, k) => n + sc[k].length, 0);
+    return `<details class="ready-block"><summary><b>From your screens (${total})</b> <span class="muted small">your three TradingView screens, checked against the exact rules. A match is a candidate only: it is a trade only when its card says so.</span></summary>
+      ${names.map(k => `<h4 style="margin:12px 0 6px">${esc(k)} <span class="small muted">(${sc[k].length})</span></h4>
+        ${sc[k].length ? `<div class="table-wrap"><table><thead><tr><th>Ticker</th><th class="num">Price</th><th>Where it stands</th><th>Why it matched</th><th></th></tr></thead><tbody>
+        ${sc[k].slice(0, 40).map(r => `<tr><td>${tk(r.ticker)}${r.tradingview ? "" : ` <span class="small muted">dashboard only</span>`}</td><td class="num">${esc(r.price ?? "")}</td>
+          <td class="wrap small">${r.tier ? chip(r.tier, r.tier === "Act today" ? "up" : "accent") + " " : ""}${esc(r.status)}${r.liquid ? "" : ` ${chip("Thin or under $15", "down")}`}</td>
+          <td class="wrap small muted">${esc(r.why)}</td><td>${tvLink(r.ticker)}</td></tr>`).join("")}</tbody></table></div>` : `<p class="small muted">No matches today.</p>`}`).join("")}</details>`;
   }
   function holdingBlock(a) {
     const h = a?.holding || [];
@@ -510,6 +587,7 @@
       ${closed.length ? `<div class="section-head"><h3>Closed (${closed.length})</h3></div>
         <div class="table-wrap"><table><thead><tr><th>Ticker</th><th>Type</th><th>Setup</th><th>Opened</th><th>Closed</th><th class="num">Entry</th><th class="num">Exit</th><th class="num">R</th><th>Notes</th></tr></thead><tbody>
         ${closed.map(t => `<tr><td>${esc(t.ticker)}</td><td>${esc(t.kind)}</td><td class="small">${esc(t.setup || "")}</td><td>${esc(t.opened)}</td><td>${esc(t.closed.date)}</td><td class="num">${t.entry ?? t.strike ?? ""}</td><td class="num">${t.closed.price}</td><td class="num">${rOf(t) != null ? rOf(t).toFixed(2) : ""}</td><td class="wrap small">${esc(t.closed.lesson || "")}</td></tr>`).join("")}</tbody></table></div>` : ""}
+      ${await callsSection()}
       <div class="filters" style="margin-top:16px"><button id="jexport">Export (backup)</button><label class="small">Import <input id="jimport" type="file" accept="application/json"></label></div>`;
     const redraw = () => renderJournal();
     $("#jform").onsubmit = ev => {
@@ -532,12 +610,13 @@
       saveJournal(j); redraw();
     };
     $("#jexport").onclick = () => {
-      const blob = new Blob([JSON.stringify(j, null, 1)], { type: "application/json" });
+      const blob = new Blob([JSON.stringify({ ...j, calls: loadCalls() }, null, 1)], { type: "application/json" });
       const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = `money-trail-journal-${new Date().toISOString().slice(0, 10)}.json`; a.click();
     };
     $("#jimport").onchange = async ev => {
       const file = ev.target.files[0]; if (!file) return;
-      try { const data = JSON.parse(await file.text()); if (!Array.isArray(data.trades)) throw new Error("no trades"); saveJournal(data); redraw(); }
+      try { const data = JSON.parse(await file.text()); if (!Array.isArray(data.trades)) throw new Error("no trades");
+        if (Array.isArray(data.calls)) saveCalls(data.calls); delete data.calls; saveJournal(data); redraw(); }
       catch { alert("That file is not a Money Trail journal export."); }
     };
   }
@@ -563,6 +642,7 @@
       ${acts && unlocked() ? todoBlock(acts, b, jctx) : ""}
       ${acts ? (unlocked() ? actionsBlock(acts, b) : gateBanner(acts.gate)) : ""}
       ${acts && unlocked() ? holdingBlock(acts) : ""}
+      ${acts && unlocked() ? screensBlock(acts) : ""}
       ${ownerMode && jctx ? journalSummary(loadJournal(), jctx) : ""}
       ${acts && unlocked() ? turningBlock(acts) : ""}
       <div class="section-head"><div><h2>Daily brief</h2><span class="muted small">${esc(d)}</span></div>
@@ -640,6 +720,7 @@
     }
     view.querySelectorAll("[data-date]").forEach(btn => btn.onclick = () => { location.hash = `#/today/${btn.dataset.date}`; });
     wireTodo();
+    if (ownerMode) wireCalls(b);
     $("#cat-filter").onclick = e => {
       const btn = e.target.closest("button"); if (!btn) return;
       $("#cat-filter").querySelectorAll("button").forEach(x => x.classList.toggle("on", x === btn));

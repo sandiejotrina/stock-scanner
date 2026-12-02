@@ -72,8 +72,10 @@ def swing_plan(s: dict, account: dict, rules: dict | None = None) -> dict:
     entry = round(s.get("pivot50", s["high50"]) * 1.002 + 0.01, 2)
     base_stop = s["base_low"] - 0.01
     atr = s.get("atr14")
-    atr_stop = entry - rules.get("atr_mult", 2.0) * atr if atr and atr == atr else base_stop
-    stop = round(max(base_stop, atr_stop), 2)  # the higher stop is the tighter one
+    if atr and atr == atr:  # her rule: the stop sits 2 to 3 ATR under the entry, starting from the base low
+        stop = round(min(max(base_stop, entry - 3 * atr), entry - 2 * atr), 2)
+    else:
+        stop = round(base_stop, 2)
     risk = entry - stop
     dollars_at_risk = account["size"] * account["risk_per_trade_pct"]
     shares = int(dollars_at_risk // risk) if risk > 0 else 0

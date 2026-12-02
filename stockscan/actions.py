@@ -103,10 +103,30 @@ def _gate_block(setup: str, gate: dict) -> str | None:
     return None
 
 
-def plan_levels(p: dict, price: float) -> tuple[float, float, float | None, float | None]:
-    """Trigger, stop, stop width in % and distance under the trigger in % (None when at or over it).
-    A pullback's trigger is the prior day's high, not the zone top."""
-    trigger, stop = p.get("trigger") or p["level"], p["stop"]
+ATR_MIN, ATR_MAX = 2.0, 3.0  # her stop rule (2026-12-02): 2 to 3 ATR(14) under the entry, 6% cap still blocks
+
+
+def atr_stop(trigger: float, structure_stop: float, a: float | None) -> tuple[float, float | None, str]:
+    """Put the stop 2 to 3 ATR(14) under the entry. Start from the setup's structure stop (under the base, flag or
+    gap low): if it is closer than 2 ATR, move it down to 2 ATR (a normal day's noise would hit it); if it is further
+    than 3 ATR, move it up to 3 ATR. Returns the stop, its distance in ATRs, and a plain note."""
+    if not a or a != a or a <= 0:
+        return structure_stop, None, "Structure stop (no ATR available)."
+    lo, hi = trigger - ATR_MAX * a, trigger - ATR_MIN * a
+    if structure_stop > hi:
+        stop, note = hi, f"Moved down to 2 ATR: the structure stop ({round(structure_stop, 2)}) was inside normal daily noise."
+    elif structure_stop < lo:
+        stop, note = lo, f"Moved up to 3 ATR: the structure stop ({round(structure_stop, 2)}) was too far."
+    else:
+        stop, note = structure_stop, "Structure stop, already 2 to 3 ATR under the entry."
+    return round(stop, 2), round((trigger - stop) / a, 1), note
+
+
+def plan_levels(p: dict, price: float, a: float | None = None) -> tuple[float, float, float | None, float | None]:
+    """Trigger, stop (in the 2 to 3 ATR band when ATR is known), stop width in % and distance under the trigger in %
+    (None when at or over it). A pullback's trigger is the prior day's high, not the zone top."""
+    trigger = p.get("trigger") or p["level"]
+    stop = atr_stop(trigger, p["stop"], a)[0] if a else p["stop"]
     risk_pct = round(100 * (trigger - stop) / trigger, 1) if trigger > stop else None
     dist = round(100 * (trigger - price) / price, 1) if price < trigger else None
     return trigger, stop, risk_pct, dist
@@ -128,8 +148,9 @@ def history_line(setup: str, ctx: dict) -> str | None:
     return line
 
 
-def swing_card(t: str, p: dict, price: float, ctx: dict) -> dict:
-    trigger, stop, risk_pct, dist = plan_levels(p, price)
+def swing_card(t: str, p: dict, price: float, ctx: dict, a: float | None = None) -> dict:
+    trigger, stop, risk_pct, dist = plan_levels(p, price, a)
+    _, stop_atr, stop_note = atr_stop(trigger, p["stop"], a)
     p = {**p, "risk_pct": risk_pct}
     risk = trigger - stop
     e_days = _days(ctx["earnings"].get(t), ctx["today"])
@@ -156,7 +177,8 @@ def swing_card(t: str, p: dict, price: float, ctx: dict) -> dict:
     return {
         "ticker": t, "setup": p["setup"], "kind": "swing", "price": round(price, 2), "action": action,
         "status": p["status"], "evidence": p.get("why"), "confirm": p.get("confirm"), "hold": p.get("hold"),
-        "trigger": trigger, "stop": stop, "risk_pct": p.get("risk_pct"),
+        "trigger": trigger, "stop": stop, "risk_pct": p.get("risk_pct"), "stop_atr": stop_atr, "stop_note": stop_note,
+        "structure_stop": p["stop"],
         "target_2r": round(trigger + 2 * risk, 2), "target_3r": round(trigger + 3 * risk, 2),
         "distance_pct": dist, "ready": bool(p["ready"]),
         "blocked": blocks, "rs_3m": ctx["market"].get(t, {}).get("vs_spy_3m"),
@@ -333,6 +355,35 @@ def holding_breakouts(ranges: dict | None, buypoints: dict, verdicts: dict, mark
                                       x["above_pct"]))[:HOLD_MAX]
 
 
+def screen_status(found: dict, out: dict, buypoints: dict) -> dict:
+    """Her screens' matches, each with where it stands on the dashboard. A match is a candidate only: it is an Act
+    today card only when a setup fired and the rules and the gate allow it."""
+    where = {}
+    for tier, label in (("act", "Act today"), ("ready", "Get ready"), ("holding", "Breakout holding"), ("turning", "Turning")):
+        for c in out.get(tier, []):
+            where.setdefault(c["ticker"], {"tier": label, "blocked": c.get("blocked") or []})
+    res = {}
+    for name, rows in found.items():
+        lst = []
+        for r in rows:
+            t = r["ticker"]
+            row = (buypoints.get("by_ticker") or {}).get(t) or {}
+            w = where.get(t)
+            pts = row.get("points") or []
+            if w:
+                status = w["tier"] + (f" (blocked: {w['blocked'][0]})" if w["blocked"] else "")
+            elif pts:
+                p = min(pts, key=lambda x: x.get("distance_pct") if x.get("distance_pct") is not None else 99)
+                status = f"{p.get('setup', p['kind'])}: {p['status']}"
+            else:
+                status = (row.get("none") or {}).get("why") or "No setup yet."
+            liquid = (row.get("price") or 0) >= MIN_PRICE and (row.get("avg_volume") or 0) >= MIN_AVG_VOLUME
+            lst.append({**r, "price": row.get("price"), "status": status, "tier": (w or {}).get("tier"),
+                        "liquid": liquid})
+        res[name] = sorted(lst, key=lambda x: (x["tier"] is None, not x["liquid"], x["ticker"]))
+    return res
+
+
 def todo_list(out: dict, gate: dict) -> list[dict]:
     """Today's to-do list, in order. Each item is one concrete step: decide, check, open a chart, set an alert.
     The dashboard adds her journal's items on top (those live only in her browser)."""
@@ -403,7 +454,7 @@ def build(buypoints: dict, gate: dict, verdicts: dict, market: dict, fundamental
                 else:
                     watching += 1
                 continue
-            _, _, risk_pct, dist = plan_levels(p, price)
+            _, _, risk_pct, dist = plan_levels(p, price, row.get("atr14"))
             liquid = price >= MIN_PRICE and (row.get("avg_volume") or 0) >= MIN_AVG_VOLUME
             if not liquid:
                 watching += 1
@@ -415,9 +466,9 @@ def build(buypoints: dict, gate: dict, verdicts: dict, market: dict, fundamental
                 continue
             in_play = p["kind"] != "Pullback" or p["status"].startswith("In the zone")
             if p.get("ready"):
-                act_sw.append(swing_card(t, p, price, ctx))
+                act_sw.append(swing_card(t, p, price, ctx, row.get("atr14")))
             elif in_play and dist is not None and dist <= READY_PCT:
-                ready.append(swing_card(t, p, price, ctx))
+                ready.append(swing_card(t, p, price, ctx, row.get("atr14")))
             else:
                 watching += 1
     key = lambda c: (bool(c["blocked"]), -(c.get("rs_3m") or 0))

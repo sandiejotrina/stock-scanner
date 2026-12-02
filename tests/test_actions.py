@@ -173,3 +173,15 @@ def test_todo_list_orders_market_decisions_checks_charts_alerts():
     t = actions.todo_list(out, {"color": "green", "text": "Confirmed uptrend.", "indexes": []})
     assert [x["kind"] for x in t] == ["market", "decide", "check", "chart", "chart", "alert"]
     assert [x["ticker"] for x in t[1:]] == ["AAA", "CCC", "DDD", "EEE", "FFF"]  # BBB is blocked: no decision today
+
+
+def test_card_stop_moves_into_the_2_to_3_atr_band_and_shows_it():
+    stop, n, note = actions.atr_stop(100, 99.5, 1.0)
+    assert stop == 98.0 and n == 2.0 and "Moved down to 2 ATR" in note
+    stop, n, note = actions.atr_stop(100, 90, 1.0)
+    assert stop == 97.0 and n == 3.0 and "Moved up to 3 ATR" in note
+    assert actions.atr_stop(100, 97.5, 1.0)[:2] == (97.5, 2.5)
+    bp = {"by_ticker": {"AAA": {"price": 101, "avg_volume": 2e6, "atr14": 1.0,
+                                "points": [pt("Shakeout reclaim", 100, 99.5, ready=True)]}}}
+    c = actions.build(bp, GREEN, {}, {"AAA": {"vs_spy_3m": 5}}, {}, [], [], [], {}, date(2026, 12, 2), "2026-12-01")["act"][0]
+    assert c["stop"] == 98.0 and c["stop_atr"] == 2.0 and c["structure_stop"] == 99.5 and c["target_2r"] == 104.0

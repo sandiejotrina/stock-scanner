@@ -186,7 +186,7 @@ def smart_money(ticker: str, insiders: dict, congress: dict, legends: dict) -> l
 
 
 def build_actions(bp, spy_df, qqq_df, vix, verdicts, market, fundamentals, insiders, congress, today, as_of,
-                  ranges=None) -> dict:
+                  ranges=None, prices=None) -> dict:
     """Act today, Get ready, Turning, Heads up and the market gate. Earnings dates are looked up for the cards, the
     Turning list and the long term buy and wait lists only (one Yahoo call each)."""
     from . import actions as act
@@ -219,6 +219,11 @@ def build_actions(bp, spy_df, qqq_df, vix, verdicts, market, fundamentals, insid
     out["heads_up"] = act.heads_up(gate, prev.get("gate"), earnings, watch, ranges, verdicts, today)
     out["holding"] = act.holding_breakouts(ranges, bp, verdicts, market)
     out["earnings"] = earnings
+    if prices:
+        from . import screens
+        hits = _read(RESEARCH / "screen_hits.json", {}).get("screens", {})
+        hits = {k: [t.split(":")[-1].upper() for t in v] for k, v in hits.items()}
+        out["screens"] = act.screen_status(screens.run(prices, spy_df, hits), out, bp)
     out["todo"] = act.todo_list(out, gate)
     return out
 
@@ -615,7 +620,10 @@ def build(offline: bool = False, quote_ideas: bool = False) -> dict:
         from . import data as yahoo
         from . import insiders as insider_src
 
-        us = sorted(set(load_universe()) | {t for t, places in idx.items() if tradable(t, places)}
+        screen_hits = _read(RESEARCH / "screen_hits.json", {}).get("screens", {})
+        hit_names = {t.split(":")[-1].upper() for ts in screen_hits.values() for t in ts
+                     if re.fullmatch(r"[A-Z]{1,5}", t.split(":")[-1].upper())}
+        us = sorted(set(load_universe()) | {t for t, places in idx.items() if tradable(t, places)} | hit_names
                     | {i["ticker"].upper() for i in ideas} | {t for t in country_tickers(countries) if priceable(t)})
         foreign = sorted(t for t in idx if priceable(t) and t not in us)
         sym = {t: yahoo_symbol(t) for t in us + foreign + ["SPY", "QQQ"]}
@@ -788,7 +796,8 @@ def build(offline: bool = False, quote_ideas: bool = False) -> dict:
             _write("buypoints.json", bp)
             try:
                 _write("actions.json", build_actions(bp, spy_df, qqq_df, vix, verdicts, market, fundamentals,
-                                                     insiders, congress, today, setups.get("as_of"), ranges))
+                                                     insiders, congress, today, setups.get("as_of"), ranges,
+                                                     {t: df for t, df in prices.items() if t in us_set}))
             except Exception as e:
                 errors.append(f"Act today: {e}")
         except Exception as e:

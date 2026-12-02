@@ -73,7 +73,7 @@ def trades_for(args) -> list[dict]:
             if busy_until.get(setup, -1) >= i:
                 continue
             price = float(close.iloc[i])
-            trigger, stop, risk_pct, _ = plan_levels(p, price)
+            trigger, stop, risk_pct, _ = plan_levels(p, price, bp.get("atr14"))
             if risk_pct is None or risk_pct > MAX_STOP_PCT or price <= stop:
                 continue
             target = trigger + 2 * (trigger - stop)
