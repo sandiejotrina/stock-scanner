@@ -28,4 +28,6 @@ Method: follow the money, find chokepoints, confirm with insider and Congress bu
 - When reporting to her about this project, always end with the links: her private owner link (it is in the
   scheduled task's prompt; never write it in the repo) and repo https://github.com/sandiejotrina/stock-scanner.
   (2026-12-02)
+- Never put her positions or holdings on the dashboard, not even browser-only on the private link, and never in the
+  repo, briefs or Drive copies. (2026-12-02)
 - Lead every report with "Act today": the names that need action today, or say there are none. (2026-12-02)
