@@ -115,9 +115,10 @@ def pullback_point(df: pd.DataFrame) -> dict | None:
     stop = _r(min(float(s50.iloc[-1]), float(df["Low"].tail(10).min())) * 0.99)
     drying = float(vol.tail(5).mean()) < float(vol.tail(50).mean())
     prev_high = float(df["High"].iloc[-2])
-    if price > hi * 1.02:
+    # Tags use the close against the zone itself, no slack: a close under the zone is not "in the zone".
+    if price > hi:
         status, ready = f"Waiting for a pullback: {_pct(price, hi)}% over the top of the zone.", False
-    elif price >= lo * 0.99:
+    elif price >= lo:
         turned = price > prev_high
         if turned and drying:
             status, ready = "In the zone and closed over the prior day's high on quiet selling. This is the setup.", True
@@ -133,7 +134,7 @@ def pullback_point(df: pd.DataFrame) -> dict | None:
         status += f" The stop is {risk}% away, wider than the 6% swing limit."
     return {"kind": "Pullback", "level": _r(hi), "zone_low": _r(lo), "zone_high": _r(hi), "stop": stop,
             "risk_pct": round(100 * (hi - stop) / hi, 1), "status": status, "ready": ready,
-            "distance_pct": max(_pct(price, hi), 0.0) if price >= lo * 0.99 else None,
+            "distance_pct": max(_pct(price, hi), 0.0) if price >= lo else None,
             "why": "Uptrend pullback: the 21 day average down to the 50 day.",
             "confirm": "A day that closes over the prior day's high inside the zone, with lighter volume on the way down.",
             "volume_drying": drying}
@@ -161,11 +162,13 @@ def longterm_point(df: pd.DataFrame, zone: dict | None) -> dict | None:
     if broke:
         why += f" The price is under {', '.join(broke)}, which now acts as a ceiling."
     point = _r(point)
-    if price < zl * 0.98:
+    if price < zl:
         status, ready = f"Under the zone ({_pct(price, zl)}%): support broke. Wait for a close back in the zone.", False
+    elif price < point:
+        status, ready = f"In the zone but under the support point ({point}). Wait for a close back over {point}.", False
     elif price <= point * 1.02:
         status, ready = "At the buy point.", True
-    elif price <= zh * 1.02:
+    elif price <= zh:
         status, ready = f"In the zone, {_pct(price, point)}% over the support point. A starter here, more at {point}.", True
     else:
         status, ready = f"Over the zone: {_pct(price, point)}% above the point. Wait.", False

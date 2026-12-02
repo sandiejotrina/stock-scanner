@@ -148,3 +148,10 @@ def test_falling_200_day_blocks_buy_zone_now():
     assert chart_ready({**m, "sma200_rising": True})["ready"]
     assert chart_ready({**m, "price": 180.0})["checks"]["Not under a falling 200 day"] is True
     assert chart_ready({**m, "sma200_rising": None})["checks"]["Not under a falling 200 day"] is None
+
+
+def test_buy_zone_now_needs_the_close_inside_the_zone():
+    # Zone here is about 130.95 to 152.44. Closes just outside it used to get the wrong tag.
+    assert verdict("X", GOOD, mkt(152, 148, 135), premium=False)["verdict"] == "Buy zone now"
+    assert verdict("X", GOOD, mkt(154, 148, 135), premium=False)["verdict"] == "Accumulate on pullback"
+    assert verdict("X", GOOD, mkt(130, 148, 135), premium=False)["verdict"] == "Wait"

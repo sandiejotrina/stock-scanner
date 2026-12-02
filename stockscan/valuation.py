@@ -184,10 +184,10 @@ def verdict(ticker: str, f: dict, m: dict | None, premium: bool) -> dict:
     elif price > fv["high"] * 1.25:
         out.update(verdict="Wait", tone="warn")
         out["reasons"].append(f"Price is {100 * (price / fv['high'] - 1):.0f}% above the top of fair value.")
-    elif falling or price < zone_low * 0.98:
+    elif falling or price < zone_low:
         out.update(verdict="Wait", tone="warn")
         out["reasons"].append("Good business, but the price is falling or below support. Wait for a base to form.")
-    elif zone_low <= price <= zone_high * 1.02 and not extended:
+    elif zone_low <= price <= zone_high and not extended:
         chart = chart_ready(m)
         out["chart"] = chart
         if chart["ready"]:

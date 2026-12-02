@@ -82,3 +82,34 @@ def test_long_term_point_needs_a_zone():
 def test_buyout_pending_gets_no_buy_point():
     bp = buy_points(frame(uptrend()), {"verdict": "Buyout pending", "zone": {"low": 60, "high": 100}})
     assert bp["points"] == [] and "buyout" in bp["none"]["why"].lower()
+
+
+def test_close_just_under_the_zone_is_not_tagged_in_the_zone():
+    # CVX and PFE closed under their zones and still showed "In the zone" (1% and 2% slack).
+    df = frame(uptrend())
+    price = float(df["Close"].iloc[-1])
+    p = longterm_point(df, {"low": price * 1.005, "high": price * 1.2})
+    assert not p["ready"] and "Under the zone" in p["status"]
+
+
+
+def test_close_under_the_buy_point_is_not_at_the_buy_point():
+    # Flat at 100, last close 99.5: the 50 day (100) is the support point and the close sits under it.
+    df = frame([100.0] * 259 + [99.5], spread=0.1)
+    p = longterm_point(df, {"low": 95, "high": 110})
+    assert p["level"] == 100.0
+    assert not p["ready"] and "under the support point" in p["status"]
+
+
+def test_pullback_close_under_the_zone_is_not_in_the_zone():
+    # Pull back day by day until the close is under the zone but the uptrend still counts.
+    base, hit = uptrend(), None
+    for n in range(1, 15):
+        closes = base + [base[-1] - 0.8 * k for k in range(1, n + 1)]
+        p = pullback_point(frame(closes))
+        if p and closes[-1] < p["zone_low"]:
+            hit = (closes, p)
+            break
+    assert hit, "no case with the close under the zone"
+    closes, p = hit
+    assert "In the zone" not in p["status"] and p["distance_pct"] is None and not p["ready"]

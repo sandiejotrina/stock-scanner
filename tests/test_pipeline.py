@@ -316,3 +316,4 @@ def test_report_accepts_principle_as_string_or_dict():
     assert principle_parts({"text": "a", "applied": "b"}) == ("a", "b")
     assert principle_parts("Pain plus reflection") == ("Pain plus reflection", "")
     assert principle_parts(None) == ("", "")
+
