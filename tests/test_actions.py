@@ -149,3 +149,27 @@ def test_long_term_card_uses_quality_checks_and_flags_odd_fair_value():
     c = run({"RELY": (23.3, [p])}, verdicts={"RELY": v})["act"][0]
     assert c["fundamentals"]["summary"].startswith("5 of 5 long term quality checks pass")
     assert "unreliable" in c["fundamentals"]["warning"]
+
+
+def test_holding_breakouts_keep_liquid_names_still_above_the_old_ceiling():
+    ranges = {"breaks_up": [{"ticker": "OK", "level": 100, "range_low": 90, "date": "2026-11-30", "rvol": 1.3, "confirmed": False, "holding": True},
+                            {"ticker": "RAN", "level": 100, "range_low": 90, "date": "2026-11-30", "rvol": 2, "confirmed": True, "holding": True},
+                            {"ticker": "FELL", "level": 100, "range_low": 90, "date": "2026-11-30", "rvol": 2, "confirmed": True, "holding": False}],
+              "after_drop": {"breaks_up": [{"ticker": "THIN", "level": 50, "range_low": 45, "date": "2026-11-30", "rvol": 2, "confirmed": True, "holding": True}]}}
+    bp = {"by_ticker": {"OK": {"price": 103, "avg_volume": 2e6}, "RAN": {"price": 125, "avg_volume": 2e6},
+                        "FELL": {"price": 99, "avg_volume": 2e6}, "THIN": {"price": 51, "avg_volume": 10_000}}}
+    h = actions.holding_breakouts(ranges, bp, {"OK": {"quality": {"passed": 5, "known": 5}}}, {})
+    assert [x["ticker"] for x in h] == ["OK"]
+    assert h[0]["above_pct"] == 3.0 and h[0]["stop"] == 97.0 and "should now act as the floor" in h[0]["plan"]
+
+
+def test_todo_list_orders_market_decisions_checks_charts_alerts():
+    out = {"act": [{"ticker": "AAA", "kind": "long", "setup": "Long term buy point", "action": "Buy a first piece near 50.", "blocked": []},
+                   {"ticker": "BBB", "kind": "swing", "setup": "Base breakout", "action": "x", "blocked": ["Market gate is red: no new swings."]}],
+           "heads_up": [{"kind": "earnings", "tickers": ["CCC"], "text": "CCC reports earnings in 3 days."}],
+           "holding": [{"ticker": "DDD", "above_pct": 2.0, "level": 40, "plan": "Buy idea.", "quality_ok": True, "verdict": "Wait"}],
+           "turning": [{"ticker": "EEE", "level": 60, "quality": "5 of 5", "needs": "A close over 60."}],
+           "ready": [{"ticker": "FFF", "trigger": 70, "setup": "Base breakout", "distance_pct": 1.0, "blocked": []}]}
+    t = actions.todo_list(out, {"color": "green", "text": "Confirmed uptrend.", "indexes": []})
+    assert [x["kind"] for x in t] == ["market", "decide", "check", "chart", "chart", "alert"]
+    assert [x["ticker"] for x in t[1:]] == ["AAA", "CCC", "DDD", "EEE", "FFF"]  # BBB is blocked: no decision today

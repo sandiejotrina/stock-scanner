@@ -286,6 +286,91 @@ def heads_up(gate: dict, prev_gate: dict | None, earnings: dict, watch: dict[str
     return out
 
 
+HOLD_MAX_ABOVE = 10.0   # % over the old ceiling: past this it ran away, the level is too far to be support
+HOLD_MAX = 10
+TODO_CHARTS = 5
+
+
+def holding_breakouts(ranges: dict | None, buypoints: dict, verdicts: dict, market: dict) -> list[dict]:
+    """Stocks that closed over a box or range and still hold above that old ceiling, which is now the floor.
+    Many break out on light volume, so they never become Act today cards. The buy idea is a pullback that holds the
+    old ceiling, or a close higher on 1.5x volume. Liquid, $15+ names only."""
+    rows = list((ranges or {}).get("breaks_up", [])) + [
+        {**r, "after_drop": True} for r in ((ranges or {}).get("after_drop") or {}).get("breaks_up", [])]
+    seen, out = set(), []
+    for r in rows:
+        t = r.get("ticker")
+        row = (buypoints.get("by_ticker") or {}).get(t) or {}
+        price, level = row.get("price") or r.get("price"), r.get("level")
+        if not t or t in seen or not price or not level or not r.get("holding"):
+            continue
+        if price < MIN_PRICE or (row.get("avg_volume") or 0) < MIN_AVG_VOLUME:
+            continue
+        above = round(100 * (price / level - 1), 1)
+        if not 0 <= above <= HOLD_MAX_ABOVE:
+            continue
+        seen.add(t)
+        v = verdicts.get(t) or {}
+        q = v.get("quality") or {}
+        stop = round(max(r.get("range_low") or 0, level * 0.97), 2)
+        box = f"{r.get('range_low')} to {level}"
+        out.append({
+            "ticker": t, "price": price, "level": level, "above_pct": above, "range_low": r.get("range_low"),
+            "broke_on": r.get("date"), "rvol": r.get("rvol"), "confirmed": bool(r.get("confirmed")),
+            "after_drop": bool(r.get("after_drop")), "stop": stop,
+            "setup": "Drop base breakout" if r.get("after_drop") else "Range breakout",
+            "what": (f"Closed over its {box} {'box after a big drop' if r.get('after_drop') else 'range'} on "
+                     f"{r.get('date')} on {r.get('rvol')}x volume ({'confirmed' if r.get('confirmed') else 'light, not confirmed'}). "
+                     f"Now {above}% above the old ceiling at {level}."),
+            "plan": (f"The old ceiling ({level}) should now act as the floor. Buy idea: a pullback that holds {level} "
+                     f"and turns up, or a close higher on 1.5x volume. Stop under {stop}. Out if it closes back inside the box."),
+            "quality": f"{q['passed']} of {q['known']}" if q.get("known") else None,
+            "quality_ok": q.get("known", 0) >= 4 and q.get("passed", 0) >= 4,
+            "verdict": v.get("verdict"), "rs_3m": (market.get(t) or {}).get("vs_spy_3m"),
+        })
+    # Confirmed breakouts first, then good businesses, then the ones sitting closest to their new floor.
+    return sorted(out, key=lambda x: (not x["confirmed"], not x["quality_ok"], x["verdict"] == "Avoid",
+                                      x["above_pct"]))[:HOLD_MAX]
+
+
+def todo_list(out: dict, gate: dict) -> list[dict]:
+    """Today's to-do list, in order. Each item is one concrete step: decide, check, open a chart, set an alert.
+    The dashboard adds her journal's items on top (those live only in her browser)."""
+    items = []
+    color = gate.get("color")
+    items.append({"kind": "market", "ticker": None,
+                  "text": f"Market gate is {color}: {gate.get('text', '')}" + (
+                      " " + "; ".join(w for ix in gate.get("indexes", [])[:1] for w in ix.get("watch", [])[:2]) + "."
+                      if gate.get("indexes") else "")})
+    for c in out.get("act", []):
+        if c.get("kind") == "alert":
+            items.append({"kind": "decide", "ticker": c["ticker"], "text": c["action"]})
+        elif not c.get("blocked"):
+            items.append({"kind": "decide", "ticker": c["ticker"],
+                          "text": f"Decide on {c['ticker']} ({c['setup']}): {c['action']} Open the chart and check the last "
+                                  f"candle closed strong before you place the order."})
+    for h in out.get("heads_up", []):
+        if h["kind"] != "gate":
+            items.append({"kind": "check", "ticker": (h.get("tickers") or [None])[0], "text": h["text"]})
+    charts = []
+    for b in [b for b in out.get("holding", []) if b.get("quality_ok") and b.get("verdict") != "Avoid"][:3]:
+        charts.append({"kind": "chart", "ticker": b["ticker"],
+                       "text": f"Open {b['ticker']}: broke out of its box and is holding {b['above_pct']}% above the old "
+                               f"ceiling ({b['level']}). Is that level holding as support? {b['plan']}"})
+    for r in [r for r in out.get("turning", []) if r.get("level")][:2]:
+        lvl = f"clear {r['level']}" if r.get("level") else "pass its last chart check"
+        charts.append({"kind": "chart", "ticker": r["ticker"],
+                       "text": f"Open {r['ticker']}: quality business ({r['quality']}) one step from a buyable chart. "
+                               f"It needs to {lvl}. {r['needs']}"})
+    items += charts[:TODO_CHARTS]
+    alerts = [c for c in out.get("ready", []) if not any("lost money" in b for b in c.get("blocked", []))][:3]
+    for c in alerts:
+        items.append({"kind": "alert", "ticker": c["ticker"],
+                      "text": f"Alert: set one at {c['trigger']} on {c['ticker']} ({c['setup']}, {c.get('distance_pct')}% away)"
+                              + (" for when the gate opens." if c.get("blocked") else ". It is a buy only on a close over it on 1.5x volume.")})
+    return items
+
+
 def summary_line(act: list, ready: list) -> str:
     free = sum(1 for c in act if not c.get("blocked"))
     blocked = len(act) - free

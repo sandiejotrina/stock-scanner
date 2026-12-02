@@ -217,7 +217,9 @@ def build_actions(bp, spy_df, qqq_df, vix, verdicts, market, fundamentals, insid
     out = act.build(bp, gate, *args, earnings, today, as_of, bt)
     out["turning"] = turn
     out["heads_up"] = act.heads_up(gate, prev.get("gate"), earnings, watch, ranges, verdicts, today)
+    out["holding"] = act.holding_breakouts(ranges, bp, verdicts, market)
     out["earnings"] = earnings
+    out["todo"] = act.todo_list(out, gate)
     return out
 
 
