@@ -298,6 +298,8 @@
    "VTR",
    "PKG",
    "AIG"
-  ]
- }
+  ],
+  "Long Swing - Unusual Volume": []
+ },
+ "note": "Unusual Volume left empty on 2026-12-02: added mid-session, when TradingView's volume columns show today's partial day. The 6am run fills it from yesterday's full day."
 }

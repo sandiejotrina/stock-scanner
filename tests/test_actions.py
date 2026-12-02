@@ -192,3 +192,10 @@ def test_setup_with_a_tiny_edge_is_blocked_too():
     bp = {"by_ticker": {"AAA": {"price": 101, "points": [pt("Bull flag", 100, 95, ready=True)], "avg_volume": 2e6}}}
     c = actions.build(bp, GREEN, {}, {"AAA": {"vs_spy_3m": 5}}, {}, [], [], [], {}, date(2026, 12, 2), "2026-12-01", bt)["act"][0]
     assert any("no real edge" in b for b in c["blocked"])
+
+
+def test_possible_buyout_never_reaches_act_today():
+    bp = {"by_ticker": {"AAA": {"price": 101, "avg_volume": 2e6, "buyout_flag": "Possible buyout: pinned.",
+                                "points": [pt("Base breakout", 100, 98, ready=True)]}}}
+    a = actions.build(bp, GREEN, {}, {"AAA": {"vs_spy_3m": 5}}, {}, [], [], [], {}, date(2026, 12, 2), "2026-12-01")
+    assert not a["act"] and a["check_news"][0]["ticker"] == "AAA"

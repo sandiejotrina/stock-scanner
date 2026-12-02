@@ -197,7 +197,9 @@ def buy_points(df: pd.DataFrame, verdict: dict | None = None) -> dict:
     price = _r(df["Close"].iloc[-1])
     avg_vol = int(df["Volume"].tail(50).mean()) if "Volume" in df else None
     a = float(atr(df).iloc[-1]) if len(df) > 15 else None
-    return {**_buy_points(df, verdict, price), "avg_volume": avg_vol, "atr14": round(a, 4) if a == a and a else None}
+    from .buyout import buyout_flag
+    return {**_buy_points(df, verdict, price), "avg_volume": avg_vol, "atr14": round(a, 4) if a == a and a else None,
+            "buyout_flag": buyout_flag(df)}
 
 
 def _buy_points(df: pd.DataFrame, verdict: dict | None, price: float) -> dict:

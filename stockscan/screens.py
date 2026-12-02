@@ -11,6 +11,10 @@ match is a candidate only: it becomes an Act today card only if a setup fires an
   falling or flat, price crossed over it within the last 40 sessions and holds above it, price over the 50 day.
 - Long Swing - Squeeze Setups: in an uptrend (price over the 50 day, the 50 over the 200), and the Bollinger Bands
   (20, 2) sit inside the Keltner Channels (20, 1.5 ATR): volatility has contracted and a move is building.
+- Long Swing - Unusual Volume: the last FULL day (the 6am run is before the open, so this is yesterday) traded 2x or
+  more its 50 day average volume and closed up. Stage 2 names with such a day are followed for 50 sessions: stocks with
+  unusually high volume have tended to outperform over the following weeks (the high volume return premium, Gervais,
+  Kaniel and Mingelgrin, Journal of Finance 2001).
 Pure functions, no network.
 """
 from __future__ import annotations
@@ -19,7 +23,10 @@ import pandas as pd
 
 from .indicators import atr, sma
 
-SCREENS = ("Long Swing - Stage 2 Leaders", "Long Swing - Early Stage 2", "Long Swing - Squeeze Setups")
+SCREENS = ("Long Swing - Stage 2 Leaders", "Long Swing - Early Stage 2", "Long Swing - Squeeze Setups",
+           "Long Swing - Unusual Volume")
+HIGH_VOLUME = 2.0     # the last full day's volume over its 50 day average
+TRACK_DAYS = 50       # sessions to follow a high volume day (Gervais, Kaniel and Mingelgrin, 2001)
 
 
 def stage2_leader(df: pd.DataFrame, spy: pd.DataFrame | None = None) -> str | None:
@@ -88,12 +95,32 @@ def squeeze(df: pd.DataFrame) -> str | None:
             "Channels in an uptrend. Volatility has contracted; the move usually comes on a volume break of the range.")
 
 
+def volume_ratio(df: pd.DataFrame) -> float | None:
+    """The last full day's volume over the 50 days before it."""
+    if len(df) < 52 or "Volume" not in df:
+        return None
+    avg = float(df["Volume"].iloc[-51:-1].mean())
+    return float(df["Volume"].iloc[-1]) / avg if avg else None
+
+
+def unusual_volume(df: pd.DataFrame) -> str | None:
+    r = volume_ratio(df)
+    if r is None or r < HIGH_VOLUME or len(df) < 2:
+        return None
+    chg = float(df["Close"].iloc[-1]) / float(df["Close"].iloc[-2]) - 1
+    if chg <= 0:
+        return None
+    return (f"Traded {round(r, 1)}x its 50 day average volume on {df.index[-1].date()} and closed up "
+            f"{round(100 * chg, 1)}%. Big buyers showed up.")
+
+
 def run(prices: dict[str, pd.DataFrame], spy: pd.DataFrame | None, hits: dict[str, list[str]] | None = None) -> dict:
     """Which names pass each screen. `hits` are the TradingView screener matches (the wide net); every priced name
     is checked, so a name can pass a screen whether or not TradingView listed it."""
     out = {name: [] for name in SCREENS}
     tv = {name: {t.split(":")[-1].upper() for t in (hits or {}).get(name, [])} for name in SCREENS}
-    checks = {SCREENS[0]: lambda d: stage2_leader(d, spy), SCREENS[1]: early_stage2, SCREENS[2]: squeeze}
+    checks = {SCREENS[0]: lambda d: stage2_leader(d, spy), SCREENS[1]: early_stage2, SCREENS[2]: squeeze,
+              SCREENS[3]: unusual_volume}
     for t, df in prices.items():
         for name, f in checks.items():
             try:
@@ -103,3 +130,44 @@ def run(prices: dict[str, pd.DataFrame], spy: pd.DataFrame | None, hits: dict[st
             if why:
                 out[name].append({"ticker": t, "why": why, "tradingview": t in tv[name]})
     return out
+
+
+def track_volume_events(events: list[dict], prices: dict[str, pd.DataFrame], spy: pd.DataFrame | None,
+                        stage2: set[str]) -> list[dict]:
+    """Log every Stage 2 name whose last full day was a 2x+ volume up day, then follow each for 50 sessions against
+    the S&P 500. One open event per stock. Nothing is ever deleted, so the record shows whether the premium works."""
+    def ret(df, since):
+        later = df[df.index > pd.Timestamp(since)]
+        start = df[df.index <= pd.Timestamp(since)]["Close"]
+        if not len(start):
+            return None, 0
+        return float(df["Close"].iloc[-1]) / float(start.iloc[-1]) - 1, len(later)
+    open_ = {e["ticker"] for e in events if e.get("status") == "open"}
+    for t in sorted(stage2):
+        df = prices.get(t)
+        if df is None or t in open_ or not unusual_volume(df):
+            continue
+        day = str(df.index[-1].date())
+        if any(e["ticker"] == t and e["date"] == day for e in events):
+            continue
+        events.append({"ticker": t, "date": day, "close": round(float(df["Close"].iloc[-1]), 2),
+                       "volume_ratio": round(volume_ratio(df), 1), "status": "open"})
+    for e in events:
+        if e.get("status") != "open" or e["ticker"] not in prices:
+            continue
+        r, n = ret(prices[e["ticker"]], e["date"])
+        s, _ = ret(spy, e["date"]) if spy is not None else (None, 0)
+        if r is None:
+            continue
+        e.update(sessions=n, return_pct=round(100 * r, 1),
+                 vs_spy_pct=round(100 * (r - s), 1) if s is not None else None)
+        if n >= TRACK_DAYS:
+            e["status"] = "done"
+    return events
+
+
+def volume_summary(events: list[dict]) -> dict:
+    done = [e for e in events if e.get("status") == "done" and e.get("vs_spy_pct") is not None]
+    xs = [e["vs_spy_pct"] for e in done]
+    return {"open": sum(e.get("status") == "open" for e in events), "done": len(done),
+            "beat_spy": sum(x > 0 for x in xs), "avg_vs_spy_pct": round(sum(xs) / len(xs), 1) if xs else None}

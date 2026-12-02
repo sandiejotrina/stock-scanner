@@ -48,12 +48,16 @@ news, and write the brief.
      7. **Her three saved screens (added 2026-12-02)** as extra scanner inputs. The connector cannot open saved
         screens, so run these screener filters as the wide net, every weekday, and write the symbols to
         `research/screen_hits.json` as `{"date", "source", "screens": {"Long Swing - Stage 2 Leaders": [...],
-        "Long Swing - Early Stage 2": [...], "Long Swing - Squeeze Setups": [...]}}` (plain tickers, no exchange):
+        "Long Swing - Early Stage 2": [...], "Long Swing - Squeeze Setups": [...],
+        "Long Swing - Unusual Volume": [...]}}` (plain tickers, no exchange):
         - Stage 2 Leaders: close 15+, average_volume_10d_calc 500000+, Perf.6M 40+, Perf.3M 0+, MARating_1D Buy or
           StrongBuy, is_primary, type stock; sort Perf.6M, limit 300.
         - Early Stage 2: same liquidity, Perf.6M -15 to 40, Perf.3M 10+, Perf.1M 0+, MARating_1D Buy or StrongBuy;
           sort Perf.3M, limit 200.
         - Squeeze Setups: same liquidity, Perf.6M 10+, ATRP 2.5 or less, ADX 20 or less, MARating_1D Buy or StrongBuy.
+        - Unusual Volume (her screen tradingview.com/screener/muxoAdk6/, added 2026-12-02): same liquidity,
+          relative_volume_10d_calc 2+, change above 0, MARating_1D Buy or StrongBuy. The 6am run is before the open,
+          so these columns describe YESTERDAY's full day; never read a premarket volume as the day's volume.
         If she sends the exact filters of her saved screens, use hers instead. The evening refresh downloads these names,
         checks the exact definitions in `stockscan/screens.py`, and runs every dashboard rule and the gate. A screen
         match is a candidate only: it is a trade only when its card says so. Say in the brief which screen matches are
@@ -391,6 +395,11 @@ news, and write the brief.
 - **Stops (her rule, 2026-12-02).** A swing stop sits 2 to 3 ATR(14) under the entry: start from the setup's
   structure stop and move it into that band. A stop more than 6% away still blocks the trade. Cards show the stop in
   ATRs. Use the same rule for any stop the brief names.
+- **High volume tracker (2026-12-02).** The refresh logs every Stage 2 name whose last full day traded 2x+ its 50 day
+  average volume on an up close, and follows it 50 sessions against the S&P 500 (`site/data/volume_events.json`).
+  Name new ones in the brief as "watch, not buy". In the monthly review, report the tracker's record.
+- **Possible buyouts.** A name with weekly volatility under 0.8%, or a 15%+ gap then flat trading, is flagged
+  "Check news" and kept off Act today. Look up the news for each flagged name the same morning and say what you found.
 - **Her calls.** On her private link she logs Take, Wait or Pass on each Act today card before the desk check shows,
   and the Journal scores her calls weekly. That data stays in her browser. Write the desk check exactly as usual.
 - **Index read every day.** The gate in `actions.json` carries each index's trend, distance from its high and the

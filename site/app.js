@@ -393,12 +393,21 @@
     const sc = a?.screens; if (!sc) return "";
     const names = Object.keys(sc); if (!names.length) return "";
     const total = names.reduce((n, k) => n + sc[k].length, 0);
-    return `<details class="ready-block"><summary><b>From your screens (${total})</b> <span class="muted small">your three TradingView screens, checked against the exact rules. A match is a candidate only: it is a trade only when its card says so.</span></summary>
+    return `<details class="ready-block"><summary><b>From your screens (${total})</b> <span class="muted small">your TradingView screens, checked against the exact rules. A match is a candidate only: it is a trade only when its card says so.</span></summary>
       ${names.map(k => `<h4 style="margin:12px 0 6px">${esc(k)} <span class="small muted">(${sc[k].length})</span></h4>
         ${sc[k].length ? `<div class="table-wrap"><table><thead><tr><th>Ticker</th><th class="num">Price</th><th>Where it stands</th><th>Why it matched</th><th></th></tr></thead><tbody>
         ${sc[k].slice(0, 40).map(r => `<tr><td>${tk(r.ticker)}${r.tradingview ? "" : ` <span class="small muted">dashboard only</span>`}</td><td class="num">${esc(r.price ?? "")}</td>
           <td class="wrap small">${r.tier ? chip(r.tier, r.tier === "Act today" ? "up" : "accent") + " " : ""}${esc(r.status)}${r.liquid ? "" : ` ${chip("Thin or under $15", "down")}`}</td>
           <td class="wrap small muted">${esc(r.why)}</td><td>${tvLink(r.ticker)}</td></tr>`).join("")}</tbody></table></div>` : `<p class="small muted">No matches today.</p>`}`).join("")}</details>`;
+  }
+  function volumeBlock(a) {
+    const ev = a?.volume_events || [], sm = a?.volume_summary;
+    if (!ev.length && !sm?.done) return "";
+    return `<details class="ready-block"><summary><b>High volume tracker (${ev.length} open)</b> <span class="muted small">Stage 2 names that traded 2x+ their average volume on an up day, followed for 50 sessions against the S&amp;P 500. A live test of the high volume return premium (Gervais, Kaniel and Mingelgrin, 2001).</span></summary>
+      <p class="small" style="margin:8px 0">${sm?.done ? `<b>Record so far:</b> ${sm.done} finished, ${sm.beat_spy} beat the S&amp;P 500, average ${sm.avg_vs_spy_pct > 0 ? "+" : ""}${sm.avg_vs_spy_pct}% versus it. ${sm.done < 20 ? "Under 20 is too few to judge." : ""}` : "No events have finished their 50 sessions yet."}</p>
+      ${ev.length ? `<div class="table-wrap"><table><thead><tr><th>Ticker</th><th>Volume day</th><th class="num">Volume</th><th class="num">Sessions</th><th class="num">Since</th><th class="num">Vs S&amp;P 500</th><th></th></tr></thead><tbody>
+      ${ev.map(e => `<tr><td>${tk(e.ticker)}</td><td>${esc(e.date)}</td><td class="num">${e.volume_ratio}x</td><td class="num">${e.sessions ?? 0} of 50</td><td class="num">${e.return_pct != null ? pct(e.return_pct) : ""}</td><td class="num">${e.vs_spy_pct != null ? pct(e.vs_spy_pct) : ""}</td><td>${tvLink(e.ticker)}</td></tr>`).join("")}</tbody></table></div>` : ""}
+      <p class="small muted">A volume day is a reason to watch, not a buy. It becomes a trade only through a card, with the gate and every rule.</p></details>`;
   }
   function holdingBlock(a) {
     const h = a?.holding || [];
@@ -425,7 +434,7 @@
     const items = a?.heads_up || [];
     if (!items.length) return "";
     return `<div class="card" style="margin-bottom:16px"><h4 style="margin-top:0">Heads up</h4>
-      <div class="stack">${items.map(x => `<div class="small">${chip(x.kind === "gate" ? "Market" : x.kind === "earnings" ? "Earnings" : "Break down", x.tone)} ${esc(x.text)}</div>`).join("")}</div></div>`;
+      <div class="stack">${items.map(x => `<div class="small">${chip(x.kind === "gate" ? "Market" : x.kind === "earnings" ? "Earnings" : x.kind === "news" ? "Check news" : "Break down", x.tone)} ${esc(x.text)}</div>`).join("")}</div></div>`;
   }
   function turningBlock(a) {
     const t = a?.turning || [];
@@ -643,6 +652,7 @@
       ${acts ? (unlocked() ? actionsBlock(acts, b) : gateBanner(acts.gate)) : ""}
       ${acts && unlocked() ? holdingBlock(acts) : ""}
       ${acts && unlocked() ? screensBlock(acts) : ""}
+      ${acts && unlocked() ? volumeBlock(acts) : ""}
       ${ownerMode && jctx ? journalSummary(loadJournal(), jctx) : ""}
       ${acts && unlocked() ? turningBlock(acts) : ""}
       <div class="section-head"><div><h2>Daily brief</h2><span class="muted small">${esc(d)}</span></div>

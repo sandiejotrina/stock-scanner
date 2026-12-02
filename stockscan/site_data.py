@@ -216,14 +216,23 @@ def build_actions(bp, spy_df, qqq_df, vix, verdicts, market, fundamentals, insid
     earnings = {t: d for t, d in earnings.items() if (act._days(d, today) or -1) >= 0}
     out = act.build(bp, gate, *args, earnings, today, as_of, bt)
     out["turning"] = turn
-    out["heads_up"] = act.heads_up(gate, prev.get("gate"), earnings, watch, ranges, verdicts, today)
+    out["heads_up"] = act.heads_up(gate, prev.get("gate"), earnings, watch, ranges, verdicts, today,
+                                   out.get("check_news"))
     out["holding"] = act.holding_breakouts(ranges, bp, verdicts, market)
     out["earnings"] = earnings
     if prices:
         from . import screens
         hits = _read(RESEARCH / "screen_hits.json", {}).get("screens", {})
         hits = {k: [t.split(":")[-1].upper() for t in v] for k, v in hits.items()}
-        out["screens"] = act.screen_status(screens.run(prices, spy_df, hits), out, bp)
+        found = screens.run(prices, spy_df, hits)
+        out["screens"] = act.screen_status(found, out, bp)
+        stage2 = {r["ticker"] for r in found.get(screens.SCREENS[0], [])}
+        events = screens.track_volume_events(_read(OUT / "volume_events.json", {}).get("events", []), prices, spy_df,
+                                             stage2)
+        _write("volume_events.json", {"as_of": as_of, "events": events, "summary": screens.volume_summary(events),
+                                      "rule": "Stage 2 names with a 2x+ volume up day, followed 50 sessions vs the S&P 500."})
+        out["volume_events"] = [e for e in events if e.get("status") == "open"]
+        out["volume_summary"] = screens.volume_summary(events)
     out["todo"] = act.todo_list(out, gate)
     return out
 

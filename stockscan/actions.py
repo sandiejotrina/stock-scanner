@@ -265,6 +265,8 @@ def turning(buypoints: dict, verdicts: dict) -> list[dict]:
         q = v.get("quality") or {}
         if v.get("verdict") in ("Avoid", "Buyout pending") or q.get("known", 0) < 4 or q.get("passed", 0) < 4:
             continue
+        if row.get("buyout_flag"):
+            continue
         price, none = row.get("price"), row.get("none")
         failed = (v.get("chart") or {}).get("failed") or []
         if none and none.get("level") and price and price < none["level"]:
@@ -282,7 +284,7 @@ def turning(buypoints: dict, verdicts: dict) -> list[dict]:
 
 
 def heads_up(gate: dict, prev_gate: dict | None, earnings: dict, watch: dict[str, str], ranges: dict | None,
-             verdicts: dict, today: date) -> list[dict]:
+             verdicts: dict, today: date, check_news: list | None = None) -> list[dict]:
     """What to be aware of today, in one list: the gate changing, earnings within a week on names she is watching,
     and buy zone names that broke down on volume."""
     out = []
@@ -300,6 +302,9 @@ def heads_up(gate: dict, prev_gate: dict | None, earnings: dict, watch: dict[str
                     "text": f"{t} reports earnings in {d} day{'s' if d != 1 else ''} ({earnings[t]}). It is on {where}. "
                             "No new swing entries before it, and no put that expires after it."})
     downs = (ranges or {}).get("breaks_down", []) + ((ranges or {}).get("after_drop") or {}).get("breaks_down", [])
+    for x in check_news or []:
+        out.append({"kind": "news", "tone": "warn", "tickers": [x["ticker"]],
+                     "text": f"Check news on {x['ticker']}: {x['why']} It is kept off Act today until you confirm."})
     for b in downs:
         v = verdicts.get(b.get("ticker")) or {}
         if b.get("confirmed") and v.get("verdict") in ("Buy zone now", "Buy zone, wait for the chart"):
@@ -327,7 +332,7 @@ def holding_breakouts(ranges: dict | None, buypoints: dict, verdicts: dict, mark
         price, level = row.get("price") or r.get("price"), r.get("level")
         if not t or t in seen or not price or not level or not r.get("holding"):
             continue
-        if price < MIN_PRICE or (row.get("avg_volume") or 0) < MIN_AVG_VOLUME:
+        if price < MIN_PRICE or (row.get("avg_volume") or 0) < MIN_AVG_VOLUME or row.get("buyout_flag"):
             continue
         above = round(100 * (price / level - 1), 1)
         if not 0 <= above <= HOLD_MAX_ABOVE:
@@ -441,11 +446,17 @@ def build(buypoints: dict, gate: dict, verdicts: dict, market: dict, fundamental
     act_sw, ready, act_lt = [], [], []
     watching = 0
     last_close = {}
+    check_news = []
     for t, row in (buypoints.get("by_ticker") or {}).items():
         price = row.get("price")
         if price is None:
             continue
         last_close[t] = price
+        if row.get("buyout_flag"):  # a possible buyout never becomes a trade card: check the news first
+            if any(p.get("ready") or p["kind"] == "Long term" for p in row.get("points") or []):
+                check_news.append({"ticker": t, "price": price, "why": row["buyout_flag"]})
+            watching += len(row.get("points") or [])
+            continue
         rs = market.get(t, {}).get("vs_spy_3m")
         for p in row.get("points") or []:
             if p["kind"] == "Long term":
@@ -494,6 +505,7 @@ def build(buypoints: dict, gate: dict, verdicts: dict, market: dict, fundamental
         "as_of": as_of, "gate": gate, "act": act, "ready": ready[:READY_MAX],
         "more_triggered": [c["ticker"] for c in act_sw[ACT_SWINGS:]] + [c["ticker"] for c in act_lt[ACT_LONG:]],
         "more_ready": [c["ticker"] for c in ready[READY_MAX:]],
+        "check_news": check_news,
         "watching": watching,
         "summary": summary_line(act, ready),
     }
