@@ -37,11 +37,12 @@ def _vol50(df: pd.DataFrame) -> float:
     return float(df["Volume"].iloc[-51:-1].mean())
 
 
-def _status(price: float, trigger: float, rvol: float | None) -> tuple[str, bool]:
+def _status(price: float, trigger: float, raw_rvol: float | None) -> tuple[str, bool]:
     trigger = _r(trigger)
+    rvol = round(raw_rvol, 2) if raw_rvol is not None else None
     if price > trigger * (1 + CHASE):
         return f"Extended: {_pct(price, trigger)}% over the trigger. Do not chase.", False
-    if price > trigger and rvol is not None and rvol >= BREAK_VOLUME:
+    if price > trigger and raw_rvol is not None and raw_rvol >= BREAK_VOLUME:
         return f"Closed over {trigger} on {rvol}x volume. This is the setup.", True
     if price > trigger:
         return f"Over {trigger} on light volume ({rvol}x). Wait for a close on 1.5x.", False
@@ -86,7 +87,7 @@ def bull_flag(df: pd.DataFrame) -> dict | None:
         return None
     trigger = min(float(flag["High"].tail(5).max()), top)
     v50 = _vol50(df)
-    rvol = round(float(vol.iloc[-1]) / v50, 2) if v50 else None
+    rvol = float(vol.iloc[-1]) / v50 if v50 else None  # unrounded for the test, rounded only for display
     status, ready = _status(price, trigger, rvol)
     return _point("Bull flag", "Bull flag", trigger, flag_low - 0.01, status, ready, price,
                   f"Pole up {round(100 * pole_gain)}% in {p - start_i} sessions, then a {len(flag)} session flag that "
@@ -117,7 +118,7 @@ def gap_hold(df: pd.DataFrame) -> dict | None:
         return None  # ran too far from the gap: the gap day low is no longer a usable stop
     price = float(c[-1])
     v50 = _vol50(df)
-    rvol = round(float(v[-1]) / v50, 2) if v50 else None
+    rvol = float(v[-1]) / v50 if v50 else None
     status, ready = _status(price, trigger, rvol)
     gap_pct = round(100 * (o[g] / h[g - 1] - 1), 1)
     day = str(df.index[g].date())
@@ -141,16 +142,16 @@ def shakeout_reclaim(df: pd.DataFrame) -> dict | None:
         return None
     price = float(close.iloc[-1])
     v50 = _vol50(df)
-    rvol = round(float(vol.iloc[-1]) / v50, 2) if v50 else None
+    rvol = float(vol.iloc[-1]) / v50 if v50 else None  # unrounded for the test, rounded only for display
     up_day = price > float(close.iloc[-2])
     depth = round(100 * (1 - shake / level), 1)
     last = df.iloc[-1]
     rng = float(last["High"] - last["Low"])
     strong_close = rng <= 0 or (price - float(last["Low"])) / rng >= 0.6  # top 40% of the day's range
     if price > level and up_day and strong_close and rvol is not None and rvol >= 1.0:
-        status, ready = f"Undercut {_r(level)} by {depth}% and closed back over it on {rvol}x volume. This is the setup.", True
+        status, ready = f"Undercut {_r(level)} by {depth}% and closed back over it on {round(rvol, 2)}x volume. This is the setup.", True
     elif price > level:
-        status, ready = f"Back over {_r(level)}, but on a down day or light volume ({rvol}x). Wait for an up close on normal volume.", False
+        status, ready = f"Back over {_r(level)}, but on a down day or light volume ({round(rvol, 2) if rvol is not None else 'n/a'}x). Wait for an up close on normal volume.", False
     elif price >= level * 0.98:
         status, ready = f"Undercut {_r(level)} and sits {_pct(level, price)}% under it. Buy a close back over it.", False
     else:

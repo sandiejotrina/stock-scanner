@@ -113,3 +113,10 @@ def test_pullback_close_under_the_zone_is_not_in_the_zone():
     assert hit, "no case with the close under the zone"
     closes, p = hit
     assert "In the zone" not in p["status"] and p["distance_pct"] is None and not p["ready"]
+
+
+def test_breakout_needs_a_close_over_the_level_and_the_full_volume_ratio():
+    closes = [100.0 + (0.3 if k % 2 else 0) for k in range(259)]  # tight base, high near 100.8
+    df = frame(closes + [100.8], [1_000_000] * 259 + [1_495_000], spread=0.5)
+    p = breakout_point(df)
+    assert p and not p["ready"]  # a close at the level on 1.495x volume is neither over it nor 1.5x

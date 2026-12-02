@@ -81,13 +81,15 @@ def breakout_point(df: pd.DataFrame) -> dict | None:
         return None
     level = _r(level)
     stop = _r(max(floor - 0.01, level - 2 * a))
-    rvol = round(float(vol.iloc[-1]) / vol50, 2) if vol50 else None
+    raw_rvol = float(vol.iloc[-1]) / vol50 if vol50 else None
+    rvol = round(raw_rvol, 2) if raw_rvol is not None else None
     need = int(round(BREAK_VOLUME * vol50, -3))
+    # A close must be over the level, not at it, and the volume test uses the unrounded ratio (1.495x is not 1.5x).
     if price > level * (1 + CHASE):
         status, ready = f"Extended: {_pct(price, level)}% over the level. Do not chase.", False
-    elif price >= level and rvol is not None and rvol >= BREAK_VOLUME:
+    elif price > level and raw_rvol is not None and raw_rvol >= BREAK_VOLUME:
         status, ready = f"Closed over the level on {rvol}x volume. Buy range up to {_r(level * (1 + CHASE))}.", True
-    elif price >= level:
+    elif price > level:
         status, ready = f"Over the level on light volume ({rvol}x). Wait for a close on 1.5x.", False
     else:
         status, ready = f"Waiting: {_pct(level, price)}% below the level.", False

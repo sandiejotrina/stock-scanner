@@ -329,3 +329,18 @@ def test_report_leads_with_gate_and_act_today():
     assert html.index("Market gate: RED") < html.index("Act today") < html.index("Get ready")
     assert "AAA" in html and "Blocked" in html
     assert act_today_html(None) == []
+
+
+def test_insider_trades_with_broken_values_or_outlier_prices_are_dropped():
+    import pandas as pd
+    from stockscan.insiders import summarize
+    base = {"company": "Co", "title": "Dir", "filed": "2026-11-20", "own_change": "+5%"}
+    rows = pd.DataFrame([
+        {**base, "ticker": "SHMD", "insider": "A", "traded": "2026-11-18", "price": 1.81, "value": 115277.0},
+        {**base, "ticker": "SHMD", "insider": "B", "traded": "2026-11-18", "price": 1731430.0, "value": 2147483647.0},
+        {**base, "ticker": "TSM", "insider": "C", "traded": "2026-11-10", "price": 60.57, "value": 302850.0},
+        {**base, "ticker": "TSM", "insider": "D", "traded": "2026-11-11", "price": 363.67, "value": 500039.0},
+        {**base, "ticker": "TSM", "insider": "E", "traded": "2026-11-12", "price": 357.0, "value": 299880.0}])
+    by = {r["ticker"]: r for r in summarize(rows)}
+    assert by["SHMD"]["total_value"] == 115277 and by["SHMD"]["insiders"] == 1
+    assert by["TSM"]["insiders"] == 2 and by["TSM"]["avg_price"] > 300

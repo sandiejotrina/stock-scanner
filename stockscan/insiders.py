@@ -55,10 +55,22 @@ def role_weight(title: str) -> int:
     return max((w for k, w in ROLE_WEIGHT.items() if k in title), default=1)
 
 
+INT_MAX = 2147483647  # a value stuck at the 32 bit limit is a broken filing field (SHMD, Nov 2026)
+
+
+def clean_trades(rows: pd.DataFrame, limit: float = 3.0) -> pd.DataFrame:
+    """Drop single trades that cannot be real: a value at the 32 bit limit, or a price more than 3x away from the
+    median price of the same company's other buys (TSM showed a $60.57 buy next to $357 buys, Nov 2026)."""
+    rows = rows[(rows["value"] < INT_MAX) & (rows["price"] > 0)]
+    med = rows.groupby("ticker")["price"].transform("median")
+    return rows[(rows["price"] <= med * limit) & (rows["price"] >= med / limit)]
+
+
 def summarize(rows: pd.DataFrame) -> list[dict]:
     """One line per company: how many insiders bought, how much, and who."""
     if rows.empty:
         return []
+    rows = clean_trades(rows)
     out = []
     for ticker, g in rows.groupby("ticker"):
         insiders = g["insider"].nunique()
