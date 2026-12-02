@@ -206,6 +206,14 @@ def build_actions(bp, spy_df, qqq_df, vix, verdicts, market, fundamentals, insid
     return act.build(bp, gate, *args, earnings, today, as_of, bt)
 
 
+def zone_distance(v: dict | None) -> float | None:
+    """How far the price sits over the top of the buy zone, in %. 0 when it is in the zone or under it."""
+    z, px = (v or {}).get("zone") or {}, (v or {}).get("price")
+    if not z.get("high") or px is None:
+        return None
+    return round(max(0.0, 100 * (px / z["high"] - 1)), 1)
+
+
 def quality_cell(v: dict | None) -> dict | None:
     """The 5 fundamentals checks behind a verdict, for a table column: {"passed", "known", "failed": [names]}."""
     q = (v or {}).get("quality") or {}
@@ -252,7 +260,7 @@ def build_longterm(lineup, verdicts, idx, market, prices, cfg, today, offline, e
                 "score": (lu.get(t) or {}).get("score"), "themes": sorted({p["theme_name"] for p in places})[:3],
                 "reason": (v.get("reasons") or [""])[0], "failed": (v.get("chart") or {}).get("failed", []),
                 "put_strike": v.get("put_strike_idea"), "chg_1m": (market.get(t) or {}).get("chg_1m"),
-                "quality": quality_cell(v)}
+                "quality": quality_cell(v), "zone_dist_pct": zone_distance(v)}
     us = [t for t, v in verdicts.items() if tradable(t, idx.get(t, [])) and t in market]
     by = lambda kind: sorted((row(t, verdicts[t]) for t in us if verdicts[t]["verdict"] == kind),
                              key=lambda r: (r["rank"] or 9999))

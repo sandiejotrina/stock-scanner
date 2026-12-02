@@ -373,3 +373,9 @@ ul.plain li { margin: 4px 0; }
 .trade ul.checks { margin: 6px 0 0; padding-left: 18px; }
 .ready-block { margin: 16px 0 8px; }
 .ready-block > summary { cursor: pointer; padding: 8px 0; }
+
+/* Filter bar on long tables */
+.filterbar { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; margin: 0 0 10px; }
+.filterbar input[type=search] { flex: 1 1 220px; min-width: 0; padding: 7px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); color: var(--ink); font: inherit; }
+.filterbar select { padding: 5px 6px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); color: var(--ink); font: inherit; font-size: 13px; }
+.filterbar button { padding: 5px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel-2); color: var(--ink); cursor: pointer; }

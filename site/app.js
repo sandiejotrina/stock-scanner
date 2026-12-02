@@ -61,11 +61,43 @@
   }
 
   /* Sortable table. cols: [{key, label, num, render(row)}] */
-  function table(cols, rows, { sortKey = null, desc = true, empty = "Nothing here yet." } = {}) {
+  // Filter bar for long tables: search, fundamentals, theme, verdict and distance from the buy zone.
+  // Choices are remembered per table in this browser.
+  const FKEY = name => `moneytrail.filter.${name}`;
+  function loadFilter(name) { try { return JSON.parse(localStorage.getItem(FKEY(name)) || "{}"); } catch { return {}; } }
+  function saveFilter(name, f) { try { localStorage.setItem(FKEY(name), JSON.stringify(f)); } catch { /* private mode */ } }
+  function applyFilter(rows, f) {
+    const q = (f.q || "").trim().toLowerCase();
+    return rows.filter(r => {
+      if (q && ![r.ticker, r.name, ...(r.themes || [])].some(x => String(x || "").toLowerCase().includes(q))) return false;
+      if (f.minQ && !(r.quality && r.quality.passed >= +f.minQ)) return false;
+      if (f.theme && !(r.themes || []).some(t => t.split(":")[0] === f.theme)) return false;
+      if (f.verdict && r.verdict !== f.verdict) return false;
+      if (f.near && !(r.zone_dist_pct != null && r.zone_dist_pct <= +f.near)) return false;
+      return true;
+    });
+  }
+  function filterBar(name, rows, opts) {
+    const f = loadFilter(name);
+    const groups = [...new Set(rows.flatMap(r => (r.themes || []).map(t => t.split(":")[0])))].sort();
+    const verdicts = [...new Set(rows.map(r => r.verdict).filter(Boolean))].sort();
+    const sel = (k, label, options) => `<label class="small">${esc(label)} <select data-f="${k}"><option value="">Any</option>${options.map(([v, t]) => `<option value="${esc(v)}" ${String(f[k] || "") === String(v) ? "selected" : ""}>${esc(t)}</option>`).join("")}</select></label>`;
+    return `<div class="filterbar" data-filter="${esc(name)}">
+      <input type="search" data-f="q" placeholder="Search ticker, company or theme" value="${esc(f.q || "")}">
+      ${rows.some(r => r.quality) ? sel("minQ", "Fundamentals", [["5", "5 of 5"], ["4", "4 or more"], ["3", "3 or more"]]) : ""}
+      ${groups.length > 1 ? sel("theme", "Group", groups.map(g => [g, g])) : ""}
+      ${opts.verdict && verdicts.length > 1 ? sel("verdict", "Verdict", verdicts.map(v => [v, v])) : ""}
+      ${rows.some(r => r.zone_dist_pct != null) ? sel("near", "Price vs buy zone", [["0", "In the zone or under it"], ["3", "Within 3% of the zone"], ["10", "Within 10%"]]) : ""}
+      <button type="button" data-f="clear" class="small">Clear</button>
+      <span class="small muted" data-count></span></div>`;
+  }
+
+  function table(cols, rows, { sortKey = null, desc = true, empty = "Nothing here yet.", filter = null, verdictFilter = false } = {}) {
     const id = "t" + Math.random().toString(36).slice(2, 8);
     const state = { key: sortKey, desc };
+    const shown = () => filter ? applyFilter(rows, loadFilter(filter)) : rows;
     const draw = () => {
-      const sorted = [...rows];
+      const sorted = [...shown()];
       if (state.key) {
         sorted.sort((a, b) => {
           const x = a[state.key], y = b[state.key];
@@ -74,12 +106,14 @@
           return state.desc ? -r : r;
         });
       }
+      if (!sorted.length) return `<div class="empty">No rows match these filters.</div>`;
       return `<table><thead><tr>${cols.map(c => `<th data-k="${c.key}" class="${c.num ? "num" : ""}">${esc(c.label)}${state.key === c.key ? (state.desc ? " ↓" : " ↑") : ""}</th>`).join("")}</tr></thead>
         <tbody>${sorted.map(r => `<tr class="${r.new ? "is-new" : ""}">${cols.map(c => `<td class="${c.num ? "num" : ""} ${c.wrap ? "wrap" : ""}">${c.key === "ticker" && r.new ? NEW : ""}${c.render ? c.render(r) : esc(r[c.key])}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
     };
     setTimeout(() => {
       const wrap = document.getElementById(id);
       if (!wrap) return;
+      const count = () => { const c = wrap.parentElement?.querySelector(`[data-filter="${filter}"] [data-count]`); if (c) c.textContent = `Showing ${shown().length} of ${rows.length}`; };
       wrap.addEventListener("click", e => {
         const th = e.target.closest("th");
         if (!th) return;
@@ -88,9 +122,21 @@
         state.key = k;
         wrap.innerHTML = draw();
       });
+      if (filter) {
+        const bar = wrap.parentElement.querySelector(`[data-filter="${filter}"]`);
+        const update = el => {
+          const f = loadFilter(filter);
+          if (el.dataset.f === "clear") { saveFilter(filter, {}); bar.querySelectorAll("[data-f]").forEach(x => { if (x.tagName !== "BUTTON") x.value = ""; }); }
+          else { f[el.dataset.f] = el.value; saveFilter(filter, f); }
+          wrap.innerHTML = draw(); count();
+        };
+        bar?.addEventListener("input", e => { if (e.target.dataset.f) update(e.target); });
+        bar?.addEventListener("click", e => { if (e.target.dataset.f === "clear") update(e.target); });
+        count();
+      }
     });
     if (!rows.length) return `<div class="empty">${esc(empty)}</div>`;
-    return `<div class="table-wrap" id="${id}">${draw()}</div>`;
+    return `<div>${filter ? filterBar(filter, rows, { verdict: verdictFilter }) : ""}<div class="table-wrap" id="${id}">${draw()}</div></div>`;
   }
 
   /* ---------- VIX ---------- */
@@ -425,7 +471,7 @@
     const max = Math.max(1, ...rows.map(r => r.score));
     const enrich = rows.map(r => ({ ...r, chg_3m: market[r.ticker]?.chg_3m ?? null, from_high: market[r.ticker]?.from_52w_high ?? null, trend: market[r.ticker]?.trend || "" }));
     const draw = theme => {
-      const list = enrich.filter(r => !theme || r.themes.includes(theme)).slice(0, 60);
+      const list = enrich.filter(r => !theme || r.themes.includes(theme)).slice(0, 200);
       $("#lineup-table").innerHTML = table([
         { key: "score", label: "Score", num: true, render: r => `<div style="display:flex;gap:8px;align-items:center;justify-content:flex-end"><div class="bar"><span style="width:${Math.max(0, r.score) / max * 100}%"></span></div><span class="mono">${r.score}</span></div>` },
         { key: "ticker", label: "Ticker", render: r => tk(r.ticker) },
@@ -436,7 +482,7 @@
         { key: "chg_3m", label: "3 mo", num: true, render: r => pct(r.chg_3m) },
         { key: "from_high", label: "From 52w high", num: true, render: r => pct(r.from_high) },
         { key: "themes", label: "Themes", wrap: true, render: r => `<span class="small muted">${esc(r.themes.join(", "))}</span>` },
-      ], list, { sortKey: "score" });
+      ], list, { sortKey: "score", filter: "lineup", verdictFilter: true });
     };
     view.innerHTML = `
       <div class="section-head"><div><h2>Lineup</h2>
@@ -954,7 +1000,7 @@
         { key: "fair", label: "Fair value", num: true },
         { key: "chg_1m", label: "1 mo", num: true, render: r => pct(r.chg_1m) },
         { key: "themes", label: "Themes", wrap: true, render: themes },
-      ], lt.buy, { empty: "Nothing passes every check today. That is a fine answer." })}
+      ], lt.buy, { empty: "Nothing passes every check today. That is a fine answer.", filter: "lt-buy" })}
 
       <div class="section-head"><div><h2>${impact("mixed")} Right price, chart not ready: get paid to wait</h2>
         <p class="muted">The business and the price are right, but the chart is not ready yet. Instead of waiting with nothing, you can sell a cash secured put at the bottom of the buy zone. If the stock holds, you keep the premium. If it drops, you buy it at an even better price. Only do this on names you truly want to own. The first ${lt.wait.filter(r => r.quote).length || 10} get a live quote on each full price refresh.</p></div></div>
@@ -968,7 +1014,7 @@
         { key: "put_strike", label: "Put strike to sell", num: true, render: r => r.put_strike ? `<b>$${r.put_strike}</b>` : "" },
         { key: "quote", label: "Live quote", wrap: true, render: r => r.quote ? `<span class="small">${esc(r.quote.expiration || "")} $${esc(r.quote.strike ?? "")} put, about $${esc(r.quote.premium ?? "?")} (${esc(r.quote.annualized_pct ?? "?")}% a year)<div class="${String(r.quote.status).startsWith("Passes") ? "up" : "muted"}">${esc(r.quote.status || "")}</div></span>` : `<span class="small muted">Next refresh</span>` },
         { key: "cash", label: "Cash per contract", num: true, render: r => r.put_strike ? `${money(r.put_strike * 100)} <span class="small ${pctAcct(r.put_strike) > 10 ? "down" : "muted"}">${pctAcct(r.put_strike)}%</span>` : "" },
-      ], lt.wait, { empty: "No names in this lane today." })}
+      ], lt.wait, { empty: "No names in this lane today.", filter: "lt-wait" })}
 
       <div class="section-head"><div><h2>Watch list: good business, price too high</h2>
         <p class="muted">Worth owning, but stretched above the buy zone. Set a price alert at the top of the buy zone and let it come to you.</p></div></div>
@@ -980,7 +1026,7 @@
         { key: "quality", label: "Fundamentals", wrap: true, render: r => qualityCell(r.quality) },
         { key: "zone", label: "Alert at buy zone", render: r => `<span class="small">${zone(r)}</span>` },
         { key: "themes", label: "Themes", wrap: true, render: themes },
-      ], lt.watch, { empty: "Nothing on the watch list." })}`;
+      ], lt.watch, { empty: "Nothing on the watch list.", filter: "lt-watch" })}`;
   }
 
   /* ---------- Great minds ---------- */

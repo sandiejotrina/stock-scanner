@@ -344,3 +344,11 @@ def test_insider_trades_with_broken_values_or_outlier_prices_are_dropped():
     by = {r["ticker"]: r for r in summarize(rows)}
     assert by["SHMD"]["total_value"] == 115277 and by["SHMD"]["insiders"] == 1
     assert by["TSM"]["insiders"] == 2 and by["TSM"]["avg_price"] > 300
+
+
+def test_zone_distance_is_zero_inside_or_under_the_zone():
+    from stockscan.site_data import zone_distance
+    assert zone_distance({"zone": {"low": 90, "high": 100}, "price": 95}) == 0.0
+    assert zone_distance({"zone": {"low": 90, "high": 100}, "price": 85}) == 0.0
+    assert zone_distance({"zone": {"low": 90, "high": 100}, "price": 105}) == 5.0
+    assert zone_distance({"price": 105}) is None
