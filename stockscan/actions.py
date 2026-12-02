@@ -209,6 +209,65 @@ def void_hits(alerts: list, last_close: dict) -> list[dict]:
     return out
 
 
+TURNING_PCT = 5.0
+TURNING_MAX = 12
+HEADS_UP_EARNINGS_DAYS = 7
+
+
+def turning(buypoints: dict, verdicts: dict) -> list[dict]:
+    """Quality names one step from a buyable chart: the chart is blocked (lower highs and lower lows, or under a
+    falling 200 day) but the price is within 5% of the level that would repair it, or the price is right and only
+    one chart check fails. This is where long term buys at good prices come from: the day the chart repairs."""
+    out = []
+    for t, row in (buypoints.get("by_ticker") or {}).items():
+        v = verdicts.get(t) or {}
+        q = v.get("quality") or {}
+        if v.get("verdict") in ("Avoid", "Buyout pending") or q.get("known", 0) < 4 or q.get("passed", 0) < 4:
+            continue
+        price, none = row.get("price"), row.get("none")
+        failed = (v.get("chart") or {}).get("failed") or []
+        if none and none.get("level") and price and price < none["level"]:
+            dist = round(100 * (none["level"] - price) / price, 1)
+            if dist <= TURNING_PCT:
+                out.append({"ticker": t, "price": price, "level": none["level"], "dist_pct": dist,
+                            "blocked_by": none["why"], "needs": none["change"], "verdict": v.get("verdict"),
+                            "quality": f"{q['passed']} of {q['known']}", "zone": v.get("zone")})
+        elif v.get("verdict") == "Buy zone, wait for the chart" and len(failed) == 1:
+            out.append({"ticker": t, "price": price, "level": None, "dist_pct": 0.0,
+                        "blocked_by": f"One chart check fails: {failed[0]}.",
+                        "needs": "That one check to pass. The price is already in the buy zone.",
+                        "verdict": v.get("verdict"), "quality": f"{q['passed']} of {q['known']}", "zone": v.get("zone")})
+    return sorted(out, key=lambda r: r["dist_pct"])[:TURNING_MAX]
+
+
+def heads_up(gate: dict, prev_gate: dict | None, earnings: dict, watch: dict[str, str], ranges: dict | None,
+             verdicts: dict, today: date) -> list[dict]:
+    """What to be aware of today, in one list: the gate changing, earnings within a week on names she is watching,
+    and buy zone names that broke down on volume."""
+    out = []
+    if prev_gate and prev_gate.get("color") and prev_gate["color"] != gate.get("color"):
+        out.append({"kind": "gate", "tone": "up" if gate["color"] == "green" else "down" if gate["color"] == "red" else "warn",
+                    "text": f"The market gate changed from {prev_gate['color']} to {gate['color']}. {gate.get('text', '')}",
+                    "tickers": []})
+    soon = []
+    for t, where in watch.items():
+        d = _days(earnings.get(t), today)
+        if d is not None and 0 <= d <= HEADS_UP_EARNINGS_DAYS:
+            soon.append((d, t, where))
+    for d, t, where in sorted(soon):
+        out.append({"kind": "earnings", "tone": "warn", "tickers": [t],
+                    "text": f"{t} reports earnings in {d} day{'s' if d != 1 else ''} ({earnings[t]}). It is on {where}. "
+                            "No new swing entries before it, and no put that expires after it."})
+    downs = (ranges or {}).get("breaks_down", []) + ((ranges or {}).get("after_drop") or {}).get("breaks_down", [])
+    for b in downs:
+        v = verdicts.get(b.get("ticker")) or {}
+        if b.get("confirmed") and v.get("verdict") in ("Buy zone now", "Buy zone, wait for the chart"):
+            out.append({"kind": "breakdown", "tone": "down", "tickers": [b["ticker"]],
+                        "text": f"{b['ticker']} closed under its range ({b.get('level')}) on {b.get('rvol')}x volume. "
+                                "A confirmed break down on a buy zone name: no new puts or buys until it closes back in the range."})
+    return out
+
+
 def summary_line(act: list, ready: list) -> str:
     free = sum(1 for c in act if not c.get("blocked"))
     blocked = len(act) - free

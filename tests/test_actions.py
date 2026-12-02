@@ -116,3 +116,26 @@ def test_thin_or_cheap_stocks_never_become_swing_cards():
     a = actions.build(bp, GREEN, {}, {"THIN": {"vs_spy_3m": 5}, "CHEAP": {"vs_spy_3m": 5}}, {}, [], [], [], {},
                       date(2026, 12, 2), "2026-12-01")
     assert not a["act"] and a["watching"] == 2
+
+
+def test_turning_lists_quality_names_one_step_from_a_ready_chart():
+    bp = {"by_ticker": {
+        "NEAR": {"price": 100, "points": [], "none": {"why": "Lower highs and lower lows.", "change": "A close over 102.", "level": 102}},
+        "FAR": {"price": 100, "points": [], "none": {"why": "x", "change": "y", "level": 120}},
+        "WEAK": {"price": 100, "points": [], "none": {"why": "x", "change": "y", "level": 101}},
+        "ONE": {"price": 50, "points": []}}}
+    good = {"quality": {"passed": 5, "known": 5}, "verdict": "Wait"}
+    verdicts = {"NEAR": good, "FAR": good, "WEAK": {**good, "quality": {"passed": 2, "known": 5}},
+                "ONE": {"quality": {"passed": 4, "known": 5}, "verdict": "Buy zone, wait for the chart",
+                        "chart": {"failed": ["Not sliding"]}}}
+    t = actions.turning(bp, verdicts)
+    assert [r["ticker"] for r in t] == ["ONE", "NEAR"] and t[1]["dist_pct"] == 2.0
+
+
+def test_heads_up_flags_gate_change_earnings_and_breakdowns():
+    h = actions.heads_up(GREEN, {"color": "red"}, {"AAA": "2026-12-05", "BBB": "2027-01-30"},
+                         {"AAA": "Get ready", "BBB": "Act today"},
+                         {"breaks_down": [{"ticker": "CCC", "confirmed": True, "level": 50, "rvol": 2.1}]},
+                         {"CCC": {"verdict": "Buy zone now"}}, date(2026, 12, 2))
+    kinds = [x["kind"] for x in h]
+    assert kinds == ["gate", "earnings", "breakdown"] and "in 3 days" in h[1]["text"]

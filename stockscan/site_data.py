@@ -185,25 +185,40 @@ def smart_money(ticker: str, insiders: dict, congress: dict, legends: dict) -> l
     return out
 
 
-def build_actions(bp, spy_df, qqq_df, vix, verdicts, market, fundamentals, insiders, congress, today, as_of) -> dict:
-    """Act today, Get ready and the market gate. Earnings dates are looked up only for the shortlist."""
+def build_actions(bp, spy_df, qqq_df, vix, verdicts, market, fundamentals, insiders, congress, today, as_of,
+                  ranges=None) -> dict:
+    """Act today, Get ready, Turning, Heads up and the market gate. Earnings dates are looked up for the cards, the
+    Turning list and the long term buy and wait lists only (one Yahoo call each)."""
     from . import actions as act
     from .data import company_events
     from .gate import market_gate
     gate = market_gate(spy_df, qqq_df, (vix or {}).get("level"))
+    prev = _read(OUT / "actions.json", {}) or {}
     alerts = _read(RESEARCH / "alerts.json", [])
-    args = (verdicts, market, fundamentals, insiders.get("by_ticker", []), congress.get("by_ticker", []), alerts)
     bt = _read(RESEARCH / "setup_backtests.json", {})
+    args = (verdicts, market, fundamentals, insiders.get("by_ticker", []), congress.get("by_ticker", []), alerts)
     first = act.build(bp, gate, *args, {}, today, as_of, bt)
-    names = {c["ticker"] for c in first["act"] + first["ready"] if c.get("kind") != "alert"}
-    earnings = {}
-    for t in sorted(names):
+    turn = act.turning(bp, verdicts)
+    watch = {c["ticker"]: "Act today" for c in first["act"] if c.get("kind") != "alert"}
+    watch.update({c["ticker"]: "Get ready" for c in first["ready"] if c["ticker"] not in watch})
+    watch.update({r["ticker"]: "the Turning list" for r in turn if r["ticker"] not in watch})
+    us = set(bp.get("by_ticker") or {})
+    for t, v in verdicts.items():
+        if t in us and t not in watch and v.get("verdict") in ("Buy zone now", "Buy zone, wait for the chart"):
+            watch[t] = "the long term buy list"
+    earnings = dict((prev.get("earnings") or {}))
+    for t in sorted(watch)[:80]:
         try:
             if d := company_events(t).get("earnings"):
                 earnings[t] = str(d)
         except Exception:
             continue
-    return act.build(bp, gate, *args, earnings, today, as_of, bt)
+    earnings = {t: d for t, d in earnings.items() if (act._days(d, today) or -1) >= 0}
+    out = act.build(bp, gate, *args, earnings, today, as_of, bt)
+    out["turning"] = turn
+    out["heads_up"] = act.heads_up(gate, prev.get("gate"), earnings, watch, ranges, verdicts, today)
+    out["earnings"] = earnings
+    return out
 
 
 def zone_distance(v: dict | None) -> float | None:
@@ -771,7 +786,7 @@ def build(offline: bool = False, quote_ideas: bool = False) -> dict:
             _write("buypoints.json", bp)
             try:
                 _write("actions.json", build_actions(bp, spy_df, qqq_df, vix, verdicts, market, fundamentals,
-                                                     insiders, congress, today, setups.get("as_of")))
+                                                     insiders, congress, today, setups.get("as_of"), ranges))
             except Exception as e:
                 errors.append(f"Act today: {e}")
         except Exception as e:
