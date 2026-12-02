@@ -3,11 +3,13 @@
 - Bull flag: a pole up 15% or more in 15 sessions or less, then a flag of 5 to 20 sessions that gives back 12% or
   less on volume at least 15% lighter than the pole's. Buy a close over the flag's recent high (last 5 sessions) on 1.5x volume.
   Stop under the flag low.
-- Gap hold: a gap up of 4% or more on 2x normal volume (usually earnings) in the last 40 sessions, and no close
+- Gap hold: an open 4% or more over the prior day's high, a close in the upper half of the day, on 2x normal
+  volume (usually earnings), in the last 40 sessions, and no close
   since under the gap day's low. Buy a close over the highest high since the gap on 1.5x volume. Stop under the gap
   day's low, so the setup is skipped once the trigger is more than 10% over that low.
 - Shakeout reclaim: in an uptrend, the low of one of the last 3 sessions undercuts the lowest low of the 4 to 30
-  sessions before by 1% or more, then a close back over that level on an up day with above normal volume. Buyers stepped in
+  sessions before by 1% to 8%, then a close back over that level on an up day, in the top 40% of the day's range,
+  with normal or better volume. Buyers stepped in
   after the weak hands sold. Stop under the shakeout low.
 
 Each returns the same shape as the buy points in buypoints.py, or None when the chart does not fit.
@@ -101,7 +103,8 @@ def gap_hold(df: pd.DataFrame) -> dict | None:
     avg = df["Volume"].rolling(50).mean().shift(1).to_numpy()
     g = None
     for i in range(n - 2, n - 41, -1):  # most recent gap first; today cannot be its own gap day
-        if o[i] >= c[i - 1] * 1.04 and avg[i] == avg[i] and v[i] >= 2 * avg[i]:
+        upper_half = h[i] > l[i] and (c[i] - l[i]) / (h[i] - l[i]) >= 0.5
+        if o[i] >= h[i - 1] * 1.04 and upper_half and avg[i] == avg[i] and v[i] >= 2 * avg[i]:
             g = i
             break
     if g is None:
@@ -116,7 +119,7 @@ def gap_hold(df: pd.DataFrame) -> dict | None:
     v50 = _vol50(df)
     rvol = round(float(v[-1]) / v50, 2) if v50 else None
     status, ready = _status(price, trigger, rvol)
-    gap_pct = round(100 * (o[g] / c[g - 1] - 1), 1)
+    gap_pct = round(100 * (o[g] / h[g - 1] - 1), 1)
     day = str(df.index[g].date())
     return _point("Gap hold", "Gap hold", trigger, gap_low - 0.01, status, ready, price,
                   f"Gapped up {gap_pct}% on {round(v[g] / avg[g], 1)}x volume on {day} and has not closed under that "
@@ -134,14 +137,17 @@ def shakeout_reclaim(df: pd.DataFrame) -> dict | None:
         return None
     level = float(low.iloc[-30:-3].min())
     shake = float(low.iloc[-3:].min())
-    if shake >= level * 0.99:  # an undercut under 1% is noise, not a shakeout
+    if not level * 0.92 <= shake < level * 0.99:  # under 1% is noise; over 8% is a breakdown, not a shakeout
         return None
     price = float(close.iloc[-1])
     v50 = _vol50(df)
     rvol = round(float(vol.iloc[-1]) / v50, 2) if v50 else None
     up_day = price > float(close.iloc[-2])
     depth = round(100 * (1 - shake / level), 1)
-    if price > level and up_day and rvol is not None and rvol >= 1.0:
+    last = df.iloc[-1]
+    rng = float(last["High"] - last["Low"])
+    strong_close = rng <= 0 or (price - float(last["Low"])) / rng >= 0.6  # top 40% of the day's range
+    if price > level and up_day and strong_close and rvol is not None and rvol >= 1.0:
         status, ready = f"Undercut {_r(level)} by {depth}% and closed back over it on {rvol}x volume. This is the setup.", True
     elif price > level:
         status, ready = f"Back over {_r(level)}, but on a down day or light volume ({rvol}x). Wait for an up close on normal volume.", False

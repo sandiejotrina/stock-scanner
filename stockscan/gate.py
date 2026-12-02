@@ -1,18 +1,19 @@
 """Market gate: what the market allows today. Green, yellow or red, from the S&P 500 (SPY) and the Nasdaq (QQQ).
+The rules follow research/PLAYBOOK.md section 1. All on daily closes and volume:
 
-Rules, all on daily closes and volume:
 - Distribution day: the index closes down 0.2% or more on higher volume than the day before. Count the last
-  25 sessions. A distribution day drops off once the index closes 5% above that day's close.
-- Correction: the index closes under its 50 day average. The correction low is the lowest close of the
-  last 60 sessions.
-- Rally attempt: day 1 is the first up close after the correction low. It fails if the index closes under the low.
-- Follow through day: day 4 or later of the rally attempt, the index closes up 1.25% or more on higher volume
-  than the day before. It confirms a new uptrend.
-- Green, confirmed uptrend: over the 50 day with fewer than 5 distribution days, or a follow through day since
-  the correction low with the low still holding.
-- Yellow, uptrend under pressure: over the 50 day but 5 or more distribution days, or under the 21 day average.
-- Red, correction: under the 50 day with no follow through day.
-- VIX at 30 or over turns green into yellow: swings get whipsawed in a panic.
+  25 sessions. One drops off once the index closes 5% above that day's close.
+- Correction: the index closed 8% or more under its highest close of the last 60 sessions. The correction low
+  is the lowest close since that high.
+- Rally attempt: day 1 is the first up close after the correction low. Follow through day: day 4 or later, the
+  index closes up 1.2% or more on higher volume than the day before. It fails if the index closes under the day 1
+  low within 15 sessions.
+- Green: over the 21 day and the 50 day, the 50 day rising (vs 10 sessions ago), 4 or fewer distribution days,
+  VIX under 25, and no failed follow through day.
+- Red, any one: under the 50 day two closes in a row, 6 or more distribution days, VIX over 30, a correction with
+  no follow through day, or a failed follow through day. One exception: a follow through day in the last 15
+  sessions that has not failed lifts "under the 50 day" from red to yellow, since new uptrends start under it.
+- Yellow: anything between.
 The weaker of SPY and QQQ sets the gate. Pure functions, no network.
 """
 from __future__ import annotations
@@ -22,20 +23,27 @@ import pandas as pd
 DIST_DROP = -0.002
 DIST_WINDOW = 25
 DIST_EXPIRE = 0.05
-DIST_LIMIT = 5
-FTD_GAIN = 0.0125
+DIST_GREEN_MAX = 4
+DIST_RED = 6
+CORRECTION = 0.08
+PEAK_WINDOW = 60
+FTD_GAIN = 0.012
 FTD_MIN_DAY = 4
-LOW_WINDOW = 60
-VIX_PANIC = 30
+FTD_FAIL_WINDOW = 15
+VIX_GREEN_MAX = 25
+VIX_RED = 30
 
 ALLOWS = {
-    "green": {"swings": True, "puts": True, "size": "full",
-              "text": "Confirmed uptrend. New swings at full size and new cash secured puts are allowed."},
-    "yellow": {"swings": True, "puts": True, "size": "half",
-               "text": "Uptrend under pressure. Only the best swing setups, at half size. Puts only on buy zone names."},
-    "red": {"swings": False, "puts": False, "size": "none",
-            "text": "Correction. No new swings. No new puts, except on long term buy zone names at the bottom of the "
-                    "zone. Long term buys only in small pieces at buy points."},
+    "green": {"swings": True, "puts": True, "size": "full", "setups": "all", "put_delta": "0.20 to 0.30",
+              "max_swings": 6,
+              "text": "Confirmed uptrend. New swings at full size (up to 6 open). New puts at delta 0.20 to 0.30."},
+    "yellow": {"swings": True, "puts": True, "size": "half", "setups": ["Base breakout", "Gap hold"],
+               "put_delta": "0.15 to 0.20", "max_swings": 3,
+               "text": "Uptrend under pressure. Base breakouts and gap holds only, at half size (up to 3 open). "
+                       "Puts at delta 0.15 to 0.20, half the usual count."},
+    "red": {"swings": False, "puts": False, "size": "none", "setups": [], "put_delta": None, "max_swings": 0,
+            "text": "Correction. No new swings and no new puts. Long term buys only in small pieces at buy points. "
+                    "Tighten stops on open swings to the 21 day minus 1 ATR."},
 }
 RANK = {"green": 0, "yellow": 1, "red": 2}
 
@@ -43,10 +51,9 @@ RANK = {"green": 0, "yellow": 1, "red": 2}
 def distribution_days(df: pd.DataFrame) -> list[str]:
     close, vol = df["Close"], df["Volume"]
     chg = close.pct_change()
-    out = []
-    recent = df.tail(DIST_WINDOW)
     later_max = close[::-1].cummax()[::-1]  # highest close from each day on, today included
-    for ts in recent.index:
+    out = []
+    for ts in df.tail(DIST_WINDOW).index:
         i = df.index.get_loc(ts)
         if i == 0:
             continue
@@ -58,60 +65,87 @@ def distribution_days(df: pd.DataFrame) -> list[str]:
 
 
 def follow_through(df: pd.DataFrame) -> dict:
-    """The rally attempt since the correction low, and the follow through day if there was one."""
+    """Correction status, the rally attempt since the correction low, and the follow through day if any."""
     close, vol = df["Close"], df["Volume"]
-    window = close.tail(LOW_WINDOW)
-    low_ts = window.idxmin()
-    low = float(window.loc[low_ts])
+    win = close.tail(PEAK_WINDOW)
+    peak_ts = win.idxmax()
+    after_peak = close.loc[peak_ts:]
+    low_ts = after_peak.idxmin()
+    low = float(after_peak.loc[low_ts])
+    peak = float(win.loc[peak_ts])
+    out = {"peak": round(peak, 2), "low": round(low, 2), "low_date": str(low_ts.date()),
+           "drawdown_pct": round(100 * (1 - low / peak), 1), "correction": low <= peak * (1 - CORRECTION),
+           "attempt_day": 0, "ftd": None, "failed": False}
     i_low = df.index.get_loc(low_ts)
-    out = {"low": round(low, 2), "low_date": str(low_ts.date()), "attempt_day": 0, "ftd": None}
     day1 = None
     for i in range(i_low + 1, len(df)):
-        if close.iloc[i] < low:  # undercut: the attempt failed (this cannot happen with the window minimum,
-            return out           # but keeps the rule honest if the window changes)
         if day1 is None:
             if close.iloc[i] > close.iloc[i - 1]:
                 day1 = i
             continue
         n = i - day1 + 1
         gain = close.iloc[i] / close.iloc[i - 1] - 1
-        if n >= FTD_MIN_DAY and gain >= FTD_GAIN and vol.iloc[i] > vol.iloc[i - 1] and out["ftd"] is None:
-            out["ftd"] = {"date": str(df.index[i].date()), "gain_pct": round(100 * gain, 2), "day": n}
+        if out["ftd"] is None and n >= FTD_MIN_DAY and gain >= FTD_GAIN and vol.iloc[i] > vol.iloc[i - 1]:
+            out["ftd"] = {"date": str(df.index[i].date()), "gain_pct": round(100 * gain, 2), "day": n, "i": i}
     if day1 is not None:
         out["attempt_day"] = len(df) - day1
+        d1_low = float(df["Low"].iloc[day1])
+        if out["ftd"]:
+            fi = out["ftd"].pop("i")
+            later = close.iloc[fi + 1:fi + 1 + FTD_FAIL_WINDOW]
+            out["failed"] = bool(len(later) and later.min() < d1_low)
+            out["ftd"]["sessions_ago"] = len(df) - 1 - fi
     return out
 
 
-def index_gate(df: pd.DataFrame, name: str) -> dict:
+def index_gate(df: pd.DataFrame, name: str, vix: float | None = None) -> dict:
     close = df["Close"]
     price = float(close.iloc[-1])
-    s50 = float(close.rolling(50).mean().iloc[-1])
+    s50 = close.rolling(50).mean()
     e21 = float(close.ewm(span=21, adjust=False).mean().iloc[-1])
     dist = distribution_days(df)
     ft = follow_through(df)
-    above50, above21 = price > s50, price > e21
-    if not above50 and not ft["ftd"]:
-        color, why = "red", f"{name} closed under its 50 day ({round(s50, 2)}) with no follow through day."
-    elif not above50:
-        color, why = "green", f"{name} had a follow through day on {ft['ftd']['date']} (up {ft['ftd']['gain_pct']}%)."
-    elif len(dist) >= DIST_LIMIT:
-        color, why = "yellow", f"{name} is over its 50 day but has {len(dist)} distribution days in 25 sessions."
-    elif not above21:
-        color, why = "yellow", f"{name} is over its 50 day but under its 21 day ({round(e21, 2)})."
-    else:
-        color, why = "green", f"{name} is over its 50 day and 21 day with {len(dist)} distribution days."
-    return {"index": name, "color": color, "why": why, "price": round(price, 2), "sma50": round(s50, 2),
-            "ema21": round(e21, 2), "distribution_days": dist, "rally": ft, "as_of": str(df.index[-1].date())}
+    above50 = price > float(s50.iloc[-1])
+    under50_twice = close.iloc[-1] < s50.iloc[-1] and close.iloc[-2] < s50.iloc[-2]
+    slope_up = float(s50.iloc[-1]) > float(s50.iloc[-11])
+    fresh_ftd = bool(ft["ftd"] and not ft["failed"] and ft["ftd"]["sessions_ago"] < FTD_FAIL_WINDOW)
+    red, yellow = [], []
+    if under50_twice:
+        (yellow if fresh_ftd else red).append(
+            f"under its 50 day ({round(float(s50.iloc[-1]), 2)})" + (" but a follow through day came on "
+                                                                     f"{ft['ftd']['date']}" if fresh_ftd else ""))
+    if len(dist) >= DIST_RED:
+        red.append(f"{len(dist)} distribution days in 25 sessions")
+    if ft["correction"] and not ft["ftd"]:
+        red.append(f"in a {ft['drawdown_pct']}% correction with no follow through day (rally day {ft['attempt_day']})")
+    if ft["failed"]:
+        red.append(f"the follow through day of {ft['ftd']['date']} failed")
+    if vix is not None and vix > VIX_RED:
+        red.append(f"VIX at {vix}")
+    if not red:
+        if price <= e21:
+            yellow.append(f"under its 21 day ({round(e21, 2)})")
+        if not above50 and not under50_twice:
+            yellow.append("closed under its 50 day")
+        if not slope_up:
+            yellow.append("50 day not rising")
+        if len(dist) > DIST_GREEN_MAX:
+            yellow.append(f"{len(dist)} distribution days")
+        if vix is not None and vix >= VIX_GREEN_MAX:
+            yellow.append(f"VIX at {vix}")
+    color = "red" if red else "yellow" if yellow else "green"
+    reasons = red or yellow
+    why = (f"{name}: " + "; ".join(reasons) + "." if reasons else
+           f"{name}: over its 21 and 50 day, 50 day rising, {len(dist)} distribution days.")
+    return {"index": name, "color": color, "why": why, "price": round(price, 2),
+            "sma50": round(float(s50.iloc[-1]), 2), "ema21": round(e21, 2), "distribution_days": dist,
+            "rally": ft, "as_of": str(df.index[-1].date())}
 
 
 def market_gate(spy: pd.DataFrame, qqq: pd.DataFrame | None = None, vix: float | None = None) -> dict:
-    parts = [index_gate(spy, "S&P 500 (SPY)")]
-    if qqq is not None and len(qqq) > 60:
-        parts.append(index_gate(qqq, "Nasdaq 100 (QQQ)"))
-    worst = max(parts, key=lambda p: RANK[p["color"]])
-    color, why = worst["color"], [p["why"] for p in parts]
-    if vix is not None and vix >= VIX_PANIC and color == "green":
-        color = "yellow"
-        why.append(f"VIX is {vix}, at or over {VIX_PANIC}: panic swings, so half size.")
-    return {"color": color, **ALLOWS[color], "why": why, "indexes": parts, "vix": vix,
+    parts = [index_gate(spy, "S&P 500 (SPY)", vix)]
+    if qqq is not None and len(qqq) > PEAK_WINDOW:
+        parts.append(index_gate(qqq, "Nasdaq 100 (QQQ)", vix))
+    color = max(parts, key=lambda p: RANK[p["color"]])["color"]
+    return {"color": color, **ALLOWS[color], "why": [p["why"] for p in parts], "indexes": parts, "vix": vix,
             "as_of": parts[0]["as_of"]}

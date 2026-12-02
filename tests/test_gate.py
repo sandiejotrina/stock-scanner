@@ -54,15 +54,31 @@ def test_correction_without_follow_through_is_red():
     assert g["color"] == "red" and not g["swings"]
 
 
-def test_follow_through_day_on_day_four_turns_green():
+def test_follow_through_day_under_the_50_day_lifts_red_to_yellow():
     df = correction(0.02)
     ft = follow_through(df)
-    assert ft["ftd"] and ft["ftd"]["day"] == 4
-    assert market_gate(df)["color"] == "green"
+    assert ft["correction"] and ft["ftd"] and ft["ftd"]["day"] == 4 and not ft["failed"]
+    assert market_gate(df)["color"] == "yellow"
 
 
-def test_panic_vix_turns_green_into_yellow():
-    assert market_gate(idx(steady_up()), vix=35)["color"] == "yellow"
+def test_small_day_four_gain_is_not_a_follow_through():
+    assert follow_through(correction(0.011))["ftd"] is None
+
+
+def test_vix_over_30_is_red_and_25_to_30_is_yellow():
+    assert market_gate(idx(steady_up()), vix=35)["color"] == "red"
+    assert market_gate(idx(steady_up()), vix=27)["color"] == "yellow"
+
+
+def test_six_distribution_days_are_red():
+    closes = steady_up(200)
+    vols = [100.0] * 200
+    for k in (176, 180, 184, 188, 192, 196):
+        closes[k] = closes[k - 1] * 0.995
+        vols[k] = 200.0
+        for j in range(k + 1, 200):
+            closes[j] = closes[j - 1] * 1.002
+    assert market_gate(idx(closes, vols))["color"] == "red"
 
 
 def test_weaker_index_sets_the_gate():

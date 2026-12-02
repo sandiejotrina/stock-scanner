@@ -62,7 +62,8 @@ def shake_chart(last_close, last_vol):
     closes[-2] = lowest * 0.98
     closes[-1] = last_close(lowest)
     vols = [1e6] * (len(closes) - 1) + [last_vol]
-    return frame(closes, vols, spread=0.05)
+    opens = closes[:-1] + [closes[-1] - 0.5]  # the last day opens low and closes near its high
+    return frame(closes, vols, opens, spread=0.05)
 
 
 def test_shakeout_reclaim_ready_on_an_up_close_back_over_the_low():
