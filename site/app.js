@@ -286,6 +286,86 @@
       <div class="table-wrap" style="margin-top:10px"><table><thead><tr><th>Date</th><th>Ticker</th><th>Setup</th><th>You</th><th>Desk</th><th>Outcome</th></tr></thead><tbody>${recent}</tbody></table></div>`;
   }
 
+  /* ---------- Risk box: open risk, group cap, weekly limit, cooling off (her journal, in this browser) ---------- */
+  const OPEN_RISK_CAP = 5, GROUP_CAP = 2, WEEKLY_TRADES = 2, LOSS_STREAK = 3, COOL_DAYS = 7;
+  function riskState(market) {
+    const a = getAcct(), j = loadJournal();
+    const open = j.trades.filter(t => !t.closed);
+    const riskOf = t => t.kind === "stock" && t.shares && t.entry > t.stop ? t.shares * (t.entry - t.stop) : 0;
+    const openRiskPct = a.size ? 100 * open.reduce((x, t) => x + riskOf(t), 0) / a.size : 0;
+    const groups = {};
+    open.forEach(t => { const g = market[t.ticker]?.group; if (g) groups[g] = (groups[g] || 0) + 1; });
+    const wk = isoWeek(new Date().toISOString().slice(0, 10));
+    const thisWeek = j.trades.filter(t => t.opened && isoWeek(t.opened) === wk && t.kind === "stock").length;
+    const closed = j.trades.filter(t => t.closed && t.kind === "stock" && t.entry > t.stop).sort((x, y) => x.closed.date.localeCompare(y.closed.date));
+    const last3 = closed.slice(-LOSS_STREAK);
+    const streak = last3.length === LOSS_STREAK && last3.every(t => t.closed.price < t.entry);
+    const coolUntil = streak ? new Date(new Date(last3[last3.length - 1].closed.date).getTime() + COOL_DAYS * 864e5).toISOString().slice(0, 10) : null;
+    const cooling = coolUntil && coolUntil > new Date().toISOString().slice(0, 10);
+    return { a, openRiskPct, groups, thisWeek, cooling, coolUntil, openCount: open.length };
+  }
+  function riskBox(market) {
+    if (!ownerMode || !market) return "";
+    const r = riskState(market);
+    const line = (ok, text) => `<li>${ok ? "✓" : "✗"} ${text}</li>`;
+    return `<div class="card" style="margin-bottom:16px"><h4 style="margin-top:0">Your risk today</h4>
+      <ul class="checks small">
+        ${line(r.openRiskPct < OPEN_RISK_CAP, `Open risk: ${r.openRiskPct.toFixed(1)}% of the account if every stop hits (cap ${OPEN_RISK_CAP}%). Room for about ${Math.max(0, Math.floor((OPEN_RISK_CAP - r.openRiskPct) / r.a.risk))} more trade(s) at ${r.a.risk}% each.`)}
+        ${line(!Object.values(r.groups).some(n => n >= GROUP_CAP), Object.keys(r.groups).length ? `Groups held: ${Object.entries(r.groups).map(([g, n]) => `${esc(g)} ${n}`).join(", ")} (max ${GROUP_CAP} per group).` : `No open positions in any group (max ${GROUP_CAP} per group).`)}
+        ${line(r.thisWeek < WEEKLY_TRADES, `New trades this week: ${r.thisWeek} of ${WEEKLY_TRADES} while you are learning.`)}
+        ${line(!r.cooling, r.cooling ? `Three losses in a row: no new entries until ${r.coolUntil}. Review the three trades instead.` : `No losing streak (${LOSS_STREAK} losses in a row pauses new entries for a week).`)}
+      </ul><p class="small muted" style="margin:0">From your journal, in this browser only. Account size and risk per trade are set on the Setups tab.</p></div>`;
+  }
+  function riskWarnings(t, riskPct, market) {
+    if (!ownerMode || !market) return [];
+    const r = riskState(market), out = [], g = market[t]?.group;
+    if (r.openRiskPct + riskPct > OPEN_RISK_CAP) out.push(`This trade would take open risk to ${(r.openRiskPct + riskPct).toFixed(1)}%, over your ${OPEN_RISK_CAP}% cap.`);
+    if (g && (r.groups[g] || 0) >= GROUP_CAP) out.push(`You already hold ${r.groups[g]} in ${g} (max ${GROUP_CAP}).`);
+    if (r.thisWeek >= WEEKLY_TRADES) out.push(`You have used your ${WEEKLY_TRADES} new trades this week.`);
+    if (r.cooling) out.push(`Cooling off after 3 losses until ${r.coolUntil}.`);
+    return out;
+  }
+
+  /* ---------- Top 3: one score across every list ---------- */
+  let MARKET_NOW = null;
+  const PART_LABEL = { edge: "Setup edge", strength: "Strength (RS)", group: "Group rank", volume: "Buyers' volume", fundamentals: "Fundamentals", smart_money: "Smart money", distance: "Close to a buy" };
+  function scoreLine(i) {
+    return `<details class="small" style="margin:6px 0 0"><summary><b>Score ${i.score}</b> of 100 · RS ${i.rs_rating ?? "n/a"}${i.group ? ` · ${esc(i.group)} (group #${i.group_rank})` : ""}</summary>
+      <ul class="checks">${Object.entries(i.parts).map(([k, v]) => `<li>${esc(PART_LABEL[k] || k)}: ${v}</li>`).join("")}</ul></details>`;
+  }
+  function ideaCard(i, notes) {
+    if (i.card) {
+      const tier = i.label === "Act today" ? "act" : "ready";
+      const html = tradeCard(i.card, tier, notes).replace('<div class="chips">', `<div class="chips">${chip(`Score ${i.score}`, "accent")} `);
+      const end = html.lastIndexOf("</div>");
+      return html.slice(0, end) + scoreLine(i) + html.slice(end);
+    }
+    return `<div class="card trade${i.blocked?.length ? " is-blocked" : ""}"><div class="chips">${chip(i.label, "accent")} ${chip(`Score ${i.score}`, "accent")}${i.setup ? ` ${chip(i.setup)}` : ""}</div>
+      <h3 style="margin:8px 0 4px">${tk(i.ticker)} ${tvLink(i.ticker)}</h3>
+      ${i.blocked?.length ? `<div class="note" style="margin:6px 0"><b>Why not today:</b> ${i.blocked.map(esc).join(" ")}</div>` : ""}
+      ${i.what ? `<p class="small" style="margin:4px 0"><b>What:</b> ${esc(i.what)}</p>` : ""}
+      ${i.plan ? `<p class="small" style="margin:4px 0"><b>Plan:</b> ${esc(i.plan)}</p>` : ""}
+      ${i.level ? `<div class="levels">${`<div class="level"><div class="n">Level</div><div class="v">${esc(i.level)}</div></div>`}${i.stop ? `<div class="level"><div class="n">Stop</div><div class="v">${esc(i.stop)}</div></div>` : ""}</div>` : ""}
+      ${scoreLine(i)}</div>`;
+  }
+  function topBlock(a, brief) {
+    if (!a?.top) return "";
+    callDay = a.as_of;
+    const notes = Object.fromEntries((brief?.trade_cards || []).map(n => [n.ticker, n]));
+    const more = a.more || [];
+    return `<div class="section-head"><div><h2>Top ${a.top.length} today</h2><span class="muted small">Every list ranked on one score: setup edge, strength, group, buyers' volume, fundamentals, smart money and how close it is to a buy. Triggered and allowed ideas come first. Most days the right number of trades is one or none.</span></div></div>
+      ${a.top.length ? `<div class="grid g2">${a.top.map(i => ideaCard(i, notes)).join("")}</div>` : `<div class="card"><p class="muted" style="margin:0">No ideas today.</p></div>`}
+      ${more.length ? `<details class="ready-block"><summary><b>Next ${more.length} by score</b></summary>
+        <div class="table-wrap" style="margin-top:10px"><table><thead><tr><th>Ticker</th><th class="num">Score</th><th>Where</th><th>Setup</th><th class="num">RS</th><th>Group</th><th>Blocked</th><th></th></tr></thead><tbody>
+        ${more.map(i => `<tr><td>${tk(i.ticker)}</td><td class="num"><b>${i.score}</b></td><td class="small">${esc(i.label)}</td><td class="small">${esc(i.setup || "")}</td><td class="num">${i.rs_rating ?? ""}</td><td class="small">${esc(i.group || "")}${i.group_rank ? ` #${i.group_rank}` : ""}</td><td class="wrap small muted">${esc((i.blocked || [])[0] || "")}</td><td>${tvLink(i.ticker)}</td></tr>`).join("")}</tbody></table></div></details>` : ""}`;
+  }
+  function groupsBlock(a) {
+    const g = a?.groups || []; if (!g.length) return "";
+    return `<details class="ready-block"><summary><b>Group strength</b> <span class="muted small">median RS rating of each group's stocks. Buy leaders in the top groups.</span></summary>
+      <div class="table-wrap" style="margin-top:10px"><table><thead><tr><th class="num">Rank</th><th>Group</th><th class="num">Median RS</th><th class="num">Stocks</th></tr></thead><tbody>
+      ${g.map(r => `<tr><td class="num">${r.rank}</td><td>${esc(r.group)}</td><td class="num">${r.rs}</td><td class="num">${r.members}</td></tr>`).join("")}</tbody></table></div></details>`;
+  }
+
   /* ---------- Act today: the market gate and trade cards ---------- */
   const GATE_TONE = { green: "up", yellow: "warn", red: "down" };
   function gateBanner(g) {
@@ -331,6 +411,7 @@
       ${sizingLine(c)}
       ${c.history ? `<p class="small muted" style="margin:8px 0 0">${esc(c.history)}</p>` : ""}
       <p class="small" style="margin:10px 0 2px"><b>Option version:</b> ${esc(c.option?.put)}${c.option?.cc ? ` ${esc(c.option.cc)}` : ""}</p>
+      ${MARKET_NOW && MARKET_NOW[c.ticker]?.rs_rating ? `<p class="small" style="margin:2px 0"><b>Strength:</b> RS ${MARKET_NOW[c.ticker].rs_rating} of 99${MARKET_NOW[c.ticker].group ? ` · ${esc(MARKET_NOW[c.ticker].group)}, group #${MARKET_NOW[c.ticker].group_rank} of ${MARKET_NOW[c.ticker].groups}` : ""}</p>` : ""}
       <p class="small muted" style="margin:2px 0">Earnings: ${c.earnings ? `${esc(c.earnings)} (${esc(c.earnings_days)} days)` : "no date found, check before trading"}${c.rs_3m != null ? ` · vs S&P 500 over 3 months: ${pct(c.rs_3m)}` : ""}</p>
       ${c.thesis_broken_if ? `<p class="small muted" style="margin:2px 0">Thesis breaks if: ${esc(c.thesis_broken_if)}</p>` : ""}
       ${f.warning ? `<div class="note" style="margin:6px 0">${esc(f.warning)}</div>` : ""}
@@ -342,7 +423,7 @@
     callDay = a.as_of;
     const notes = Object.fromEntries((brief?.trade_cards || []).map(n => [n.ticker, n]));
     const act = a.act || [], ready = a.ready || [];
-    return `${gateBanner(a.gate)}${headsUpBox(a)}
+    return `
       <div class="section-head"><div><h2>Act today</h2><span class="muted small">${esc(a.summary)} Data as of ${esc(a.as_of || "n/a")} close.</span></div></div>
       ${act.length ? `<div class="grid g2">${act.map(c => tradeCard(c, "act", notes)).join("")}</div>` : `<div class="card"><p class="muted" style="margin:0">Nothing to act on today. That is a fine answer: no setup fired on the last close.</p></div>`}
       ${(a.more_triggered || []).length ? `<p class="small muted">Also triggered, lower ranked: ${tkList(a.more_triggered)}</p>` : ""}
@@ -367,6 +448,8 @@
         coach(t, jctx.market[t.ticker]?.price, jctx).filter(c => c.tone).forEach(c => items.push({ kind: "position", ticker: t.ticker, text: `${t.ticker}: ${c.text}` }));
       });
     }
+    const dow = new Date().getDay();
+    if (ownerMode && (dow === 6 || dow === 0)) items.push({ kind: "check", ticker: null, text: "Weekly review, 30 minutes: your calls against the desk (Journal), each closed trade's lesson, the scorecard by setup, and one rule to keep or change." });
     a.todo.forEach(i => {
       const n = i.kind === "decide" && notes[i.ticker] && !(ownerMode && !findCall(a.as_of, i.ticker)) && notes[i.ticker];
       items.push(n ? { ...i, text: `${i.ticker}: the desk check says ${n.decision}. ${n.why}` } : i);
@@ -427,8 +510,10 @@
     const sh = sizeShares({ entry: c.trigger, risk_per_share: c.trigger - c.stop }, a);
     if (!sh) return "";
     const half = Math.floor(sh / 2);
+    const warn = riskWarnings(c.ticker, a.risk, MARKET_NOW || {});
     return `<p class="small" style="margin:8px 0 0"><b>Size:</b> ${sh} shares (${money(Math.round(sh * c.trigger))}), risking ${money(Math.round(sh * (c.trigger - c.stop)))} at the stop.
-      ${half ? `Half size in a yellow market: ${half} shares.` : ""} <a href="#/setups" class="muted">Your account settings</a></p>`;
+      ${half ? `Half size in a yellow market: ${half} shares.` : ""} ${c.risk_pct > 6 ? "The stop is wide, so the share count is smaller for the same dollar risk." : ""} <a href="#/setups" class="muted">Your account settings</a></p>
+      ${warn.length ? `<div class="note" style="margin:6px 0"><b>Your limits:</b> ${warn.map(esc).join(" ")}</div>` : ""}`;
   }
   function headsUpBox(a) {
     const items = a?.heads_up || [];
@@ -545,6 +630,15 @@
     }
     return out;
   }
+  function proofBox(closed, rOf) {
+    const stats = list => { const rs = list.map(rOf).filter(x => x != null); return rs.length ? { n: rs.length, wins: rs.filter(x => x > 0).length, avg: (rs.reduce((a, b) => a + b, 0) / rs.length).toFixed(2) } : null; };
+    const paper = stats(closed.filter(t => t.paper)), real = stats(closed.filter(t => !t.paper));
+    const n = paper?.n || 0;
+    return `<div class="card" style="margin-bottom:16px"><h4 style="margin-top:0">Prove it before sizing up</h4>
+      <p class="small" style="margin:0 0 6px">Paper-trade the first 20 cards at full discipline (log your call, enter as the card says, follow the coach), then compare with the backtest (+0.1R to +0.2R a trade). Size up only if your record holds.</p>
+      <div class="bar" style="width:100%;max-width:320px"><span style="width:${Math.min(100, 5 * n)}%"></span></div>
+      <p class="small" style="margin:6px 0 0"><b>Paper:</b> ${n} of 20${paper ? `, ${paper.wins} winners, average ${paper.avg}R` : ""}. ${real ? `<b>Real:</b> ${real.n} closed, ${real.wins} winners, average ${real.avg}R.` : ""} ${n >= 20 ? (paper.avg > 0 ? "Your paper record is positive: you can start small with real money." : "Your paper record is not positive yet: keep paper trading and review the losers.") : ""}</p></div>`;
+  }
   async function journalContext() {
     const [market, acts] = await Promise.all([load("market.json", {}), load("actions.json", null)]);
     return { market, earnings: acts?.earnings || {}, gate: acts?.gate?.color };
@@ -568,13 +662,15 @@
     view.innerHTML = `
       <div class="section-head"><div><h2>Trade journal</h2>
         <p class="muted">Log every trade. The coach checks each open one against the playbook's exit rules every day: breakeven stop at +1.5R, sell a third at 2R and 3R, time stop at 15 sessions, earnings before the report, and for options the 50% profit and 21 day rules. <b>Private:</b> this lives only in this browser. Use Export to back it up or move it to another device.</p></div></div>
-      ${done.length ? `<div class="card" style="margin-bottom:16px"><p style="margin:0"><b>Closed stock trades:</b> ${done.length}, ${done.filter(x => x > 0).length} winners, average ${avg}R. ${done.length < 20 ? "Under 20 trades is too few to judge." : ""}</p></div>` : ""}
+      ${proofBox(closed, rOf)}
+      <div class="card" style="margin-bottom:16px"><p class="small" style="margin:0"><b>Exit alerts on your phone:</b> tap Export, then save the file in your Money Trail Google Drive folder as <b>Money Trail positions.json</b> (replace the old one). Each morning the 6am run reads it and sets TradingView alerts at every open trade's stop, +1.5R (move the stop to breakeven), 2R and 3R. The file stays in your private Drive and TradingView account: never on the site or in the repo.</p></div>
       <div class="section-head"><h3>Open (${open.length})</h3></div>
       ${open.length ? `<div class="grid g2">${open.map(t => {
         const px = ctx.market[t.ticker]?.price;
         return `<div class="card"><div class="chips">${chip(t.kind === "stock" ? "Shares" : t.kind === "put" ? "Cash secured put" : "Covered call", "accent")} ${t.setup ? chip(t.setup) : ""}</div>
           <h3 style="margin:8px 0 4px">${tk(t.ticker)} <span class="small muted">now ${px ?? "n/a"} · opened ${esc(t.opened)}</span></h3>
-          <p class="small muted" style="margin:0">${t.kind === "stock" ? `${t.shares} shares at ${t.entry}, stop ${t.stop}` : `${t.contracts || 1} contract(s), ${t.strike} strike, expires ${esc(t.expiry)}, premium ${t.premium ?? "?"}`}${t.notes ? ` · ${esc(t.notes)}` : ""}</p>
+          <p class="small muted" style="margin:0">${t.paper ? chip("Paper", "warn") + " " : ""}${t.kind === "stock" ? `${t.shares} shares at ${t.entry}, stop ${t.stop}` : `${t.contracts || 1} contract(s), ${t.strike} strike, expires ${esc(t.expiry)}, premium ${t.premium ?? "?"}`}${t.notes ? ` · ${esc(t.notes)}` : ""}</p>
+          ${t.kind === "stock" && t.entry > t.stop ? `<p class="small" style="margin:6px 0 0"><b>Exit alerts:</b> stop ${t.stop} (cross down), breakeven move at ${(t.entry + 1.5 * (t.entry - t.stop)).toFixed(2)} (+1.5R), sell a third at ${(t.entry + 2 * (t.entry - t.stop)).toFixed(2)} (2R), and at ${(t.entry + 3 * (t.entry - t.stop)).toFixed(2)} (3R).</p>` : ""}
           <div class="stack" style="margin-top:8px">${coach(t, px, ctx).map(c => `<div class="small">${c.tone ? chip(c.tone === "up" ? "Act" : c.tone === "down" ? "Now" : "Watch", c.tone) : ""} ${esc(c.text)}</div>`).join("")}</div>
           <div class="filters" style="margin-top:10px"><button data-close="${t.id}">Close trade</button>${t.kind === "stock" ? `<button data-stop="${t.id}">Move stop</button>` : ""}<button data-del="${t.id}">Delete</button></div></div>`;
       }).join("")}</div>` : `<p class="muted">No open trades. Add one below when you take a trade.</p>`}
@@ -591,6 +687,7 @@
         <label class="small">Expiry <input name="expiry" type="date"></label>
         <label class="small">Premium / share <input name="premium" type="number" step="0.01" style="width:80px"></label>
         <label class="small">Contracts <input name="contracts" type="number" step="1" value="1" style="width:60px"></label>
+        <label class="small"><input name="paper" type="checkbox" checked> Paper trade</label>
         <label class="small" style="flex:1 1 200px">Why I took it <input name="notes" maxlength="300" style="width:100%"></label>
         <button type="submit">Add</button></form>
       ${closed.length ? `<div class="section-head"><h3>Closed (${closed.length})</h3></div>
@@ -605,7 +702,7 @@
       const num = k => f[k] === "" ? null : +f[k];
       j.trades.push({ id: Date.now().toString(36), kind: f.kind, ticker: f.ticker.trim().toUpperCase(), setup: f.setup, opened: f.opened,
         entry: num("entry"), stop: num("stop"), shares: num("shares"), strike: num("strike"), expiry: f.expiry || null,
-        premium: num("premium"), contracts: num("contracts"), notes: f.notes, closed: null });
+        premium: num("premium"), contracts: num("contracts"), notes: f.notes, paper: !!f.paper, closed: null });
       saveJournal(j); redraw();
     };
     view.onclick = ev => {
@@ -642,6 +739,7 @@
     const prev = prevDate ? await load(`briefs/${prevDate}.json`, null) : null;
     const acts = d === dates[0] ? await load("actions.json", null) : null;
     const jctx = ownerMode && d === dates[0] ? await journalContext() : null;
+    MARKET_NOW = d === dates[0] ? await load("market.json", {}) : null;
     if (!b) { view.innerHTML = `<div class="empty">Could not load the brief for ${esc(d)}.</div>`; return; }
     const cats = [...new Set(b.signals.map(s => s.category))];
     const stanceTone = { "risk on": "up", "risk off": "down" }[b.regime?.stance] || "warn";
@@ -649,12 +747,13 @@
     view.innerHTML = `
       ${(meta.errors || []).length ? `<div class="note"><b>Data problems on the last refresh:</b> ${meta.errors.map(esc).join(" · ")}</div>` : ""}
       ${acts && unlocked() ? todoBlock(acts, b, jctx) : ""}
-      ${acts ? (unlocked() ? actionsBlock(acts, b) : gateBanner(acts.gate)) : ""}
-      ${acts && unlocked() ? holdingBlock(acts) : ""}
-      ${acts && unlocked() ? screensBlock(acts) : ""}
-      ${acts && unlocked() ? volumeBlock(acts) : ""}
+      ${acts ? gateBanner(acts.gate) : ""}
+      ${acts && unlocked() ? headsUpBox(acts) : ""}
       ${ownerMode && jctx ? journalSummary(loadJournal(), jctx) : ""}
-      ${acts && unlocked() ? turningBlock(acts) : ""}
+      ${acts && unlocked() ? riskBox(MARKET_NOW) : ""}
+      ${acts && unlocked() ? topBlock(acts, b) : ""}
+      ${acts && unlocked() ? `<details class="more-ideas"><summary><b>More: every list</b> <span class="muted small">Act today, Get ready, Breakouts holding, Turning, your screens, the volume tracker and group strength</span></summary>
+        ${actionsBlock(acts, b)}${holdingBlock(acts)}${turningBlock(acts)}${screensBlock(acts)}${volumeBlock(acts)}${groupsBlock(acts)}</details>` : ""}
       <div class="section-head"><div><h2>Daily brief</h2><span class="muted small">${esc(d)}</span></div>
         <div class="filters">${dates.slice(0, 7).map(x => `<button data-date="${x}" class="${x === d ? "on" : ""}">${x.slice(5)}</button>`).join("")}</div></div>
       ${whatsNew(changes)}

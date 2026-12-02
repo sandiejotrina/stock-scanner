@@ -392,9 +392,22 @@ news, and write the brief.
   checks pass) or it reaches a Long term buy point. Lower highs and lower lows, or a falling 200 day, means wait, and
   the card says what would change it (a higher low, then a close over the last swing high). Say the group's trend as
   context in the brief, not as a rule.
-- **Stops (her rule, 2026-12-02).** A swing stop sits 2 to 3 ATR(14) under the entry: start from the setup's
-  structure stop and move it into that band. A stop more than 6% away still blocks the trade. Cards show the stop in
-  ATRs. Use the same rule for any stop the brief names.
+- **Stops and sizing (her rules, 2026-12-02).** A swing stop sits 2 to 3 ATR(14) under the entry: start from the
+  setup's structure stop and move it into that band. She sizes by risk (the same % of the account on every trade), so
+  a wide stop means fewer shares, not no trade. Past 12% the trade is skipped. Her limits, checked on her private link
+  from her journal: open risk 5% of the account at most, 2 positions per group, 2 new trades a week while she is
+  learning, and a week off new entries after 3 losses in a row. Cards show the stop in ATRs.
+- **Top 3 (2026-12-02).** `actions.json` `top` ranks every idea on one 0 to 100 score (setup edge, RS rating, group
+  rank, buyers' volume, fundamentals, smart money, distance to a buy). The reply's "Act today" and the brief's
+  `trade_cards` start from the top 3. Use `market.json` `rs_rating` and `group_rank` when you judge strength.
+- **Breadth (2026-12-02).** The gate now carries breadth: the share of stocks over their 50 day, new highs against
+  lows, breakouts against breakdowns. Quote it in the gate line. Under 40% caps a green gate at yellow.
+- **Exit alerts on her positions.** If her Money Trail Drive folder (1kJ0ktbyivf_JhnNZmQN7iy3J7LTwh5-y) has
+  "Money Trail positions.json" (her journal export), read it and, for every open stock trade, keep TradingView alerts
+  at the stop (cross down), +1.5R (cross up: move the stop to breakeven), 2R and 3R (cross up: sell a third), named
+  "Money Trail position: TICKER ..." with mobile push. Delete position alerts for trades no longer open. This is
+  private: never write tickers, sizes, prices or anything from that file into the repo, the brief, the Drive snapshot,
+  the reply or any public place. In the reply, say only how many position alerts were set or removed.
 - **High volume tracker (2026-12-02).** The refresh logs every Stage 2 name whose last full day traded 2x+ its 50 day
   average volume on an up close, and follows it 50 sessions against the S&P 500 (`site/data/volume_events.json`).
   Name new ones in the brief as "watch, not buy". In the monthly review, report the tracker's record.

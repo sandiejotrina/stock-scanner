@@ -25,6 +25,7 @@ from .indicators import atr, sma
 
 SCREENS = ("Long Swing - Stage 2 Leaders", "Long Swing - Early Stage 2", "Long Swing - Squeeze Setups",
            "Long Swing - Unusual Volume")
+EXCLUDE = {"EW"}  # house rule: EW is never an idea, a signal or a screen match
 HIGH_VOLUME = 2.0     # the last full day's volume over its 50 day average
 TRACK_DAYS = 50       # sessions to follow a high volume day (Gervais, Kaniel and Mingelgrin, 2001)
 
@@ -122,6 +123,8 @@ def run(prices: dict[str, pd.DataFrame], spy: pd.DataFrame | None, hits: dict[st
     checks = {SCREENS[0]: lambda d: stage2_leader(d, spy), SCREENS[1]: early_stage2, SCREENS[2]: squeeze,
               SCREENS[3]: unusual_volume}
     for t, df in prices.items():
+        if t in EXCLUDE:
+            continue
         for name, f in checks.items():
             try:
                 why = f(df)

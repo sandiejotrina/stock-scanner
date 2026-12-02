@@ -426,7 +426,7 @@ def top_ideas(out: dict, ctx: dict) -> dict:
     ideas, seen = [], set()
 
     def add(t, label, setup, dist, card=None, extra=None, actionable=False):
-        if t in seen:
+        if t in seen or t == "EW":  # house rule: EW is never an idea
             return
         seen.add(t)
         score, parts = idea_score(t, setup, dist, ctx)

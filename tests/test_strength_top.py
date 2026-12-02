@@ -41,3 +41,13 @@ def test_top_ideas_put_actionable_allowed_and_strong_first():
     t = actions.top_ideas(out, ctx)
     assert [i["ticker"] for i in t["top"]] == ["AAA", "BBB", "CCC"]  # triggered and allowed beat a stronger name not yet triggered
     assert t["top"][0]["score"] > t["top"][1]["score"] and set(t["top"][0]["parts"]) == set(actions.SCORE_WEIGHTS)
+
+
+def test_ew_is_never_an_idea_or_a_screen_match():
+    from stockscan import screens
+    ctx = {"market": {}, "verdicts": {}, "gate": {"color": "green", "swings": True, "setups": "all"}, "backtests": {},
+           "insiders": {}, "congress": {}}
+    out = {"act": [], "ready": [], "holding": [], "turning": [],
+           "screens": {"Long Swing - Stage 2 Leaders": [{"ticker": "EW", "liquid": True, "status": "x", "why": "y"}]}}
+    assert actions.top_ideas(out, ctx)["top"] == []
+    assert screens.run({"EW": frame(0.004)}, frame(0.0))[screens.SCREENS[0]] == []

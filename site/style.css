@@ -390,3 +390,6 @@ ul.plain li { margin: 4px 0; }
 
 .your-call { margin: 8px 0; padding: 8px 10px; border: 1px dashed var(--line); border-radius: 10px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
 .your-call button { padding: 4px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel-2); color: var(--ink); cursor: pointer; }
+
+.more-ideas { margin: 18px 0 8px; }
+.more-ideas > summary { cursor: pointer; padding: 10px 0; font-size: 16px; }
