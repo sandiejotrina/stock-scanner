@@ -21,7 +21,7 @@
     const hex = [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, "0")).join("");
     // Owner mode lives only in this page, so the plain link still shows the signup, even in her browser.
     ownerMode = hex === OWNER_HASH;
-    if (ownerMode) document.getElementById("journal-tab")?.removeAttribute("hidden");
+    if (ownerMode) { document.getElementById("journal-tab")?.removeAttribute("hidden"); document.getElementById("portfolio-tab")?.removeAttribute("hidden"); }
   }
   let ownerMode = false;
   const unlocked = () => { if (!SIGNUP_URL || ownerMode) return true; try { return !!localStorage.getItem(EMAIL_KEY); } catch { return true; } };
@@ -588,6 +588,146 @@
       ev.preventDefault();
       document.getElementById(`learn-${a.dataset.jump.replace(/\\s+/g, "-")}`)?.scrollIntoView({ behavior: "smooth" });
     };
+  }
+
+  /* ---------- Portfolio: her brokerage export, read and kept only in this browser ---------- */
+  const PORT_KEY = "moneytrail.portfolio";
+  const loadPort = () => { try { return JSON.parse(localStorage.getItem(PORT_KEY) || "null"); } catch { return null; } };
+  const savePort = p => { try { localStorage.setItem(PORT_KEY, JSON.stringify(p)); return true; } catch { return false; } };
+  function csvRows(text) {
+    const rows = []; let row = [], cur = "", q = false;
+    for (let i = 0; i < text.length; i++) {
+      const ch = text[i];
+      if (q) { if (ch === '"' && text[i + 1] === '"') { cur += '"'; i++; } else if (ch === '"') q = false; else cur += ch; }
+      else if (ch === '"') q = true;
+      else if (ch === ",") { row.push(cur); cur = ""; }
+      else if (ch === "\n" || ch === "\r") { if (ch === "\r" && text[i + 1] === "\n") i++; row.push(cur); rows.push(row); row = []; cur = ""; }
+      else cur += ch;
+    }
+    if (cur || row.length) { row.push(cur); rows.push(row); }
+    return rows;
+  }
+  const num = v => { if (v == null) return null; const t = String(v).replace(/[$,%\s]/g, ""); if (t === "" || t === "--" || t === "N/A") return null; const n = Number(t); return Number.isFinite(n) ? n : null; };
+  const TAX_FREE = /IRA|Roth|PCRA|401|403|HSA|529/i;
+  function parsePortfolio(text) {
+    // Schwab "All Accounts Positions" export: an account line ("Name ...1234"), a header row, positions,
+    // "Cash & Cash Investments" and "Positions Total". Account numbers are dropped; only the account type is kept.
+    const rows = csvRows(text), out = { asOf: null, accounts: [], positions: [], options: [], cash: 0 };
+    let acct = null, head = null;
+    for (const r of rows) {
+      const first = (r[0] || "").trim();
+      if (!first) continue;
+      if (first.startsWith("Positions for")) { out.asOf = first.replace(/^Positions for [^,]* as of /, ""); continue; }
+      if (r.length <= 2 && / \.\.\.\d+$/.test(first)) {
+        const name = first.replace(/ \.\.\.\d+$/, "").replace(/_/g, " ");
+        acct = { name, taxable: !TAX_FREE.test(name), n: out.accounts.length + 1 }; out.accounts.push(acct); head = null; continue;
+      }
+      if (first === "Symbol") { head = r.map(h => h.trim()); continue; }
+      if (!acct || !head) continue;
+      const get = k => r[head.findIndex(h => h.startsWith(k))];
+      if (first.startsWith("Cash & Cash")) { out.cash += num(get("Mkt Val")) || 0; continue; }
+      if (first.startsWith("Positions Total")) continue;
+      const qty = num(get("Qty")), price = num(get("Price")), value = num(get("Mkt Val")), cost = num(get("Cost Basis")),
+            gain = num(get("Gain $")), type = get("Asset Type") || "";
+      const opt = first.match(/^([A-Z.]+) (\d{2})\/(\d{2})\/(\d{4}) ([\d.]+) ([PC])$/);
+      const base = { account: `${acct.name} (${acct.n})`, taxable: acct.taxable, qty, price, value, cost, gain };
+      if (opt) out.options.push({ ...base, underlying: opt[1], expiry: `${opt[4]}-${opt[2]}-${opt[3]}`, strike: +opt[5], right: opt[6] === "P" ? "put" : "call" });
+      else out.positions.push({ ...base, ticker: first, name: get("Description"), etf: /ETF|Fund/i.test(type) });
+    }
+    return out;
+  }
+  async function renderPortfolio() {
+    if (!ownerMode) { view.innerHTML = `<div class="empty">The portfolio check is on your private link only.</div>`; return; }
+    const p = loadPort();
+    const intro = `<div class="section-head"><div><h2>My portfolio</h2>
+      <p class="muted">Import your brokerage export (Schwab: Accounts, Positions, All Accounts, Export). It is read in this browser and kept only here: never uploaded, never on the site. Account numbers are dropped on import.</p></div></div>
+      <div class="filters" style="margin-bottom:16px"><label class="small">Import positions CSV <input id="pimport" type="file" accept=".csv,text/csv"></label>
+      ${p ? `<button id="pclear">Remove from this browser</button><span class="small muted">Imported ${esc(p.asOf || "")}</span>` : ""}</div>`;
+    if (!p) { view.innerHTML = intro + `<div class="card"><p class="muted" style="margin:0">No portfolio imported yet.</p></div>`; wirePort(); return; }
+    const [market, verdicts, acts] = await Promise.all([load("market.json", {}), load("verdicts.json", {}), load("actions.json", {})]);
+    const earnings = acts?.earnings || {};
+    // Combine each stock across accounts.
+    const by = {};
+    p.positions.forEach(x => {
+      const t = x.ticker, h = by[t] ||= { ticker: t, name: x.name, etf: x.etf, qty: 0, value: 0, cost: 0, gain: 0, price: x.price, accounts: [], taxLoss: 0, taxGain: 0 };
+      h.qty += x.qty || 0; h.value += x.value || 0; h.cost += x.cost || 0; h.gain += x.gain || 0;
+      h.accounts.push({ account: x.account, qty: x.qty, taxable: x.taxable, gain: x.gain });
+      if (x.taxable && (x.gain || 0) < 0) h.taxLoss += x.gain; if (x.taxable && (x.gain || 0) > 0) h.taxGain += x.gain;
+    });
+    const optLiab = p.options.reduce((a, o) => a + (o.value || 0), 0);
+    const total = Object.values(by).reduce((a, h) => a + h.value, 0) + p.cash + optLiab;
+    const invested = Object.values(by).reduce((a, h) => a + h.value, 0);
+    const holdings = Object.values(by).map(h => {
+      const m = market[h.ticker] || {}, v = verdicts[h.ticker] || {}, flags = [];
+      h.pct = 100 * h.value / total;
+      if (h.pct >= 20) flags.push(["down", `${h.pct.toFixed(0)}% of everything: one stock this size can sink the whole portfolio`]);
+      else if (h.pct >= 10) flags.push(["warn", `${h.pct.toFixed(0)}% of everything: large`]);
+      if (m.structure?.lower_highs_lows) flags.push(["down", "Lower highs and lower lows"]);
+      if (m.above_200 === false && m.sma200_rising === false) flags.push(["down", "Under a falling 200 day"]);
+      if (m.rs_rating != null && m.rs_rating < 30) flags.push(["warn", `Weak: RS ${m.rs_rating}`]);
+      const e = earnings[h.ticker], ed = e ? Math.round((new Date(e) - new Date()) / 864e5) : null;
+      if (ed != null && ed >= 0 && ed <= 14) flags.push(["warn", `Earnings in ${ed} days (${e})`]);
+      const cc = h.accounts.filter(a => (a.qty || 0) >= 100).map(a => `${Math.floor(a.qty / 100)} call(s) in ${a.account}${a.taxable && (a.gain || 0) > 0 ? " (taxable gain: pick a strike you would be happy to sell at)" : ""}`);
+      return { ...h, m, v, flags, cc, earnings: e };
+    }).sort((a, b) => b.value - a.value);
+    const groups = {};
+    holdings.forEach(h => { const g = h.m.group || (h.etf ? "Funds" : "Not on the dashboard"); groups[g] = (groups[g] || 0) + h.value; });
+    const tlh = holdings.filter(h => h.taxLoss < 0).sort((a, b) => a.taxLoss - b.taxLoss);
+    const tlhTotal = tlh.reduce((a, h) => a + h.taxLoss, 0), gainsTotal = holdings.reduce((a, h) => a + h.taxGain, 0);
+    const today = new Date();
+    const opts = p.options.map(o => {
+      const px = market[o.underlying]?.price, dte = Math.round((new Date(o.expiry) - today) / 864e5);
+      const itm = px == null ? null : o.right === "put" ? px < o.strike : px > o.strike;
+      const obligation = o.right === "put" && o.qty < 0 ? -o.qty * o.strike * 100 : null;
+      const e = earnings[o.underlying];
+      const notes = [];
+      if (itm) notes.push(o.right === "put" ? "In the money: assignment is likely at expiry and possible any day before it. Decide: take the shares as planned, or roll out for a net credit only if you still want to own it." : "In the money: expect the shares to be called away, or roll up and out for a credit.");
+      if (dte <= 21 && dte >= 0) notes.push(`${dte} days left: the playbook closes or rolls at 21 days.`);
+      if (e && e <= o.expiry && e >= today.toISOString().slice(0, 10)) notes.push(`Earnings ${e} land before expiry.`);
+      if (o.right === "put" && (verdicts[o.underlying]?.verdict) !== "Buy zone now") notes.push(`Not a "Buy zone now" name (${verdicts[o.underlying]?.verdict || "not on the dashboard"}): the playbook only sells puts on stocks you want to own at the strike.`);
+      return { ...o, px, dte, itm, obligation, notes };
+    });
+    const oblig = opts.reduce((a, o) => a + (o.obligation || 0), 0);
+    const tech = holdings.filter(h => /AI|Technology|Communications|Cyber|compute|Semiconductor/i.test(h.m.group || "") || ["NVDA","AMD","AVGO","META","MSFT","GOOGL","AAPL","AMZN","CRWD","ANET","PLTR","ISRG","TSLA"].includes(h.ticker)).reduce((a, h) => a + h.value, 0);
+    view.innerHTML = intro + `
+      <div class="levels">
+        <div class="level"><div class="n">Total</div><div class="v">${money(Math.round(total))}</div></div>
+        <div class="level"><div class="n">Invested</div><div class="v">${money(Math.round(invested))}</div></div>
+        <div class="level"><div class="n">Cash</div><div class="v">${money(Math.round(p.cash))}</div></div>
+        <div class="level"><div class="n">Committed to short puts</div><div class="v">${money(Math.round(oblig))}</div></div>
+        <div class="level"><div class="n">Large cap tech</div><div class="v">${(100 * tech / Math.max(invested, 1)).toFixed(0)}% of invested</div></div>
+        <div class="level"><div class="n">Largest holding</div><div class="v">${esc(holdings[0]?.ticker || "")} ${holdings[0] ? holdings[0].pct.toFixed(0) + "%" : ""}</div></div>
+      </div>
+      <div class="section-head"><h3>Holdings: what the dashboard sees</h3></div>
+      <div class="table-wrap"><table><thead><tr><th>Ticker</th><th class="num">Value</th><th class="num">Share</th><th class="num">Gain</th><th class="num">RS</th><th>Group</th><th>Verdict</th><th>Flags</th><th>Covered call room</th><th></th></tr></thead><tbody>
+      ${holdings.map(h => `<tr><td>${tk(h.ticker)}</td><td class="num">${money(Math.round(h.value))}</td><td class="num">${h.pct.toFixed(1)}%</td><td class="num">${pct(h.cost ? 100 * h.gain / h.cost : null)}</td>
+        <td class="num">${h.m.rs_rating ?? ""}</td><td class="small">${esc(h.m.group || (h.etf ? "Fund" : "Not on the dashboard"))}${h.m.group_rank ? ` #${h.m.group_rank}` : ""}</td>
+        <td class="small">${esc(h.v.verdict || "")}</td><td class="wrap small">${h.flags.map(([t, x]) => chip(x, t)).join(" ")}</td>
+        <td class="wrap small muted">${esc(h.cc.join("; "))}</td><td>${tvLink(h.ticker)}</td></tr>`).join("")}</tbody></table></div>
+      <div class="grid g2" style="margin-top:16px">
+        <div class="card"><h4 style="margin-top:0">By group</h4><ul class="checks small">${Object.entries(groups).sort((a, b) => b[1] - a[1]).map(([g, v]) => `<li>${esc(g)}: ${(100 * v / Math.max(invested, 1)).toFixed(0)}% of invested</li>`).join("")}</ul>
+          <p class="small muted">Spreading new money into the strongest groups (see Group strength on Today) lowers the chance that one sell off hits everything.</p></div>
+        <div class="card"><h4 style="margin-top:0">Tax-loss harvesting (taxable accounts)</h4>
+          ${tlh.length ? `<p class="small">Losses you could realize: <b>${money(Math.round(-tlhTotal))}</b>, against ${money(Math.round(gainsTotal))} of gains on paper in taxable accounts.</p>
+          <ul class="checks small">${tlh.map(h => `<li>${esc(h.ticker)}: ${money(Math.round(-h.taxLoss))} loss</li>`).join("")}</ul>
+          <p class="small muted">Sell by the last trading day of the year to count this year. Wash sale: buying the same stock within 30 days before or after, in any account including IRAs, cancels the loss. Holding shares you already own in an IRA is fine; new purchases are not. Confirm with your tax preparer.</p>` : `<p class="small muted">No losses in taxable accounts.</p>`}</div>
+      </div>
+      ${opts.length ? `<div class="section-head"><h3>Options you are short or long</h3></div>
+      <div class="table-wrap"><table><thead><tr><th>Contract</th><th class="num">Qty</th><th class="num">Stock now</th><th class="num">Days left</th><th class="num">Obligation</th><th>Account</th><th>What to decide</th></tr></thead><tbody>
+      ${opts.map(o => `<tr><td>${esc(o.underlying)} ${o.strike} ${o.right} ${esc(o.expiry)}</td><td class="num">${o.qty}</td><td class="num">${o.px ?? "not on dashboard"}${o.itm ? ` ${chip("In the money", "down")}` : ""}</td><td class="num">${o.dte}</td><td class="num">${o.obligation ? money(o.obligation) : ""}</td><td class="small">${esc(o.account)}</td><td class="wrap small">${o.notes.map(esc).join(" ")}</td></tr>`).join("")}</tbody></table></div>` : ""}
+      <p class="small muted" style="margin-top:12px">Research, not advice. Flags come from the dashboard's rules: a flag is a reason to review, not a reason to sell.</p>`;
+    wirePort();
+  }
+  function wirePort() {
+    const f = $("#pimport");
+    if (f) f.onchange = async ev => {
+      const file = ev.target.files[0]; if (!file) return;
+      const parsed = parsePortfolio(await file.text());
+      if (!parsed.positions.length && !parsed.options.length) { alert("No positions found. Use the Schwab All Accounts positions export (CSV)."); return; }
+      savePort(parsed); renderPortfolio();
+    };
+    const c = $("#pclear");
+    if (c) c.onclick = () => { if (confirm("Remove your portfolio from this browser?")) { try { localStorage.removeItem(PORT_KEY); } catch { /* */ } renderPortfolio(); } };
   }
 
   /* ---------- Journal: private, stored only in this browser ---------- */
@@ -1796,7 +1936,7 @@
     document.querySelectorAll(".tabs a").forEach(a => a.classList.toggle("active", a.dataset.tab === active));
     view.onclick = null;  // page handlers (the journal's buttons) never leak into other pages
     view.innerHTML = `<div class="empty">Loading…</div>`;
-    const pages = { today: () => renderToday(arg), themes: renderThemes, theme: () => renderTheme(arg), innovation: renderInnovation, industry: () => renderIndustry(arg), method: async () => renderMethod(), lineup: renderLineup, smart: renderSmart, setups: renderSetups, world: renderWorld, country: () => renderCountry(arg), legends: renderLegends, longterm: renderLongterm, scorecard: renderScorecard, learn: renderLearn, journal: renderJournal };
+    const pages = { today: () => renderToday(arg), themes: renderThemes, theme: () => renderTheme(arg), innovation: renderInnovation, industry: () => renderIndustry(arg), method: async () => renderMethod(), lineup: renderLineup, smart: renderSmart, setups: renderSetups, world: renderWorld, country: () => renderCountry(arg), legends: renderLegends, longterm: renderLongterm, scorecard: renderScorecard, learn: renderLearn, journal: renderJournal, portfolio: renderPortfolio };
     await (pages[tab] || pages.today)();
     const open = unlocked();
     if (!open && tab in pages && tab !== "today") {
@@ -1804,10 +1944,10 @@
         lineup: "See the stocks where the theme, smart money and the chart line up", smart: "See what insiders and Congress are buying",
         setups: "See today's swing and put setups with entries and stops", innovation: "See the Innovation radar across 12 industries",
         industry: "See every innovation and the stocks that ride it", method: "See how the buy zone verdicts work",
-        world: "See what is happening outside the US and which stocks feel it", learn: "Learn every setup with real examples", journal: "Your private trade journal", legends: "See what Buffett, Dalio and other great investors are buying", longterm: "See the long term buys where the price and the chart are both ready", scorecard: "See how the dashboard's calls actually did", country: "See which stocks this country's news hits" }[tab]);
+        world: "See what is happening outside the US and which stocks feel it", learn: "Learn every setup with real examples", journal: "Your private trade journal", portfolio: "Your private portfolio check", legends: "See what Buffett, Dalio and other great investors are buying", longterm: "See the long term buys where the price and the chart are both ready", scorecard: "See how the dashboard's calls actually did", country: "See which stocks this country's news hits" }[tab]);
     }
     $("#pdf-btn").style.display = open ? "" : "none";
-    const names = { today: "Daily brief", themes: "Themes", theme: "Theme", innovation: "Innovation radar", industry: "Innovation", method: "How verdicts work", lineup: "Lineup", smart: "Smart money", setups: "Setups", world: "World", country: "Country", legends: "Great minds", longterm: "Long term", scorecard: "Scorecard", learn: "Learn", journal: "Journal" };
+    const names = { today: "Daily brief", themes: "Themes", theme: "Theme", innovation: "Innovation radar", industry: "Innovation", method: "How verdicts work", lineup: "Lineup", smart: "Smart money", setups: "Setups", world: "World", country: "Country", legends: "Great minds", longterm: "Long term", scorecard: "Scorecard", learn: "Learn", journal: "Journal", portfolio: "My portfolio" };
     const title = (tab === "theme" || tab === "industry" || tab === "country") ? ($("#view h2")?.textContent || "Theme") : (names[tab] || "Daily brief");
     currentPage = { tab: tab in pages ? tab : "today", title, arg };
     $("#page-title").textContent = `${title} · ${new Date().toLocaleDateString([], { dateStyle: "medium" })}`;

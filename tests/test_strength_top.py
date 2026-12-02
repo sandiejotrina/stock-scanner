@@ -25,6 +25,9 @@ def test_group_rank_uses_the_median_and_needs_3_members():
                                        "F": ["Cold"], "G": ["Tiny", "Cold"]})
     assert [r["group"] for r in rows] == ["Hot", "Cold"] and rows[0]["rs"] == 80
     assert best["G"]["group"] == "Cold" and best["A"]["group_rank"] == 1
+    _, best = group_ranks(ratings, {"A": ["Hot"], "B": ["Hot"], "C": ["Hot"], "D": ["Cold"], "E": ["Cold"],
+                                    "F": ["Cold", "Hot", "Cold"]})
+    assert best["F"]["group"] == "Cold"  # its main group, not the stronger one it also touches
 
 
 def test_top_ideas_put_actionable_allowed_and_strong_first():

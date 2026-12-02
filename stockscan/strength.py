@@ -3,10 +3,12 @@
 - RS rating: each stock's weighted performance, 40% the last 3 months and 20% each for 6, 9 and 12 months (the
   latest quarter counts double, as IBD's rating does), ranked against every priced stock: 99 is the strongest 1%.
 - Group rank: every theme or industry group with 3 or more priced members gets the median RS rating of its members.
-  Groups are ranked 1 (strongest) down. A stock takes the rank of its strongest group.
+  Groups are ranked 1 (strongest) down. A stock takes the rank of its main group (the one it appears in most).
 Pure functions, no network.
 """
 from __future__ import annotations
+
+from collections import Counter
 
 import pandas as pd
 
@@ -50,8 +52,11 @@ def group_ranks(ratings: dict[str, int], groups_of: dict[str, list[str]]) -> tup
     by = {r["group"]: r for r in rows}
     best = {}
     for t, gs in groups_of.items():
-        ranked = [by[g] for g in set(gs) if g in by]
-        if ranked:
-            top = min(ranked, key=lambda r: r["rank"])
-            best[t] = {"group": top["group"], "group_rank": top["rank"], "group_pct": top["pct"], "groups": total}
+        # Judge a stock by its main group: the one it appears in most (NVDA sits in one healthcare AI theme, but its
+        # group is AI compute). Ties go to the weaker group, so a stock never borrows strength it may not have.
+        counts = Counter(g for g in gs if g in by)
+        if counts:
+            top_n = max(counts.values())
+            main = max((by[g] for g, n in counts.items() if n == top_n), key=lambda r: r["rank"])
+            best[t] = {"group": main["group"], "group_rank": main["rank"], "group_pct": main["pct"], "groups": total}
     return rows, best
