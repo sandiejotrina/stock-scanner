@@ -73,7 +73,14 @@ def act_today_html(a: dict | None, brief: dict | None = None) -> list[str]:
         return []
     notes = {n.get("ticker"): n for n in (brief or {}).get("trade_cards") or []}
     g = a.get("gate") or {}
-    out = [f"<h2>Market gate: {e(str(g.get('color', 'n/a')).upper())}</h2>", f"<p><b>{e(g.get('text'))}</b> "
+    out = []
+    if a.get("todo"):
+        def todo_line(i):
+            n = notes.get(i.get("ticker")) if i.get("kind") == "decide" else None
+            text = f"{i['ticker']}: the desk check says {n.get('decision')}. {n.get('why')}" if n else i["text"]
+            return f"<li>{e(text)}</li>"
+        out += ["<h2>Today's to-do</h2>", "<ol>" + "".join(todo_line(i) for i in a["todo"]) + "</ol>"]
+    out += [f"<h2>Market gate: {e(str(g.get('color', 'n/a')).upper())}</h2>", f"<p><b>{e(g.get('text'))}</b> "
            f"{e(' '.join(g.get('why') or []))}</p>", f"<h2>Act today</h2><p>{e(a.get('summary'))} "
            f"Data as of the {e(a.get('as_of'))} close.</p>"]
     def card(c):
@@ -93,6 +100,10 @@ def act_today_html(a: dict | None, brief: dict | None = None) -> list[str]:
                 f"Earnings: {e(c.get('earnings') or 'no date found')}.</li>")
     out.append("<ul>" + "".join(card(c) for c in a.get("act") or []) + "</ul>" if a.get("act") else
                "<p>Nothing to act on today.</p>")
+    if a.get("holding"):
+        out += ["<h3>Breakouts holding above the old ceiling</h3>", "<ul>" + "".join(
+            f"<li><b>{e(h['ticker'])}</b>: {e(h['what'])} {e(h['plan'])} Fundamentals {e(h.get('quality') or 'n/a')}.</li>"
+            for h in a["holding"]) + "</ul>"]
     if a.get("ready"):
         out += ["<h3>Get ready (within 2% of a trigger)</h3>",
                 "<ul>" + "".join(card(c) for c in a["ready"]) + "</ul>"]

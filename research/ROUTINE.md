@@ -53,6 +53,12 @@ news, and write the brief.
    - **Heads up** (`actions.json` `heads_up`): gate changes, earnings within 7 days on watched names, confirmed break
      downs on buy zone names. Repeat each item in one line in the brief and the reply. Add any TradingView alert that
      fired since the last run as a brief `alerts_fired` list: `[{"ticker", "level", "what": "one line"}]`.
+   - **Today's to-do** (`actions.json` `todo`, added 2026-12-02): the dashboard's ordered list (gate, decisions,
+     checks, charts to open, alerts). The reply to her starts "Act today" from it, and every "decide" item gets your
+     desk decision in `trade_cards`, which the page merges into the list. Do not repeat the whole list in the reply.
+   - **Breakouts holding** (`actions.json` `holding`): names that closed over a box or range and still hold above the
+     old ceiling. For the top two good businesses, say in `actions.swing` whether the old ceiling is holding as support
+     (read the candles) and what would make it a buy: a pullback that holds the level, or a close higher on 1.5x volume.
    - **Turning** (`actions.json` `turning`): quality names one step from a buyable chart. On weekdays name the one
      or two closest in `actions.long_term` with the level that would turn them. When one clears its level on volume,
      it becomes a Long term buy point card: say so plainly that day.

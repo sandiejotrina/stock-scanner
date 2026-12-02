@@ -352,3 +352,13 @@ def test_zone_distance_is_zero_inside_or_under_the_zone():
     assert zone_distance({"zone": {"low": 90, "high": 100}, "price": 85}) == 0.0
     assert zone_distance({"zone": {"low": 90, "high": 100}, "price": 105}) == 5.0
     assert zone_distance({"price": 105}) is None
+
+
+def test_report_starts_with_the_todo_list():
+    from stockscan.report import act_today_html
+    a = {"gate": {"color": "red", "text": "Correction.", "why": []}, "summary": "s", "as_of": "2026-12-01", "act": [], "ready": [],
+         "todo": [{"kind": "decide", "ticker": "AAA", "text": "Decide on AAA."}, {"kind": "chart", "ticker": "BBB", "text": "Open BBB."}],
+         "holding": [{"ticker": "BBB", "what": "Broke out.", "plan": "Buy the pullback.", "quality": "5 of 5"}]}
+    html = "".join(act_today_html(a, {"trade_cards": [{"ticker": "AAA", "decision": "Wait", "why": "Weak close."}]}))
+    assert html.index("Today's to-do") < html.index("Market gate")
+    assert "AAA: the desk check says Wait. Weak close." in html and "Breakouts holding" in html

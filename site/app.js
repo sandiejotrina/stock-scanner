@@ -257,7 +257,7 @@
     const fl = (f.lines || []).map(x => `<li>${x.ok === null ? "?" : x.ok ? "✓" : "✗"} ${esc(x.name)}: <span class="muted">${esc(x.value ?? "unknown")}</span></li>`).join("");
     return `<div class="card trade${blocked ? " is-blocked" : ""}">
       <div class="chips">${state} ${chip(c.setup, "accent")}${(c.also_fits || []).length ? ` <span class="small muted">also fits: ${esc(c.also_fits.join(", "))}</span>` : ""}</div>
-      <h3 style="margin:8px 0 4px">${tk(c.ticker)} <span class="small muted">${c.verdict ? `Long term verdict: ${esc(c.verdict)}` : ""}</span></h3>
+      <h3 style="margin:8px 0 4px">${tk(c.ticker)} ${tvLink(c.ticker)} <span class="small muted">${c.verdict ? `Long term verdict: ${esc(c.verdict)}` : ""}</span></h3>
       <p style="margin:0 0 6px"><b>${esc(c.action)}</b></p>
       ${deskNote(notes[c.ticker])}
       ${blocked ? `<div class="note" style="margin:6px 0"><b>Why not today:</b> ${c.blocked.map(esc).join(" ")}</div>` : ""}
@@ -286,6 +286,54 @@
       <p class="small muted">Watching ${esc(a.watching)} other setups that are not close. <a href="#/setups">All setups</a> · <a href="#/scorecard">Scorecard</a></p>`;
   }
 
+  /* ---------- TradingView links, to-do list, breakouts holding ---------- */
+  const tvLink = t => t ? `<a class="tv-link" href="https://www.tradingview.com/chart/?symbol=${encodeURIComponent(t)}" target="_blank" rel="noopener" title="Open ${esc(t)} in TradingView">Chart ↗</a>` : "";
+  const TODO_KEY = d => `moneytrail.todo.${d}`;
+  const todoDone = d => { try { return new Set(JSON.parse(localStorage.getItem(TODO_KEY(d)) || "[]")); } catch { return new Set(); } };
+  const hashText = t => { let h = 0; for (const c of t) h = (h * 31 + c.charCodeAt(0)) | 0; return String(h); };
+  const TODO_LABEL = { market: ["Market", "warn"], decide: ["Decide", "up"], position: ["Your position", "down"], check: ["Check", "warn"], chart: ["Open chart", "accent"], alert: ["Set alert", ""] };
+  function todoBlock(a, brief, jctx) {
+    if (!a?.todo) return "";
+    const notes = Object.fromEntries((brief?.trade_cards || []).map(n => [n.ticker, n]));
+    const items = [];
+    if (ownerMode && jctx) {
+      loadJournal().trades.filter(t => !t.closed).forEach(t => {
+        coach(t, jctx.market[t.ticker]?.price, jctx).filter(c => c.tone).forEach(c => items.push({ kind: "position", ticker: t.ticker, text: `${t.ticker}: ${c.text}` }));
+      });
+    }
+    a.todo.forEach(i => {
+      const n = i.kind === "decide" && notes[i.ticker];
+      items.push(n ? { ...i, text: `${i.ticker}: the desk check says ${n.decision}. ${n.why}` } : i);
+    });
+    const done = todoDone(a.as_of);
+    return `<div class="card todo" data-todo-day="${esc(a.as_of)}" style="margin-bottom:16px">
+      <h3 style="margin:0 0 4px">Today's to-do</h3>
+      <p class="small muted" style="margin:0 0 10px">In order. Tick each one off as you go (saved in this browser). "Chart ↗" opens the stock in TradingView: add the Money Trail Setup Levels indicator to see the levels.</p>
+      <ol class="todo-list">${items.map(i => { const h = hashText(i.text); const [lab, tone] = TODO_LABEL[i.kind] || ["", ""]; return `
+        <li class="${done.has(h) ? "done" : ""}"><label><input type="checkbox" data-todo="${h}" ${done.has(h) ? "checked" : ""}>
+          ${chip(lab, tone)} <span>${esc(i.text)}</span></label> ${tvLink(i.ticker)}</li>`; }).join("")}</ol></div>`;
+  }
+  function wireTodo() {
+    const box = view.querySelector(".todo"); if (!box) return;
+    box.addEventListener("change", e => {
+      const h = e.target.dataset.todo; if (!h) return;
+      const d = box.dataset.todoDay, done = todoDone(d);
+      e.target.checked ? done.add(h) : done.delete(h);
+      try { localStorage.setItem(TODO_KEY(d), JSON.stringify([...done])); } catch { /* private mode */ }
+      e.target.closest("li").classList.toggle("done", e.target.checked);
+    });
+  }
+  function holdingBlock(a) {
+    const h = a?.holding || [];
+    if (!h.length) return "";
+    return `<details class="ready-block" open><summary><b>Breakouts holding (${h.length})</b> <span class="muted small">closed over a box or range and still holding above the old ceiling, which should now be support. Buy idea: a pullback that holds the level.</span></summary>
+      <div class="table-wrap" style="margin-top:10px"><table><thead><tr><th>Ticker</th><th class="num">Price</th><th class="num">New floor</th><th class="num">Above it</th><th class="num">Stop</th><th>Breakout</th><th>Fundamentals</th><th>Verdict</th><th></th></tr></thead>
+      <tbody>${h.map(r => `<tr><td>${tk(r.ticker)}</td><td class="num">${esc(r.price)}</td><td class="num"><b>${esc(r.level)}</b></td><td class="num">${r.above_pct}%</td><td class="num">${esc(r.stop)}</td>
+        <td class="wrap small">${esc(r.broke_on)}, ${esc(r.rvol)}x volume ${r.confirmed ? chip("Confirmed", "up") : chip("Light volume", "warn")}${r.after_drop ? ` <span class="muted">after a big drop</span>` : ""}</td>
+        <td class="small">${esc(r.quality || "n/a")}</td><td class="small">${esc(r.verdict || "")}</td><td>${tvLink(r.ticker)}</td></tr>`).join("")}</tbody></table></div>
+      <p class="small muted">Light volume breakouts fail more often: the safer entry is the pullback that holds the floor. The 5 year backtest for range breakouts is +0.16R a trade; for boxes after a big drop it has not paid (too few trades to judge). Weak businesses (Avoid, or under 4 of 5 checks) are listed but left off the to-do list.</p></details>`;
+  }
+
   /* ---------- Position size, Heads up, Turning ---------- */
   function sizingLine(c) {
     if (c.kind !== "swing" || c.trigger == null || c.stop == null) return "";
@@ -307,7 +355,7 @@
     if (!t.length) return "";
     return `<details class="ready-block"><summary><b>Turning (${t.length})</b> <span class="muted small">quality businesses one step from a buyable chart. This is where long term buys at good prices start.</span></summary>
       <div class="table-wrap" style="margin-top:10px"><table><thead><tr><th>Ticker</th><th class="num">Price</th><th class="num">Level to clear</th><th class="num">Away</th><th>Blocked by</th><th>What turns it</th><th>Fundamentals</th><th>Verdict</th></tr></thead>
-      <tbody>${t.map(r => `<tr><td>${tk(r.ticker)}</td><td class="num">${esc(r.price)}</td><td class="num">${r.level ?? ""}</td><td class="num">${r.dist_pct}%</td><td class="wrap small">${esc(r.blocked_by)}</td><td class="wrap small">${esc(r.needs)}</td><td>${esc(r.quality)}</td><td class="small">${esc(r.verdict || "")}</td></tr>`).join("")}</tbody></table></div></details>`;
+      <tbody>${t.map(r => `<tr><td>${tk(r.ticker)} ${tvLink(r.ticker)}</td><td class="num">${esc(r.price)}</td><td class="num">${r.level ?? ""}</td><td class="num">${r.dist_pct}%</td><td class="wrap small">${esc(r.blocked_by)}</td><td class="wrap small">${esc(r.needs)}</td><td>${esc(r.quality)}</td><td class="small">${esc(r.verdict || "")}</td></tr>`).join("")}</tbody></table></div></details>`;
   }
 
   /* ---------- Candle chart for the Learn page ---------- */
@@ -512,7 +560,9 @@
 
     view.innerHTML = `
       ${(meta.errors || []).length ? `<div class="note"><b>Data problems on the last refresh:</b> ${meta.errors.map(esc).join(" · ")}</div>` : ""}
+      ${acts && unlocked() ? todoBlock(acts, b, jctx) : ""}
       ${acts ? (unlocked() ? actionsBlock(acts, b) : gateBanner(acts.gate)) : ""}
+      ${acts && unlocked() ? holdingBlock(acts) : ""}
       ${ownerMode && jctx ? journalSummary(loadJournal(), jctx) : ""}
       ${acts && unlocked() ? turningBlock(acts) : ""}
       <div class="section-head"><div><h2>Daily brief</h2><span class="muted small">${esc(d)}</span></div>
@@ -589,6 +639,7 @@
       return;
     }
     view.querySelectorAll("[data-date]").forEach(btn => btn.onclick = () => { location.hash = `#/today/${btn.dataset.date}`; });
+    wireTodo();
     $("#cat-filter").onclick = e => {
       const btn = e.target.closest("button"); if (!btn) return;
       $("#cat-filter").querySelectorAll("button").forEach(x => x.classList.toggle("on", x === btn));
@@ -700,7 +751,21 @@
     };
     view.innerHTML = `
       <div class="section-head"><div><h2>Lineup</h2>
-        <p class="muted">Where the story, the smart money and the chart agree. Every stock in every theme gets points for being a chokepoint or pure play, insider buying, Congress leader buying, a healthy trend or breakout setup, and buyers' volume (more volume on up days than down days). Downtrends and sellers' volume lose points. High score means look closer, not buy.</p></div></div>
+        <p class="muted">Where the story, the smart money and the chart agree. Every stock in every theme gets points for being a chokepoint or pure play, insider buying, Congress leader buying, a healthy trend or breakout setup, and buyers' volume (more volume on up days than down days). Downtrends and sellers' volume lose points. High score means look closer, not buy.</p>
+        <details class="small" style="margin-top:6px"><summary><b>How the Score is counted</b></summary>
+          <p>Points from the money trail:</p>
+          <ul class="checks"><li><b>Chokepoint supplier:</b> +3 (owns something the theme cannot do without).</li>
+          <li><b>Pure play:</b> +2, major exposure +1.</li>
+          <li><b>In more than one theme:</b> +1 per extra theme, up to +2.</li>
+          <li><b>Insider buying:</b> +3 for a cluster (2 or more), +1.5 for one insider, and +1 more when the CEO or CFO bought.</li>
+          <li><b>Congress:</b> +2 for a party leader buying, otherwise +0.5 per net buyer, up to +1.5.</li>
+          <li><b>Great investors (13F):</b> +1 per buyer, up to +2. Minus 0.5 per seller, up to -1.</li></ul>
+          <p>Points from the chart:</p>
+          <ul class="checks"><li><b>Uptrend:</b> +2. <b>Downtrend:</b> -2.</li>
+          <li><b>Beating the S&amp;P 500 over 3 months:</b> +1.</li>
+          <li><b>Buyers' volume</b> (up day volume 1.2x down day volume or more): +1. <b>Sellers' volume</b> (under 0.8x): -1.</li>
+          <li><b>Breakout setup now:</b> +2.</li></ul>
+          <p>A score around 10 or more means the story, the smart money and the chart all agree. Around 4 to 6 is one or two of them. The score says where to look. The verdict and the chart say whether to buy.</p></details></div></div>
       <div class="filters" id="lineup-filter"><button class="on" data-theme="">All themes</button>${themes.map(t => `<button data-theme="${esc(t.name)}">${esc(t.name)}</button>`).join("")}</div>
       <div id="lineup-table"></div>`;
     draw("");
@@ -720,7 +785,13 @@
     view.innerHTML = `
       <div class="filters" style="margin-bottom:12px"><a class="on" href="#/smart">Insiders and Congress</a><a href="#/legends">Great minds (Buffett, Dalio and more)</a></div>
       <div class="section-head"><div><h2>Insider buying</h2>
-        <p class="muted">Executives and directors buying their own stock with their own cash in the last 30 days, $50K or more. Clusters (2 or more insiders) and CEO or CFO buys carry the most weight. This has the strongest research behind it of anything on this page.</p></div>
+        <p class="muted">Executives and directors buying their own stock with their own cash in the last 30 days, $50K or more. Clusters (2 or more insiders) and CEO or CFO buys carry the most weight. This has the strongest research behind it of anything on this page.</p>
+        <details class="small" style="margin-top:6px"><summary><b>What the Score means</b></summary>
+          <p>The score ranks how strong each company's insider buying is. It adds three things:</p>
+          <ul class="checks"><li><b>How many insiders bought:</b> 2 points each, up to 5 people (10 points). Several insiders buying together (a cluster) is the strongest signal.</li>
+          <li><b>The most senior buyer:</b> CEO 3 points; CFO, President, COO or Chair 2; a director or 10% owner 1. The CEO knows the most.</li>
+          <li><b>Money spent:</b> 1 point per $1 million bought, up to 5.</li></ul>
+          <p>So 3 insiders led by the CEO, buying $2 million in total, score 6 + 3 + 2 = 11. Above about 10 is strong. Under 5 is one person with a small buy: worth noting, not acting on alone.</p></details></div>
         <span class="small muted">As of ${esc(insiders.as_of || "n/a")}</span></div>
       <div class="filters" id="ins-filter"><button class="on" data-f="all">All</button><button data-f="cluster">Clusters only</button><button data-f="theme">In my themes</button></div>
       <div id="ins-table"></div>

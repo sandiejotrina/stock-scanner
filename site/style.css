@@ -379,3 +379,11 @@ ul.plain li { margin: 4px 0; }
 .filterbar input[type=search] { flex: 1 1 220px; min-width: 0; padding: 7px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); color: var(--ink); font: inherit; }
 .filterbar select { padding: 5px 6px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); color: var(--ink); font: inherit; font-size: 13px; }
 .filterbar button { padding: 5px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel-2); color: var(--ink); cursor: pointer; }
+
+/* To-do and TradingView links */
+.tv-link { font-size: 12px; white-space: nowrap; margin-left: 4px; }
+.todo-list { margin: 0; padding-left: 22px; display: grid; gap: 8px; }
+.todo-list li { font-size: 14px; }
+.todo-list li label { cursor: pointer; }
+.todo-list li input { margin-right: 6px; vertical-align: -2px; }
+.todo-list li.done span { text-decoration: line-through; color: var(--ink-3); }
