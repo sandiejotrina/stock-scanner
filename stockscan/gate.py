@@ -158,10 +158,47 @@ def index_gate(df: pd.DataFrame, name: str, vix: float | None = None) -> dict:
             "from_high_pct": round(100 * (price / hi52 - 1), 1), "watch": [w for w in watch if w]}
 
 
-def market_gate(spy: pd.DataFrame, qqq: pd.DataFrame | None = None, vix: float | None = None) -> dict:
+BREADTH_WEAK = 40.0    # % of stocks over their 50 day: under this a green gate is only yellow
+BREADTH_STRONG = 60.0
+
+
+def breadth(prices: dict[str, pd.DataFrame], ranges: dict | None = None) -> dict | None:
+    """Market breadth: the share of stocks over their 50 day average, new 52 week highs against new lows, and
+    confirmed range breaks up against down. Breadth usually turns before the indexes do."""
+    above = total = highs = lows = 0
+    for df in prices.values():
+        if df is None or len(df) < 253:
+            continue
+        c = df["Close"]
+        total += 1
+        above += float(c.iloc[-1]) > float(c.tail(50).mean())
+        prior_hi, prior_lo = float(df["High"].iloc[-253:-1].max()), float(df["Low"].iloc[-253:-1].min())
+        highs += float(df["High"].iloc[-1]) >= prior_hi
+        lows += float(df["Low"].iloc[-1]) <= prior_lo
+    if not total:
+        return None
+    ups = sum(1 for b in (ranges or {}).get("breaks_up", []) if b.get("confirmed"))
+    downs = sum(1 for b in (ranges or {}).get("breaks_down", []) if b.get("confirmed"))
+    return {"pct_above_50": round(100 * above / total, 1), "new_highs": highs, "new_lows": lows,
+            "breaks_up": ups, "breaks_down": downs, "stocks": total}
+
+
+def market_gate(spy: pd.DataFrame, qqq: pd.DataFrame | None = None, vix: float | None = None,
+                breadth_now: dict | None = None) -> dict:
     parts = [index_gate(spy, "S&P 500 (SPY)", vix)]
     if qqq is not None and len(qqq) > PEAK_WINDOW:
         parts.append(index_gate(qqq, "Nasdaq 100 (QQQ)", vix))
     color = max(parts, key=lambda p: RANK[p["color"]])["color"]
-    return {"color": color, **ALLOWS[color], "why": [p["why"] for p in parts], "indexes": parts, "vix": vix,
+    why = [p["why"] for p in parts]
+    b = breadth_now
+    if b:
+        line = (f"Breadth: {b['pct_above_50']}% of stocks over their 50 day, {b['new_highs']} new highs against "
+                f"{b['new_lows']} new lows, {b['breaks_up']} confirmed breakouts against {b['breaks_down']} breakdowns.")
+        if color == "green" and b["pct_above_50"] < BREADTH_WEAK:
+            color = "yellow"
+            line += f" Under {int(BREADTH_WEAK)}% is weak: the indexes look better than most stocks, so only yellow."
+        elif color != "green" and b["pct_above_50"] >= BREADTH_STRONG and b["new_highs"] > b["new_lows"]:
+            line += " Breadth is improving under the surface: watch for a follow through day."
+        why.append(line)
+    return {"color": color, **ALLOWS[color], "why": why, "indexes": parts, "vix": vix, "breadth": b,
             "as_of": parts[0]["as_of"]}

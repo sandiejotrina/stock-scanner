@@ -26,7 +26,8 @@ ACT_SWINGS = 5
 ACT_LONG = 3
 READY_MAX = 10
 READY_PCT = 2.0
-MAX_STOP_PCT = 8.0
+MAX_STOP_PCT = 12.0        # hard ceiling (2026-12-02): risk based sizing replaced the 6% cap; past 12% skip it
+WIDE_STOP_PCT = 6.0        # over this the card says the size is smaller, not no
 NO_EDGE_PF = 1.1           # a setup whose backtest profit factor is under 1.1 has no edge worth the risk
 MIN_PRICE = 15.0          # her swing rules (settings.json): no swings under $15
 MIN_AVG_VOLUME = 500_000  # or under 500,000 shares a day (CHEOY traded about 10,000, Dec 2026)
@@ -104,7 +105,7 @@ def _gate_block(setup: str, gate: dict) -> str | None:
     return None
 
 
-ATR_MIN, ATR_MAX = 2.0, 3.0  # her stop rule (2026-12-02): 2 to 3 ATR(14) under the entry, 6% cap still blocks
+ATR_MIN, ATR_MAX = 2.0, 3.0  # her stop rule (2026-12-02): 2 to 3 ATR(14) under the entry; size by risk
 
 
 def atr_stop(trigger: float, structure_stop: float, a: float | None) -> tuple[float, float | None, str]:
@@ -167,8 +168,8 @@ def swing_card(t: str, p: dict, price: float, ctx: dict, a: float | None = None)
     if allh.get("enough") and ((allh.get("avg_r") or 0) <= 0 or (allh.get("profit_factor") or 0) < NO_EDGE_PF):
         blocks.append(f"This setup has no real edge in the 5 year backtest ({allh['trades']} trades, average "
                       f"{allh['avg_r']}R, profit factor {allh.get('profit_factor')}). Watch it, do not trade it.")
-    if (p.get("risk_pct") or 99) > 6:
-        blocks.append(f"Stop is {p['risk_pct']}% away, over the 6% swing limit: smaller size or skip.")
+    if (p.get("risk_pct") or 99) > MAX_STOP_PCT:
+        blocks.append(f"Stop is {p['risk_pct']}% away, past the 12% ceiling: too volatile to swing.")
     smart = _smart(t, ctx["insiders"], ctx["congress"])
     v = ctx["verdicts"].get(t)
     put_strike = strike_at_or_below(stop + 0.01)
@@ -388,6 +389,73 @@ def screen_status(found: dict, out: dict, buypoints: dict) -> dict:
                         "liquid": liquid})
         res[name] = sorted(lst, key=lambda x: (x["tier"] is None, not x["liquid"], x["ticker"]))
     return res
+
+
+SCORE_WEIGHTS = {"edge": 0.20, "strength": 0.25, "group": 0.15, "volume": 0.10, "fundamentals": 0.10,
+                 "smart_money": 0.10, "distance": 0.10}
+TOP_N = 3
+
+
+def _clamp(x: float) -> float:
+    return max(0.0, min(100.0, x))
+
+
+def idea_score(t: str, setup: str | None, distance: float, ctx: dict) -> tuple[int, dict]:
+    """One score from 0 to 100 that ranks every idea the same way. Parts, each 0 to 100:
+    setup edge (its 5 year backtest), strength (RS rating), group rank, buyers' volume, fundamentals, smart money,
+    and how close it is to a buy (100 = triggered)."""
+    m = ctx["market"].get(t) or {}
+    bt = ((ctx.get("backtests") or {}).get(setup) or {}).get("all") or {}
+    edge = _clamp((bt["avg_r"] + 0.05) / 0.35 * 100) if bt.get("avg_r") is not None else 50.0
+    q = (ctx["verdicts"].get(t) or {}).get("quality") or {}
+    fund = 100.0 * q["passed"] / q["known"] if q.get("known") else 50.0
+    ins = ctx["insiders"].get(t) or {}
+    con = ctx["congress"].get(t) or {}
+    smart = 100.0 if ins.get("cluster") or "CEO" in str(ins.get("top_role", "")) else 70.0 if ins else \
+        60.0 if (con.get("net_buyers") or 0) > 0 else 0.0
+    udv = m.get("up_down_vol")
+    vol = _clamp((udv - 0.8) / 0.8 * 100) if udv is not None else 50.0
+    parts = {"edge": round(edge), "strength": m.get("rs_rating") or 50, "group": m.get("group_pct") or 50,
+             "volume": round(vol), "fundamentals": round(fund), "smart_money": round(smart), "distance": round(_clamp(distance))}
+    return round(sum(SCORE_WEIGHTS[k] * v for k, v in parts.items())), parts
+
+
+def top_ideas(out: dict, ctx: dict) -> dict:
+    """Every candidate on one ranked list: Act today, Get ready, Breakouts holding, Turning and screen matches.
+    Actionable today and allowed come first, then the score. The page shows the top 3 and folds the rest."""
+    ideas, seen = [], set()
+
+    def add(t, label, setup, dist, card=None, extra=None, actionable=False):
+        if t in seen:
+            return
+        seen.add(t)
+        score, parts = idea_score(t, setup, dist, ctx)
+        m = ctx["market"].get(t) or {}
+        blocked = (card or {}).get("blocked") or (extra or {}).get("blocked") or []
+        ideas.append({"ticker": t, "label": label, "setup": setup, "score": score, "parts": parts,
+                      "rs_rating": m.get("rs_rating"), "group": m.get("group"), "group_rank": m.get("group_rank"),
+                      "actionable": actionable and not blocked, "blocked": blocked, "card": card, **(extra or {})})
+
+    for c in out.get("act", []):
+        if c.get("kind") != "alert":
+            add(c["ticker"], "Act today", c["setup"], 100, c, actionable=True)
+    for c in out.get("ready", []):
+        add(c["ticker"], "Get ready", c["setup"], 100 - 25 * (c.get("distance_pct") or 0), c)
+    gate_block = _gate_block("Range breakout", ctx["gate"])
+    for h in out.get("holding", []):
+        add(h["ticker"], "Breakout holding", h["setup"], 100 - 8 * h["above_pct"],
+            extra={"plan": h["plan"], "what": h["what"], "level": h["level"], "stop": h["stop"],
+                   "blocked": [gate_block] if gate_block else []})
+    for r in out.get("turning", []):
+        add(r["ticker"], "Turning", "Long term buy point", 100 - 15 * r["dist_pct"],
+            extra={"plan": r["needs"], "what": r["blocked_by"], "level": r.get("level")})
+    for name, rows in (out.get("screens") or {}).items():
+        for r in rows:
+            if r.get("liquid"):
+                add(r["ticker"], f"Screen: {name.replace('Long Swing - ', '')}", None, 40,
+                    extra={"plan": r["status"], "what": r["why"]})
+    ideas.sort(key=lambda i: (not i["actionable"], bool(i["blocked"]), -i["score"]))
+    return {"top": ideas[:TOP_N], "more": ideas[TOP_N:TOP_N + 15], "weights": SCORE_WEIGHTS}
 
 
 def todo_list(out: dict, gate: dict) -> list[dict]:

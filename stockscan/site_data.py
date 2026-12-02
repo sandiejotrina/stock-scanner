@@ -191,8 +191,26 @@ def build_actions(bp, spy_df, qqq_df, vix, verdicts, market, fundamentals, insid
     Turning list and the long term buy and wait lists only (one Yahoo call each)."""
     from . import actions as act
     from .data import company_events
-    from .gate import market_gate
-    gate = market_gate(spy_df, qqq_df, (vix or {}).get("level"))
+    from .gate import breadth, market_gate
+    from .strength import group_ranks, rs_ratings
+    gate = market_gate(spy_df, qqq_df, (vix or {}).get("level"), breadth(prices or {}, ranges))
+    groups = []
+    if prices:  # strength: RS rating 1 to 99 and the rank of each stock's strongest group
+        ratings = rs_ratings(prices)
+        groups_of = {}
+        for t, places in theme_index(load_themes()).items():
+            groups_of[t] = [p["theme_name"].split(":")[0] for p in places]
+        for ind in load_innovations():
+            for inn in ind.get("innovations", []):
+                for c in inn.get("stocks", []):
+                    tt = (c.get("ticker") or "").upper()
+                    if tt:
+                        groups_of.setdefault(tt, []).append(ind["industry"])
+        groups, best = group_ranks(ratings, groups_of)
+        for t, r in ratings.items():
+            market.setdefault(t, {})["rs_rating"] = r
+            if t in best:
+                market[t].update(best[t])
     prev = _read(OUT / "actions.json", {}) or {}
     alerts = _read(RESEARCH / "alerts.json", [])
     bt = _read(RESEARCH / "setup_backtests.json", {})
@@ -233,6 +251,11 @@ def build_actions(bp, spy_df, qqq_df, vix, verdicts, market, fundamentals, insid
                                       "rule": "Stage 2 names with a 2x+ volume up day, followed 50 sessions vs the S&P 500."})
         out["volume_events"] = [e for e in events if e.get("status") == "open"]
         out["volume_summary"] = screens.volume_summary(events)
+    ctx = {"market": market, "verdicts": verdicts, "gate": gate, "backtests": bt.get("by_setup", {}),
+           "insiders": {r["ticker"]: r for r in insiders.get("by_ticker", [])},
+           "congress": {r["ticker"]: r for r in congress.get("by_ticker", [])}}
+    out.update(act.top_ideas(out, ctx))
+    out["groups"] = groups[:12]
     out["todo"] = act.todo_list(out, gate)
     return out
 

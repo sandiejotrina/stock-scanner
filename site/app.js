@@ -327,7 +327,7 @@
       ${blocked ? `<div class="note" style="margin:6px 0"><b>Why not today:</b> ${c.blocked.map(esc).join(" ")}</div>` : ""}
       <p class="small" style="margin:4px 0"><b>Why this setup:</b> ${esc(c.evidence)} <span class="muted">${esc(c.status)}</span></p>
       ${planLevels(c)}
-      ${c.stop_note ? `<p class="small muted" style="margin:6px 0 0"><b>Stop rule:</b> 2 to 3 ATR under the entry. ${esc(c.stop_note)} Over 6% away blocks the trade.</p>` : ""}
+      ${c.stop_note ? `<p class="small muted" style="margin:6px 0 0"><b>Stop rule:</b> 2 to 3 ATR under the entry. ${esc(c.stop_note)} Shares are sized so a stop out loses your set risk per trade. Past 12% away the trade is skipped.</p>` : ""}
       ${sizingLine(c)}
       ${c.history ? `<p class="small muted" style="margin:8px 0 0">${esc(c.history)}</p>` : ""}
       <p class="small" style="margin:10px 0 2px"><b>Option version:</b> ${esc(c.option?.put)}${c.option?.cc ? ` ${esc(c.option.cc)}` : ""}</p>
@@ -1060,7 +1060,7 @@
         </form>
       </div>
       <div class="section-head"><div><h2>Swing breakouts</h2>
-        <p class="muted">Above a rising 50 and 200 day, tight base near the high, volume drying up, beating SPY, earnings at least 2 weeks away. Entry is a buy stop over the pivot. Stop is the tighter of just under the base or 2 times the average daily range below entry, and setups risking more than 6% are skipped. Targets are 2 to 1 (minimum) and 3 to 1. Shares are sized so a stop out loses ${a.risk}% of your account.</p>
+        <p class="muted">Above a rising 50 and 200 day, tight base near the high, volume drying up, beating SPY, earnings at least 2 weeks away. Entry is a buy stop over the pivot. The stop sits 2 to 3 times the average daily range (ATR) under the entry, starting from the base low; setups with a stop past 12% are skipped. Targets are 2 to 1 (minimum) and 3 to 1. Shares are sized so a stop out loses ${a.risk}% of your account.</p>
         <p class="muted"><b>Volume is the confirmation.</b> Up/down vol is volume on up days divided by volume on down days over 50 days: above 1.2 means buyers are accumulating, below 1 means sellers are in control and the name is filtered out. Quiet volume while the base forms is good. On breakout day you want at least 1.5 times normal volume ("Breakout needs"). A breakout on light volume fails often, so wait or skip.</p></div>
         <span class="small muted">Prices as of ${esc(s.as_of || "n/a")}</span></div>
       ${table([

@@ -48,7 +48,8 @@ def test_get_ready_within_2_percent_and_watching_beyond():
 
 def test_laggards_and_wide_stops_stay_off_the_list():
     assert not run({"AAA": (101, [pt("Base breakout", 100, 95, ready=True)])}, rs=-5)["act"]
-    assert not run({"AAA": (101, [pt("Base breakout", 100, 90, ready=True)])})["act"]  # 10% stop
+    assert not run({"AAA": (101, [pt("Base breakout", 100, 85, ready=True)])})["act"]  # 15% stop: past the 12% ceiling
+    assert run({"AAA": (101, [pt("Base breakout", 100, 90, ready=True)])})["act"]  # 10%: allowed, sized smaller
 
 
 def test_earnings_inside_the_hold_blocks_a_swing():

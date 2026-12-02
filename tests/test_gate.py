@@ -89,3 +89,17 @@ def test_gate_names_the_levels_to_watch():
     ix = market_gate(correction(0.005))["indexes"][0]
     assert ix["trend"] and any("Correction low to hold" in w for w in ix["watch"])
     assert any("50 day" in w for w in ix["watch"]) and ix["from_high_pct"] < 0
+
+
+def test_weak_breadth_turns_a_green_index_gate_yellow():
+    b = {"pct_above_50": 35.0, "new_highs": 5, "new_lows": 30, "breaks_up": 1, "breaks_down": 4, "stocks": 400}
+    g = market_gate(idx(steady_up()), breadth_now=b)
+    assert g["color"] == "yellow" and "Breadth: 35.0%" in g["why"][-1]
+    assert market_gate(idx(steady_up()), breadth_now={**b, "pct_above_50": 55.0})["color"] == "green"
+
+
+def test_breadth_counts_stocks_over_the_50_day_and_new_highs():
+    from stockscan.gate import breadth
+    up, down = idx(steady_up(300)), idx([100 * 0.998 ** k for k in range(300)])
+    b = breadth({"UP": up, "DOWN": down})
+    assert b["pct_above_50"] == 50.0 and b["new_highs"] == 1 and b["new_lows"] == 1

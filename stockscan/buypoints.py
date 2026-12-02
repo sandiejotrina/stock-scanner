@@ -24,7 +24,7 @@ from .ranges import drop_base_watch, watch_levels
 CHASE = 0.05      # more than 5% over a breakout level is extended
 NEAR = 0.03       # within 3% counts as near
 BREAK_VOLUME = 1.5
-MAX_SWING_RISK = 6.0  # the swing rule skips setups risking more than 6%
+MAX_SWING_RISK = 12.0  # hard stop ceiling; under it, size by risk (2026-12-02, was a 6% cap)
 
 
 def _r(x) -> float:
@@ -95,7 +95,7 @@ def breakout_point(df: pd.DataFrame) -> dict | None:
         status, ready = f"Waiting: {_pct(level, price)}% below the level.", False
     risk = round(100 * (level - stop) / level, 1)
     if risk > MAX_SWING_RISK:
-        status += f" The stop is {risk}% away, wider than the 6% swing limit."
+        status += f" The stop is {risk}% away, past the 12% ceiling."
     return {"kind": "Breakout", "level": level, "zone_low": level, "zone_high": _r(level * (1 + CHASE)), "stop": stop,
             "risk_pct": round(100 * (level - stop) / level, 1), "status": status, "ready": ready,
             "distance_pct": max(_pct(level, price), 0.0) if price <= level * (1 + CHASE) else None,
@@ -134,7 +134,7 @@ def pullback_point(df: pd.DataFrame) -> dict | None:
         status, ready = f"Under the 50 day: the pullback failed. Wait for a close back over {_r(lo)}.", False
     risk = round(100 * (hi - stop) / hi, 1)
     if risk > MAX_SWING_RISK:
-        status += f" The stop is {risk}% away, wider than the 6% swing limit."
+        status += f" The stop is {risk}% away, past the 12% ceiling."
     return {"kind": "Pullback", "level": _r(hi), "zone_low": _r(lo), "zone_high": _r(hi), "stop": stop,
             "risk_pct": round(100 * (hi - stop) / hi, 1), "status": status, "ready": ready,
             "distance_pct": max(_pct(price, hi), 0.0) if price >= lo else None,
