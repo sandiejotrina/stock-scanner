@@ -26,20 +26,26 @@ news, and write the brief.
    Every card already names its setup type (Base breakout, Range breakout, Drop base breakout, Pullback to support,
    Bull flag, Gap hold, Shakeout reclaim, Long term buy point) and carries the plan, the option version and a
    fundamentals check. Your job is to check them, not to invent new ones:
-   - **Confirm each Act today card on TradingView.** The connector warns after about 10 calls a day, so spend them
-     in this order and stop when the budget runs out:
-     1. `mcp-tv-get-symbol-data-batch` once, for every Act today and Get ready name (up to 50): close, volume,
-        average_volume_30d_calc. A name it cannot find is "not on TradingView": say so.
-     2. `mcp-tv-run-pine-indicator` with script_id `USER;88224277809f41e4a520d45d79833d3b` ("Money Trail Setup
-        Levels", saved in her account 2026-12-02) on each unblocked Act today swing (at most 3). Its "Breakout pivot"
-        should match the card's trigger and "Volume vs 50 day" the volume rule. If they disagree, say which and why.
-     3. `mcp-tv-get-ohlcv` (1D, 60 bars) for the top unblocked Act today name. Read the candles with the PLAYBOOK
-        section 7 checklist: closing range, upper wick, gap, volume bar against the 50 day, overhead supply within 10%,
-        the weekly close. Write what you saw in plain words.
-     4. `mcp-watchlist-update-watchlist` twice: replace the symbols of "Money Trail: Act today" (id 358186598) and
-        "Money Trail: Get ready" (id 358186599) with today's cards, so her TradingView app shows the same lists.
+   - **TradingView, used fully (she bought the AI Add-on 2026-12-02: 500 calls a day, 50 a minute).** Every weekday:
+     1. `mcp-tv-get-symbol-data-batch` for every name on the to-do, Act today, Get ready, Breakouts holding and Turning
+        lists (up to 50 a call): close, volume, average_volume_30d_calc, premarket_close. A name it cannot find is
+        "not on TradingView": say so.
+     2. `mcp-tv-run-pine-indicator` with script_id `USER;88224277809f41e4a520d45d79833d3b` ("Money Trail Setup Levels")
+        on every Act today swing, every Get ready name and every Breakouts holding name. Its "Breakout pivot" should match
+        the card's trigger and "Volume vs 50 day" the volume rule. If they disagree, say which and why.
+     3. `mcp-tv-get-ohlcv` (1D, 60 bars) for every Act today name and the top 3 Breakouts holding and Turning names.
+        Read the candles with the PLAYBOOK section 7 checklist (closing range, upper wick, gap, volume bar against the 50
+        day, overhead supply within 10%, the weekly close) and write it into that card's `chart_read`.
+     4. `mcp-tv-run-pine-backtest` on each Act today swing with its setup's rules (`research/pine/`), when the stock's
+        result in `research/backtests.json` is over 30 days old.
+     5. Watchlists: make each list match today's data with `mcp-watchlist-add-to-watchlist` and
+        `mcp-watchlist-remove-from-watchlist` (update-watchlist only renames). Ours: "Money Trail: Act today" 358186598,
+        "Money Trail: Get ready" 358186599, "Money Trail: Breakouts holding" 358267294, "Money Trail: Turning" 358267297.
         Never touch any other watchlist: they are hers.
-     5. Alerts (9f3) with what is left.
+     6. Alerts (9f3), plus: a `cross_up` alert at the level for the top 3 Turning names ("Money Trail: TICKER turning,
+        clears LEVEL"), and a `cross_down` alert at the new floor for the top 3 good-business Breakouts holding names
+        ("Money Trail: TICKER pullback to floor LEVEL"). Delete ours that left the lists.
+     7. `mcp-tv-run-screener` presets `breakout_with_volume` and `pullback_with_reversal` as the scanner second opinion.
    - **Earnings dates** come from `actions.json` (Yahoo, looked up for every card by the refresh). The connector's
      earnings calendar is gone (checked 2026-12-02) and Alpha Vantage returned nothing. For any card you mark "Take it",
      confirm the date with one web search (the company's investor relations page or Nasdaq) and say the source.
