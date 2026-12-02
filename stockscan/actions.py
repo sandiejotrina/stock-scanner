@@ -172,6 +172,24 @@ def swing_card(t: str, p: dict, price: float, ctx: dict) -> dict:
     }
 
 
+def long_quality(v: dict, smart: list[str]) -> dict:
+    """Long term cards use the verdict's 5 quality checks (a business to own for years), not the swing checklist."""
+    q = v.get("quality") or {}
+    lines = [{"name": k, "value": "yes" if ok else "no" if ok is False else None, "ok": ok}
+             for k, ok in (q.get("checks") or {}).items()]
+    lines.append({"name": "Insider or Congress buying", "value": "; ".join(smart) if smart else "none", "ok": bool(smart)})
+    known = [x for x in lines[:-1] if x["ok"] is not None]
+    passed = sum(1 for x in known if x["ok"])
+    out = {"passed": passed, "known": len(known), "lines": lines,
+           "summary": f"{passed} of {len(known)} long term quality checks pass" + (" (strong)" if passed == len(known) and passed >= 4 else "")}
+    fair, px = (v.get("fair") or {}).get("mid"), v.get("price")
+    if fair and px and fair > 2 * px:
+        out["warning"] = (f"Fair value ({fair}) is more than twice the price ({px}). That usually means the earnings "
+                          "estimate behind it is unreliable, not that the stock is a bargain. Check the numbers.")
+        out["summary"] += ". Valuation looks unreliable"
+    return out
+
+
 def long_card(t: str, p: dict, price: float, ctx: dict) -> dict:
     v = ctx["verdicts"].get(t) or {}
     smart = _smart(t, ctx["insiders"], ctx["congress"])
@@ -189,7 +207,7 @@ def long_card(t: str, p: dict, price: float, ctx: dict) -> dict:
                           + (f", delta {ctx['gate']['put_delta']}" if ctx["gate"].get("put_delta") else
                              " (gate is red: only if the S&P 500 is over its 200 day and VIX is over 30, delta 0.15 or less)")
                           + (". Earnings land before expiry: skip the put." if e_days is not None and 0 <= e_days <= PUT_DTE else ".")},
-        "fundamentals": fundamentals_check(t, ctx["fundamentals"].get(t), v, smart),
+        "fundamentals": long_quality(v, smart),
         "rs_3m": ctx["market"].get(t, {}).get("vs_spy_3m"),
     }
 

@@ -139,3 +139,13 @@ def test_heads_up_flags_gate_change_earnings_and_breakdowns():
                          {"CCC": {"verdict": "Buy zone now"}}, date(2026, 12, 2))
     kinds = [x["kind"] for x in h]
     assert kinds == ["gate", "earnings", "breakdown"] and "in 3 days" in h[1]["text"]
+
+
+def test_long_term_card_uses_quality_checks_and_flags_odd_fair_value():
+    p = pt("Long term buy point", 23, 20, ready=True, kind="Long term", status="At the buy point.", zone_low=21, zone_high=23.6)
+    v = {"verdict": "Buy zone now", "price": 23.3, "fair": {"mid": 63.7},
+         "quality": {"passed": 5, "known": 5, "checks": {"Revenue growing": True, "Healthy margins": True,
+                     "Free cash flow positive": True, "Debt manageable": True, "Earnings growing": True}}}
+    c = run({"RELY": (23.3, [p])}, verdicts={"RELY": v})["act"][0]
+    assert c["fundamentals"]["summary"].startswith("5 of 5 long term quality checks pass")
+    assert "unreliable" in c["fundamentals"]["warning"]

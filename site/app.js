@@ -268,6 +268,7 @@
       <p class="small" style="margin:10px 0 2px"><b>Option version:</b> ${esc(c.option?.put)}${c.option?.cc ? ` ${esc(c.option.cc)}` : ""}</p>
       <p class="small muted" style="margin:2px 0">Earnings: ${c.earnings ? `${esc(c.earnings)} (${esc(c.earnings_days)} days)` : "no date found, check before trading"}${c.rs_3m != null ? ` · vs S&P 500 over 3 months: ${pct(c.rs_3m)}` : ""}</p>
       ${c.thesis_broken_if ? `<p class="small muted" style="margin:2px 0">Thesis breaks if: ${esc(c.thesis_broken_if)}</p>` : ""}
+      ${f.warning ? `<div class="note" style="margin:6px 0">${esc(f.warning)}</div>` : ""}
       <details class="small"><summary>Fundamentals: ${esc(f.summary || "n/a")}</summary><ul class="checks">${fl}</ul></details>
     </div>`;
   }
