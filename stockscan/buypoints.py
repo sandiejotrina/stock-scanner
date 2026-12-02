@@ -18,6 +18,7 @@ from __future__ import annotations
 import pandas as pd
 
 from .indicators import atr, sma, swing_structure
+from .patterns import extra_points
 from .ranges import drop_base_watch, watch_levels
 
 CHASE = 0.05      # more than 5% over a breakout level is extended
@@ -177,6 +178,19 @@ def longterm_point(df: pd.DataFrame, zone: dict | None) -> dict | None:
             "why": why, "confirm": "Buy in pieces. Also the natural strike for a cash secured put.", "support": name}
 
 
+HOLD = {"Base breakout": "2 to 8 weeks", "Range breakout": "2 to 6 weeks", "Drop base breakout": "2 to 6 weeks",
+        "Pullback to support": "1 to 3 weeks", "Long term buy point": "Months to years"}
+
+
+def setup_name(p: dict) -> str:
+    """The named setup type each card shows, so every swing says why it is a swing."""
+    if p["kind"] == "Breakout":
+        why = p.get("why", "")
+        return ("Base breakout" if "tight base" in why else "Range breakout" if "20 day range" in why
+                else "Drop base breakout")
+    return {"Pullback": "Pullback to support", "Long term": "Long term buy point"}.get(p["kind"], p["kind"])
+
+
 def buy_points(df: pd.DataFrame, verdict: dict | None = None) -> dict:
     price = _r(df["Close"].iloc[-1])
     if (verdict or {}).get("verdict") == "Buyout pending":
@@ -186,7 +200,12 @@ def buy_points(df: pd.DataFrame, verdict: dict | None = None) -> dict:
     blocked = no_buy_point(df)
     if blocked:
         return {"price": price, "points": [], "none": blocked}
-    pts = [p for p in (breakout_point(df), pullback_point(df), longterm_point(df, (verdict or {}).get("zone"))) if p]
+    pts = [p for p in (breakout_point(df), pullback_point(df)) if p] + extra_points(df)
+    if lt := longterm_point(df, (verdict or {}).get("zone")):
+        pts.append(lt)
+    for p in pts:
+        p.setdefault("setup", setup_name(p))
+        p.setdefault("hold", HOLD.get(p["setup"]))
     return {"price": price, "points": pts, "none": None if pts else
             {"why": "No base, no uptrend pullback and no buy zone right now.", "change": "Nothing to watch yet.",
              "level": None}}

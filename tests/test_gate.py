@@ -1,0 +1,69 @@
+"""Market gate on synthetic index data."""
+import numpy as np
+import pandas as pd
+
+from stockscan.gate import distribution_days, follow_through, market_gate
+
+
+def idx(closes, vols=None):
+    i = pd.bdate_range("2025-01-01", periods=len(closes))
+    c = np.array(closes, float)
+    v = np.array(vols if vols is not None else [100.0] * len(c), float)
+    return pd.DataFrame({"Open": c, "High": c, "Low": c, "Close": c, "Volume": v}, index=i)
+
+
+def steady_up(n=200):
+    return [100 * 1.002 ** k for k in range(n)]
+
+
+def test_steady_uptrend_is_green():
+    g = market_gate(idx(steady_up()))
+    assert g["color"] == "green" and g["swings"] and g["puts"]
+
+
+def test_distribution_day_needs_drop_and_higher_volume():
+    closes = steady_up(60) + [steady_up(60)[-1] * 0.99]
+    assert distribution_days(idx(closes, [100.0] * 60 + [150.0])) == [str(idx(closes).index[-1].date())]
+    assert distribution_days(idx(closes, [100.0] * 60 + [90.0])) == []  # lighter volume: not distribution
+
+
+def test_five_distribution_days_make_yellow():
+    closes = steady_up(200)
+    vols = [100.0] * 200
+    for k in (180, 184, 188, 192, 196):  # five drops of 0.5% on rising volume, still over the 50 day
+        closes[k] = closes[k - 1] * 0.995
+        vols[k] = 200.0
+        for j in range(k + 1, 200):
+            closes[j] = closes[j - 1] * 1.002
+    g = market_gate(idx(closes, vols))
+    assert len(g["indexes"][0]["distribution_days"]) == 5 and g["color"] == "yellow"
+
+
+def correction(ftd_gain):
+    up = steady_up(150)
+    down = [up[-1] * 0.99 ** k for k in range(1, 26)]  # 25 days down, well under the 50 day
+    rally = [down[-1] * 1.003 ** k for k in range(1, 4)]  # day 1 to day 3
+    last = rally[-1] * (1 + ftd_gain)  # day 4
+    closes = up + down + rally + [last]
+    vols = [100.0] * (len(closes) - 1) + [130.0]
+    return idx(closes, vols)
+
+
+def test_correction_without_follow_through_is_red():
+    g = market_gate(correction(0.005))
+    assert g["color"] == "red" and not g["swings"]
+
+
+def test_follow_through_day_on_day_four_turns_green():
+    df = correction(0.02)
+    ft = follow_through(df)
+    assert ft["ftd"] and ft["ftd"]["day"] == 4
+    assert market_gate(df)["color"] == "green"
+
+
+def test_panic_vix_turns_green_into_yellow():
+    assert market_gate(idx(steady_up()), vix=35)["color"] == "yellow"
+
+
+def test_weaker_index_sets_the_gate():
+    assert market_gate(idx(steady_up()), correction(0.005))["color"] == "red"
