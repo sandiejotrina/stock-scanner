@@ -430,6 +430,7 @@
         { key: "name", label: "Company", render: r => `<span class="small">${esc(r.name)}</span>` },
         { key: "reasons", label: "Why it lines up", wrap: true, render: r => `<div class="reasons">${r.reasons.map(x => chip(x.text, x.tone)).join("")}</div>` },
         { key: "verdict", label: "Verdict", render: r => `${r.verdict_was ? NEW : ""}${chip(r.verdict, VERDICT_TONE[r.verdict] || "")}${r.verdict_was ? `<div class="small muted">was ${esc(r.verdict_was)}</div>` : ""}` },
+        { key: "quality", label: "Fundamentals", wrap: true, render: r => qualityCell(r.quality) },
         { key: "chg_3m", label: "3 mo", num: true, render: r => pct(r.chg_3m) },
         { key: "from_high", label: "From 52w high", num: true, render: r => pct(r.from_high) },
         { key: "themes", label: "Themes", wrap: true, render: r => `<span class="small muted">${esc(r.themes.join(", "))}</span>` },
@@ -728,6 +729,8 @@
   }
 
   /* ---------- Verdicts ---------- */
+  const qualityCell = q => !q ? `<span class="small muted">n/a</span>`
+    : `<span class="chip ${q.passed === q.known && q.known >= 4 ? "up" : q.passed >= 4 ? "accent" : q.passed >= 3 ? "warn" : "down"}" title="${esc(q.failed.length ? "Fails: " + q.failed.join(", ") : "Passes every known check")}">${q.passed} of ${q.known}</span>${q.failed.length ? `<div class="small muted">${esc(q.failed.join(", "))}</div>` : ""}`;
   const VERDICT_TONE = { "Buy zone now": "up", "Buy zone, wait for the chart": "warn", "Accumulate on pullback": "accent", "Wait": "warn", "Avoid": "down", "Buyout pending": "down" };
   const vchip = v => v ? chip(v.verdict, VERDICT_TONE[v.verdict] || "") : chip("No verdict");
   const zoneText = v => v && v.zone ? `$${v.zone.low} to $${v.zone.high}` : "";
@@ -944,6 +947,7 @@
         { key: "name", label: "Company", render: r => `<span class="small">${esc(r.name)}</span>` },
         { key: "rank", label: "Lineup rank", num: true },
         { key: "price", label: "Price", num: true },
+        { key: "quality", label: "Fundamentals", wrap: true, render: r => qualityCell(r.quality) },
         { key: "zone", label: "Buy zone", render: r => `<span class="small">${zone(r)}</span>` },
         { key: "fair", label: "Fair value", num: true },
         { key: "chg_1m", label: "1 mo", num: true, render: r => pct(r.chg_1m) },
@@ -957,6 +961,7 @@
         { key: "name", label: "Company", render: r => `<span class="small">${esc(r.name)}</span>` },
         { key: "rank", label: "Lineup rank", num: true },
         { key: "price", label: "Price", num: true },
+        { key: "quality", label: "Fundamentals", wrap: true, render: r => qualityCell(r.quality) },
         { key: "failed", label: "Chart not ready because", wrap: true, render: r => `<span class="small">${esc((r.failed || []).map(f => f.startsWith("Buyers") ? "Sellers in control (volume)" : f.startsWith("Long term") ? "Below its 50 day, 200 day not rising" : f.startsWith("Not sliding") ? "Down 8%+ in a month" : f.startsWith("Not in") ? "Downtrend" : f).join("; "))}</span>` },
         { key: "put_strike", label: "Put strike to sell", num: true, render: r => r.put_strike ? `<b>$${r.put_strike}</b>` : "" },
         { key: "quote", label: "Live quote", wrap: true, render: r => r.quote ? `<span class="small">${esc(r.quote.expiration || "")} $${esc(r.quote.strike ?? "")} put, about $${esc(r.quote.premium ?? "?")} (${esc(r.quote.annualized_pct ?? "?")}% a year)<div class="${String(r.quote.status).startsWith("Passes") ? "up" : "muted"}">${esc(r.quote.status || "")}</div></span>` : `<span class="small muted">Next refresh</span>` },
@@ -970,6 +975,7 @@
         { key: "name", label: "Company", render: r => `<span class="small">${esc(r.name)}</span>` },
         { key: "rank", label: "Lineup rank", num: true },
         { key: "price", label: "Price", num: true },
+        { key: "quality", label: "Fundamentals", wrap: true, render: r => qualityCell(r.quality) },
         { key: "zone", label: "Alert at buy zone", render: r => `<span class="small">${zone(r)}</span>` },
         { key: "themes", label: "Themes", wrap: true, render: themes },
       ], lt.watch, { empty: "Nothing on the watch list." })}`;

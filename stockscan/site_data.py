@@ -206,6 +206,15 @@ def build_actions(bp, spy_df, qqq_df, vix, verdicts, market, fundamentals, insid
     return act.build(bp, gate, *args, earnings, today, as_of, bt)
 
 
+def quality_cell(v: dict | None) -> dict | None:
+    """The 5 fundamentals checks behind a verdict, for a table column: {"passed", "known", "failed": [names]}."""
+    q = (v or {}).get("quality") or {}
+    if not q.get("known"):
+        return None
+    return {"passed": q["passed"], "known": q["known"],
+            "failed": [k for k, ok in (q.get("checks") or {}).items() if ok is False]}
+
+
 def update_scorecard(setups, verdicts, idx, prices, spy, today, offline, errors) -> dict:
     """Log today's calls, grade open ones when fresh prices are in, and summarize the record."""
     from . import scorecard as sc
@@ -242,7 +251,8 @@ def build_longterm(lineup, verdicts, idx, market, prices, cfg, today, offline, e
                 "zone": v.get("zone"), "fair": (v.get("fair") or {}).get("mid"), "rank": rank.get(t),
                 "score": (lu.get(t) or {}).get("score"), "themes": sorted({p["theme_name"] for p in places})[:3],
                 "reason": (v.get("reasons") or [""])[0], "failed": (v.get("chart") or {}).get("failed", []),
-                "put_strike": v.get("put_strike_idea"), "chg_1m": (market.get(t) or {}).get("chg_1m")}
+                "put_strike": v.get("put_strike_idea"), "chg_1m": (market.get(t) or {}).get("chg_1m"),
+                "quality": quality_cell(v)}
     us = [t for t, v in verdicts.items() if tradable(t, idx.get(t, [])) and t in market]
     by = lambda kind: sorted((row(t, verdicts[t]) for t in us if verdicts[t]["verdict"] == kind),
                              key=lambda r: (r["rank"] or 9999))
@@ -739,6 +749,7 @@ def build(offline: bool = False, quote_ideas: bool = False) -> dict:
         v = verdicts.get(r["ticker"])
         r["verdict"] = v["verdict"] if v else "Not enough data"
         r["verdict_tone"] = v["tone"] if v else ""
+        r["quality"] = quality_cell(v)
 
     # Buy points from the chart for every priced US name; offline runs keep the last file.
     if prices and spy_df is not None:
