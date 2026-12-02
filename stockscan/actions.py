@@ -44,6 +44,11 @@ def strike_at_or_above(level: float) -> float:
     return round(math.ceil(level / step) * step, 2)
 
 
+def _k(x: float) -> str:
+    """A strike as a broker shows it: 105, 23.5, 187.5."""
+    return f"{x:g}"
+
+
 def _days(d, today: date) -> int | None:
     try:
         return (date.fromisoformat(str(d)[:10]) - today).days
@@ -120,7 +125,7 @@ def swing_card(t: str, p: dict, price: float, ctx: dict) -> dict:
     v = ctx["verdicts"].get(t)
     put_strike = strike_at_or_below(stop + 0.01)
     cc_strike = strike_at_or_above(trigger + 2 * risk)
-    action = (f"Buy: closed over {trigger}. Buy range up to {round(trigger * 1.05, 2)}." if p["ready"]
+    action = (f"Triggered: closed over {trigger}. Buy range up to {round(trigger * 1.05, 2)}." if p["ready"]
               else f"Set an alert at {trigger}. Buy only on {p.get('confirm', 'a close over it').rstrip('.').lower()}.")
     return {
         "ticker": t, "setup": p["setup"], "kind": "swing", "price": round(price, 2), "action": action,
@@ -131,9 +136,10 @@ def swing_card(t: str, p: dict, price: float, ctx: dict) -> dict:
         "blocked": blocks, "rs_3m": ctx["market"].get(t, {}).get("vs_spy_3m"),
         "earnings": ctx["earnings"].get(t), "earnings_days": e_days,
         "option": {"put_strike": put_strike, "cc_strike": cc_strike,
-                   "put": f"Sell the {put_strike} put, 30 to 45 days, delta {ctx['gate'].get('put_delta') or '0.15 or less'}, "
-                          "credit 1% of the strike or more, no earnings before expiry.",
-                   "cc": f"If you own it: sell the {cc_strike} call (the 2R target), 30 to 45 days, not across earnings."},
+                   "put": (f"Sell the {_k(put_strike)} put (at support), 30 to 45 days, delta {ctx['gate']['put_delta']}, "
+                           "credit 1% of the strike or more, no earnings before expiry." if ctx["gate"].get("puts") else
+                           f"No new puts while the gate is {ctx['gate'].get('color', 'red')}. When it opens: the {_k(put_strike)} put, at support."),
+                   "cc": f"If you own it: sell the {_k(cc_strike)} call (the 2R target), 30 to 45 days, not across earnings."},
         "fundamentals": fundamentals_check(t, ctx["fundamentals"].get(t), v, smart),
         "verdict": (v or {}).get("verdict"),
     }
@@ -152,7 +158,7 @@ def long_card(t: str, p: dict, price: float, ctx: dict) -> dict:
         "ready": True, "blocked": [], "verdict": v.get("verdict"), "verdict_reasons": v.get("reasons", []),
         "thesis_broken_if": v.get("thesis_broken_if"), "earnings": ctx["earnings"].get(t), "earnings_days": e_days,
         "option": {"put_strike": strike,
-                   "put": f"Or get paid to wait: sell the {strike} put, 30 to 45 days"
+                   "put": f"Or get paid to wait: sell the {_k(strike)} put, 30 to 45 days"
                           + (f", delta {ctx['gate']['put_delta']}" if ctx["gate"].get("put_delta") else
                              " (gate is red: only if the S&P 500 is over its 200 day and VIX is over 30, delta 0.15 or less)")
                           + (". Earnings land before expiry: skip the put." if e_days is not None and 0 <= e_days <= PUT_DTE else ".")},
@@ -174,6 +180,15 @@ def void_hits(alerts: list, last_close: dict) -> list[dict]:
                                   f"Delete its trigger alert. If you hold it, the stop rules apply.",
                         "trigger": lvl, "blocked": [], "ready": True})
     return out
+
+
+def summary_line(act: list, ready: list) -> str:
+    free = sum(1 for c in act if not c.get("blocked"))
+    blocked = len(act) - free
+    out = f"{free} to act on today." if free else "Nothing to act on today."
+    if blocked:
+        out += f" {blocked} more triggered but blocked by the gate or a rule."
+    return out + f" {len(ready)} getting close."
 
 
 def build(buypoints: dict, gate: dict, verdicts: dict, market: dict, fundamentals: dict, insiders: list,
@@ -234,7 +249,5 @@ def build(buypoints: dict, gate: dict, verdicts: dict, market: dict, fundamental
         "more_triggered": [c["ticker"] for c in act_sw[ACT_SWINGS:]] + [c["ticker"] for c in act_lt[ACT_LONG:]],
         "more_ready": [c["ticker"] for c in ready[READY_MAX:]],
         "watching": watching,
-        "summary": (f"{len(act)} to act on today" if act else "Nothing to act on today")
-                   + (f", {sum(1 for c in act if c.get('blocked'))} blocked by the gate or a rule" if any(c.get("blocked") for c in act) else "")
-                   + f". {len(ready)} getting close.",
+        "summary": summary_line(act, ready),
     }

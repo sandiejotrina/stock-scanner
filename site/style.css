@@ -362,3 +362,14 @@ ul.plain li { margin: 4px 0; }
 .decision .reason-not { margin: 10px 0 4px; padding: 8px 10px; border-left: 3px solid #c98a00; background: rgba(201, 138, 0, 0.08); }
 .decision details { margin-top: 4px; }
 .warn { color: var(--warn); }
+
+/* Act today */
+.mkt-gate { margin-bottom: 16px; border-left: 4px solid var(--warn); }
+.mkt-gate-green { border-left-color: var(--up); }
+.mkt-gate-red { border-left-color: var(--down); }
+.trade h3 .tk { font-size: 18px; }
+.trade.is-blocked { opacity: .92; }
+.trade .levels { margin-top: 8px; }
+.trade ul.checks { margin: 6px 0 0; padding-left: 18px; }
+.ready-block { margin: 16px 0 8px; }
+.ready-block > summary { cursor: pointer; padding: 8px 0; }

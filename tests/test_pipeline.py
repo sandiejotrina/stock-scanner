@@ -317,3 +317,15 @@ def test_report_accepts_principle_as_string_or_dict():
     assert principle_parts("Pain plus reflection") == ("Pain plus reflection", "")
     assert principle_parts(None) == ("", "")
 
+
+
+def test_report_leads_with_gate_and_act_today():
+    from stockscan.report import act_today_html
+    a = {"gate": {"color": "red", "text": "Correction.", "why": ["SPY under its 50 day."]}, "summary": "Nothing to act on today.",
+         "as_of": "2026-12-01", "act": [], "ready": [{"ticker": "AAA", "setup": "Base breakout", "action": "Set an alert.",
+         "trigger": 100, "stop": 95, "risk_pct": 5, "target_2r": 110, "target_3r": 115, "hold": "2 to 8 weeks",
+         "blocked": ["Market gate is red: no new swings."], "option": {"put": "Sell the 95 put."}, "fundamentals": {"summary": "2 of 3"}}]}
+    html = "".join(act_today_html(a))
+    assert html.index("Market gate: RED") < html.index("Act today") < html.index("Get ready")
+    assert "AAA" in html and "Blocked" in html
+    assert act_today_html(None) == []

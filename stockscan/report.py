@@ -67,6 +67,34 @@ def principle_parts(p) -> tuple[str, str]:
     return str(p or ""), ""
 
 
+def act_today_html(a: dict | None) -> list[str]:
+    """The market gate, then Act today and Get ready, before anything else."""
+    if not a:
+        return []
+    g = a.get("gate") or {}
+    out = [f"<h2>Market gate: {e(str(g.get('color', 'n/a')).upper())}</h2>", f"<p><b>{e(g.get('text'))}</b> "
+           f"{e(' '.join(g.get('why') or []))}</p>", f"<h2>Act today</h2><p>{e(a.get('summary'))} "
+           f"Data as of the {e(a.get('as_of'))} close.</p>"]
+    def card(c):
+        if c.get("kind") == "alert":
+            return f"<li><b>{e(c['ticker'])}</b> ({e(c['setup'])}): {e(c['action'])}</li>"
+        plan = (f"buy point {e(c.get('trigger'))}, zone {e(c.get('zone_low'))} to {e(c.get('zone_high'))}"
+                if c.get("kind") == "long" else
+                f"trigger {e(c.get('trigger'))}, stop {e(c.get('stop'))} ({e(c.get('risk_pct'))}%), "
+                f"targets {e(c.get('target_2r'))} and {e(c.get('target_3r'))}, hold {e(c.get('hold'))}")
+        blocked = f" <b>Blocked:</b> {e(' '.join(c['blocked']))}" if c.get("blocked") else ""
+        return (f"<li><b>{e(c['ticker'])}</b>, {e(c['setup'])}: {e(c['action'])}{blocked}<br>"
+                f"Why: {e(c.get('evidence'))} Plan: {plan}. Option: {e((c.get('option') or {}).get('put'))} "
+                f"Fundamentals: {e((c.get('fundamentals') or {}).get('summary'))}. "
+                f"Earnings: {e(c.get('earnings') or 'no date found')}.</li>")
+    out.append("<ul>" + "".join(card(c) for c in a.get("act") or []) + "</ul>" if a.get("act") else
+               "<p>Nothing to act on today.</p>")
+    if a.get("ready"):
+        out += ["<h3>Get ready (within 2% of a trigger)</h3>",
+                "<ul>" + "".join(card(c) for c in a["ready"]) + "</ul>"]
+    return out
+
+
 def build(day: str | None = None, previous=_previous) -> str:
     """previous(path, day) returns that data file as of the last snapshot, for the NEW highlights."""
     meta = _read("meta.json", {})
@@ -94,6 +122,7 @@ def build(day: str | None = None, previous=_previous) -> str:
            "<p><b>Research, not advice.</b> AI assisted research. Free data can be late or wrong.</p>"]
     whats_new_at = len(out)  # filled in at the end, once every section knows what changed
     news = []
+    out += act_today_html(_read("actions.json", None))
 
     if b:
         out += [f"<h2>Brief: {e(b.get('headline'))}</h2>",

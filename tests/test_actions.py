@@ -26,7 +26,7 @@ def test_triggered_swing_is_act_today_with_full_plan():
     c = a["act"][0]
     assert c["ticker"] == "AAA" and not c["blocked"] and c["target_2r"] == 110 and c["target_3r"] == 115
     assert c["option"]["put_strike"] == 95 and c["option"]["cc_strike"] == 110
-    assert "Buy" in c["action"] and a["summary"].startswith("1 to act on today")
+    assert "Triggered" in c["action"] and a["summary"].startswith("1 to act on today.")
 
 
 def test_red_gate_still_shows_the_card_but_blocks_it():
@@ -85,3 +85,8 @@ def test_one_card_per_name():
 def test_strikes_round_to_listed_increments():
     assert actions.strike_at_or_below(23.7) == 23.5 and actions.strike_at_or_below(187.3) == 185
     assert actions.strike_at_or_above(412.1) == 415
+
+
+def test_summary_counts_only_unblocked_as_actionable():
+    a = run({"AAA": (101, [pt("Base breakout", 100, 95, ready=True)])}, gate=RED)
+    assert a["summary"].startswith("Nothing to act on today. 1 more triggered but blocked")
