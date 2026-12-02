@@ -6,6 +6,10 @@ Method: follow the money, find chokepoints, confirm with insider and Congress bu
 - `research/themes/*.json`: supply chain maps per theme. `research/briefs/*.json`: daily briefs.
 - `research/ROUTINE.md`: what the daily 6am Pacific research run does. Follow it when asked for a brief.
 - `stockscan/`: Python. `update.py` builds `site/data/` (`--offline` skips the network).
+- Trade desk (2026-12-02): `research/PLAYBOOK.md` holds the trading rules. `stockscan/gate.py` (market gate),
+  `patterns.py` and `buypoints.py` (named setup types), `actions.py` (Act today, Get ready, Watching, written to
+  `site/data/actions.json` by the online refresh) and `setup_backtest.py` (5 year backtest per setup type,
+  `research/setup_backtests.json`, re-run monthly).
 - `site/`: static dashboard (plain HTML/CSS/JS), deployed to GitHub Pages by `.github/workflows/refresh.yml`.
 - The repo is public. Never commit account size, holdings or anything personal. `private.json` is gitignored.
 - Tests: `python -m pytest tests` (offline, synthetic data).
