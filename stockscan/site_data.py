@@ -216,12 +216,13 @@ def update_scorecard(setups, verdicts, idx, prices, spy, today, offline, errors)
     brief = _read(latest[0], None) if latest else None
     day = (brief or {}).get("date") or today.isoformat()
     log = sc.log_calls(log, sc.calls_from(day, setups, verdicts, brief, us))
+    log = sc.log_calls(log, sc.calls_from_actions(_read(OUT / "actions.json", None), log))
     if not offline and prices:
         try:
             log = sc.grade(log, prices, spy, today)
         except Exception as e:
             errors.append(f"Scorecard grading: {e}")
-    return {"calls": log, "summary": sc.summary(log), "graded": today.isoformat() if not offline else book.get("graded"),
+    return {"calls": log, "summary": sc.summary(log), "by_setup": sc.by_setup(log), "graded": today.isoformat() if not offline else book.get("graded"),
             "since": min((c["date"] for c in log), default=today.isoformat())}
 
 

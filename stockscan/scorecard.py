@@ -2,6 +2,7 @@
 
 Every call is logged once, the first day it appears, with the numbers at that moment:
 - swing: a breakout setup (entry, stop, 2R target)
+- card: an Act today or Get ready trade card, with its setup type and whether the market gate blocked it
 - put: a cash secured put, from the scanner or the brief (strike, expiry, premium)
 - long: a long term "Buy zone now" verdict (price)
 - signal: a brief signal's bullish and bearish tickers (price)
@@ -31,7 +32,8 @@ def log_calls(log: list[dict], new: list[dict]) -> list[dict]:
     open_keys = {_key(c) for c in log if c.get("status") in (None, "open", "waiting")}
     for c in new:
         if _key(c) not in open_keys:
-            log.append({**c, "status": "open" if c["type"] != "swing" else "waiting"})
+            waiting = c["type"] == "swing" or (c["type"] == "card" and not c.get("entry_fill"))
+            log.append({**c, "status": "waiting" if waiting else "open"})
             open_keys.add(_key(c))
     return log
 
@@ -58,6 +60,8 @@ def grade_swing(c: dict, df: pd.DataFrame) -> dict:
     avg = df["Volume"].rolling(VOL_AVG_DAYS).mean().shift(1)
     bars = _after(df, c["date"])
     fill = trig = None
+    if c.get("entry_fill"):  # an Act today card: it triggered on the close of the day it was logged
+        trig, fill = pd.Timestamp(c["date"]), float(c["entry_fill"])
     for i, (ts, b) in enumerate(bars.iterrows()):
         if trig is None:
             if i >= SWING_WINDOW:
@@ -134,7 +138,7 @@ def grade(log: list[dict], prices: dict, spy: pd.DataFrame | None, today: date) 
         if c.get("status") not in ("open", "waiting") or df is None or len(df) == 0:
             out.append(c)
             continue
-        if c["type"] == "swing":
+        if c["type"] in ("swing", "card"):
             out.append(grade_swing(c, df))
         elif c["type"] == "put":
             out.append(grade_put(c, df, today))
@@ -173,6 +177,46 @@ def summary(log: list[dict]) -> dict:
 def _beat(calls, n):
     xs = [c[f"vs_spy_{n}d"] for c in calls if c.get(f"vs_spy_{n}d") is not None]
     return {"right": sum(x > 0 for x in xs), "of": len(xs)} if xs else None
+
+
+def calls_from_actions(actions: dict | None, log: list[dict]) -> list[dict]:
+    """Every swing trade card (Act today and Get ready), with its setup type and whether the gate blocked it,
+    so the record shows which setups work and whether the gate helped. Logged on the date of the close it used."""
+    if not actions or not actions.get("as_of"):
+        return []
+    day, gate = actions["as_of"], (actions.get("gate") or {}).get("color")
+    done = {(c["ticker"], c.get("side"), c["date"]) for c in log if c["type"] == "card"}
+    out = []
+    for tier in ("act", "ready"):
+        for c in actions.get(tier) or []:
+            if c.get("kind") != "swing" or (c["ticker"], c["setup"], day) in done:
+                continue
+            row = {"type": "card", "ticker": c["ticker"], "side": c["setup"], "date": day, "tier": tier,
+                   "price": c.get("price"), "entry": c["trigger"], "stop": c["stop"], "target_2r": c["target_2r"],
+                   "gate": gate, "blocked": bool(c.get("blocked"))}
+            if tier == "act":
+                row["entry_fill"] = c.get("price")
+            out.append(row)
+    return out
+
+
+def by_setup(log: list[dict]) -> list[dict]:
+    """Record per setup type, split by whether the gate and rules allowed the trade."""
+    def avg(xs):
+        xs = [x for x in xs if x is not None]
+        return round(sum(xs) / len(xs), 2) if xs else None
+    rows = []
+    for setup in sorted({c.get("side") for c in log if c["type"] == "card"}):
+        for allowed in (True, False):
+            cs = [c for c in log if c["type"] == "card" and c.get("side") == setup and c.get("blocked") != allowed]
+            if not cs:
+                continue
+            done = [c for c in cs if c["status"] in ("win", "loss")]
+            rows.append({"setup": setup, "allowed": allowed, "calls": len(cs), "finished": len(done),
+                         "wins": sum(c["status"] == "win" for c in done), "avg_r": avg([c.get("result_r") for c in done]),
+                         "open": sum(c["status"] == "open" for c in cs),
+                         "never_triggered": sum(c["status"] == "never_triggered" for c in cs)})
+    return rows
 
 
 def calls_from(day: str, setups: dict, verdicts: dict, brief: dict | None, us: set) -> list[dict]:

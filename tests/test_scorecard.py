@@ -79,3 +79,24 @@ def test_long_vs_spy_and_no_double_logging():
     g = grade(log, {"L": up}, spy, date(2026, 11, 20))[0]
     assert g["ret_5d"] == 5.0 and g["vs_spy_5d"] == 5.0 and g["status"] == "open"  # 60 day horizon not reached
     assert summary([g])["long"]["beat_spy_5d"] == {"right": 1, "of": 1}
+
+
+def test_act_today_card_is_filled_on_its_log_day_and_recorded_by_setup():
+    from stockscan.scorecard import by_setup, calls_from_actions
+    df = swing_bars([(100, 102, 99, 101.5, 2e6),   # day 56: the card's trigger close (logged this day)
+                     (101, 104, 100, 103, 1e6),
+                     (103, 110, 102, 109, 1e6)])  # closes over the 2R target: win
+    day = str(df.index[55].date())
+    actions = {"as_of": day, "gate": {"color": "green"}, "act": [
+        {"ticker": "X", "kind": "swing", "setup": "Bull flag", "trigger": 101, "stop": 98, "target_2r": 107,
+         "price": 101.5, "blocked": []}], "ready": [
+        {"ticker": "Y", "kind": "swing", "setup": "Base breakout", "trigger": 50, "stop": 47, "target_2r": 56,
+         "price": 49.5, "blocked": ["Market gate is red: no new swings."]}]}
+    log = log_calls([], calls_from_actions(actions, []))
+    assert [c["status"] for c in log] == ["open", "waiting"]
+    assert calls_from_actions(actions, log) == []  # the same close is never logged twice
+    g = grade(log, {"X": df}, None, date(2026, 10, 7))
+    x = next(c for c in g if c["ticker"] == "X")
+    assert x["status"] == "win" and x["fill"] == 101.5
+    rows = {(r["setup"], r["allowed"]): r for r in by_setup(g)}
+    assert rows[("Bull flag", True)]["wins"] == 1 and rows[("Base breakout", False)]["calls"] == 1

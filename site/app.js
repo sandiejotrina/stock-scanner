@@ -858,6 +858,11 @@
       <div class="section-head"><div><h2>Scorecard</h2>
         <p class="muted">Did the dashboard's calls work? Every swing setup, put, long term buy and brief signal is logged the first day it appears and graded against real prices. Bad calls stay on the record. Early results are a small sample: give it a few months before trusting any number.</p></div>
         <span class="small muted">Calls since ${esc(sc.since || "n/a")}. Last graded ${esc(sc.graded || "on the next full price refresh")}.</span></div>
+      <div class="card" style="margin-bottom:16px"><h4>By setup type (trade cards)</h4>
+        ${(sc.by_setup || []).length ? `<div class="table-wrap"><table><thead><tr><th>Setup</th><th>Gate allowed it?</th><th>Cards</th><th>Finished</th><th>Hit target</th><th>Average R</th><th>Open</th><th>Never triggered</th></tr></thead><tbody>
+          ${sc.by_setup.map(r => `<tr><td>${esc(r.setup)}</td><td>${r.allowed ? "Yes" : "No (blocked)"}</td><td>${r.calls}</td><td>${r.finished}</td><td>${r.finished ? `${r.wins} of ${r.finished}` : "n/a"}</td><td>${r.avg_r ?? "n/a"}</td><td>${r.open}</td><td>${r.never_triggered}</td></tr>`).join("")}
+          </tbody></table></div><p class="small muted">Blocked cards are graded too, so you can see whether the gate kept you out of losers.</p>`
+          : `<p class="small muted">Trade cards started on Dec 2, 2026. Results show here as they finish.</p>`}</div>
       <div class="grid g2">
         <div class="card"><h4>Swing setups</h4>
           <p class="big">${s.swing?.finished ? `${s.swing.wins} of ${s.swing.finished} hit the target` : "No finished trades yet"}</p>
