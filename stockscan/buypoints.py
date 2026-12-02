@@ -195,6 +195,11 @@ def setup_name(p: dict) -> str:
 
 def buy_points(df: pd.DataFrame, verdict: dict | None = None) -> dict:
     price = _r(df["Close"].iloc[-1])
+    avg_vol = int(df["Volume"].tail(50).mean()) if "Volume" in df else None
+    return {**_buy_points(df, verdict, price), "avg_volume": avg_vol}
+
+
+def _buy_points(df: pd.DataFrame, verdict: dict | None, price: float) -> dict:
     if (verdict or {}).get("verdict") == "Buyout pending":
         return {"price": price, "points": [], "none": {
             "why": "Agreed buyout: the deal price caps the upside, so the chart levels mean nothing.",

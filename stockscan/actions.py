@@ -10,7 +10,8 @@ verdicts, fundamentals, insider and Congress buying, and the TradingView alert l
 - Watching: everything else. Counted, not listed.
 - The gate decides whether a triggered swing can be taken. A blocked card still shows, marked with the reason, so
   she sees it and the default is to pass.
-- A swing needs leadership (beating the S&P 500 over 3 months) and a stop no wider than 8%. Earnings inside the
+- A swing needs leadership (beating the S&P 500 over 3 months), a stop no wider than 8%, a price of $15 or more
+  and 500,000+ shares a day (her swing rules). Earnings inside the
   setup's hold blocks it.
 
 Each card carries the trade plan (trigger, stop, 2R and 3R targets), the option version (a put strike at support and
@@ -26,6 +27,8 @@ ACT_LONG = 3
 READY_MAX = 10
 READY_PCT = 2.0
 MAX_STOP_PCT = 8.0
+MIN_PRICE = 15.0          # her swing rules (settings.json): no swings under $15
+MIN_AVG_VOLUME = 500_000  # or under 500,000 shares a day (CHEOY traded about 10,000, Dec 2026)
 SWING_EARNINGS_DAYS = 14
 PUT_DTE = 45
 
@@ -239,6 +242,10 @@ def build(buypoints: dict, gate: dict, verdicts: dict, market: dict, fundamental
                     watching += 1
                 continue
             _, _, risk_pct, dist = plan_levels(p, price)
+            liquid = price >= MIN_PRICE and (row.get("avg_volume") or 0) >= MIN_AVG_VOLUME
+            if not liquid:
+                watching += 1
+                continue
             leader = rs is not None and rs > 0
             stop_ok = risk_pct is not None and risk_pct <= MAX_STOP_PCT
             if not (leader and stop_ok):

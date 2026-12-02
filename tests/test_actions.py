@@ -15,7 +15,7 @@ def pt(setup, level, stop, ready=False, kind="Breakout", status="Waiting", **kw)
 
 
 def run(points_by_ticker, gate=GREEN, rs=10, verdicts=None, alerts=None, earnings=None):
-    bp = {"by_ticker": {t: {"price": price, "points": pts} for t, (price, pts) in points_by_ticker.items()}}
+    bp = {"by_ticker": {t: {"price": price, "points": pts, "avg_volume": 2_000_000} for t, (price, pts) in points_by_ticker.items()}}
     market = {t: {"vs_spy_3m": rs} for t in points_by_ticker}
     return actions.build(bp, gate, verdicts or {}, market, {}, [], [], alerts or [], earnings or {},
                          date(2026, 12, 2), "2026-12-01")
@@ -101,10 +101,18 @@ def test_setup_that_lost_money_in_the_backtest_is_blocked_and_history_shown():
     bt = {"by_setup": {"Bull flag": {"all": {"trades": 89, "win_rate": 0.43, "avg_r": -0.07, "profit_factor": 0.89, "enough": True},
                                      "green": {"trades": 45, "avg_r": 0.05}},
                        "Base breakout": {"all": {"trades": 1147, "win_rate": 0.51, "avg_r": 0.16, "profit_factor": 1.32, "enough": True}}}}
-    bp = {"by_ticker": {"AAA": {"price": 101, "points": [pt("Bull flag", 100, 95, ready=True)]},
-                        "BBB": {"price": 101, "points": [pt("Base breakout", 100, 95, ready=True)]}}}
+    bp = {"by_ticker": {"AAA": {"price": 101, "points": [pt("Bull flag", 100, 95, ready=True)], "avg_volume": 2e6},
+                        "BBB": {"price": 101, "points": [pt("Base breakout", 100, 95, ready=True)], "avg_volume": 2e6}}}
     a = actions.build(bp, GREEN, {}, {"AAA": {"vs_spy_3m": 5}, "BBB": {"vs_spy_3m": 5}}, {}, [], [], [], {},
                       date(2026, 12, 2), "2026-12-01", bt)
     by = {c["ticker"]: c for c in a["act"]}
     assert any("lost money" in b for b in by["AAA"]["blocked"]) and not by["BBB"]["blocked"]
     assert "1147 trades" in by["BBB"]["history"] and "In green markets: 45 trades" in by["AAA"]["history"]
+
+
+def test_thin_or_cheap_stocks_never_become_swing_cards():
+    bp = {"by_ticker": {"THIN": {"price": 49.5, "avg_volume": 10_000, "points": [pt("Shakeout reclaim", 48.6, 47.4, ready=True)]},
+                        "CHEAP": {"price": 14.6, "avg_volume": 900_000, "points": [pt("Pullback to support", 14.5, 13.6, ready=True)]}}}
+    a = actions.build(bp, GREEN, {}, {"THIN": {"vs_spy_3m": 5}, "CHEAP": {"vs_spy_3m": 5}}, {}, [], [], [], {},
+                      date(2026, 12, 2), "2026-12-01")
+    assert not a["act"] and a["watching"] == 2
