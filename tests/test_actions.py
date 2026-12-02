@@ -90,3 +90,21 @@ def test_strikes_round_to_listed_increments():
 def test_summary_counts_only_unblocked_as_actionable():
     a = run({"AAA": (101, [pt("Base breakout", 100, 95, ready=True)])}, gate=RED)
     assert a["summary"].startswith("Nothing to act on today. 1 more triggered but blocked")
+
+
+def test_do_not_chase_a_card_already_far_over_its_trigger():
+    c = run({"AAA": (106, [pt("Shakeout reclaim", 100, 98, ready=True)])})["act"][0]
+    assert any("do not chase" in b for b in c["blocked"])
+
+
+def test_setup_that_lost_money_in_the_backtest_is_blocked_and_history_shown():
+    bt = {"by_setup": {"Bull flag": {"all": {"trades": 89, "win_rate": 0.43, "avg_r": -0.07, "profit_factor": 0.89, "enough": True},
+                                     "green": {"trades": 45, "avg_r": 0.05}},
+                       "Base breakout": {"all": {"trades": 1147, "win_rate": 0.51, "avg_r": 0.16, "profit_factor": 1.32, "enough": True}}}}
+    bp = {"by_ticker": {"AAA": {"price": 101, "points": [pt("Bull flag", 100, 95, ready=True)]},
+                        "BBB": {"price": 101, "points": [pt("Base breakout", 100, 95, ready=True)]}}}
+    a = actions.build(bp, GREEN, {}, {"AAA": {"vs_spy_3m": 5}, "BBB": {"vs_spy_3m": 5}}, {}, [], [], [], {},
+                      date(2026, 12, 2), "2026-12-01", bt)
+    by = {c["ticker"]: c for c in a["act"]}
+    assert any("lost money" in b for b in by["AAA"]["blocked"]) and not by["BBB"]["blocked"]
+    assert "1147 trades" in by["BBB"]["history"] and "In green markets: 45 trades" in by["AAA"]["history"]

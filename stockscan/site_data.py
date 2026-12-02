@@ -193,7 +193,8 @@ def build_actions(bp, spy_df, qqq_df, vix, verdicts, market, fundamentals, insid
     gate = market_gate(spy_df, qqq_df, (vix or {}).get("level"))
     alerts = _read(RESEARCH / "alerts.json", [])
     args = (verdicts, market, fundamentals, insiders.get("by_ticker", []), congress.get("by_ticker", []), alerts)
-    first = act.build(bp, gate, *args, {}, today, as_of)
+    bt = _read(RESEARCH / "setup_backtests.json", {})
+    first = act.build(bp, gate, *args, {}, today, as_of, bt)
     names = {c["ticker"] for c in first["act"] + first["ready"] if c.get("kind") != "alert"}
     earnings = {}
     for t in sorted(names):
@@ -202,7 +203,7 @@ def build_actions(bp, spy_df, qqq_df, vix, verdicts, market, fundamentals, insid
                 earnings[t] = str(d)
         except Exception:
             continue
-    return act.build(bp, gate, *args, earnings, today, as_of)
+    return act.build(bp, gate, *args, earnings, today, as_of, bt)
 
 
 def update_scorecard(setups, verdicts, idx, prices, spy, today, offline, errors) -> dict:
@@ -757,6 +758,7 @@ def build(offline: bool = False, quote_ideas: bool = False) -> dict:
         except Exception as e:
             errors.append(f"Buy points: {e}")
     _write("backtests.json", _read(RESEARCH / "backtests.json", {}))
+    _write("setup_backtests.json", _read(RESEARCH / "setup_backtests.json", {}))
     from .cards import build_cards
     cards = build_cards(setups, verdicts, _read(RESEARCH / "analyst_views.json", {}), _read(RESEARCH / "alerts.json", []), today,
                         ranges)

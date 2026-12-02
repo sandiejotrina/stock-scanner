@@ -249,6 +249,12 @@ news, and write the brief.
      The backtest bets 100% of the test account per trade, so its drawdown is far worse than her sizing; never quote
      the drawdown as her risk. A backtest is history, never a reason to size up.
 
+9f6. **Setup backtests (added 2026-12-02).** `research/setup_backtests.json` holds a 5 year backtest of every swing
+   setup type, run the way the cards show them (`python -m stockscan.setup_backtest`, about 5 minutes). Re-run it on
+   the first Saturday of each month and commit the file. Each card shows its setup's line, and a setup that lost money
+   over 20 or more trades is blocked automatically. In the Saturday scorecard signal, compare the live record by setup
+   (`scorecard.json` `by_setup`) with the backtest, and say plainly when a setup stops working live.
+
 9g. **Daily put screen** (she asked for it 2026-10-30; GitHub cannot run it because Massive only works in this
    session). Weekdays, after the data date check. For every name in `site/data/longterm.json` `buy`:
    - drop it if it reports earnings on or before the expiry (`python3 -c "from stockscan.data import company_events;

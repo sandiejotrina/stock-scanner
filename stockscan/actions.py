@@ -109,6 +109,22 @@ def plan_levels(p: dict, price: float) -> tuple[float, float, float | None, floa
     return trigger, stop, risk_pct, dist
 
 
+def history_line(setup: str, ctx: dict) -> str | None:
+    """The setup's 5 year backtest in one plain line: overall, and in markets with today's gate color."""
+    h = (ctx.get("backtests") or {}).get(setup)
+    if not h or not h.get("all"):
+        return None
+    a, color = h["all"], ctx["gate"].get("color")
+    g = h.get(color) or {}
+    line = (f"5 year backtest: {a['trades']} trades, {round(100 * a['win_rate'])}% made money, average {a['avg_r']}R, "
+            f"profit factor {a.get('profit_factor')}.")
+    if g.get("trades"):
+        line += f" In {color} markets: {g['trades']} trades, average {g['avg_r']}R."
+    if not a.get("enough"):
+        line += " Under 20 trades: not proof of anything."
+    return line
+
+
 def swing_card(t: str, p: dict, price: float, ctx: dict) -> dict:
     trigger, stop, risk_pct, dist = plan_levels(p, price)
     p = {**p, "risk_pct": risk_pct}
@@ -119,6 +135,13 @@ def swing_card(t: str, p: dict, price: float, ctx: dict) -> dict:
         blocks.append(g)
     if e_days is not None and 0 <= e_days <= SWING_EARNINGS_DAYS:
         blocks.append(f"Earnings in {e_days} days, inside the hold.")
+    if p["ready"] and (price >= trigger + 2 * (trigger - stop) or price > trigger * 1.05):
+        blocks.append("Already too far over the trigger (past 5% or the 2R target): do not chase.")
+    hist = (ctx.get("backtests") or {}).get(p["setup"]) or {}
+    allh = hist.get("all") or {}
+    if allh.get("enough") and (allh.get("avg_r") or 0) <= 0:
+        blocks.append(f"This setup lost money in the 5 year backtest ({allh['trades']} trades, average "
+                      f"{allh['avg_r']}R). Watch it, do not trade it.")
     if (p.get("risk_pct") or 99) > 6:
         blocks.append(f"Stop is {p['risk_pct']}% away, over the 6% swing limit: smaller size or skip.")
     smart = _smart(t, ctx["insiders"], ctx["congress"])
@@ -142,6 +165,7 @@ def swing_card(t: str, p: dict, price: float, ctx: dict) -> dict:
                    "cc": f"If you own it: sell the {_k(cc_strike)} call (the 2R target), 30 to 45 days, not across earnings."},
         "fundamentals": fundamentals_check(t, ctx["fundamentals"].get(t), v, smart),
         "verdict": (v or {}).get("verdict"),
+        "history": history_line(p["setup"], ctx),
     }
 
 
@@ -192,8 +216,9 @@ def summary_line(act: list, ready: list) -> str:
 
 
 def build(buypoints: dict, gate: dict, verdicts: dict, market: dict, fundamentals: dict, insiders: list,
-          congress: list, alerts: list, earnings: dict, today: date, as_of: str | None = None) -> dict:
-    ctx = {"gate": gate, "verdicts": verdicts, "market": market, "fundamentals": fundamentals, "today": today,
+          congress: list, alerts: list, earnings: dict, today: date, as_of: str | None = None,
+          backtests: dict | None = None) -> dict:
+    ctx = {"gate": gate, "backtests": (backtests or {}).get("by_setup", {}), "verdicts": verdicts, "market": market, "fundamentals": fundamentals, "today": today,
            "earnings": earnings or {}, "insiders": {r["ticker"]: r for r in insiders or []},
            "congress": {r["ticker"]: r for r in congress or []}}
     act_sw, ready, act_lt = [], [], []
