@@ -26,11 +26,23 @@ news, and write the brief.
    Every card already names its setup type (Base breakout, Range breakout, Drop base breakout, Pullback to support,
    Bull flag, Gap hold, Shakeout reclaim, Long term buy point) and carries the plan, the option version and a
    fundamentals check. Your job is to check them, not to invent new ones:
-   - **Confirm each Act today card on TradingView** (budget: about 10 TradingView calls a day in total). One
-     `mcp-tv-get-symbol-data-batch` call for all Act today and the top 5 Get ready names, one
-     `mcp-tv-get-earnings-calendar` call for the same names, and `mcp-tv-get-ohlcv` (1D, last 60 bars) for each Act
-     today name when budget allows. Read the candles with the PLAYBOOK section 7 checklist: closing range, upper wick,
-     gap, volume bar against the 50 day, overhead supply within 10%, the weekly close. Write what you saw in plain words.
+   - **Confirm each Act today card on TradingView.** The connector warns after about 10 calls a day, so spend them
+     in this order and stop when the budget runs out:
+     1. `mcp-tv-get-symbol-data-batch` once, for every Act today and Get ready name (up to 50): close, volume,
+        average_volume_30d_calc. A name it cannot find is "not on TradingView": say so.
+     2. `mcp-tv-run-pine-indicator` with script_id `USER;88224277809f41e4a520d45d79833d3b` ("Money Trail Setup
+        Levels", saved in her account 2026-12-02) on each unblocked Act today swing (at most 3). Its "Breakout pivot"
+        should match the card's trigger and "Volume vs 50 day" the volume rule. If they disagree, say which and why.
+     3. `mcp-tv-get-ohlcv` (1D, 60 bars) for the top unblocked Act today name. Read the candles with the PLAYBOOK
+        section 7 checklist: closing range, upper wick, gap, volume bar against the 50 day, overhead supply within 10%,
+        the weekly close. Write what you saw in plain words.
+     4. `mcp-watchlist-update-watchlist` twice: replace the symbols of "Money Trail: Act today" (id 358186598) and
+        "Money Trail: Get ready" (id 358186599) with today's cards, so her TradingView app shows the same lists.
+        Never touch any other watchlist: they are hers.
+     5. Alerts (9f3) with what is left.
+   - **Earnings dates** come from `actions.json` (Yahoo, looked up for every card by the refresh). The connector's
+     earnings calendar is gone (checked 2026-12-02) and Alpha Vantage returned nothing. For any card you mark "Take it",
+     confirm the date with one web search (the company's investor relations page or Nasdaq) and say the source.
    - **Decide each Act today card:** "Take it", "Pass" or "Wait", with one line why. A card the gate blocks is "Pass"
      unless the gate itself is wrong (then say so and why). Earnings inside the hold is "Pass". A chart that fails a
      must-have line in the checklist is "Pass" or "Wait".
@@ -181,8 +193,7 @@ news, and write the brief.
    SEC, eFD and the filings for those. The connector works only in the brief session, not in GitHub Actions.
 9f2. **Finviz connector (TradingView data), added 2026-11-14.** Tools are `mcp__Finviz__mcp-tv-*`; symbols are
    EXCHANGE:TICKER (NYSE:GD, NASDAQ:ADI, AMEX:SPY). Use it for, every weekday:
-   - **Earnings dates** with `get-earnings-calendar` for every buy list and put screen name (one call for up to 50).
-     It replaces Yahoo `company_events` when that fails with 401. Say "unconfirmed" when `next_date_confirmed` is false.
+   - **Earnings dates:** the connector no longer has an earnings calendar (2026-12-02). See 2a.
    - **The week's macro calendar** with `get-economic-calendar` (min_importance 1): the forecast and the prior for
      each release, so the brief can say what would count as hot or calm before the number comes out.
    - **A chart cross check** with `get-symbol-data-batch` (columns close, volume, average_volume_30d_calc, RSI, SMA50,
