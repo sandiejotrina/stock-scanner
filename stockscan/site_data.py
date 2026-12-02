@@ -185,6 +185,26 @@ def smart_money(ticker: str, insiders: dict, congress: dict, legends: dict) -> l
     return out
 
 
+def build_actions(bp, spy_df, qqq_df, vix, verdicts, market, fundamentals, insiders, congress, today, as_of) -> dict:
+    """Act today, Get ready and the market gate. Earnings dates are looked up only for the shortlist."""
+    from . import actions as act
+    from .data import company_events
+    from .gate import market_gate
+    gate = market_gate(spy_df, qqq_df, (vix or {}).get("level"))
+    alerts = _read(RESEARCH / "alerts.json", [])
+    args = (verdicts, market, fundamentals, insiders.get("by_ticker", []), congress.get("by_ticker", []), alerts)
+    first = act.build(bp, gate, *args, {}, today, as_of)
+    names = {c["ticker"] for c in first["act"] + first["ready"] if c.get("kind") != "alert"}
+    earnings = {}
+    for t in sorted(names):
+        try:
+            if d := company_events(t).get("earnings"):
+                earnings[t] = str(d)
+        except Exception:
+            continue
+    return act.build(bp, gate, *args, earnings, today, as_of)
+
+
 def update_scorecard(setups, verdicts, idx, prices, spy, today, offline, errors) -> dict:
     """Log today's calls, grade open ones when fresh prices are in, and summarize the record."""
     from . import scorecard as sc
@@ -550,7 +570,7 @@ def build(offline: bool = False, quote_ideas: bool = False) -> dict:
     idea_rows = None  # None means keep the last quotes
     filled_by_massive = []
     prices: dict = {}
-    spy_df = None
+    spy_df = qqq_df = None
     fundamentals = _read(OUT / "fundamentals.json", {})
 
     if not offline:
@@ -561,7 +581,7 @@ def build(offline: bool = False, quote_ideas: bool = False) -> dict:
         us = sorted(set(load_universe()) | {t for t, places in idx.items() if tradable(t, places)}
                     | {i["ticker"].upper() for i in ideas} | {t for t in country_tickers(countries) if priceable(t)})
         foreign = sorted(t for t in idx if priceable(t) and t not in us)
-        sym = {t: yahoo_symbol(t) for t in us + foreign + ["SPY"]}
+        sym = {t: yahoo_symbol(t) for t in us + foreign + ["SPY", "QQQ"]}
         sym["^VIX"] = "^VIX"
         try:
             raw = yahoo.load_prices(sorted(set(sym.values())))
@@ -573,6 +593,7 @@ def build(offline: bool = False, quote_ideas: bool = False) -> dict:
                     errors.append(f"Massive closes: {e}")
             prices = {t: raw[s] for t, s in sym.items() if s in raw}
             spy = spy_df = prices.pop("SPY")
+            qqq_df = prices.pop("QQQ", None) if "QQQ" not in us else prices.get("QQQ")
             if (v := prices.pop("^VIX", None)) is not None:
                 vix = vix_status(v, today)
             market = market_status(prices, spy, cfg["swing"])
@@ -727,6 +748,11 @@ def build(offline: bool = False, quote_ideas: bool = False) -> dict:
             for t, row in bp["by_ticker"].items():
                 row["themes"] = sorted({p["theme_name"] for p in idx.get(t, [])})
             _write("buypoints.json", bp)
+            try:
+                _write("actions.json", build_actions(bp, spy_df, qqq_df, vix, verdicts, market, fundamentals,
+                                                     insiders, congress, today, setups.get("as_of")))
+            except Exception as e:
+                errors.append(f"Act today: {e}")
         except Exception as e:
             errors.append(f"Buy points: {e}")
     _write("backtests.json", _read(RESEARCH / "backtests.json", {}))

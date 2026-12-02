@@ -136,7 +136,7 @@ def pullback_point(df: pd.DataFrame) -> dict | None:
     return {"kind": "Pullback", "level": _r(hi), "zone_low": _r(lo), "zone_high": _r(hi), "stop": stop,
             "risk_pct": round(100 * (hi - stop) / hi, 1), "status": status, "ready": ready,
             "distance_pct": max(_pct(price, hi), 0.0) if price >= lo else None,
-            "why": "Uptrend pullback: the 21 day average down to the 50 day.",
+            "why": "Uptrend pullback: the 21 day average down to the 50 day.", "trigger": _r(prev_high),
             "confirm": "A day that closes over the prior day's high inside the zone, with lighter volume on the way down.",
             "volume_drying": drying}
 

@@ -1,0 +1,240 @@
+"""Act today, Get ready, Watching: what needs her attention, front and center.
+
+Inputs are the buy points (every setup on every chart, each with a named setup type), the market gate, the long term
+verdicts, fundamentals, insider and Congress buying, and the TradingView alert list. Rules from research/PLAYBOOK.md:
+
+- Act today: a swing whose trigger fired on the last close (close over the trigger, volume rule met), a long term
+  name at its buy point with a "Buy zone now" verdict, or a void alert whose level the close broke (delete the
+  trigger alert, the setup is dead).
+- Get ready: a swing within 2% under its trigger. Set an alert and check when it fires.
+- Watching: everything else. Counted, not listed.
+- The gate decides whether a triggered swing can be taken. A blocked card still shows, marked with the reason, so
+  she sees it and the default is to pass.
+- A swing needs leadership (beating the S&P 500 over 3 months) and a stop no wider than 8%. Earnings inside the
+  setup's hold blocks it.
+
+Each card carries the trade plan (trigger, stop, 2R and 3R targets), the option version (a put strike at support and
+a covered call strike at the 2R target), and a fundamentals check. Pure functions; earnings dates come in as a dict.
+"""
+from __future__ import annotations
+
+import math
+from datetime import date
+
+ACT_SWINGS = 5
+ACT_LONG = 3
+READY_MAX = 10
+READY_PCT = 2.0
+MAX_STOP_PCT = 8.0
+SWING_EARNINGS_DAYS = 14
+PUT_DTE = 45
+
+
+def strike_step(price: float) -> float:
+    return 0.5 if price < 25 else 1.0 if price < 100 else 2.5 if price < 250 else 5.0
+
+
+def strike_at_or_below(level: float) -> float:
+    step = strike_step(level)
+    return round(math.floor(level / step) * step, 2)
+
+
+def strike_at_or_above(level: float) -> float:
+    step = strike_step(level)
+    return round(math.ceil(level / step) * step, 2)
+
+
+def _days(d, today: date) -> int | None:
+    try:
+        return (date.fromisoformat(str(d)[:10]) - today).days
+    except (TypeError, ValueError):
+        return None
+
+
+def fundamentals_check(t: str, f: dict | None, v: dict | None, smart: list[str]) -> dict:
+    """Swing checklist (PLAYBOOK 5.1) on the data we have. Unknown lines are shown as unknown, not as passes."""
+    f = f or {}
+
+    def line(name, val, ok):
+        return {"name": name, "value": val, "ok": None if val is None else bool(ok)}
+
+    eg, rg = f.get("earnings_growth"), f.get("revenue_growth")
+    q = (v or {}).get("quality") or {}
+    lines = [
+        line("EPS growth 25%+ (latest quarter, year over year)", None if eg is None else f"{round(100 * eg)}%",
+             eg is not None and eg >= 0.25),
+        line("Revenue growth 20%+", None if rg is None else f"{round(100 * rg)}%", rg is not None and rg >= 0.20),
+        line("Operating margin positive", None if f.get("operating_margin") is None else
+             f"{round(100 * f['operating_margin'])}%", (f.get("operating_margin") or 0) > 0),
+        line("Long term quality checks (4 of 5)", f"{q['passed']} of {q['known']}" if q.get("known") else None,
+             q.get("passed", 0) >= 4),
+        {"name": "Insider or Congress buying", "value": "; ".join(smart) if smart else "none", "ok": bool(smart)},
+    ]
+    known = [x for x in lines if x["ok"] is not None]
+    passed = sum(1 for x in known if x["ok"])
+    return {"passed": passed, "known": len(known), "lines": lines,
+            "summary": f"{passed} of {len(known)} known checks pass" + (" (strong)" if passed >= 4 else "")}
+
+
+def _smart(t: str, insiders: dict, congress: dict) -> list[str]:
+    out = []
+    if (i := insiders.get(t)) and i.get("insiders"):
+        out.append(f"{i['insiders']} insider{'s' if i['insiders'] > 1 else ''} bought "
+                   f"(last {i.get('last_trade')})")
+    if (c := congress.get(t)) and (c.get("net_buyers") or 0) > 0:
+        out.append(f"{c['net_buyers']} member{'s' if c['net_buyers'] > 1 else ''} of Congress bought")
+    return out
+
+
+def _gate_block(setup: str, gate: dict) -> str | None:
+    if not gate.get("swings"):
+        return f"Market gate is {gate.get('color', 'red')}: no new swings."
+    allowed = gate.get("setups")
+    if isinstance(allowed, list) and setup not in allowed:
+        return f"Market gate is {gate['color']}: only {' and '.join(allowed).lower()}s are allowed."
+    return None
+
+
+def plan_levels(p: dict, price: float) -> tuple[float, float, float | None, float | None]:
+    """Trigger, stop, stop width in % and distance under the trigger in % (None when at or over it).
+    A pullback's trigger is the prior day's high, not the zone top."""
+    trigger, stop = p.get("trigger") or p["level"], p["stop"]
+    risk_pct = round(100 * (trigger - stop) / trigger, 1) if trigger > stop else None
+    dist = round(100 * (trigger - price) / price, 1) if price < trigger else None
+    return trigger, stop, risk_pct, dist
+
+
+def swing_card(t: str, p: dict, price: float, ctx: dict) -> dict:
+    trigger, stop, risk_pct, dist = plan_levels(p, price)
+    p = {**p, "risk_pct": risk_pct}
+    risk = trigger - stop
+    e_days = _days(ctx["earnings"].get(t), ctx["today"])
+    blocks = []
+    if g := _gate_block(p["setup"], ctx["gate"]):
+        blocks.append(g)
+    if e_days is not None and 0 <= e_days <= SWING_EARNINGS_DAYS:
+        blocks.append(f"Earnings in {e_days} days, inside the hold.")
+    if (p.get("risk_pct") or 99) > 6:
+        blocks.append(f"Stop is {p['risk_pct']}% away, over the 6% swing limit: smaller size or skip.")
+    smart = _smart(t, ctx["insiders"], ctx["congress"])
+    v = ctx["verdicts"].get(t)
+    put_strike = strike_at_or_below(stop + 0.01)
+    cc_strike = strike_at_or_above(trigger + 2 * risk)
+    action = (f"Buy: closed over {trigger}. Buy range up to {round(trigger * 1.05, 2)}." if p["ready"]
+              else f"Set an alert at {trigger}. Buy only on {p.get('confirm', 'a close over it').rstrip('.').lower()}.")
+    return {
+        "ticker": t, "setup": p["setup"], "kind": "swing", "price": round(price, 2), "action": action,
+        "status": p["status"], "evidence": p.get("why"), "confirm": p.get("confirm"), "hold": p.get("hold"),
+        "trigger": trigger, "stop": stop, "risk_pct": p.get("risk_pct"),
+        "target_2r": round(trigger + 2 * risk, 2), "target_3r": round(trigger + 3 * risk, 2),
+        "distance_pct": dist, "ready": bool(p["ready"]),
+        "blocked": blocks, "rs_3m": ctx["market"].get(t, {}).get("vs_spy_3m"),
+        "earnings": ctx["earnings"].get(t), "earnings_days": e_days,
+        "option": {"put_strike": put_strike, "cc_strike": cc_strike,
+                   "put": f"Sell the {put_strike} put, 30 to 45 days, delta {ctx['gate'].get('put_delta') or '0.15 or less'}, "
+                          "credit 1% of the strike or more, no earnings before expiry.",
+                   "cc": f"If you own it: sell the {cc_strike} call (the 2R target), 30 to 45 days, not across earnings."},
+        "fundamentals": fundamentals_check(t, ctx["fundamentals"].get(t), v, smart),
+        "verdict": (v or {}).get("verdict"),
+    }
+
+
+def long_card(t: str, p: dict, price: float, ctx: dict) -> dict:
+    v = ctx["verdicts"].get(t) or {}
+    smart = _smart(t, ctx["insiders"], ctx["congress"])
+    strike = strike_at_or_below(p["level"])
+    e_days = _days(ctx["earnings"].get(t), ctx["today"])
+    return {
+        "ticker": t, "setup": "Long term buy point", "kind": "long", "price": round(price, 2),
+        "action": f"Buy a first piece near {p['level']}. Add more only at the zone bottom ({p['zone_low']}).",
+        "status": p["status"], "evidence": p.get("why"), "confirm": p.get("confirm"), "hold": p.get("hold"),
+        "trigger": p["level"], "zone_low": p["zone_low"], "zone_high": p["zone_high"], "stop": p["stop"],
+        "ready": True, "blocked": [], "verdict": v.get("verdict"), "verdict_reasons": v.get("reasons", []),
+        "thesis_broken_if": v.get("thesis_broken_if"), "earnings": ctx["earnings"].get(t), "earnings_days": e_days,
+        "option": {"put_strike": strike,
+                   "put": f"Or get paid to wait: sell the {strike} put, 30 to 45 days"
+                          + (f", delta {ctx['gate']['put_delta']}" if ctx["gate"].get("put_delta") else
+                             " (gate is red: only if the S&P 500 is over its 200 day and VIX is over 30, delta 0.15 or less)")
+                          + (". Earnings land before expiry: skip the put." if e_days is not None and 0 <= e_days <= PUT_DTE else ".")},
+        "fundamentals": fundamentals_check(t, ctx["fundamentals"].get(t), v, smart),
+        "rs_3m": ctx["market"].get(t, {}).get("vs_spy_3m"),
+    }
+
+
+def void_hits(alerts: list, last_close: dict) -> list[dict]:
+    out = []
+    for a in alerts or []:
+        t, lvl, kind = str(a.get("ticker", "")).upper(), a.get("level"), str(a.get("kind", ""))
+        c = last_close.get(t)
+        if c is None or lvl is None:
+            continue
+        if "cross down" in kind and c < lvl:
+            out.append({"ticker": t, "kind": "alert", "setup": "Void level broken", "price": round(c, 2),
+                        "action": f"Closed at {round(c, 2)}, under the {lvl} void level: the setup is dead. "
+                                  f"Delete its trigger alert. If you hold it, the stop rules apply.",
+                        "trigger": lvl, "blocked": [], "ready": True})
+    return out
+
+
+def build(buypoints: dict, gate: dict, verdicts: dict, market: dict, fundamentals: dict, insiders: list,
+          congress: list, alerts: list, earnings: dict, today: date, as_of: str | None = None) -> dict:
+    ctx = {"gate": gate, "verdicts": verdicts, "market": market, "fundamentals": fundamentals, "today": today,
+           "earnings": earnings or {}, "insiders": {r["ticker"]: r for r in insiders or []},
+           "congress": {r["ticker"]: r for r in congress or []}}
+    act_sw, ready, act_lt = [], [], []
+    watching = 0
+    last_close = {}
+    for t, row in (buypoints.get("by_ticker") or {}).items():
+        price = row.get("price")
+        if price is None:
+            continue
+        last_close[t] = price
+        rs = market.get(t, {}).get("vs_spy_3m")
+        for p in row.get("points") or []:
+            if p["kind"] == "Long term":
+                v = verdicts.get(t) or {}
+                if p.get("ready") and p["status"].startswith("At the buy point") and v.get("verdict") == "Buy zone now":
+                    act_lt.append(long_card(t, p, price, ctx))
+                else:
+                    watching += 1
+                continue
+            _, _, risk_pct, dist = plan_levels(p, price)
+            leader = rs is not None and rs > 0
+            stop_ok = risk_pct is not None and risk_pct <= MAX_STOP_PCT
+            if not (leader and stop_ok):
+                watching += 1
+                continue
+            in_play = p["kind"] != "Pullback" or p["status"].startswith("In the zone")
+            if p.get("ready"):
+                act_sw.append(swing_card(t, p, price, ctx))
+            elif in_play and dist is not None and dist <= READY_PCT:
+                ready.append(swing_card(t, p, price, ctx))
+            else:
+                watching += 1
+    key = lambda c: (bool(c["blocked"]), -(c.get("rs_3m") or 0))
+    act_sw.sort(key=key)
+    ready.sort(key=lambda c: (bool(c["blocked"]), c.get("distance_pct") or 99))
+    act_lt.sort(key=lambda c: -(c.get("rs_3m") or 0))
+    def one_per_name(cards):
+        seen, out = set(), []
+        for c in cards:
+            if c["ticker"] not in seen:
+                seen.add(c["ticker"])
+                c["also_fits"] = [x["setup"] for x in cards if x["ticker"] == c["ticker"] and x is not c]
+                out.append(c)
+        return out
+
+    act_sw, ready, act_lt = one_per_name(act_sw), one_per_name(ready), one_per_name(act_lt)
+    acting = {c["ticker"] for c in act_sw}
+    ready = [c for c in ready if c["ticker"] not in acting]
+    voids = void_hits(alerts, last_close)
+    act = voids + act_sw[:ACT_SWINGS] + act_lt[:ACT_LONG]
+    return {
+        "as_of": as_of, "gate": gate, "act": act, "ready": ready[:READY_MAX],
+        "more_triggered": [c["ticker"] for c in act_sw[ACT_SWINGS:]] + [c["ticker"] for c in act_lt[ACT_LONG:]],
+        "more_ready": [c["ticker"] for c in ready[READY_MAX:]],
+        "watching": watching,
+        "summary": (f"{len(act)} to act on today" if act else "Nothing to act on today")
+                   + (f", {sum(1 for c in act if c.get('blocked'))} blocked by the gate or a rule" if any(c.get("blocked") for c in act) else "")
+                   + f". {len(ready)} getting close.",
+    }

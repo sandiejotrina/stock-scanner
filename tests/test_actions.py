@@ -1,0 +1,87 @@
+"""Act today, Get ready, Watching."""
+from datetime import date
+
+from stockscan import actions
+
+GREEN = {"color": "green", "swings": True, "puts": True, "setups": "all", "put_delta": "0.20 to 0.30"}
+RED = {"color": "red", "swings": False, "puts": False, "setups": [], "put_delta": None}
+YELLOW = {"color": "yellow", "swings": True, "puts": True, "setups": ["Base breakout", "Gap hold"],
+          "put_delta": "0.15 to 0.20"}
+
+
+def pt(setup, level, stop, ready=False, kind="Breakout", status="Waiting", **kw):
+    return {"kind": kind, "setup": setup, "level": level, "stop": stop, "ready": ready, "status": status,
+            "why": "test", "confirm": "A close over it on 1.5x volume.", "hold": "2 to 8 weeks", **kw}
+
+
+def run(points_by_ticker, gate=GREEN, rs=10, verdicts=None, alerts=None, earnings=None):
+    bp = {"by_ticker": {t: {"price": price, "points": pts} for t, (price, pts) in points_by_ticker.items()}}
+    market = {t: {"vs_spy_3m": rs} for t in points_by_ticker}
+    return actions.build(bp, gate, verdicts or {}, market, {}, [], [], alerts or [], earnings or {},
+                         date(2026, 12, 2), "2026-12-01")
+
+
+def test_triggered_swing_is_act_today_with_full_plan():
+    a = run({"AAA": (101, [pt("Base breakout", 100, 95, ready=True)])})
+    c = a["act"][0]
+    assert c["ticker"] == "AAA" and not c["blocked"] and c["target_2r"] == 110 and c["target_3r"] == 115
+    assert c["option"]["put_strike"] == 95 and c["option"]["cc_strike"] == 110
+    assert "Buy" in c["action"] and a["summary"].startswith("1 to act on today")
+
+
+def test_red_gate_still_shows_the_card_but_blocks_it():
+    c = run({"AAA": (101, [pt("Base breakout", 100, 95, ready=True)])}, gate=RED)["act"][0]
+    assert c["blocked"] and "no new swings" in c["blocked"][0]
+
+
+def test_yellow_gate_blocks_setups_it_does_not_allow():
+    a = run({"AAA": (101, [pt("Bull flag", 100, 95, ready=True)]),
+             "BBB": (101, [pt("Base breakout", 100, 95, ready=True)])}, gate=YELLOW)
+    by = {c["ticker"]: c for c in a["act"]}
+    assert by["AAA"]["blocked"] and not by["BBB"]["blocked"]
+
+
+def test_get_ready_within_2_percent_and_watching_beyond():
+    a = run({"NEAR": (99, [pt("Base breakout", 100, 95)]), "FAR": (90, [pt("Base breakout", 100, 95)])})
+    assert [c["ticker"] for c in a["ready"]] == ["NEAR"] and a["watching"] == 1 and not a["act"]
+
+
+def test_laggards_and_wide_stops_stay_off_the_list():
+    assert not run({"AAA": (101, [pt("Base breakout", 100, 95, ready=True)])}, rs=-5)["act"]
+    assert not run({"AAA": (101, [pt("Base breakout", 100, 90, ready=True)])})["act"]  # 10% stop
+
+
+def test_earnings_inside_the_hold_blocks_a_swing():
+    c = run({"AAA": (101, [pt("Base breakout", 100, 95, ready=True)])}, earnings={"AAA": "2026-12-10"})["act"][0]
+    assert any("Earnings in 8 days" in b for b in c["blocked"])
+
+
+def test_pullback_trigger_is_the_prior_day_high_and_needs_the_zone():
+    p = pt("Pullback to support", 105, 95, kind="Pullback", status="In the zone. Buy on a close over 100.5.",
+           trigger=100.5)
+    a = run({"AAA": (99.8, [p])})
+    assert a["ready"] and a["ready"][0]["trigger"] == 100.5
+    p2 = {**p, "status": "Waiting for a pullback: 3% over the top of the zone."}
+    assert not run({"AAA": (99.8, [p2])})["ready"]
+
+
+def test_long_term_buy_point_needs_buy_zone_now():
+    p = pt("Long term buy point", 50, 45, ready=True, kind="Long term", status="At the buy point.",
+           zone_low=48, zone_high=55)
+    assert run({"AAA": (50.5, [p])}, verdicts={"AAA": {"verdict": "Buy zone now"}})["act"][0]["kind"] == "long"
+    assert not run({"AAA": (50.5, [p])}, verdicts={"AAA": {"verdict": "Wait"}})["act"]
+
+
+def test_broken_void_level_is_act_today():
+    a = run({"AAA": (94, [])}, alerts=[{"ticker": "AAA", "level": 95, "kind": "void, cross down"}])
+    assert a["act"][0]["setup"] == "Void level broken"
+
+
+def test_one_card_per_name():
+    a = run({"AAA": (99, [pt("Base breakout", 100, 95), pt("Bull flag", 99.5, 95)])})
+    assert len(a["ready"]) == 1 and a["ready"][0]["also_fits"]
+
+
+def test_strikes_round_to_listed_increments():
+    assert actions.strike_at_or_below(23.7) == 23.5 and actions.strike_at_or_below(187.3) == 185
+    assert actions.strike_at_or_above(412.1) == 415
