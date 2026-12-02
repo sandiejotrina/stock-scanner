@@ -83,3 +83,9 @@ def test_six_distribution_days_are_red():
 
 def test_weaker_index_sets_the_gate():
     assert market_gate(idx(steady_up()), correction(0.005))["color"] == "red"
+
+
+def test_gate_names_the_levels_to_watch():
+    ix = market_gate(correction(0.005))["indexes"][0]
+    assert ix["trend"] and any("Correction low to hold" in w for w in ix["watch"])
+    assert any("50 day" in w for w in ix["watch"]) and ix["from_high_pct"] < 0

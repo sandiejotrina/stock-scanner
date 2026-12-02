@@ -20,6 +20,8 @@ from __future__ import annotations
 
 import pandas as pd
 
+from .indicators import swing_structure
+
 DIST_DROP = -0.002
 DIST_WINDOW = 25
 DIST_EXPIRE = 0.05
@@ -134,12 +136,26 @@ def index_gate(df: pd.DataFrame, name: str, vix: float | None = None) -> dict:
         if vix is not None and vix >= VIX_GREEN_MAX:
             yellow.append(f"VIX at {vix}")
     color = "red" if red else "yellow" if yellow else "green"
+    s200 = float(close.rolling(200).mean().iloc[-1])
+    s200_up = float(close.rolling(200).mean().iloc[-1]) > float(close.rolling(200).mean().iloc[-21])
+    st = swing_structure(df) or {}
+    hi52 = float(df["High"].tail(252).max())
+    trend = ("Downtrend: lower highs and lower lows" if st.get("lower_highs_lows") else
+             "Uptrend" if price > s50.iloc[-1] > s200 and slope_up else
+             "Below its 200 day" if price < s200 else "Mixed: between its moving averages")
+    watch = [f"Support: the 200 day at {round(s200, 2)} ({'rising' if s200_up else 'falling'})" if price > s200 else
+             f"Resistance: the 200 day at {round(s200, 2)} ({'rising' if s200_up else 'falling'})",
+             f"Resistance: the 50 day at {round(float(s50.iloc[-1]), 2)}" if not above50 else
+             f"Support: the 50 day at {round(float(s50.iloc[-1]), 2)}",
+             f"Correction low to hold: {ft['low']} ({ft['low_date']})" if ft["correction"] else None,
+             f"Last swing high to clear for a higher high: {st['high_last']}" if st.get("high_last") else None]
     reasons = red or yellow
     why = (f"{name}: " + "; ".join(reasons) + "." if reasons else
            f"{name}: over its 21 and 50 day, 50 day rising, {len(dist)} distribution days.")
     return {"index": name, "color": color, "why": why, "price": round(price, 2),
             "sma50": round(float(s50.iloc[-1]), 2), "ema21": round(e21, 2), "distribution_days": dist,
-            "rally": ft, "as_of": str(df.index[-1].date())}
+            "rally": ft, "as_of": str(df.index[-1].date()), "sma200": round(s200, 2), "trend": trend,
+            "from_high_pct": round(100 * (price / hi52 - 1), 1), "watch": [w for w in watch if w]}
 
 
 def market_gate(spy: pd.DataFrame, qqq: pd.DataFrame | None = None, vix: float | None = None) -> dict:

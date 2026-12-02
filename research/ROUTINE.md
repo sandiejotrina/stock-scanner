@@ -76,34 +76,34 @@ news, and write the brief.
    - Rising price on falling volume over weeks, or heavy volume on down days, is a warning. Say so.
    - Momentum: favor names beating SPY over 3 and 6 months. A setup lagging SPY is a pass, however good the story.
    - Put the volume read in `actions.swing` for every name you mention, with the shares needed to confirm.
-   - TrendSpider alerts with a volume condition beat price only alerts. Say which kind fired.
+   - Alerts with a volume condition beat price only alerts. Say which kind fired.
    - **Smart money on setups.** Each setup in `setups.json` carries `smart` (insider buys, Congress, great minds).
      When a setup also has insider buying, a Congress leader buy, or a great investor buying, say so first in
      `actions.swing` or `actions.options`: it is the strongest kind of setup on this dashboard. Say how old the
      filing is. If smart money is selling a setup, warn.
 4b. **Her inbox, filtered.** Search her Gmail for the last 24 hours (use `newer_than:1d`). She wants the
    signal, not a data dump. Read in this order:
-   - **Always read:** TrendSpider scanner emails (`from:trendspider.com`). The plain text lists current and
-     dropped names together, so trust the subject's "N found / added" counts and read the HTML colors (blue new,
-     black kept, red dropped) when it matters. Simply Wall St (`from:simplywall.st`, her watchlist news). ARK daily
+   - **Always read:** TradingView alert emails (`from:tradingview.com`): which of our "Money Trail:" alerts fired.
+     She replaced TrendSpider with TradingView on 2026-12-02: ignore any leftover TrendSpider emails, and do not
+     count them. Simply Wall St (`from:simplywall.st`, her watchlist news). ARK daily
      trades (`from:arkfunds.com`, smart money).
    - **Read for facts, then verify elsewhere:** CNBC Pro, Investor's Business Daily, market recap newsletters.
-   - Count only market emails in `inbox.scanned` (TrendSpider, Simply Wall St, ARK, market newsletters and recaps),
+   - Count only market emails in `inbox.scanned` (TradingView alerts, Simply Wall St, ARK, market newsletters and recaps),
      not every email the search returned. (2026-10)
-   - Her TrendSpider list named "Own-It List" implies ownership: always call it "long term scan". (2026-10)
+   - Any list of hers named "Own-It List" implies ownership: always call it "long term scan". (2026-10)
    - **Ignore:** brokerage "portfolio digest" emails (for example Seeking Alpha portfolio digests), stock promotion and teaser emails ("this $14 stock", "free report", "man who predicted",
      anything from analystratings.net, behindthemarkets.com or similar), shopping, real estate, jobs, banking and
      brokerage statements, and anything personal.
    An email makes the brief only if it passes at least one test:
    1. It touches a name already on the Lineup, a theme, a swing or put setup, or a buy zone verdict.
-   2. A TrendSpider hit overlaps with insider or leader buying, a theme chokepoint, or a buy zone. Overlap is the
+   2. A TradingView alert or screener hit overlaps with insider or leader buying, a theme chokepoint, or a buy zone. Overlap is the
       point; a scanner hit alone is not.
    3. It changes something she should do today: an entry, a stop, a roll, an earnings date inside a position's window.
    4. It is a big fact the news search missed and you could confirm it.
    Keep at most 5 items. Mark each `act` (do something today) or `watch`. Each needs a plain "Do:" line. If nothing
    passes, say so; an empty day is a good day. **The repo is public:** never mention balances, statements,
    positions, account numbers, personal email or who she corresponds with. Simply Wall St "My Portfolio" emails reveal what she owns: use them to decide what matters, but only show a portfolio ticker if it is already on the dashboard, label the source "News", and never say or imply she owns it. Do not quote paid newsletters; state the
-   fact in your own words and verify it. Naming her TrendSpider scanner is fine. Her "MT" scanners (MT Swing Setup and any others starting with MT) mirror the dashboard rules: report where they agree with the dashboard and, more usefully, where they disagree.
+   fact in your own words and verify it. The scanner second opinion is now the TradingView screener (9f2, presets `breakout_with_volume` and `pullback_with_reversal`): report where it agrees with the dashboard and, more usefully, where it disagrees. (TrendSpider and its "MT" scanners were dropped 2026-12-02.)
 4c. **No reruns.** Read yesterday's brief before writing. Every signal must be about something that happened
    in the last 24 to 72 hours. A story already in yesterday's brief comes back only if there is a new fact, and then
    it gets `"is_new": false` and `"since_yesterday": "the one new fact"`. Brand new stories get `"is_new": true`.
@@ -198,7 +198,7 @@ news, and write the brief.
      each release, so the brief can say what would count as hot or calm before the number comes out.
    - **A chart cross check** with `get-symbol-data-batch` (columns close, volume, average_volume_30d_calc, RSI, SMA50,
      SMA200, Recommend.All) for the signal and buy list names, and the screener presets `breakout_with_volume` and
-     `pullback_with_reversal` as a second opinion next to TrendSpider. Where it disagrees with the dashboard, say so.
+     `pullback_with_reversal` as the scanner second opinion (it replaced TrendSpider). Where it disagrees with the dashboard, say so.
    - **Analyst consensus** with `get-forecasts` for any name the brief recommends acting on: targets and the
      buy/hold/sell split, labeled as analyst opinion, never as our verdict.
    Limits: Massive stays the source of record for closes and volume ratios; this connector has no option prices, so
@@ -346,6 +346,13 @@ news, and write the brief.
   levels, or "Nothing to act on today"), then the market gate in one line, then the headline, the three most
   important signals, her filtered inbox items, then the links (her private link and the repo). Lead with what to do,
   not with process.
+- **No group bans (2026-12-02).** A great business in a falling group is judged on its own chart, never banned
+  because its group is down. It is a buy only when its verdict is "Buy zone now" (price in the zone and the chart
+  checks pass) or it reaches a Long term buy point. Lower highs and lower lows, or a falling 200 day, means wait, and
+  the card says what would change it (a higher low, then a close over the last swing high). Say the group's trend as
+  context in the brief, not as a rule.
+- **Index read every day.** The gate in `actions.json` carries each index's trend, distance from its high and the
+  levels to watch (200 day, 50 day, correction low, last swing high). Use those numbers in the gate line.
 - **Long term list is weekly.** Weekdays mention long term names only when one is an Act today card (at its buy
   point with a "Buy zone now" verdict). Saturday's brief reviews the whole long term buy list in `actions.long_term`:
   what moved into or out of the buy zone this week, and which names have a put strike worth selling next week.
@@ -404,7 +411,7 @@ news, and write the brief.
   "calendar": [{"date": "YYYY-MM-DD", "event": "", "why_it_matters": ""}],
   "inbox": {
     "scanned": 42, "kept": 3,
-    "items": [{"priority": "act | watch", "source": "TrendSpider: The Entry Timer", "tickers": ["MSFT"],
+    "items": [{"priority": "act | watch", "source": "TradingView: Money Trail alert", "tickers": ["MSFT"],
                "what": "one or two sentences: what fired and why it matters to her list", "action": "plain next step"}],
     "skipped": "one line on what was ignored, e.g. 31 promotional pitches, 6 recaps with nothing new"
   },

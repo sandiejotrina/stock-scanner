@@ -183,7 +183,9 @@
     return `<div class="card mkt-gate mkt-gate-${esc(g.color)}">
       <div class="chips">${chip(`Market gate: ${g.color}`, GATE_TONE[g.color] || "warn")}</div>
       <p style="margin:8px 0 4px"><b>${esc(g.text)}</b></p>
-      <p class="small muted" style="margin:0">${(g.why || []).map(esc).join(" ")}</p></div>`;
+      <p class="small muted" style="margin:0">${(g.why || []).map(esc).join(" ")}</p>
+      <div class="grid g2" style="margin-top:10px">${(g.indexes || []).map(ix => `<div class="small"><b>${esc(ix.index)}</b> ${esc(ix.price)} · ${esc(ix.trend || "")}${ix.from_high_pct != null ? ` · ${esc(ix.from_high_pct)}% from its high` : ""}
+        <ul class="checks">${(ix.watch || []).map(w => `<li>${esc(w)}</li>`).join("")}</ul></div>`).join("")}</div></div>`;
   }
   function planLevels(c) {
     const cell = (n, v) => v == null ? "" : `<div class="level"><div class="n">${esc(n)}</div><div class="v">${esc(v)}</div></div>`;
