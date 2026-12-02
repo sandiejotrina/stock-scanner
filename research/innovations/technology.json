@@ -1,7 +1,7 @@
 {
  "id": "technology",
  "industry": "Technology",
- "updated": "2026-11-07",
+ "updated": "2026-12-02",
  "summary": "Most new tech money is still AI infrastructure, and the floor is still rising: Meta narrowed 2026 capex to $135 to $145 billion and TSMC guided Q4 revenue to $52.3 to $54.3 billion. What changed in October is how it is paid for: Meta had negative free cash flow in Q3 and is creating a non voting share class to raise money, and every AI report on Oct 21 was sold. The fastest growth is still in inference chips (Broadcom AI chip revenue up 221% y/y) and in parts that are sold out, namely advanced packaging and optics (Nokia AI and cloud sales up 123%). Quantum computing runs on government and equity money (IonQ raised about $2 billion in October), but revenue is still small. Edge AI devices ship in volume (AI PCs are over half of 2026 PC shipments) yet people rarely use the on-device AI.",
  "innovations": [
   {
@@ -32,8 +32,8 @@
    ],
    "bottleneck": "TSMC leading-edge wafers and CoWoS packaging plus HBM memory. TSMC, SK hynix, Samsung and Micron control them, and NVIDIA booked about 60% of 2026 CoWoS.",
    "next_milestone": {
-    "event": "Cerebras Q3 (Nov 12), Nvidia Q3 fiscal 2027 (Yahoo calendar Nov 17, may be an estimate) and Broadcom Q4 fiscal 2026 (Dec 9): do AI orders still rise after the November chip selloff",
-    "timing": "Nov 12 to Dec 9, 2026"
+    "event": "Broadcom Q4 fiscal 2026 report and AI revenue guide (Dec 9), after Marvell's Dec 1 report was sold despite a higher outlook",
+    "timing": "Dec 9, 2026"
    },
    "thesis_broken_if": "Hyperscaler 2027 capex guides come in flat or down while token prices keep falling, which would mean usage is not growing fast enough to pay for the chips.",
    "stocks": [
@@ -196,7 +196,7 @@
    ],
    "bottleneck": "Error correction and qubit quality, plus specialty supply: dilution refrigerators, lasers, and quantum-grade foundry capacity (IBM and GlobalFoundries are building US quantum foundries with Commerce money).",
    "next_milestone": {
-    "event": "IBM demonstration of scientific quantum advantage and a fault-tolerant module, as promised for 2026",
+    "event": "Outside checks of IBM's July 2026 quantum advantage claims on the community Quantum Advantage Tracker; IBM's goal is community confirmed advantage by end of 2026",
     "timing": "by end of 2026"
    },
    "thesis_broken_if": "IBM misses its 2026 advantage and fault-tolerant module goals and DARPA cuts teams at the next stage, which would push useful machines well past 2030.",
@@ -336,7 +336,7 @@
    ],
    "bottleneck": "Indium phosphide lasers (EML and CW) and fiber. Lumentum and Coherent dominate lasers, Corning dominates fiber, and TSMC's COUPE packaging is needed for NVIDIA CPO.",
    "next_milestone": {
-    "event": "Approvals for the signed Marvell and Lumentum deal (closing expected early 2028); volume shipments of NVIDIA Spectrum-X Photonics CPO switches",
+    "event": "Regulatory approvals for the Marvell and Lumentum deal (Marvell now says it may close ahead of early 2028); volume shipments of NVIDIA Spectrum-X Photonics CPO switches",
     "timing": "2027 to early 2028"
    },
    "thesis_broken_if": "Copper (active electrical cables) keeps winning short links in Rubin and Kyber racks and CPO volume slips past 2028.",
@@ -866,6 +866,34 @@
     "LITE"
    ],
    "for_you": "No buy or put in MRVL or LITE. A wide deal gap says the market doubts the deal or Marvell's price; it is not free money while the closing is more than a year away."
+  },
+  {
+   "date": "2026-12-02",
+   "innovation": "co-packaged-optics",
+   "what": "Marvell raised its fiscal 2028 revenue outlook to more than $22 billion from $20 billion and said the Lumentum deal may close ahead of its early 2028 target, but the stock fell about 7% premarket Dec 2 on doubts about the deal (Yahoo Finance; CNBC). The stage does not change.",
+   "tickers": [
+    "MRVL",
+    "LITE"
+   ],
+   "bullish": [],
+   "bearish": [
+    "MRVL",
+    "LITE"
+   ],
+   "for_you": "No buy or put in MRVL or LITE. A falling Marvell price shrinks what Lumentum holders get, so the deal gap can widen further."
+  },
+  {
+   "date": "2026-12-02",
+   "innovation": "quantum-computing",
+   "what": "IBM announced three quantum advantage demonstrations with partners on July 30, 2026 (University of Chicago with 70 logical qubits, Qedma, Algorithmiq), with circuits posted for outside testing on a public tracker (IBM newsroom; The Quantum Insider). These are claims under review, not proven commercial advantage, so the stage stays pilot.",
+   "tickers": [
+    "IBM"
+   ],
+   "bullish": [
+    "IBM"
+   ],
+   "bearish": [],
+   "for_you": "No action. IBM has no buy verdict here. Watch whether outside researchers confirm or beat the claims with classical computers by year end."
   }
  ],
  "sources": [
@@ -888,6 +916,14 @@
   {
    "title": "CNBC: Marvell to buy Lumentum in $115 billion deal (Nov 2, 2026)",
    "url": "https://www.cnbc.com/2026/11/02/marvell-to-buy-lumentum-in-115-billion-deal-in-ai-data-center-bet-.html"
+  },
+  {
+   "title": "IBM newsroom: IBM and the University of Chicago demonstrate quantum advantage (Jul 30, 2026)",
+   "url": "https://newsroom.ibm.com/2026-07-30-ibm-and-the-university-of-chicago-demonstrate-quantum-advantage,-establishing-trusted-quantum-computation-on-logical-circuits"
+  },
+  {
+   "title": "Yahoo Finance: Marvell shares fall 7% as Lumentum acquisition concerns overshadow record revenue",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-shares-fall-7-lumentum-114716596.html"
   }
  ]
 }

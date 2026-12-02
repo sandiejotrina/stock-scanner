@@ -1,0 +1,423 @@
+{
+  "date": "2026-12-02",
+  "headline": "The rally meets a wall before the open: Nasdaq futures are down about 1% as Brent nears $95, the 10 year holds near 5.07% and Marvell slides, so the gate stays red.",
+  "gate": {
+    "color": "red",
+    "text": "Correction. No new swings and no new puts. Long term buys only in small pieces at buy points.",
+    "agree": "yes. The S&P 500 (739.05) is under its falling 50 day (755.94) but held its rising 200 day (731.58), with 8 distribution days and no follow through day on day 6 of the rally. The Nasdaq 100 (670.01) is under both its 50 day (703.04) and 200 day (683.39). Futures point lower this morning, so a follow through day is not likely today. Levels to watch: S&P 500 support 731.58, then the 689.81 correction low; a close over 755.94 would be the first real repair."
+  },
+  "trade_cards": [
+    {
+      "ticker": "ABBV",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "Passes all 5 long term quality checks and sits in its buy zone (234.86 to 288.15), but Tuesday's candle says wait one or two days. Buy a first piece only after a close that holds 281.87 and turns up.",
+      "chart_read": "Tuesday fell 2.2% to 284.83 on 6.8M shares, above its 30 day average of about 5.6M, and closed near the low of the day (283.37 to 292.14). That is heavy selling into the 281.87 buy point, not a bounce off it yet. Four of the last five closes were lower. Source: Massive daily bars.",
+      "earnings": "2027-02-03 (Yahoo)",
+      "option": "No new puts while the gate is red. When it opens: the 280 put, 30 to 45 days.",
+      "sources": [
+        {
+          "title": "Massive daily bars, ABBV",
+          "url": "https://massive.com"
+        }
+      ]
+    },
+    {
+      "ticker": "RELY",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "The strongest smart money signal on the page: the CEO bought about $1.09 million at 21.78 (filed Nov 30). But Tuesday gapped up and faded, and the fair value estimate (63.71 on a 23 stock) looks unreliable, so lean on the chart and the insider buy, not the valuation. A first piece near 22.94 on a day that holds, not after a gap.",
+      "chart_read": "Tuesday opened at 23.87 on a gap, reached 24.30 and closed at 23.34, in the bottom quarter of the day's range, on 4.3M shares (about 1.3x average). It is up 18% from the Nov 18 low of 19.79 in two weeks, so a pullback toward 22.94 is likely. Source: Massive daily bars.",
+      "earnings": "2027-02-17 (Yahoo)",
+      "option": "No new puts while the gate is red. When it opens: the 22.5 put, at support.",
+      "sources": [
+        {
+          "title": "Massive daily bars, RELY",
+          "url": "https://massive.com"
+        }
+      ]
+    },
+    {
+      "ticker": "EL",
+      "setup": "Base breakout",
+      "tier": "act",
+      "decision": "Pass",
+      "why": "The breakout fired (close 116.46 over 115.24 on heavy volume), but the gate is red, the stop is 7% away (over the 6% limit) and it is up seven days in a row from 99.46, so it is stretched. Watch for a pullback that holds 115.",
+      "chart_read": "Seven straight up closes, the last on 5.2M shares, above average. Strong demand, but a late entry: the risk to the stop is too wide.",
+      "earnings": "2027-02-03 (Yahoo)",
+      "option": "No new puts while the gate is red.",
+      "sources": [
+        {
+          "title": "Massive daily bars, EL",
+          "url": "https://massive.com"
+        }
+      ]
+    },
+    {
+      "ticker": "NDAQ",
+      "setup": "Base breakout",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 111.45. Its TradingView alert fired at 111.68 on Tuesday at 12:30pm ET, but it closed at 111.29, under the level: not a trigger. It needs a close over 111.45 on about 5.1M shares, and the gate must open first.",
+      "chart_read": "Tight base near the high with a stop at 106.69 (4.3%).",
+      "earnings": "2027-01-28 (Yahoo)",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "CME",
+      "setup": "Base breakout",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 321.39, 0.8% away, stop 309.18 (3.8%). A clean setup if the gate turns.",
+      "chart_read": "",
+      "earnings": "2027-02-03 (Yahoo)",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "CVX",
+      "setup": "Pullback to support",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 215.57 (Tuesday's high), stop 203.29. Brent near $95 helps the story, but pullbacks are only worth taking in a green market (the backtest lost money on them in yellow markets).",
+      "chart_read": "",
+      "earnings": "2027-01-29 (Yahoo)",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    }
+  ],
+  "summary": "Dashboard prices are as of the Dec 1 close (meta.json). Tuesday the S&P 500 rose 0.81% to 7,404.20 and the Nasdaq 1.31% to 24,800.05 on light volume (18.8 billion shares against a 20.1 billion 20 day average, Reuters via TechFlow), so it was not a follow through day. Before Wednesday's open, Nasdaq 100 futures were down 0.7% to 1.0% and S&P 500 futures about flat to down 0.3%, while Dow futures rose (CNBC, PreMarket Daily). Brent settled at $94.79 Tuesday, higher than the $91 to $92 our Tuesday brief used, and traded near $95.50 early Wednesday. ADP private payrolls rose 76,000 in November, close to forecasts, and October was cut to 67,000 (CNBC, Fox Business). Berkshire Hathaway said Warren Buffett died Dec 1 at 96 (Berkshire statement via TechFlow; CNBC). Marvell fell about 6% to 7% premarket and the House Foreign Affairs Committee released a sharp summary of Huang's closed door interview; NVDA was down about 1.5% premarket (CNBC).",
+  "regime": {
+    "stance": "risk off",
+    "why": "No follow through day: Tuesday's best gain was the Nasdaq's 1.31%, under the 1.5% bar, on lighter volume than average. Oil and the 10 year are rising together, and markets now price a Dec 9 hike as nearly certain with some odds of a second in January (PreMarket Daily, citing CME FedWatch). A soft ADP number helps a little, but Friday's jobs report matters more.",
+    "levels": [
+      {
+        "name": "S&P 500",
+        "value": "7,404.20",
+        "change_1w": "+1.5% since Nov 27",
+        "as_of": "2026-12-01 close"
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "24,800.05",
+        "change_1w": "+2.8% in two sessions",
+        "as_of": "2026-12-01 close"
+      },
+      {
+        "name": "SPY (S&P 500 ETF)",
+        "value": "739.05",
+        "change_1w": "under its 50 day (755.94), over its 200 day (731.58)",
+        "as_of": "2026-12-01 close"
+      },
+      {
+        "name": "QQQ (Nasdaq 100 ETF)",
+        "value": "670.01",
+        "change_1w": "under its 50 day (703.04) and 200 day (683.39)",
+        "as_of": "2026-12-01 close"
+      },
+      {
+        "name": "10 year Treasury yield",
+        "value": "5.07%",
+        "change_1w": "up 11.5 to 13 basis points Tuesday",
+        "as_of": "2026-12-02 premarket"
+      },
+      {
+        "name": "Brent crude",
+        "value": "94.79",
+        "change_1w": "+4.8% Tuesday; near 95.50 early Wednesday",
+        "as_of": "2026-12-01 settle"
+      },
+      {
+        "name": "VIX",
+        "value": "19.26",
+        "change_1w": "three week low",
+        "as_of": "2026-12-02 premarket"
+      }
+    ]
+  },
+  "signals": [
+    {
+      "title": "Oil near $95 and a 5% 10 year push Nasdaq futures down before the open",
+      "is_new": false,
+      "since_yesterday": "Brent settled at $94.79 Tuesday, not $91 to $92 as we wrote, and traded near $95.50 early Wednesday; ADP came in at 76,000.",
+      "category": "Macro",
+      "what_happened": "Brent February futures rose $4.35 to settle at $94.79 Tuesday and WTI rose 4.87% to $86.41 after at least three ships were attacked near the Strait of Hormuz over the weekend (Xinhua and CNBC via TechFlow). Brent traded near $95.50 early Wednesday and the 10 year yield held at about 5.07% (PreMarket Daily). Nasdaq 100 futures were down 0.7% to 1.0% and S&P 500 futures flat to down 0.3%, while Dow futures rose about 250 points (CNBC, PreMarket Daily). ADP said private employers added 76,000 jobs in November, close to forecasts of 75,000 to 80,000, and cut October to 67,000 from 86,000 (CNBC, Fox Business).",
+      "so_what": "Oil and long rates rising together is the worst mix for growth stocks: it raises costs and the discount rate at once. A soft ADP number takes a little heat off the Fed, but the market already prices a Dec 9 hike and some odds of another in January. A follow through day needs a 1.5% index gain on rising volume, which is hard to get on a morning like this. Who gets paid: oil producers and the Dow's value names. Who pays: long duration tech and rate sensitive utilities. What would make this wrong: a calm in Hormuz and a cool jobs report Friday.",
+      "for_you": "The gate stays red: no new swings and no new puts. Rate sensitive swing names on the list (SO, WEC, NI, DUK) face a 5% 10 year; no entries. Watch Friday's jobs report as the next chance for a follow through day.",
+      "beneficiaries": [
+        "XOM",
+        "CVX",
+        "COP"
+      ],
+      "hurt": [
+        "QQQ",
+        "SO",
+        "WEC",
+        "NI"
+      ],
+      "timeframe": "days",
+      "confidence": "high",
+      "sources": [
+        {
+          "title": "PreMarket Daily: Marvell's soft outlook and $95 oil put Nasdaq futures on the defensive (Dec 2, 2026)",
+          "url": "https://premarketdaily.com/2026/12/02/marvells-soft-outlook-and-95-oil-put-nasdaq-futures-on-the-defensive/"
+        },
+        {
+          "title": "TechFlow: US stock market trends Dec 2 (closing data from Xinhua, CNBC, Reuters)",
+          "url": "https://www.techflowpost.com/en-US/article/35853/us-stocks-dec-2-phlx-semi-index-up-4-71-sp500-3-day-rally-buffett-dies"
+        },
+        {
+          "title": "CNBC: Private companies added 76,000 jobs in November (Dec 2, 2026)",
+          "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html"
+        },
+        {
+          "title": "Fox Business: Private sector added 76,000 jobs in November",
+          "url": "https://www.foxbusiness.com/economy/private-sector-added-76000-jobs-november-below-expectations-adp-says"
+        }
+      ]
+    },
+    {
+      "title": "Marvell raised its long range target but fell about 7% premarket on doubts about the Lumentum deal",
+      "is_new": false,
+      "since_yesterday": "Marvell lifted its fiscal 2028 revenue outlook to more than $22 billion from $20 billion, yet the stock fell about 6% to 7% premarket; Credo fell about 10% on its own report.",
+      "category": "Earnings",
+      "what_happened": "Marvell raised its fiscal 2028 revenue outlook to more than $22 billion from $20 billion and said fourth quarter data center revenue should more than double from a year ago (Yahoo Finance). Shares fell about 7% premarket after closing at 153.67, mainly on doubts about its $115 billion all stock purchase of Lumentum (Yahoo Finance; William Blair). The CEO said on the call the deal may close ahead of its early 2028 target; analysts mostly cut price targets (CNBC). Credo, a maker of data center cables and chiplets, fell about 10% premarket after results and guidance missed high hopes (CNBC; one source, not yet confirmed elsewhere).",
+      "so_what": "Good numbers are no longer enough for AI hardware after a 34% drop in NVDA from its high and a 4.71% chip index jump Tuesday: the bar is beat and raise by a lot. A falling Marvell share price also lowers the value of the stock it offers Lumentum holders, so LITE trades on the deal gap. Broadcom reports Dec 9 into this same test. Who pays: optical and connectivity names that ran Tuesday (MRVL, CRDO, LITE). What would make this wrong: a strong Broadcom AI guide next week.",
+      "for_you": "AVGO reports Dec 9 and SNPS Dec 8, both on the long term list: no new entries before them and no put that expires after them. No buy or put in MRVL, LITE or CRDO. COHR has big director buying (see smart money) but is in the same group; judge it on its own chart.",
+      "beneficiaries": [],
+      "hurt": [
+        "MRVL",
+        "CRDO",
+        "LITE"
+      ],
+      "timeframe": "weeks",
+      "confidence": "medium",
+      "sources": [
+        {
+          "title": "Yahoo Finance: Marvell shares fall 7% as Lumentum acquisition concerns overshadow record revenue",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-shares-fall-7-lumentum-114716596.html"
+        },
+        {
+          "title": "CNBC Investing Club: top 10 things to watch Wednesday, Dec. 2",
+          "url": "https://www.cnbc.com/investingclub/"
+        },
+        {
+          "title": "PreMarket Daily: Marvell's soft outlook and $95 oil (Dec 2, 2026)",
+          "url": "https://premarketdaily.com/2026/12/02/marvells-soft-outlook-and-95-oil-put-nasdaq-futures-on-the-defensive/"
+        }
+      ]
+    },
+    {
+      "title": "House committee says Huang could not recall key Megaspeed facts; NVDA down about 1.5% premarket before Thursday's Senate hearing",
+      "is_new": false,
+      "since_yesterday": "The House Foreign Affairs Committee published its takeaways from Tuesday's closed door interview, and Nvidia's general counsel is questioned today.",
+      "category": "Policy",
+      "what_happened": "The House Foreign Affairs Committee's majority said Huang did not recall how many AI chips Nvidia sold to Megaspeed, what due diligence Nvidia did, or how much revenue it earned from Megaspeed. It said he now accepts that chip smuggling has occurred, calling it a complex problem, and that he pointed to General Counsel Tim Teter for export compliance; Teter sits for his own interview Wednesday (House Foreign Affairs Committee press release, Dec 1). In a prepared statement Huang said he did not give Alice Huang sensitive information and does not consider her a spy (TechFlow summary of the statement). NVDA was down about 1.5% premarket after a 2.7% gain Tuesday (CNBC).",
+      "so_what": "This is one party's summary of a closed session, not a finding. But it raises the odds of tougher export rules, location tracking on chips and pressure on Nvidia's board, all while the White House floats a US stake. Thursday's public Senate Banking hearing at 10am ET can move NVDA and the chip group several percent either way. What would make this wrong: a calm hearing with no new rule threats.",
+      "for_you": "No NVDA swing or put into Thursday's hearing. NVDA is still under its falling 200 day with no buy point. Chip names on the Get ready list should wait for the hearing to pass.",
+      "beneficiaries": [],
+      "hurt": [
+        "NVDA"
+      ],
+      "timeframe": "days",
+      "confidence": "medium",
+      "sources": [
+        {
+          "title": "House Foreign Affairs Committee: Top five takeaways from Jensen Huang's transcribed interview (Dec 1, 2026)",
+          "url": "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee"
+        },
+        {
+          "title": "TechFlow: Jensen Huang prepared testimony summary",
+          "url": "https://techflowpost.com/en-US/article/35850/jensen-huang-congressional-hearing-prepared-statement"
+        }
+      ]
+    }
+  ],
+  "smart_money": [
+    {
+      "who": "Remitly (RELY) CEO Sebastian Gunningham",
+      "what": "Bought about $1.09 million of stock at 21.78 on Nov 30, raising his stake about 7% (Form 4 filed Nov 30).",
+      "when": "Traded Nov 30, filed Nov 30 (2 days old)",
+      "why_it_matters": "RELY is an Act today Long term buy point card (buy point 22.94, price 23.34 at the Dec 1 close). A CEO buying with his own money at the buy point is the strongest kind of confirmation on this dashboard. It is one insider, not a cluster.",
+      "source": {
+        "title": "SEC EDGAR: RELY Form 4 filings",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=RELY&type=4&dateb=&count=40"
+      }
+    },
+    {
+      "who": "Coherent (COHR) director Stephen Pagliuca",
+      "what": "Bought about $52 million of stock in three trades between 185.59 and 203.95 (Nov 20 to Nov 25), on top of the CEO's $1 million buy on Nov 9. The dashboard counts it as a cluster.",
+      "when": "Traded Nov 20 to Nov 25, last filed Nov 30 (2 to 12 days old)",
+      "why_it_matters": "COHR is an optical chokepoint in the AI compute theme. This is a very large buy by a director after the chip selloff. The group is under pressure today (Marvell, Credo), so it needs its own chart to turn first.",
+      "source": {
+        "title": "SEC EDGAR: COHR Form 4 filings",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=COHR&type=4&dateb=&count=40"
+      }
+    },
+    {
+      "who": "Robinhood (HOOD) director Meyer Malka, plus ARK",
+      "what": "The director bought about $15 million at 62.36 on Nov 25 (filed Nov 30). ARK's fintech fund bought 82,708 HOOD shares on Dec 1 (ARK daily trade email).",
+      "when": "Insider: traded Nov 25, filed Nov 30 (7 days old). ARK: Dec 1.",
+      "why_it_matters": "Two kinds of smart money on the same name in the fintech and crypto rails theme. Not a setup on the dashboard today, so it is a watch item, not a trade.",
+      "source": {
+        "title": "SEC EDGAR: HOOD Form 4 filings",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=HOOD&type=4&dateb=&count=40"
+      }
+    },
+    {
+      "who": "Eaton (ETN) four insiders",
+      "what": "Four insiders bought a combined $772,000 between 305.61 and 346.24 (Nov 16 to Nov 25; last filed Nov 30). Small amounts, but four buyers.",
+      "when": "Traded Nov 16 to Nov 25, last filed Nov 30",
+      "why_it_matters": "ETN supplies power gear in both the AI compute and AI power themes. Insiders buying on the way down is a modest plus; it does not make a buy point by itself.",
+      "source": {
+        "title": "SEC EDGAR: ETN Form 4 filings",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=ETN&type=4&dateb=&count=40"
+      }
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-02",
+      "event": "Nvidia General Counsel Tim Teter sits for a closed door House interview. Salesforce and Snowflake report after the close.",
+      "why_it_matters": "The committee said Huang pointed to Teter on export compliance, so expect another committee summary tonight that can move NVDA."
+    },
+    {
+      "date": "2026-12-03",
+      "event": "Huang testifies in public before Senate Banking at 10am ET. ISM services at 10am ET.",
+      "why_it_matters": "New since yesterday: the House summary gives senators a script (Megaspeed, smuggling, his clearance). No chip entries or NVDA puts before it ends."
+    },
+    {
+      "date": "2026-12-04",
+      "event": "November jobs report at 8:30am ET (Reuters poll about +90,000 payrolls).",
+      "why_it_matters": "ADP came in soft at 76,000. A cool report could ease yields and give the market a follow through day chance; a hot one locks in Dec 9 and January hikes."
+    },
+    {
+      "date": "2026-12-08",
+      "event": "Synopsys (SNPS) reports.",
+      "why_it_matters": "On the long term list. No new entry before it and no put that expires after it."
+    },
+    {
+      "date": "2026-12-09",
+      "event": "Fed decision. Broadcom (AVGO) reports after the close.",
+      "why_it_matters": "A hike is nearly fully priced. AVGO is on the long term list and is the next big AI chip test after Marvell; no entry or put across it."
+    }
+  ],
+  "inbox": {
+    "scanned": 14,
+    "kept": 3,
+    "items": [
+      {
+        "priority": "watch",
+        "source": "Market news (CNBC, TechFlow)",
+        "tickers": [
+          "BRK.B"
+        ],
+        "impact": "neutral",
+        "what": "Berkshire Hathaway said Warren Buffett died on Dec 1 at 96. He had already stepped down; Greg Abel runs the company. Confirmed by Berkshire's statement as reported by two outlets.",
+        "action": "Do: nothing today. Berkshire's 13F will still be tracked on the Great minds page; watch for any change in how the portfolio is run under Abel."
+      },
+      {
+        "priority": "watch",
+        "source": "ARK daily trades",
+        "tickers": [
+          "HOOD",
+          "GOOG"
+        ],
+        "impact": "bullish",
+        "what": "ARK's fintech fund bought HOOD and GOOG on Dec 1 and trimmed PLTR, CRWD and NVDA. HOOD also has a director buy of about $15 million filed Nov 30, so two kinds of smart money overlap in the fintech and crypto rails theme.",
+        "action": "Do: watch HOOD only. It is not a setup today, and the gate is red."
+      },
+      {
+        "priority": "watch",
+        "source": "News",
+        "tickers": [
+          "META"
+        ],
+        "impact": "bullish",
+        "what": "Meta's Muse AI agent reached 5.2 million daily users in late November, up from 2.1 million in early October, and now connects with Shopify, PayPal, Walmart and Instacart. META is on the Turning list, 0.1% under its 648.45 level at the Dec 1 close.",
+        "action": "Do: wait for a close over 648.45 on 1.5x normal volume. Nasdaq futures are down about 1%, so today is unlikely."
+      }
+    ],
+    "skipped": "No TradingView alert emails in the last day. Ignored 2 leftover TrendSpider emails (not counted), a portfolio digest, 3 stock promotion pitches, 6 sales offers from newsletters, and personal, shopping, banking, real estate and job emails. 11 recaps and newsletters had nothing new beyond the signals."
+  },
+  "cycle": {
+    "quadrant": "Inflation rising, growth holding up (unchanged)",
+    "quadrant_why": "Growth is firm but cooling at the edges: ISM manufacturing 55.4, JOLTS 7.74 million, but ADP only 76,000 with October cut to 67,000. Inflation pressure is back in oil: Brent settled at $94.79, up 4.8% Tuesday.",
+    "short_term_debt_cycle": "Tightening and late. A Dec 9 hike is nearly fully priced and markets give some odds to January too. The 10 year is about 5.07%.",
+    "long_term_debt_cycle": "Late. Each rise in the 10 year raises the government's interest bill and leaves less room to cut later.",
+    "big_cycle": "Technology and external order are tied: Congress is pressing Nvidia on chips reaching China while the White House floats a stake. External order: Hormuz ship attacks push oil up. Debt and money: yields rising into a hike.",
+    "tailwinds": [
+      "Soft ADP eases wage fears a little.",
+      "S&P 500 forward P/E near 17, the lowest since 2023 (Reuters via TechFlow).",
+      "Insiders buying in AI names (COHR, ETN)."
+    ],
+    "headwinds": [
+      "Brent near $95.",
+      "10 year over 5%.",
+      "Hikes priced for December and possibly January.",
+      "AI hardware sells off on good news (Marvell)."
+    ],
+    "history": [
+      {
+        "when": "Late 2018",
+        "what": "The Fed kept hiking into strength; stocks fell almost 20% into Dec 24, 2018, and the bottom came when the Fed signaled a pause in January 2019.",
+        "lesson": "In a hiking cycle a rally needs rates to stop rising. Watch the 10 year as closely as the indexes.",
+        "source": {
+          "title": "Benzinga: Stock valuations hit 2018 levels (Nov 2026)",
+          "url": "https://www.benzinga.com/markets/equities/26/11/63662867/stock-valuations-2018-levels-recession-yardeni-sp-500-correction"
+        }
+      }
+    ],
+    "differences": "Unlike 2018, oil is rising at the same time, which adds an inflation push the Fed cannot ignore. Valuations are lower than at the peak, which gives more cushion if yields turn.",
+    "for_you": "Swing: wait for a follow through day; Friday's jobs report is the next chance. Puts: none while the gate is red. Long term: only the Act today buy points, in small pieces.",
+    "principle": {
+      "text": "Believability weighting: weigh opinions by the track record of the person giving them.",
+      "applied": "The House summary is one side's account of a closed session. Weigh it below hard facts like filings and prices, and let Thursday's public hearing decide."
+    }
+  },
+  "actions": {
+    "swing": "Gate red: no new swings. Tuesday was not a follow through day (Nasdaq +1.31% on light volume). Rate sensitive names (SO, WEC, NI, DUK) face a 5% 10 year. Next chance for a follow through day: Friday after the jobs report.",
+    "options": "No new puts while the gate is red. Avoid NVDA across Thursday's hearing, and MRVL, CRDO and LITE after Marvell. SNPS (Dec 8) and AVGO (Dec 9): no put that expires after the report. No PMCC candidate today.",
+    "long_term": "At long term buy points (Act today): ABBV 284.83 near its 281.87 buy point, and RELY 23.34 near 22.94, with the RELY CEO buying $1.09 million at 21.78 on Nov 30. Gate is red, so small first pieces only. Turning (one step from a buyable chart): META 647.97, 0.1% from 648.45; NDSN 334.99, 0.2% from 335.80; PWR 652.43, 0.7% from 657.14. Each needs a close over its level on 1.5x normal volume after a higher low. Note: NDSN's verdict is Accumulate on pullback and its price is above its zone (204.60 to 276.81), so a turn there is not a buy zone call."
+  },
+  "sources": [
+    {
+      "title": "PreMarket Daily: Marvell's soft outlook and $95 oil put Nasdaq futures on the defensive (Dec 2, 2026)",
+      "url": "https://premarketdaily.com/2026/12/02/marvells-soft-outlook-and-95-oil-put-nasdaq-futures-on-the-defensive/"
+    },
+    {
+      "title": "TechFlow: US stock market trends Dec 2 (Xinhua, CNBC, Reuters data)",
+      "url": "https://www.techflowpost.com/en-US/article/35853/us-stocks-dec-2-phlx-semi-index-up-4-71-sp500-3-day-rally-buffett-dies"
+    },
+    {
+      "title": "CNBC: Private companies added 76,000 jobs in November",
+      "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html"
+    },
+    {
+      "title": "FXEmpire: ADP private payrolls rise 76,000 as October gain revised lower",
+      "url": "https://www.fxempire.com/forecasts/article/adp-jobs-report-private-payrolls-rise-76000-as-october-gain-revised-lower-1649197"
+    },
+    {
+      "title": "Yahoo Finance: Marvell shares fall 7% as Lumentum acquisition concerns overshadow record revenue",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-shares-fall-7-lumentum-114716596.html"
+    },
+    {
+      "title": "House Foreign Affairs Committee: Top five takeaways from Jensen Huang's transcribed interview",
+      "url": "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee"
+    },
+    {
+      "title": "Money Trail dashboard data (prices as of Dec 1 close)",
+      "url": "https://sandiejotrina.github.io/stock-scanner/"
+    }
+  ],
+  "alerts_fired": [
+    {
+      "ticker": "NDAQ",
+      "level": 111.68,
+      "what": "Crossed 111.68 intraday Tuesday at 12:30pm ET, closed at 111.29: not a trigger."
+    }
+  ]
+}

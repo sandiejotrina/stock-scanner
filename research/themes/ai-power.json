@@ -1,7 +1,7 @@
 {
  "id": "ai-power",
  "name": "AI power and the grid",
- "updated": "2026-11-17",
+ "updated": "2026-12-02",
  "thesis": "AI data centers have turned flat US power demand into a growth market, and the binding constraint is now physical equipment, not chips: gas turbines are sold out for years, large transformers take three to four years, and PJM capacity auctions are clearing at the price cap. The best risk/reward sits with suppliers of scarce long lead hardware (turbines, transformers, switchgear, HV cable, grain oriented steel) and with owners of existing firm generation (nuclear and gas) that can sign long term contracts with hyperscalers. Speed to power is creating a parallel behind the meter market (fuel cells, aeroderivative and reciprocating engines, batteries) that bypasses slow grid interconnection. Nuclear is a slower, policy backed second wave (Westinghouse AP1000 program, SMRs, HALEU enrichment) where fuel supply is the chokepoint. The main risk is an AI capex pause that strands orders placed at peak lead times.",
  "anchor": {
   "ticker": "GEV",
@@ -1176,6 +1176,20 @@
    ],
    "bearish": [],
    "for_you": "A confirmed break up after a big drop, but the dashboard reads it as a bounce inside a downtrend (lower highs and lower lows, under the 200 day). A reason to check the chart, not a buy. No swing setup or put here."
+  },
+  {
+   "date": "2026-12-02",
+   "what": "A SpaceX permit filing in Texas lists about 4.3 GW of Bloom Energy fuel cells for an AI data center (Bloomberg via CNBC and Reuters); BE rose about 18% on Dec 1. Separately, four Eaton insiders bought a combined $772,000 of stock between Nov 16 and Nov 25 (Form 4, last filed Nov 30).",
+   "tickers": [
+    "BE",
+    "ETN"
+   ],
+   "bullish": [
+    "BE",
+    "ETN"
+   ],
+   "bearish": [],
+   "for_you": "No action while the gate is red. BE is extended after an 18% day, so no chase. ETN insider buying is a modest plus; it needs a buy point on the chart first."
   }
  ]
 }
