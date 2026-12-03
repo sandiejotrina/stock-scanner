@@ -1,7 +1,7 @@
 {
   "id": "agriculture-food",
   "industry": "Agriculture and Food",
-  "updated": "2026-11-08",
+  "updated": "2026-12-03",
   "summary": "Agriculture innovation money is flowing to tools that cut input costs on existing farms: Deere's camera sprayers (5 million acres in 2025), biological fertilizers, and gene editing now that the EU has passed light-touch rules and the US approved a PRRS-resistant pig. Venture money has fled lab-grown meat and vertical farms after billions in losses. The farm equipment cycle is at a bottom in 2026, so tech adoption is coming from retrofits and pay-per-acre models, not new machine sales. Corteva completed its split on Oct 1, 2026: seeds and gene editing now trade as Vylor (VYLR), while crop protection and biologicals stay in Corteva (CTVA). Fertilizer stayed costly through the Hormuz disruption (US retail urea about $655 a ton in early September 2026), which keeps the cost case for nitrogen-fixing microbes alive. Retrofit autonomy is where the new launches are: Deere and AGCO both showed new kits in early October 2026. AGCO's Q3 (Oct 29) showed the equipment slump is not over: sales fell 8.6%, Brazil tractor retail sales were down 17% for nine months, and it targets about $1 billion of PTx precision sales this year and $2 billion by 2029. Rechecked Nov 8: Beyond Meat's Q3 sales fell 8.1% to $64.5 million and it guided Q4 lower, CF's urea price fell to $423 a ton in Q3 from $593 in Q2 as buyers expected Gulf supply back, and Novonesis grew 6% organically in Q3 with its 7% to 8% year guide kept.",
   "innovations": [
     {
@@ -32,8 +32,8 @@
       ],
       "bottleneck": "The installed base and dealer network. Deere, CNH and AGCO control the machines and the data they produce, and retrofits must fit their tractors.",
       "next_milestone": {
-        "event": "Deere fiscal Q4 2026 results and fiscal 2027 outlook, including precision tech adoption",
-        "timing": "Nov 25, 2026 before the open (earnings calendars; confirm on Deere's site)"
+        "event": "Deere fiscal Q1 2027 results: whether large ag orders and precision tech take rates start to recover",
+        "timing": "Mid to late February 2027 (not yet confirmed; check Deere's investor site)"
       },
       "thesis_broken_if": "See and Spray and autonomy acres stop growing in 2026 to 2027 even as the equipment cycle recovers.",
       "stocks": [
@@ -779,6 +779,33 @@
         "BYND"
       ],
       "for_you": "No action. CF (119.39 on Nov 6) is in its zone but rated 'Buy zone, wait for the chart' because sellers outweigh buyers; it needs up/down volume back over 1.0 before any put. BYND is rated Avoid. Mark Nov 11 for Corteva's first crop protection only report and Nov 25 for Deere."
+    },
+    {
+      "date": "2026-12-03",
+      "what": "Rechecked on the daily rotation. Deere reported Nov 25: fiscal Q4 net income of $1.051 billion, and a fiscal 2027 net income outlook of $4.50 to $5.25 billion, below the about $5.91 billion analysts expected, including a one time charge of $250 to $400 million. Large farm equipment demand is still weak, so precision tech adoption is growing through retrofits, not new machine sales. No stage moves.",
+      "innovation": "precision-autonomous-farming",
+      "tickers": [
+        "DE",
+        "AGCO",
+        "CNH"
+      ],
+      "bullish": [],
+      "bearish": [
+        "DE",
+        "AGCO",
+        "CNH"
+      ],
+      "for_you": "No action. DE, AGCO and CNH have no buy point here, and the farm machinery cycle has not turned. Watch Deere's February report for the first sign of recovering orders."
+    }
+  ],
+  "sources": [
+    {
+      "title": "VC Post: Deere posts lower quarterly profit and warns of weak 2027 earnings (Nov 27, 2026)",
+      "url": "https://www.vcpost.com/articles/131096/20261127/farm-equipment-maker-deere-posts-lower-quarterly-profit-warns-weak-2027-earnings.htm"
+    },
+    {
+      "title": "MarketScreener (Reuters): Deere forecasts fiscal 2027 net income below estimates (Nov 25, 2026)",
+      "url": "https://sa.marketscreener.com/news/deere-forecasts-fiscal-2027-net-income-below-estimates-amid-muted-farm-equipment-demand-ce7851dbd08efe2c"
     }
   ]
 }

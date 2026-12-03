@@ -1,0 +1,438 @@
+{
+  "date": "2026-12-03",
+  "headline": "Futures fall about 1% before the open as bitcoin crashes on a quantum security warning, Salesforce guides low and Huang faces the Senate at 10am ET. The gate stays red, but breadth keeps improving.",
+  "gate": {
+    "color": "red",
+    "text": "Correction. No new swings and no new puts. Long term buys only in small pieces at buy points.",
+    "agree": "yes. Day 7 of the rally attempt and still no follow through day: Wednesday the S&P 500 slipped 0.04% and the Nasdaq fell 0.45%. SPY (738.86) is under its falling 50 day (755.25) and holding its rising 200 day (731.88); QQQ (666.26) is under both (50 day 701.41, 200 day 683.73). Breadth is better than the indexes: 58% of stocks over their 50 day, 47 new highs against 2 new lows, 3 confirmed breakouts against 0 breakdowns. That is what tends to come before a follow through day, so watch Friday's jobs report session. Futures were down about 1% before the open."
+  },
+  "trade_cards": [
+    {
+      "ticker": "ABBV",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Take it",
+      "why": "Small first piece only (the gate is red). The condition from Tuesday was met: Wednesday closed up at 286.20, holding the 282.32 buy point, on lighter volume after Tuesday's heavy selling. Add more only near the zone bottom (234.86).",
+      "chart_read": "Wednesday was an inside day (284.59 to 291.07) that closed up 0.5% on 4.5M shares, under its average of about 6.8M: the selling dried up right above the buy point. Flat premarket. Source: TradingView daily bars.",
+      "earnings": "2027-02-03 (Yahoo)",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "RELY",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Take it",
+      "why": "Small first piece near 22.99, only if it holds about 22.9 today. Wednesday dipped to 22.89, under the buy point, and closed back at 23.34 on light volume: buyers defended the level. The CEO bought about $1.09 million at 21.78 (filed Nov 30). The fair value estimate is unreliable, so size on the chart and the insider buy, not the valuation.",
+      "chart_read": "Inside day after Tuesday's gap and fade (22.89 to 23.61, close 23.34) on 2.2M shares, well under its 3.4M average: a quiet pullback that held. About 1% lower premarket (23.10), still over 22.99. Source: TradingView daily bars.",
+      "earnings": "2027-02-17 (Yahoo)",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "BOX",
+      "setup": "Base breakout",
+      "tier": "act",
+      "decision": "Pass",
+      "why": "A strong breakout over 47.58 on 2.8x volume (TradingView's setup indicator confirms it), but the gate is red, so no new swings. A TradingView alert is set at 47.58 for a pullback that holds the pivot once the gate opens.",
+      "chart_read": "Up 8.5% to 49.54 on 7.2M shares, 2.8x its 50 day average, closing near the high. Source: TradingView.",
+      "earnings": "",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "PM",
+      "setup": "Shakeout reclaim",
+      "tier": "act",
+      "decision": "Pass",
+      "why": "The gate is red: no new swings. Its breakout pivot is far higher (214.35), so this is a short swing at best.",
+      "chart_read": "Up 3.2% to 185.55 on about 1.15x volume (TradingView).",
+      "earnings": "",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "CBC",
+      "setup": "Pullback to support",
+      "tier": "act",
+      "decision": "Pass",
+      "why": "The gate is red: no new swings.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "SNPS",
+      "setup": "Void level broken",
+      "tier": "act",
+      "decision": "Pass",
+      "why": "The breakout failed: it closed at 427.35, back under its 435.41 floor, with earnings Dec 8. Its floor alert was removed.",
+      "chart_read": "",
+      "earnings": "2026-12-08",
+      "option": "No new puts before the report.",
+      "sources": []
+    },
+    {
+      "ticker": "PG",
+      "setup": "Base breakout",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 174.56, 0.1% away, stop 169.06. It counts only on a close over it on 1.5x volume once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "PWR",
+      "setup": "Long term buy point",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "It cleared its 657.14 swing high Wednesday (close 679.75, up 4.2%) but on about 1.2x volume, short of the 1.5x rule. A pullback that holds 657 is the better entry; a TradingView alert is set there.",
+      "chart_read": "Four strong days from 589 to 680 with the last close near the high (644 to 690 range). Source: TradingView.",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    }
+  ],
+  "summary": "This brief went out late today after a system restart; the premarket numbers are from about 8:50am ET. Dashboard prices are as of the Dec 2 close (meta.json). Wednesday was mixed and not a follow through day: the Dow rose 0.63% to 51,257.32 for a seventh straight gain, the S&P 500 slipped 0.04% to 7,401.26 and the Nasdaq fell 0.45% to 24,689.01 as Nvidia lost about 3% (TradingKey, IBD). After the close Salesforce fell about 11% on a soft fourth quarter revenue guide while Snowflake rose about 7% on a raised product revenue outlook. Early Thursday S&P 500 futures were down about 1% and Nasdaq 100 futures about 0.9%, and bitcoin fell 12% to 13% to a two year low near $52,000 after the NSA and big tech firms urged a fast move to post-quantum encryption (IBD, CNBC, Reuters). Two things eased: the 10 year slipped to about 5.02% from a 5.075% close and Brent fell about 1.8% to $93.58 (IBD, Reuters). Breadth is the bright spot: 58% of stocks are over their 50 day and new highs beat new lows 47 to 2, so a follow through day is possible once the indexes cooperate. ISM services comes at 10am ET and the jobs report Friday at 8:30am ET.",
+  "regime": {
+    "stance": "risk off",
+    "why": "Still no follow through day: Wednesday's best index move was the Dow's 0.63%, and futures point lower. Both index ETFs are under their 50 day (SPY 738.86 vs 755.25; QQQ 666.26 vs 701.41). Breadth is healthier than the indexes (58% over the 50 day, 47 new highs, 2 new lows), and yields and oil eased a little overnight, which is what a rally needs.",
+    "levels": [
+      {
+        "name": "S&P 500",
+        "value": "7,401.26",
+        "change_1w": "-0.04% Wednesday; futures about -1% Thursday",
+        "as_of": "2026-12-02 close"
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "24,689.01",
+        "change_1w": "-0.45% Wednesday",
+        "as_of": "2026-12-02 close"
+      },
+      {
+        "name": "10 year Treasury yield",
+        "value": "5.075%",
+        "change_1w": "about 5.02% early Thursday",
+        "as_of": "2026-12-02 close"
+      },
+      {
+        "name": "Brent crude",
+        "value": "95.33",
+        "change_1w": "+0.57% Wednesday; about 93.58 Thursday morning",
+        "as_of": "2026-12-02 settle"
+      },
+      {
+        "name": "VIX",
+        "value": "18.38",
+        "change_1w": "down from 19.26 Wednesday premarket",
+        "as_of": "2026-12-02 close"
+      }
+    ]
+  },
+  "signals": [
+    {
+      "title": "Quantum security warning sinks bitcoin to a two year low and lifts cybersecurity stocks",
+      "is_new": true,
+      "category": "Policy",
+      "what_happened": "The NSA and other agencies said AI firms have recently disclosed discoveries that affect the security of some cryptography in use today, while saying there is no immediate and widespread threat (CNBC). Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle urged organizations to move to post-quantum cryptography soon (Reuters; Cointribune). Bitcoin fell 12% to 13% to a two year low near $52,000 and total crypto value dropped below $2 trillion (Reuters, CNBC). Cybersecurity stocks rose premarket, with several near buy points (IBD).",
+      "so_what": "Who pays: anything built on today's elliptic curve keys, starting with bitcoin and ether, then crypto brokers and miners. Who gets paid: security vendors that sell the upgrade, because every company and agency now has a migration budget line with a deadline feel to it. What becomes scarce: people and products that can do the migration fast. What would make this wrong: the agencies' own words say there is no immediate threat, so the crypto drop may be overdone and the cyber pop may fade within days, like most one day news rallies.",
+      "for_you": "Two cyber names on the Turning list sit close to a turn: PANW closed 404.58, 0.6% under 406.88, and FTNT is in its buy zone but needs up/down volume over 1.0. Today's pop is a reason to watch, not a buy: the gate is red and a turn needs a close over the level on 1.5x normal volume. No puts on crypto names (COIN, MSTR, HOOD, IBIT) while they fall.",
+      "beneficiaries": [
+        "PANW",
+        "FTNT",
+        "CRWD"
+      ],
+      "hurt": [
+        "IBIT",
+        "COIN",
+        "MSTR",
+        "HOOD"
+      ],
+      "timeframe": "weeks",
+      "confidence": "medium",
+      "sources": [
+        {
+          "title": "CNBC: Bitcoin plunges 13% as quantum security worries grow (Dec 3, 2026)",
+          "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
+        },
+        {
+          "title": "Reuters: Crypto market value falls below $2 trillion after big tech encryption warning (Dec 3, 2026)",
+          "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/"
+        },
+        {
+          "title": "Cointribune: Bitcoin drops to $52,000; list of firms urging post-quantum migration (Dec 3, 2026)",
+          "url": "https://www.cointribune.com/en/bitcoin-plunges-to-52000-as-fear-grips-the-crypto-market/"
+        },
+        {
+          "title": "Investor's Business Daily: Dow futures fall as Salesforce, bitcoin dive; Huang faces Senate hearing (Dec 3, 2026)",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-salesforce-snowflake-earnings-movers-nvidia-ceo-jensen-huang-faces-senate-hearing/"
+        }
+      ]
+    },
+    {
+      "title": "Huang testifies in public at 10am ET after his general counsel's account was called a contradiction",
+      "is_new": false,
+      "since_yesterday": "Nvidia fell about 3% Wednesday; House chair Brian Mast said General Counsel Tim Teter's Wednesday interview 'absolutely' contradicted Huang; Huang's Senate statement is now public.",
+      "category": "AI",
+      "what_happened": "Nvidia closed down about 3% Wednesday and the VanEck semiconductor ETF lost 2.5% (IBD, TradingKey). After Teter's closed door interview, Rep. Mast said it contradicted what Huang told the House a day earlier (NBC News; IBD). NBC also reports Huang said a person he believed was a White House official asked Nvidia for a $25 million contribution to the ballroom project before H200 sales to China were approved. In his prepared Senate statement Huang says Nvidia has not knowingly sold restricted chips to anyone diverting them to China, that he 'did not see clearly enough' Nvidia's place in geopolitics, and that Nvidia created a Chief Compliance Officer role (CBS, NPR). The hearing before Senate Banking starts at 10am ET with Huang as the only witness.",
+      "so_what": "The stock risk today is less about one answer and more about where this goes next: tighter export rules, a formal probe, or questions about the China sales approval. Any of those hits Nvidia's China revenue and could slow chip orders for its suppliers. A calm hearing that sticks to the statement could lift chips, since much bad news is already in the price after the 3% drop. What would make this wrong: senators breaking new facts on Megaspeed or the ballroom request.",
+      "for_you": "No NVDA entries and no NVDA puts until the hearing is over and the stock shows how it closes. SMH names on the lists (AVGO reports Dec 9) carry the same headline risk. ABBV and RELY, today's long term buy points, are not exposed.",
+      "beneficiaries": [],
+      "hurt": [
+        "NVDA",
+        "SMH"
+      ],
+      "timeframe": "days",
+      "confidence": "medium",
+      "sources": [
+        {
+          "title": "NPR: Huang to tell Senate he 'did not see clearly' China's geopolitical risks (Dec 3, 2026)",
+          "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing"
+        },
+        {
+          "title": "NBC News: Jensen Huang is set to testify again as the Nvidia saga snowballs (Dec 3, 2026)",
+          "url": "https://www.nbcnews.com/business/corporations/jensen-huang-senate-testimony-nvidia-saga-rcna612539"
+        },
+        {
+          "title": "CBS News: Huang's opening statement to the Senate Banking Committee",
+          "url": "https://www.cbsnews.com/news/nvidia-ceo-jensen-huang-opening-statement-senate-banking-committee/"
+        },
+        {
+          "title": "Senate Banking Committee: Protecting America's AI Advantage, oversight of export controls (hearing page)",
+          "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+        },
+        {
+          "title": "Investor's Business Daily: Dow futures fall as Salesforce, bitcoin dive; Huang faces Senate hearing (Dec 3, 2026)",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-salesforce-snowflake-earnings-movers-nvidia-ceo-jensen-huang-faces-senate-hearing/"
+        }
+      ]
+    },
+    {
+      "title": "Wednesday was no follow through day, and futures fall about 1% on Salesforce; yields and oil ease before ISM and jobs",
+      "is_new": false,
+      "since_yesterday": "Brent settled at 95.33 Wednesday but fell to about 93.58 Thursday, and the 10 year eased to about 5.02%; Salesforce fell about 11% after hours while Snowflake rose about 7%.",
+      "category": "Macro",
+      "what_happened": "The S&P 500 slipped 0.04% and the Nasdaq 0.45% Wednesday while the Dow rose 0.63% to a seventh straight gain; health care led (XLV +1.7%) and chips lagged (TradingKey; IBD). Salesforce posted third quarter revenue of $11.63 billion, up 13%, but guided fourth quarter revenue to $12.14 to $12.29 billion, below hopes, and fell about 11% after hours. Snowflake grew product revenue 45% to $1.68 billion and raised its full year product guide to $6.232 billion; it rose about 7% after hours (TradingKey; IBD). Early Thursday S&P 500 futures were down about 1%. Brent fell $1.75 to $93.58 on rising US inventories and record output (Reuters), and the 10 year eased to about 5.02% from a 5.075% close (IBD). ISM services is due at 10am ET (forecast 54.5, prior 54.5; prices prior 73.0) and Friday's jobs report is expected near +90,000 with unemployment at 4.1% (Investing.com; ThriveInMarkets).",
+      "so_what": "Software is splitting: buyers punish slow growers like Salesforce and reward fast data names like Snowflake. Easing oil and yields are the first help for growth stocks in a week. A hot ISM prices number (over 73) or a jobs beat would push yields back up and lock in a January hike; a soft pair could give the follow through day that breadth is already hinting at. What would make this wrong: another Hormuz attack sending Brent back over $95.",
+      "for_you": "The gate stays red: no new swings and no new puts today. Watch for a follow through day: a gain of 1.2% or more in the S&P 500 or Nasdaq on higher volume than the day before. Breadth (58% over the 50 day, 47 new highs vs 2 new lows) says the market is healing under the surface. Friday after the jobs report is the most likely day. No CRM puts after the guide.",
+      "beneficiaries": [
+        "SNOW",
+        "XLV"
+      ],
+      "hurt": [
+        "CRM",
+        "QQQ"
+      ],
+      "timeframe": "days",
+      "confidence": "high",
+      "sources": [
+        {
+          "title": "TradingKey: Market recap Dec 2, 2026 (Dow up 7 days, Salesforce down 11% after hours)",
+          "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262332334-market-recap-dow-jensen-huang-gtc-salesforce-plunges-earnings-tradingkey"
+        },
+        {
+          "title": "Investor's Business Daily: Dow futures fall as Salesforce, bitcoin dive; Huang faces Senate hearing (Dec 3, 2026)",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-salesforce-snowflake-earnings-movers-nvidia-ceo-jensen-huang-faces-senate-hearing/"
+        },
+        {
+          "title": "Reuters: Oil falls as investors weigh mounting supply against Gulf shipping attacks (Dec 3, 2026)",
+          "url": "https://www.reuters.com/business/energy/oil-rises-third-day-gulf-shipping-attacks-increase-supply-worries-2026-12-03/"
+        },
+        {
+          "title": "Investing.com: Key economic data to watch the week of Nov 30 to Dec 4, 2026",
+          "url": "https://www.investing.com/news/stock-market-news/key-economic-data-to-watch-the-week-of-nov-30dec-4-2026-93CH-5056669"
+        },
+        {
+          "title": "ThriveInMarkets: November jobs report 2026 preview (forecasts as of Nov 30)",
+          "url": "https://thriveinmarkets.com/market-insights/november-jobs-report-2026/"
+        }
+      ]
+    }
+  ],
+  "smart_money": [
+    {
+      "who": "Stride (LRN) director Dylan Haggart",
+      "what": "Bought about $9.7 million at 77.72 on Nov 30, after $8.1 million on Nov 5. With a second director's Nov 2 buy, the cluster is about $19.5 million.",
+      "when": "Traded Nov 30, filed Dec 2 (1 day old)",
+      "why_it_matters": "A very large buy for a mid cap education company. LRN is not on a theme or a setup today, so it is a watch item: it needs its own buy point first.",
+      "source": {
+        "title": "SEC EDGAR: LRN Form 4 filings",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=LRN&type=4&dateb=&count=40"
+      }
+    },
+    {
+      "who": "Atlassian (TEAM) CEO Mike Cannon-Brookes, update",
+      "what": "Still buying about $1.9 million a day through Dec 1, about $25 million since Nov 11 (13 trades).",
+      "when": "Last traded Dec 1, filed Dec 2",
+      "why_it_matters": "New since our Nov 26 note: the buying went on through Salesforce's weak guide week for software. The same size every day looks like a set plan, which counts for less than a one time buy.",
+      "source": {
+        "title": "SEC EDGAR: TEAM Form 4 filings",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=TEAM&type=4&dateb=&count=40"
+      }
+    },
+    {
+      "who": "Applied Digital (APLD) president and a director",
+      "what": "The president bought about $968,000 at 12.91 on Nov 27 and a director about $276,000 at 13.79 on Nov 30.",
+      "when": "Traded Nov 27 to Nov 30, filed Dec 1 (2 days old)",
+      "why_it_matters": "APLD builds AI data center capacity in the AI compute theme. Two insiders buying after the chip selloff is a modest plus; Nvidia headline risk still hangs over the group today.",
+      "source": {
+        "title": "SEC EDGAR: APLD Form 4 filings",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=APLD&type=4&dateb=&count=40"
+      }
+    },
+    {
+      "who": "Matador Resources (MTDR) CEO and three other insiders",
+      "what": "Four insiders bought about $1.2 million combined; the CEO's latest buy was about $115,000 at 50.69 on Dec 1.",
+      "when": "Traded Nov 20 to Dec 1, filed Dec 2",
+      "why_it_matters": "An oil producer's insiders buying while Brent is near $95. Not a setup; it fits the oil producers named as beneficiaries this week.",
+      "source": {
+        "title": "SEC EDGAR: MTDR Form 4 filings",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=MTDR&type=4&dateb=&count=40"
+      }
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-03",
+      "event": "Huang before Senate Banking at 10am ET. ISM services at 10am ET (forecast 54.5, prices prior 73.0). Tesla shareholder meeting.",
+      "why_it_matters": "New: Teter's testimony was called a contradiction, so the hearing can move NVDA either way. An ISM prices reading over 73 would push yields up."
+    },
+    {
+      "date": "2026-12-04",
+      "event": "November jobs report at 8:30am ET (forecast about +90,000, unemployment 4.1%; October was +165,000).",
+      "why_it_matters": "The likeliest day for a follow through day if the number is calm and yields fall. A hot number locks in hikes past December."
+    },
+    {
+      "date": "2026-12-08",
+      "event": "Synopsys (SNPS) reports.",
+      "why_it_matters": "SNPS is an Act today card for a broken void level. No entry or put across the report."
+    },
+    {
+      "date": "2026-12-09",
+      "event": "Fed decision (meeting Dec 8 to 9). Broadcom (AVGO) reports after the close.",
+      "why_it_matters": "A hike is nearly fully priced; the statement on January matters more. AVGO is the next AI chip test after Marvell and Nvidia's hearing."
+    }
+  ],
+  "inbox": {
+    "scanned": 16,
+    "kept": 2,
+    "items": [
+      {
+        "priority": "watch",
+        "source": "ARK daily trades",
+        "tickers": [
+          "NVDA",
+          "CRWD",
+          "PLTR"
+        ],
+        "impact": "bearish",
+        "what": "ARK's fintech fund sold NVDA, CRWD, PLTR and TOST on Dec 2, a second day of trims in NVDA, CRWD and PLTR. Its flagship fund bought a small amount of CRSP.",
+        "action": "Do: nothing today. It adds to the case for no NVDA entries or puts before the hearing ends."
+      },
+      {
+        "priority": "watch",
+        "source": "News",
+        "tickers": [
+          "MSFT"
+        ],
+        "impact": "neutral",
+        "what": "Simply Wall St flagged a new growth story write up on MSFT. MSFT is on the Turning list: price 476.54 is in its buy zone, but up/down volume is under 1.0. Microsoft is also one of the firms behind today's post-quantum warning.",
+        "action": "Do: wait for up/down volume to reach 1.0 or more. The gate is red, so no new buys today."
+      }
+    ],
+    "skipped": "No Money Trail alert fired by email: the two TradingView emails were a receipt and a login notice. Ignored 2 leftover TrendSpider emails (not counted), a portfolio digest, sales offers, stock promotion pitches, and personal, shopping, job and other emails. 14 newsletters and recaps had nothing new beyond the signals."
+  },
+  "cycle": {
+    "quadrant": "Inflation rising, growth holding up (unchanged)",
+    "quadrant_why": "Growth holds: ISM manufacturing 55.4 and job openings 7.74 million, but ADP was only 76,000. Inflation pressure sits in oil: Brent settled at 95.33 Wednesday before easing to about 93.58.",
+    "short_term_debt_cycle": "Tightening and late. A Dec 9 hike is nearly priced. The 10 year closed at 5.075% and eased to about 5.02% early Thursday.",
+    "long_term_debt_cycle": "Late. Each rise in the 10 year raises the government's interest bill and leaves less room to cut later.",
+    "big_cycle": "Technology is now a security force: agencies warn AI is weakening today's encryption, and Congress is grilling Nvidia over chips reaching China. External order: Hormuz attacks. Debt and money: yields over 5% into a hike.",
+    "tailwinds": [
+      "Breadth: 58% of stocks over their 50 day, 47 new highs vs 2 new lows.",
+      "Oil and the 10 year eased overnight.",
+      "Health care and the Dow are leading."
+    ],
+    "headwinds": [
+      "10 year over 5%.",
+      "Hike priced for December.",
+      "AI chip headline risk (Nvidia hearing).",
+      "Crypto crash can force selling in leveraged accounts."
+    ],
+    "history": [
+      {
+        "when": "Late 2018",
+        "what": "The Fed kept hiking into strength; stocks fell almost 20% into Dec 24, 2018, and the bottom came when the Fed signaled a pause in January 2019.",
+        "lesson": "In a hiking cycle a rally needs rates to stop rising. Watch the 10 year as closely as the indexes.",
+        "source": {
+          "title": "Benzinga: Stock valuations hit 2018 levels (Nov 2026)",
+          "url": "https://www.benzinga.com/markets/equities/26/11/63662867/stock-valuations-2018-levels-recession-yardeni-sp-500-correction"
+        }
+      }
+    ],
+    "differences": "Unlike 2018, breadth is improving while the indexes still lag, which often comes before a new uptrend. Oil is the extra inflation push the 2018 market did not have.",
+    "for_you": "Swing: wait for a follow through day; Friday is the best chance. Puts: none while the gate is red. Long term: only ABBV and RELY at their buy points, in small pieces.",
+    "principle": {
+      "text": "Don't confuse what you wish were true with what is true.",
+      "applied": "Breadth looks better and it is tempting to jump in early. The rule is a follow through day first. Let the market prove it."
+    }
+  },
+  "actions": {
+    "swing": "Gate red: no new swings. Wednesday was not a follow through day (S&P 500 -0.04%, Nasdaq -0.45%) and futures are down about 1%. Breadth is improving: 58% of stocks over their 50 day, 47 new highs vs 2 new lows. That is a reason to watch for a follow through day (an index gain of 1.2% or more on higher volume), most likely after Friday's jobs report.",
+    "options": "No new puts while the gate is red. Avoid NVDA across today's hearing, CRM after its guide, and crypto names (COIN, MSTR, HOOD, IBIT) while bitcoin falls. SNPS (Dec 8) and AVGO (Dec 9): no put that expires after the report. No PMCC candidate today.",
+    "long_term": "At long term buy points (Act today): ABBV 286.20 near its 282.32 buy point, and RELY 23.34 near 22.99. Gate is red, so small first pieces only. Turning: META 646.30, 0.3% under 648.45; it needs a close over 648.45 on 1.5x normal volume with the low over 558.68 holding. PANW 404.58 is 0.6% under 406.88 and may get a lift from today's post-quantum news; same rule, a close over the level on 1.5x volume."
+  },
+  "sources": [
+    {
+      "title": "TradingKey: Market recap Dec 2, 2026 (Dow up 7 days, Salesforce down 11% after hours)",
+      "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262332334-market-recap-dow-jensen-huang-gtc-salesforce-plunges-earnings-tradingkey"
+    },
+    {
+      "title": "Investor's Business Daily: Dow futures fall as Salesforce, bitcoin dive; Huang faces Senate hearing (Dec 3, 2026)",
+      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-salesforce-snowflake-earnings-movers-nvidia-ceo-jensen-huang-faces-senate-hearing/"
+    },
+    {
+      "title": "CNBC: Bitcoin plunges 13% as quantum security worries grow (Dec 3, 2026)",
+      "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
+    },
+    {
+      "title": "Reuters: Crypto market value falls below $2 trillion after big tech encryption warning (Dec 3, 2026)",
+      "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/"
+    },
+    {
+      "title": "NPR: Huang to tell Senate he 'did not see clearly' China's geopolitical risks (Dec 3, 2026)",
+      "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing"
+    },
+    {
+      "title": "NBC News: Jensen Huang is set to testify again as the Nvidia saga snowballs (Dec 3, 2026)",
+      "url": "https://www.nbcnews.com/business/corporations/jensen-huang-senate-testimony-nvidia-saga-rcna612539"
+    },
+    {
+      "title": "CBS News: Huang's opening statement to the Senate Banking Committee",
+      "url": "https://www.cbsnews.com/news/nvidia-ceo-jensen-huang-opening-statement-senate-banking-committee/"
+    },
+    {
+      "title": "Reuters: Oil falls as investors weigh mounting supply against Gulf shipping attacks (Dec 3, 2026)",
+      "url": "https://www.reuters.com/business/energy/oil-rises-third-day-gulf-shipping-attacks-increase-supply-worries-2026-12-03/"
+    },
+    {
+      "title": "Investing.com: Key economic data to watch the week of Nov 30 to Dec 4, 2026",
+      "url": "https://www.investing.com/news/stock-market-news/key-economic-data-to-watch-the-week-of-nov-30dec-4-2026-93CH-5056669"
+    },
+    {
+      "title": "ThriveInMarkets: November jobs report 2026 preview (forecasts as of Nov 30)",
+      "url": "https://thriveinmarkets.com/market-insights/november-jobs-report-2026/"
+    }
+  ],
+  "alerts_fired": [
+    {
+      "ticker": "PCAR",
+      "level": 108.85,
+      "what": "Its pullback to the 108.85 floor fired Wednesday afternoon; it closed at 109.18, holding the floor."
+    }
+  ]
+}

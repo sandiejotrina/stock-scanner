@@ -1,7 +1,7 @@
 {
   "id": "fintech-crypto-rails",
   "name": "Fintech and Crypto Rails: Stablecoins, Tokenization, Exchanges",
-  "updated": "2026-11-13",
+  "updated": "2026-12-03",
   "thesis": "The GENIUS Act (signed July 18, 2025) made dollar stablecoins a regulated payment instrument backed by cash and short Treasuries, so stablecoin issuers are now large, rate sensitive buyers of T-bills, and banks, card networks and fintechs have a legal path to issue or settle in tokens. Implementation is arriving in 2026: Treasury's first interim final rule (Sep 30, 2026) set a $10 billion line above which issuers cannot use state regulation, and the OCC has said it will finalize its rule by November 2026. The broader market structure bill (CLARITY) failed a Senate cloture vote 49 to 50 on Sep 15, 2026, so exchange and token rules stay with the agencies for now. The money flows to whoever controls distribution and reserves (Tether, Circle and its distributor Coinbase), to incumbents that bought or built stablecoin rails (Mastercard closed BVNK, Visa settles in USDC), and to custodians. Higher for longer short rates help issuers. The losers are high fee rails (remittances still average 6.36% to send $200) and, more slowly, card interchange. Bitcoin treasury companies are a leveraged, reflexive side bet whose premiums can collapse when bitcoin stalls.",
   "money_source": "Stablecoin issuers earn interest on reserves (mostly T-bills and repo), so revenue scales with float times short rates. DefiLlama showed about $312 billion of dollar stablecoins on Oct 5, 2026, with USDT about $184 billion and USDC about $74 billion. Circle earned $668 million of reserve income in Q2 2026, 95% of its $701 million revenue. The Fed raised rates to 3.75% to 4.00% on Sep 16, 2026, which lifts reserve income. Bitcoin treasury companies are the other big inflow: Strategy held 848,000 BTC as of Oct 4, 2026, bought at an average of about $75,441. Banks and payment companies are spending on tokenized deposits and stablecoin settlement: JPMorgan's JPMD runs on Base, Visa's stablecoin settlement passed a $20 billion annualized run rate (September 2026), and Mastercard paid up to $1.8 billion for BVNK (closed Aug 3, 2026).",
   "anchor": {
@@ -1080,6 +1080,24 @@
         "GLXY"
       ],
       "for_you": "Crypto is trading like a rate bet while a December hike is priced. No crypto name is a setup or a buy; avoid crypto puts while it falls."
+    },
+    {
+      "date": "2026-12-03",
+      "what": "Bitcoin fell 12% to 13% to a two year low near $52,000 on Dec 3, taking total crypto value under $2 trillion, after US agencies and big tech firms urged a fast move to post-quantum encryption (Reuters; CNBC). Bitcoin and ether use elliptic curve keys that would need an upgrade.",
+      "tickers": [
+        "IBIT",
+        "COIN",
+        "MSTR",
+        "HOOD"
+      ],
+      "bullish": [],
+      "bearish": [
+        "IBIT",
+        "COIN",
+        "MSTR",
+        "HOOD"
+      ],
+      "for_you": "No crypto buys or puts while it falls. HOOD's director buy and ARK's Dec 1 buy stay a watch item only. RELY, a remittance name at its long term buy point, is not tied to bitcoin's encryption."
     }
   ]
 }

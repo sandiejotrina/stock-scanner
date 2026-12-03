@@ -3,10 +3,8 @@
   {"ticker": "MAR", "level": 433.43, "kind": "trigger, cross up", "set": "2026-11-28"},
   {"ticker": "MAR", "level": 415.38, "kind": "void, cross down", "set": "2026-11-29"},
   {"ticker": "NDAQ", "level": 106.83, "kind": "void, cross down", "set": "2026-11-29"},
-  {"ticker": "NDAQ", "level": 111.45, "kind": "trigger, cross up", "set": "2026-12-02"},
-  {"ticker": "CME", "level": 321.39, "kind": "trigger, cross up", "set": "2026-12-02"},
-  {"ticker": "META", "level": 648.45, "kind": "turning, cross up", "set": "2026-12-02"},
-  {"ticker": "PWR", "level": 657.14, "kind": "turning, cross up", "set": "2026-12-02"},
-  {"ticker": "SNPS", "level": 435.41, "kind": "floor, cross down", "set": "2026-12-02"},
-  {"ticker": "PCAR", "level": 108.85, "kind": "floor, cross down", "set": "2026-12-02"}
+  {"ticker": "PWR", "level": 657.14, "kind": "floor, cross down", "set": "2026-12-03"},
+  {"ticker": "BOX", "level": 47.58, "kind": "floor, cross down", "set": "2026-12-03"},
+  {"ticker": "PCAR", "level": 108.85, "kind": "floor, cross down", "set": "2026-12-03"},
+  {"ticker": "PANW", "level": 406.88, "kind": "floor, cross down", "set": "2026-12-03"}
 ]
