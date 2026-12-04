@@ -1,8 +1,8 @@
 {
  "id": "japan",
  "country": "Japan",
- "updated": "2026-11-26",
- "summary": "The Bank of Japan held at 1.25% on Oct 30 in an 8 to 1 vote, with one member wanting 1.5%, and for the first time since 2013 called inflation 'generally consistent' with its 2% target (CNBC). All 16 economists in a CNBC survey expect the BOJ to set up a hike in December or January. The Nikkei fell 2.12% to 63,290.11 on Oct 30, ending a four day run, as US tech results hit chip names: Advantest fell 5.43%, Tokyo Electron 3.93% and SoftBank 4.66% (CNBC). The yen is near 157 per dollar, still weak enough to help exporters. Higher rates help the big banks. On Nov 13 the yen weakened past 160 per dollar, a level that came before intervention twice this year, and the vice finance minister warned moves were too rapid (MLQ). New on Nov 25: the USTR proposed tariffs of up to 15% on all Japanese goods, net of normal duties, and said it accounts for the existing framework deal (USTR). The Nikkei 225 fell 2.88% that day (CNBC). These are proposals: written comments are due Jan 5, 2027 and hearings start Jan 25, 2027 (USTR), so nothing takes effect before late January.",
+ "updated": "2026-12-04",
+ "summary": "Dec 4: the Nikkei fell 2.70% to 59,944.73 on the global AI chip selloff; the yen was near 161 per dollar. The Bank of Japan held at 1.25% on Oct 30 in an 8 to 1 vote, with one member wanting 1.5%, and for the first time since 2013 called inflation 'generally consistent' with its 2% target (CNBC). All 16 economists in a CNBC survey expect the BOJ to set up a hike in December or January. The Nikkei fell 2.12% to 63,290.11 on Oct 30, ending a four day run, as US tech results hit chip names: Advantest fell 5.43%, Tokyo Electron 3.93% and SoftBank 4.66% (CNBC). The yen is near 157 per dollar, still weak enough to help exporters. Higher rates help the big banks. On Nov 13 the yen weakened past 160 per dollar, a level that came before intervention twice this year, and the vice finance minister warned moves were too rapid (MLQ). New on Nov 25: the USTR proposed tariffs of up to 15% on all Japanese goods, net of normal duties, and said it accounts for the existing framework deal (USTR). The Nikkei 225 fell 2.88% that day (CNBC). These are proposals: written comments are due Jan 5, 2027 and hearings start Jan 25, 2027 (USTR), so nothing takes effect before late January.",
  "for_you": "No action. A December BOJ hike is now the base case, which can lift the yen and jolt US tech for a day or two. EWJ closed at 94.94 on Oct 29 (Massive); no Japan name is a setup.",
  "proxy": "EWJ",
  "watch": [
@@ -20,9 +20,9 @@
   },
   {
    "name": "Nikkei 225",
-   "value": "61,142.35",
-   "as_of": "2026-11-13 close",
-   "why": "Up about 0.5%, after a 1.64% gain at midday (MLQ)."
+   "value": "59,944.73",
+   "as_of": "2026-12-04 close",
+   "why": "Down 2.70% as AI chip stocks fell on the OpenAI revenue report (MLQ; Longbridge)."
   },
   {
    "name": "10 year JGB yield",
@@ -288,6 +288,19 @@
     "HMC"
    ],
    "for_you": "SONY closed over its 28.30 breakout level on 1.67x volume on Nov 25 (dashboard buy point), the same day the tariff was proposed. Treat it as a watch, not an entry, until the half day Friday and next week show it holds. Autos carry the most risk: no puts on TM or HMC before the Jan 25 hearings."
+  },
+  {
+   "date": "2026-12-04",
+   "what": "The Nikkei 225 fell 2.70% to 59,944.73 on Dec 4 as AI chip stocks sold off on the OpenAI revenue report (MLQ). The dollar traded near 161.04 yen, past the 160 level where Japan stepped in twice this year (investingLive).",
+   "tickers": [
+    "EWJ",
+    "SONY"
+   ],
+   "bullish": [],
+   "bearish": [
+    "EWJ"
+   ],
+   "for_you": "No action. A yen past 161 raises the odds of intervention, which would hit the dollar and help yen earners. SONY is left out: it is not a chip maker."
   }
  ],
  "sources": [
@@ -362,6 +375,10 @@
   {
    "title": "USTR: determinations and proposed actions in 14 Section 301 investigations (Nov 25, 2026)",
    "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
+  },
+  {
+   "title": "MLQ: Kospi sinks 5% and Nikkei falls 2.7% as OpenAI report hits AI stocks (Dec 4, 2026)",
+   "url": "https://mlq.ai/news/kospi-sinks-5-and-nikkei-falls-27-as-openai-report-hits-ai-stocks/"
   }
  ]
 }

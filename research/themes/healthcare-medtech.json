@@ -1,7 +1,7 @@
 {
  "id": "healthcare-medtech",
  "name": "Healthcare and Medtech: Aging, Heart, Sugar, Hearing, Sight",
- "updated": "2026-11-26",
+ "updated": "2026-12-04",
  "thesis": "The single biggest payer in the world, Medicare, is growing faster than the rest of US health spending because 70 million plus people are enrolled and the 75 to 84 cohort is swelling. That money flows disproportionately to procedures and devices that treat age-related disease: aortic stenosis, atrial fibrillation, diabetes, hearing loss, cataract and retinal disease. The durable winners are platform owners with clinical data moats and reimbursement codes (da Vinci, CGM, anti-VEGF, structural heart) and the consumable and component suppliers that every platform needs. 2026 has shown the cracks too: Watchman and pulsed field ablation competition cut Boston Scientific guidance twice, Integer cut guidance on customer adoption misses and is now being taken private, and tariff and drug pricing policy is a live wildcard.",
  "money_source": "US national health expenditures were about $5.7 trillion in 2025 (18.4% of GDP) and are projected at $6.0 trillion in 2026 and $9.0 trillion by 2034 (CMS Office of the Actuary). Medicare spending growth is projected to accelerate from 7.7% in 2025 to 9.2% in 2026, the fastest of the major payers. Medicare enrollment passed 70 million in early 2026 (70.3 million in April 2026 CMS data), with Medicare Advantage above 51% of enrollees. Hospitals and Medicare Advantage plans are therefore the main buyers of devices; consumers are now a second buyer in hearing (OTC and AirPods) and myopia lenses.",
  "anchor": {
@@ -899,6 +899,18 @@
   {
    "title": "Massive daily bars and grouped daily closes, Nov 3 to 4, 2026 (price source of record)",
    "url": "https://massive.com/"
+  },
+  {
+   "title": "CMS: Proposed LCD Glucose Monitors (DL33822)",
+   "url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40282&ver=13"
+  },
+  {
+   "title": "TIKR: DexCom sinks 15% as Medicare proposes narrower glucose monitor coverage (Dec 3, 2026)",
+   "url": "https://www.tikr.com/blog/dexcom-sinks-15-as-medicare-proposes-narrower-than-expected-glucose-monitor-coverage"
+  },
+  {
+   "title": "Boston Scientific: FDA approval for SEISMIQ 4CE coronary IVL catheter (Dec 2, 2026)",
+   "url": "https://www.prnewswire.com/news-releases/boston-scientific-receives-fda-approval-for-the-seismiq-4ce-coronary-intravascular-lithotripsy-catheter-302956022.html"
   }
  ],
  "changes": [
@@ -1163,6 +1175,24 @@
    ],
    "bearish": [],
    "for_you": "MDT is on the long term scan buy list at 96.06, inside its 84.54 to 97.64 zone and at its 94.80 long term point. It also sits 2.0% over its range low (94.13): a close under that on 1.5x volume would block puts. Buy in small pieces only if it holds 94.13."
+  },
+  {
+   "date": "2026-12-04",
+   "what": "Medicare's DME contractors posted a proposed Glucose Monitors LCD (DL33822) on Dec 3. It covers CGMs for type 2 patients not on insulin only if they miss an A1c of 7% or less, or 70% time in range, after at least three months on other drugs; comments close Jan 16, 2027 (CMS). DXCM fell 15.92% Dec 3 (Swingfolio) and Baird cut it to Neutral with a $78 target, saying the rule could shrink that market 30% to 40%; ABT fell about 5% (TIKR). Separately the FDA approved Boston Scientific's coronary IVL catheter Dec 2 (US launch early 2027), the first rival to J&J's Shockwave, and Abbott's Amulet 360 left atrial appendage device Dec 1.",
+   "tickers": [
+    "DXCM",
+    "ABT",
+    "BSX",
+    "JNJ",
+    "MDT"
+   ],
+   "bullish": [
+    "BSX"
+   ],
+   "bearish": [
+    "DXCM"
+   ],
+   "for_you": "No DXCM puts or buys until a new base forms: a draft rule can still change, but the final rule is not due until about mid 2027. ABT is left out of both lists: CGM pressure is offset by the Amulet 360 approval. JNJ is left out too: Shockwave keeps the market until BSX launches in 2027."
   }
  ]
 }

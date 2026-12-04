@@ -1,7 +1,7 @@
 {
   "id": "healthcare",
   "industry": "Healthcare",
-  "updated": "2026-11-20",
+  "updated": "2026-12-04",
   "summary": "Most of the new money in healthcare is still going to obesity drugs: Lilly raised its 2026 revenue guide to $91 to $92 billion on Oct 29 after Q3 revenue rose 39%, as GLP-1 volume rises while prices fall. Big pharma is also buying one-time genetic medicines (Lilly bought Verve, AbbVie bought Capstan) and the first in vivo CRISPR drug now has an FDA decision date (March 10, 2027), and surgical robots now have US rivals to Intuitive just as its US procedure growth slowed to 10% and it plans to cut instrument revenue per case 3% to 5%. AI diagnostics and brain implants draw heavy venture money, but reimbursement codes, not technology, are what hold them back.",
   "innovations": [
     {
@@ -451,6 +451,10 @@
         {
           "title": "Novo Nordisk H1 2026 report (SEC 6-K)",
           "url": "https://www.sec.gov/Archives/edgar/data/0000353278/000035327826000023/caq22026.htm"
+        },
+        {
+          "title": "Pharmacy Times: FDA approves higher 25 mg dose of oral semaglutide for type 2 diabetes (Dec 2026)",
+          "url": "https://www.pharmacytimes.com/view/fda-approves-higher-25-mg-dose-of-oral-semaglutide-for-type-2-diabetes"
         }
       ]
     },
@@ -821,6 +825,20 @@
           "url": "https://www.acc.org/Latest-in-Cardiology/Articles/2026/11/05/14/15/CMS-Releases-Final-2027-Medicare-Physician-Fee-Schedule-and-Hospital-OPPS-Rules"
         }
       ]
+    },
+    {
+      "date": "2026-12-04",
+      "what": "The FDA approved a 25 mg dose of Novo's oral semaglutide (Ozempic pill) for type 2 diabetes, announced Dec 3; in PIONEER PLUS (1,606 adults) it lowered A1c 1.8 points against 1.5 for the 14 mg dose at week 52, with more stomach side effects. It launches in January 2027 (Pharmacy Times; Medscape). No stage move: oral GLP-1s were already approved.",
+      "innovation": "glp1-next-gen-metabolic",
+      "tickers": [
+        "NVO",
+        "LLY"
+      ],
+      "bullish": [
+        "NVO"
+      ],
+      "bearish": [],
+      "for_you": "No action. It helps Novo hold diabetes patients against Lilly's pill, but it is not an obesity approval. Watch Lilly's Innovation Day on Dec 7 for the competing pipeline."
     }
   ]
 }

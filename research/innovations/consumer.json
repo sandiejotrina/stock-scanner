@@ -1,8 +1,8 @@
 {
   "id": "consumer",
   "industry": "Consumer",
-  "updated": "2026-11-09",
-  "summary": "Consumer innovation money is flowing to AI glasses and health wearables, but growth is cooling at the top: EssilorLuxottica's wearables revenue was 486 million euros in Q3, about 6.5% of sales, up 20% but a sharp slowdown from earlier quarters (Reuters, Quartz, Oct 20). Oura still has no new IPO date after postponing on September 29. Dexcom grew 11% in Q3 and raised its 2026 guide, so continuous glucose sensing keeps spreading. Cash pay health (GLP-1s through telehealth and direct from the drug maker) is the largest new consumer spend line, and checkout inside AI agents faces its first holiday season.",
+  "updated": "2026-12-04",
+  "summary": "Consumer innovation money is flowing to AI shopping, cash pay health and wearables, but two lines got harder this week. Medicare's proposed glucose monitor rule (Dec 3) covers type 2 patients not on insulin only after three months of failed treatment, and DXCM fell 15.92% that day. AI referred shopping traffic rose 91% on Cyber Monday and converted 72% better than other traffic (Adobe, Dec 1), but growth is under the 100% pace this file set as a test. Hims grew revenue 49% in Q3 while its gross margin fell to 57% from 74%. AI glasses growth is cooling (EssilorLuxottica wearables up 20% in Q3) and Oura still has no IPO date.",
   "innovations": [
     {
       "id": "ai-glasses-wearables",
@@ -14,7 +14,7 @@
         "cost": "",
         "approvals": "",
         "money": "Meta and EssilorLuxottica planned 10 million units a year of capacity by end of 2026 and have discussed 20 million. OpenAI bought Jony Ive's io; reports say its first device will not ship before late February 2027 and may be a smart speaker, though a 2026 reveal is still possible. Apple glasses are reported for 2027 (unverified).",
-        "revenue": "EssilorLuxottica wearables (Meta AI glasses and Nuance Audio) were 486 million euros in Q3 2026, about 6.5% of 7,486 million euros of revenue, up 20% but slower than earlier quarters (Reuters, Quartz, Oct 20, 2026). IDC: 2.25 million AI glasses shipped in Q1 2026, up 167%, with Meta at about 69% share. Oura revenue was $1.21 billion for the nine months to June 30, 2026, up 74%; its IPO was postponed on September 29, 2026 and had no new date as of November 9."
+        "revenue": "EssilorLuxottica wearables (Meta AI glasses and Nuance Audio) were 486 million euros in Q3 2026, about 6.5% of 7,486 million euros of revenue, up 20% but slower than earlier quarters (Reuters, Quartz, Oct 20, 2026). IDC: 2.25 million AI glasses shipped in Q1 2026, up 167%, with Meta at about 69% share. Oura revenue was $1.21 billion for the nine months to June 30, 2026, up 74%; its IPO was postponed on September 29, 2026 and had no new date as of December 4 (no new filing found)."
       },
       "spreads_to": [
         {"industry": "Healthcare", "use": "Rings and watches feed sleep, heart and glucose data into care and insurance programs."},
@@ -22,7 +22,7 @@
         {"industry": "Semiconductors", "use": "Low-power AI chips, micro displays and waveguides become a new volume market."}
       ],
       "bottleneck": "Optics and chips: display waveguides (Lumus designs, Schott makes them for Meta's display glasses) and low-power AI chips (Qualcomm AR1). EssilorLuxottica controls frames and optical retail.",
-      "next_milestone": {"event": "Meta glasses holiday sales and EssilorLuxottica full year results; OpenAI device reveal; a new Oura IPO date", "timing": "Holiday 2026 to early 2027; OpenAI device not before late February 2027 (reports); Oura no date as of October 28, 2026"},
+      "next_milestone": {"event": "EssilorLuxottica full year results (2026 wearables units and revenue); Meta Q4 Reality Labs numbers; OpenAI device reveal; a new Oura IPO date", "timing": "Late January to February 2027; OpenAI device not before late February 2027 (reports); Oura no date as of December 4, 2026"},
       "thesis_broken_if": "AI glasses shipment growth falls below 30% a year in 2027 or return rates rise sharply as novelty fades.",
       "stocks": [
         {"ticker": "", "name": "Oura Health", "private": true, "role": "pure play", "why": "Smart ring leader growing 74%; postponed its IPO on September 29, 2026 even with about four times demand, so still private. 73% of the planned offering was existing holders selling.", "us_tradable": false},
@@ -55,11 +55,11 @@
       "name": "At-home diagnostics and continuous health sensors",
       "what": "Tests and sensors people buy without a doctor visit: over the counter glucose sensors, home cancer screening kits, STI tests and mail-in blood panels.",
       "stage": "early adoption",
-      "stage_why": "The FDA has cleared over the counter glucose sensors and the first home cervical and STI tests, and blood-test startups are scaling. Most users still pay cash, and insurance coverage is thin.",
+      "stage_why": "The FDA has cleared over the counter glucose sensors and the first home cervical and STI tests. Most users still pay cash, and Medicare's Dec 3 draft rule would cover CGMs for type 2 patients not on insulin only after three months of failed treatment, so insurance growth will be slower than hoped.",
       "evidence": {
         "cost": "OTC glucose sensors were modeled at about $100 a month for Dexcom Stelo and $80 for Abbott Lingo (2024 estimates).",
-        "approvals": "FDA authorized the Teal Wand home cervical cancer self-collection device (May 2025) and Visby's first OTC home STI test (March 2025). The FDA's Reagan-Udall Foundation held a meeting on next-generation OTC diagnostics (March 2026).",
-        "money": "Teal Health raised a $22 million Series A (September 2026). Hims and Hers bought an at-home lab (Trybe Labs). Function Health bought Getlabs for home blood draws.",
+        "approvals": "FDA authorized the Teal Wand home cervical cancer self-collection device (May 2025) and Visby's first OTC home STI test (March 2025). The FDA's Reagan-Udall Foundation held a meeting on next-generation OTC diagnostics (March 2026). Medicare's DME contractors proposed a new Glucose Monitors LCD (DL33822) on Dec 3, 2026: a non insulin type 2 patient qualifies only if A1c stays over 7% or time in range under 70% after at least three months on other drugs, with a practitioner visit in the prior six months. Comments close Jan 16, 2027; open meeting Jan 6, 2027 (CMS).",
+        "money": "Teal Health raised a $22 million Series A (September 2026). Hims and Hers bought an at-home lab (Trybe Labs). Function Health bought Getlabs for home blood draws. Baird cut DXCM to Neutral (target $78 from $105), saying the draft could shrink the non insulin type 2 market 30% to 40% (TIKR, Dec 3, 2026).",
         "revenue": "Dexcom Q3 2026 revenue $1.3445 billion, up 11%, with US revenue $969.8 million; 2026 guide raised to $5.20 billion to $5.25 billion (company release, Oct 29, 2026). Dexcom Q2 2026 revenue $1.308 billion, up 13%, with 2026 guide $5.18 to $5.25 billion. Abbott CGM sales above $2 billion in Q2 2026, up 9.5%."
       },
       "spreads_to": [
@@ -68,10 +68,10 @@
         {"industry": "Insurance", "use": "Employers and plans use home kits to close screening gaps cheaply."}
       ],
       "bottleneck": "FDA over the counter clearance plus sensor manufacturing scale. Abbott and Dexcom make most glucose sensors, and lab networks (Quest, Labcorp) process most home samples.",
-      "next_milestone": {"event": "Hims Q3 (lab and subscription trends), more OTC test clearances, Abbott Lingo updates", "timing": "Hims November 9, 2026 after the close (company confirmed)"},
-      "thesis_broken_if": "OTC sensor and home test sales stay a small share of Dexcom and Abbott revenue through 2027 and cash pay users churn.",
+      "next_milestone": {"event": "Medicare open meeting on the proposed Glucose Monitors LCD, then the comment deadline; Dexcom and Abbott Q4 results", "timing": "Jan 6, 2027 meeting; comments close Jan 16, 2027; final rule about mid 2027 (Bloomberg via Quartz)"},
+      "thesis_broken_if": "OTC sensor and home test sales stay a small share of Dexcom and Abbott revenue through 2027 and cash pay users churn. Or the final Medicare CGM rule keeps the narrow non insulin criteria with no change.",
       "stocks": [
-        {"ticker": "DXCM", "name": "Dexcom", "role": "pure play", "why": "Glucose sensor maker with the Stelo OTC product; growing 13% with a raised 2026 guide.", "us_tradable": true},
+        {"ticker": "DXCM", "name": "Dexcom", "role": "pure play", "why": "Glucose sensor maker with the Stelo OTC product; Q3 revenue up 11%, but the Dec 3 Medicare draft narrows its biggest new market and the stock fell 15.92%.", "us_tradable": true},
         {"ticker": "ABT", "name": "Abbott Laboratories", "role": "adopter", "why": "Largest CGM maker (Libre) plus Lingo for non-diabetics; diversified.", "us_tradable": true},
         {"ticker": "", "name": "Oura Health", "private": true, "role": "adopter", "why": "Ring maker adding health features and lab partnerships; IPO postponed September 29, 2026, so not tradable.", "us_tradable": false},
         {"ticker": "HIMS", "name": "Hims and Hers Health", "role": "adopter", "why": "Bought a home lab to add blood testing to its telehealth subscriptions; volatile stock.", "us_tradable": true},
@@ -88,7 +88,9 @@
         {"title": "Hims and Hers acquires at-home lab testing facility (Nasdaq)", "url": "https://www.nasdaq.com/press-release/hims-hers-acquires-home-lab-testing-facility-expanding-capabilities-ultimately"},
         {"title": "Dexcom Reports Second Quarter 2026 Financial Results", "url": "https://investors.dexcom.com/news/news-details/2026/Dexcom-Reports-Second-Quarter-2026-Financial-Results/default.aspx"},
         {"title": "CGM: coming soon to your online shopping cart (MD+DI)", "url": "https://www.mddionline.com/diabetes/cgm-coming-soon-to-your-online-shopping-cart"},
-        {"title": "Dexcom reports third quarter 2026 financial results (company release, Oct 29, 2026)", "url": "https://investors.dexcom.com/news/news-details/2026/Dexcom-Reports-Third-Quarter-2026-Financial-Results/default.aspx"}
+        {"title": "Dexcom reports third quarter 2026 financial results (company release, Oct 29, 2026)", "url": "https://investors.dexcom.com/news/news-details/2026/Dexcom-Reports-Third-Quarter-2026-Financial-Results/default.aspx"},
+        {"title": "CMS: Proposed LCD Glucose Monitors (DL33822)", "url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40282&ver=13"},
+        {"title": "TIKR: DexCom sinks 15% as Medicare proposes narrower glucose monitor coverage", "url": "https://www.tikr.com/blog/dexcom-sinks-15-as-medicare-proposes-narrower-than-expected-glucose-monitor-coverage"}
       ]
     },
     {
@@ -99,7 +101,7 @@
       "stage_why": "OTC hearing aids have been legal since 2022 and AirPods can act as hearing aids, yet prescription makers keep growing. Myopia control lenses are approved and growing fast, while the first US myopia drug faces an FDA panel October 30, 2026.",
       "evidence": {
         "cost": "AirPods Pro with hearing aid mode sell for about $250, versus thousands of dollars for prescription pairs.",
-        "approvals": "FDA authorized hearing aid software for AirPods Pro (2024). FDA approved the first myopia control spectacle lens (EssilorLuxottica Stellest). FDA advisory committee for Sydnexis SYD-101 low dose atropine confirmed for October 30, 2026, after a 2025 complete response letter and a formal dispute; the drug is already approved in the EU and UK as Ryjunea (licensed to Santen). FDA briefing documents before the Oct 30 meeting questioned the 'fragility' of the single Phase III trial's data (Pink Sheet). The Oct 30, 2026 panel met as planned; the FDA had judged the phase 3 results to show 'limited to no clinical benefit' even though the primary endpoint was met (Healio). No vote count or FDA decision was found as of Nov 9.",
+        "approvals": "FDA authorized hearing aid software for AirPods Pro (2024). FDA approved the first myopia control spectacle lens (EssilorLuxottica Stellest). FDA advisory committee for Sydnexis SYD-101 low dose atropine confirmed for October 30, 2026, after a 2025 complete response letter and a formal dispute; the drug is already approved in the EU and UK as Ryjunea (licensed to Santen). FDA briefing documents before the Oct 30 meeting questioned the 'fragility' of the single Phase III trial's data (Pink Sheet). The Oct 30, 2026 panel met as planned; the FDA had judged the phase 3 results to show 'limited to no clinical benefit' even though the primary endpoint was met (Healio). No vote count or FDA decision was found as of Dec 4.",
         "money": "Sonova announced on March 23, 2026 it will sell its consumer hearing unit to focus on prescription aids, a sign the money is not in low-end OTC.",
         "revenue": "Demant H1 2026 hearing aid organic growth 9% and raised 2026 EBIT guide to DKK 4.4 to 4.8 billion. Cooper's MiSight myopia lens grew 23% in fiscal Q2 2026."
       },
@@ -109,7 +111,7 @@
         {"industry": "Healthcare", "use": "Earlier hearing treatment may reduce dementia and fall risk in older adults."}
       ],
       "bottleneck": "Tiny receivers and hearing chips (Knowles and in-house chips at the big five makers) and the audiologist and optometrist fitting network that the prescription makers and EssilorLuxottica control.",
-      "next_milestone": {"event": "FDA advisory committee vote on SYD-101 low dose atropine for childhood myopia, then the FDA's decision on Sydnexis's dispute", "timing": "Panel October 30, 2026; decision date not found"},
+      "next_milestone": {"event": "FDA decision on Sydnexis's SYD-101 dispute after the Oct 30 panel", "timing": "Decision date not found as of December 4, 2026"},
       "thesis_broken_if": "Prescription hearing makers keep growing near 9% while OTC unit sales stay small, which would show OTC is not changing the market.",
       "stocks": [
         {"ticker": "AAPL", "name": "Apple", "role": "adopter", "why": "Turned AirPods into a mass-market hearing aid; tiny share of revenue but the biggest OTC channel.", "us_tradable": true},
@@ -140,12 +142,12 @@
       "name": "Cash pay GLP-1 and protein-first nutrition",
       "what": "Consumers buying weight loss drugs directly online or from the drug maker, and food companies reshaping products for smaller, higher protein meals. This replaces the original 'personalized nutrition' item, because this is where consumer money is actually moving.",
       "stage": "early adoption",
-      "stage_why": "Direct cash pay channels now reach millions (Hims has 2.9 million subscribers, and one in three new branded weight loss patients in 2025 started on Lilly's self-pay vials). Food makers are relabeling, but packaged-food sales gains are still small.",
+      "stage_why": "Direct cash pay channels reach millions: Hims had 2.79 million subscribers at the end of Q3 2026, and Lilly and Novo sell direct. Hims revenue rose 49% but subscribers only 13%, so growth now comes from charging more per member. Subscribers fell from 2.891 million at the end of Q2 to 2.788 million at the end of Q3: still up year over year, but the first step toward this file's break test. Food makers are relabeling, but packaged food gains are still small.",
       "evidence": {
-        "cost": "Foundayo self pay starts at $149 a month. Whey protein concentrate rose from $1.52 a pound in January 2026 to as high as $2.18 in July 2026 as protein demand outran supply.",
+        "cost": "Foundayo self pay starts at $149 a month. Whey protein concentrate rose from $1.52 a pound in January 2026 to as high as $2.18 in July 2026 as protein demand outran supply. Novo says US list prices for Wegovy, Ozempic and Rybelsus fall to $675 a month on Jan 1, 2027 (Medscape, Dec 2026).",
         "approvals": "TrumpRx.gov launched February 2026 with cash prices for GLP-1s and other drugs.",
         "money": "LillyDirect partnered with Walmart pharmacy for pickup at direct-to-consumer prices. Conagra put 'GLP-1 friendly' labels on 26 Healthy Choice meals; Nestle launched Vital Pursuit for GLP-1 users.",
-        "revenue": "Hims Q2 2026 revenue about $753 million, up about 38%, with 2,891,000 subscribers; 2026 guide raised to $3.1 to $3.3 billion. BellRing (Premier Protein) June quarter sales $570.4 million, up only 4%. PepsiCo Q3 2026 (Oct 8): organic revenue up 3.1% and it cut its 2026 core EPS growth outlook as the North American turnaround takes longer; Reuters reported GLP-1 use reached 21% of US households in May 2026, up from 9% in January 2025. Hims guided Q3 2026 revenue to $880 million to $900 million and reports Nov 9 after the close (TIKR preview)."
+        "revenue": "Hims Q2 2026 revenue about $753 million, up about 38%, with 2,891,000 subscribers; 2026 guide raised to $3.1 to $3.3 billion. BellRing (Premier Protein) June quarter sales $570.4 million, up only 4%. PepsiCo Q3 2026 (Oct 8): organic revenue up 3.1% and it cut its 2026 core EPS growth outlook as the North American turnaround takes longer; Reuters reported GLP-1 use reached 21% of US households in May 2026, up from 9% in January 2025. Hims guided Q3 2026 revenue to $880 million to $900 million and reports Nov 9 after the close (TIKR preview). Hims Q3 2026 (Nov 9): revenue $890.4 million, up 49%; subscribers 2.788 million, up 13%; revenue per subscriber $105 a month, up 30%; gross margin 57% against 74% a year earlier; net loss $33.0 million; 2026 revenue guide narrowed to $3.13 to $3.15 billion and adjusted EBITDA guide cut to $257 to $277 million (company 8-K)."
       },
       "spreads_to": [
         {"industry": "Healthcare", "use": "Drug makers bypass insurers and PBMs by selling direct."},
@@ -153,10 +155,10 @@
         {"industry": "Retail", "use": "Pharmacy pickup and in-store GLP-1 sections bring traffic to Walmart and grocers."}
       ],
       "bottleneck": "The drug itself: Lilly and Novo set cash prices and choose which telehealth and retail partners can sell branded product. For food, the bottleneck is protein supply (whey) and shelf space.",
-      "next_milestone": {"event": "Hims Q3 results (subscribers and weight loss mix); then the Medicare negotiated semaglutide price takes effect, resetting cash price expectations", "timing": "November 9, 2026 after the close (company confirmed); January 2027"},
+      "next_milestone": {"event": "Lilly Innovation Day (capital allocation and pipeline), then Novo list price cuts and the Medicare negotiated semaglutide price take effect", "timing": "December 7, 2026 (Lilly, confirmed); January 1, 2027"},
       "thesis_broken_if": "Insurers and Medicare cover most GLP-1 use, so cash pay channels shrink, or Hims subscriber growth turns negative.",
       "stocks": [
-        {"ticker": "HIMS", "name": "Hims and Hers Health", "role": "pure play", "why": "Largest telehealth cash pay platform; depends on Novo and Lilly supply deals and has a history of legal fights. Volatile.", "us_tradable": true},
+        {"ticker": "HIMS", "name": "Hims and Hers Health", "role": "pure play", "why": "Largest telehealth cash pay platform; Q3 revenue up 49% but gross margin fell to 57% and it cut its EBITDA guide. Depends on Novo and Lilly supply deals. Volatile.", "us_tradable": true},
         {"ticker": "LLY", "name": "Eli Lilly", "role": "adopter", "why": "Sells Zepbound vials and Foundayo direct through LillyDirect.", "us_tradable": true},
         {"ticker": "NVO", "name": "Novo Nordisk (ADR)", "role": "adopter", "why": "Sells Wegovy direct and through telehealth after settling with Hims.", "us_tradable": true},
         {"ticker": "WMT", "name": "Walmart", "role": "adopter", "why": "Pharmacy pickup partner for LillyDirect pricing; traffic gain is small relative to Walmart.", "us_tradable": true},
@@ -177,7 +179,8 @@
         {"title": "BellRing Brands Q3 fiscal 2026 results", "url": "https://www.barchart.com/story/news/3631821/bellring-brands-reports-results-for-the-third-quarter-of-fiscal-year-2026-updates-fiscal-year-2026-outlook"},
         {"title": "Big food pours millions into rebrands as obesity drugs reshape demand (CTV News)", "url": "https://www.ctvnews.ca/business/article/big-food-pours-millions-into-rebrands-as-obesity-drugs-reshape-us-demand/"},
         {"title": "PepsiCo cuts earnings forecast as North American turnaround takes longer (CNBC, Oct 8, 2026)", "url": "https://www.cnbc.com/2026/10/08/pepsico-pep-q3-2026-earnings.html"},
-        {"title": "PepsiCo snack recovery stalls as Americans rethink what they eat (Grocery Gazette, Jul 2026)", "url": "https://www.grocerygazette.co.uk/2026/07/15/pepsico-snack-recovery-stalls-as-americans-rethink-what-they-eat/"}
+        {"title": "PepsiCo snack recovery stalls as Americans rethink what they eat (Grocery Gazette, Jul 2026)", "url": "https://www.grocerygazette.co.uk/2026/07/15/pepsico-snack-recovery-stalls-as-americans-rethink-what-they-eat/"},
+        {"title": "Hims and Hers Q3 2026 results (SEC 8-K)", "url": "https://www.sec.gov/Archives/edgar/data/0001773751/000177375126000242/hims-20260930x8xkearningsr.htm"}
       ]
     },
     {
@@ -185,12 +188,12 @@
       "name": "AI commerce and shopping agents",
       "what": "Chatbots and AI agents that find, compare and eventually buy products for the shopper. Payment networks are building ways for an agent to pay safely on the user's behalf.",
       "stage": "pilot",
-      "stage_why": "AI-referred shopping traffic is growing fast and converts better than other traffic. Checkout inside agents is live again (Meta Muse with Shop Pay since September 2026), but no purchase volume has been disclosed, so it stays a pilot.",
+      "stage_why": "AI referred shopping traffic is still growing fast and now converts 72% better than other traffic (Adobe, Cyber Monday 2026). Checkout inside agents is live (Meta Muse with Shop Pay since September 2026), but no agent purchase volume has been disclosed, so it stays a pilot.",
       "evidence": {
         "cost": "",
         "approvals": "",
         "money": "Visa launched Intelligent Commerce Connect (April 8, 2026); Mastercard has Agent Pay. Shopify connected eligible US stores to ChatGPT on March 24, 2026. OpenAI built its checkout protocol with Stripe. On September 21, 2026 Shopify brought Shop Pay checkout to Meta's Muse agent across its merchants; Amazon blocks Muse from buying on its site.",
-        "revenue": "eMarketer projects about $20.6 billion of US retail spend through AI agents in 2026, nearly 4 times 2025. Adobe: AI traffic to US retail sites up 393% in Q1 2026, converting 42% better than other traffic by March 2026. Adobe forecasts record US online holiday sales of $275.1 billion (up 6.7%) with AI-referred retail visits up about 130% y/y (forecast released September 2026). Reports say ChatGPT Instant Checkout had about 30 live Shopify merchants in February 2026 and was pulled March 4, 2026, as Walmart saw in-chat checkout convert at a third of its own site (sources conflict on details)."
+        "revenue": "eMarketer projects about $20.6 billion of US retail spend through AI agents in 2026, nearly 4 times 2025. Adobe: AI traffic to US retail sites up 393% in Q1 2026, converting 42% better than other traffic by March 2026. Adobe forecasts record US online holiday sales of $275.1 billion (up 6.7%) with AI-referred retail visits up about 130% y/y (forecast released September 2026). Reports say ChatGPT Instant Checkout had about 30 live Shopify merchants in February 2026 and was pulled March 4, 2026, as Walmart saw in-chat checkout convert at a third of its own site (sources conflict on details). Adobe actuals (Dec 1, 2026): Cyber Monday online sales a record $15.6 billion, up 9.5%; Cyber Week $48.6 billion, up 9.9%. Visits from AI tools to US retail sites rose 91% on Cyber Monday, under the 130% season forecast, but converted 72% better than other traffic (17% a year earlier) and earned 103% more revenue per visit."
       },
       "spreads_to": [
         {"industry": "Advertising", "use": "Spending shifts from search and retail media ads to being picked by the AI agent."},
@@ -198,7 +201,7 @@
         {"industry": "Travel", "use": "Agents book flights and hotels end to end, pressuring online travel agencies."}
       ],
       "bottleneck": "Trusted payment credentials and clean product data. Visa, Mastercard and Stripe control agent payment tokens, Shopify controls many merchants' catalogs, and OpenAI and Google control the shopper's attention.",
-      "next_milestone": {"event": "First holiday season with agent checkout live (Muse with Shop Pay); Adobe actuals versus its 130% AI traffic growth forecast", "timing": "November to December 2026"},
+      "next_milestone": {"event": "Adobe full holiday season recap (AI traffic for Nov 1 to Dec 31) and any disclosed agent checkout volume from Shopify, Meta or OpenAI", "timing": "Early January 2027"},
       "thesis_broken_if": "AI-referred traffic growth falls below 100% a year and agent checkout volume stays negligible through holiday 2026.",
       "stocks": [
         {"ticker": "SHOP", "name": "Shopify", "role": "picks and shovels", "why": "Connects millions of merchants to ChatGPT and other agents; valuation is high.", "us_tradable": true},
@@ -221,13 +224,15 @@
         {"title": "Adobe sees surge in AI-driven traffic conversions", "url": "https://e-commerce.news/story/adobe-says-ai-retail-traffic-surges-as-readability-lags"},
         {"title": "ChatGPT launches Instant Checkout with the Agentic Commerce Protocol", "url": "https://www.traveldailynews.com/technology/chatgpt-launches-instant-checkout-with-the-agentic-commerce-protocol/"},
         {"title": "Shopify brings Shop Pay checkout to Meta's Muse AI agent (PYMNTS, Sep 2026)", "url": "https://www.pymnts.com/commerce/ecommerce/2026/shopify-brings-shop-pay-checkout-solution-to-metas-muse-ai-agent/"},
-        {"title": "Adobe: US holiday season to hit record $275.1 billion online (Business Wire, Sep 28, 2026)", "url": "https://secure.businesswire.com/news/home/20260928285775/en/Adobe-U.S.-Holiday-Shopping-Season-to-Hit-Record-%24275.1-Billion-Online-Rising-6.7-YoY"}
+        {"title": "Adobe: US holiday season to hit record $275.1 billion online (Business Wire, Sep 28, 2026)", "url": "https://secure.businesswire.com/news/home/20260928285775/en/Adobe-U.S.-Holiday-Shopping-Season-to-Hit-Record-%24275.1-Billion-Online-Rising-6.7-YoY"},
+        {"title": "Adobe: US Cyber Monday hits record $15.6 billion online with AI traffic up 91% (Dec 1, 2026)", "url": "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record"}
       ]
     }
   ],
   "changes": [
     {"date": "2026-10-18", "what": "Rechecked on the daily rotation. Dexcom set Q3 results for Oct 29 after the close and Hims for Nov 9; Abbott reports Oct 21. The FDA panel on Sydnexis's SYD-101 myopia drop is still set for Oct 30, and Oura has not set a new IPO date since postponing on Sep 29. No stage moves: these are dates, not new revenue or approvals.", "innovation": "home-diagnostics-health-sensors", "tickers": ["DXCM", "ABT", "HIMS"], "bullish": [], "bearish": [], "for_you": "DXCM (86.04) is 'Buy zone now', but it reports Oct 29: use a small tranche or wait, and do not sell a November put through the report. ABT (104.89) is above its 98.39 to 100.45 zone into Oct 21. HIMS (28.07) is 'Buy zone, wait for the chart' and reports Nov 9."},
     {"date": "2026-10-30", "what": "Rotation recheck. EssilorLuxottica's Q3 wearables revenue was 486 million euros, up 20% but a sharp slowdown in smart glasses growth (Reuters, Oct 20). Dexcom's Q3 revenue rose 11% to $1.3445 billion and it raised its 2026 guide to $5.20 billion to $5.25 billion (Oct 29). The FDA panel on SYD-101 meets Oct 30 with FDA doubts on the data (Pink Sheet). Oura still has no IPO date. No stage moves.", "innovation": "ai-glasses-wearables", "tickers": ["ESLOY", "META", "DXCM", "COO"], "bullish": ["DXCM"], "bearish": [], "for_you": "DXCM closed at 79.93 on Oct 29, inside its 72.22 to 84.70 zone, but the verdict is 'Buy zone, wait for the chart'. META and ESLOY are left out of both lists: glasses still grow, just slower. No action."},
-    {"date": "2026-11-09", "what": "Rotation recheck. The FDA panel on Sydnexis's SYD-101 myopia drop met Oct 30 with FDA reviewers calling the benefit 'limited to no clinical benefit' (Healio); no vote count or decision was found. Hims reports Q3 tonight against its own $880 million to $900 million revenue guide. Oura has set no new IPO date since Sep 29. No stage moves: no new approvals or revenue data.", "innovation": "otc-hearing-vision", "tickers": ["HIMS", "COO"], "bullish": [], "bearish": [], "for_you": "No action. HIMS is 'Accumulate on pullback' and just under its 26.32 to 29.28 zone on Nov 6 data: no put into tonight's report; recheck after the refresh."}
+    {"date": "2026-11-09", "what": "Rotation recheck. The FDA panel on Sydnexis's SYD-101 myopia drop met Oct 30 with FDA reviewers calling the benefit 'limited to no clinical benefit' (Healio); no vote count or decision was found. Hims reports Q3 tonight against its own $880 million to $900 million revenue guide. Oura has set no new IPO date since Sep 29. No stage moves: no new approvals or revenue data.", "innovation": "otc-hearing-vision", "tickers": ["HIMS", "COO"], "bullish": [], "bearish": [], "for_you": "No action. HIMS is 'Accumulate on pullback' and just under its 26.32 to 29.28 zone on Nov 6 data: no put into tonight's report; recheck after the refresh."},
+    {"date": "2026-12-04", "what": "Rotation recheck. Medicare proposed a narrower glucose monitor rule for type 2 patients not on insulin on Dec 3 (CMS DL33822) and DXCM fell 15.92% (Swingfolio). Adobe's Cyber Monday actuals: $15.6 billion, up 9.5%, with AI referred visits up 91% and converting 72% better (Adobe, Dec 1); 91% is under the 100% growth this file uses as a break test, though conversion is far stronger. Hims Q3: revenue up 49% to $890.4 million, gross margin down to 57%, EBITDA guide cut, and subscribers fell to 2.788 million from 2.891 million at the end of Q2 (8-K, Nov 9). No stage moves.", "innovation": "home-diagnostics-health-sensors", "tickers": ["DXCM", "ABT", "HIMS", "SHOP", "ADBE"], "bullish": [], "bearish": ["DXCM"], "for_you": "No DXCM buy or put: let the draft rule settle and a new base form first. HIMS is left out of both lists: faster revenue but thinner margins. AI shopping is real but growing slower than forecast; no action on SHOP or ADBE (ADBE reports Dec 9)."}
   ]
 }

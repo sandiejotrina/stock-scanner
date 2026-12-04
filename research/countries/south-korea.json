@@ -1,16 +1,16 @@
 {
  "id": "south-korea",
  "country": "South Korea",
- "updated": "2026-11-27",
- "summary": "Korea is a memory chip market, and it swings hardest on AI news. After the US midterms raised fears of limits on AI data centers, the KOSPI fell 5.28% on Nov 5 and another 6.02% to 5,059.69 on Nov 6, when a circuit breaker halted trading three minutes after the open; SK hynix fell 10.44% and Samsung 6.35% (Korea Herald). The selloff is about whether AI spenders keep paying and who owns these stocks, not about current memory demand: both companies have said HBM supply stays tight into 2028. On Nov 11 the KOSPI rose 2.6% to 5,375.36 after CoreWeave's results (CNBC). On Nov 23 the KOSPI fell as much as about 5.8% intraday after a 5.21% drop on Nov 20, and Seoul said it is preparing its stabilization fund, unused since 2008 (Korea JoongAng Daily). New on Nov 25: the USTR proposed tariffs of up to 15% on all Korean goods, naming autos, chips and petrochemicals (USTR). The KOSPI fell more than 6% that day as the AI sell off resumed (CNBC). These are proposals: written comments are due Jan 5, 2027 and hearings start Jan 25, 2027 (USTR), so nothing takes effect before late January. New on Nov 27: the KOSPI rose 4.34% to 4,915.68 and the Kosdaq 8.13% as buyers came back to chip stocks (CNBC), with reports that Seoul may enlarge its stabilization fund (Saxo).",
+ "updated": "2026-12-04",
+ "summary": "Dec 4: the KOSPI fell 5.01% to 5,241.55 as a report that OpenAI missed its revenue target hit chip stocks; Samsung fell 6.07% and SK hynix 6.28%. Korea is a memory chip market, and it swings hardest on AI news. After the US midterms raised fears of limits on AI data centers, the KOSPI fell 5.28% on Nov 5 and another 6.02% to 5,059.69 on Nov 6, when a circuit breaker halted trading three minutes after the open; SK hynix fell 10.44% and Samsung 6.35% (Korea Herald). The selloff is about whether AI spenders keep paying and who owns these stocks, not about current memory demand: both companies have said HBM supply stays tight into 2028. On Nov 11 the KOSPI rose 2.6% to 5,375.36 after CoreWeave's results (CNBC). On Nov 23 the KOSPI fell as much as about 5.8% intraday after a 5.21% drop on Nov 20, and Seoul said it is preparing its stabilization fund, unused since 2008 (Korea JoongAng Daily). New on Nov 25: the USTR proposed tariffs of up to 15% on all Korean goods, naming autos, chips and petrochemicals (USTR). The KOSPI fell more than 6% that day as the AI sell off resumed (CNBC). These are proposals: written comments are due Jan 5, 2027 and hearings start Jan 25, 2027 (USTR), so nothing takes effect before late January. New on Nov 27: the KOSPI rose 4.34% to 4,915.68 and the Kosdaq 8.13% as buyers came back to chip stocks (CNBC), with reports that Seoul may enlarge its stabilization fund (Saxo).",
  "for_you": "No Korea or memory trades. EWY fell 13.46% to 131.65 and the SK hynix ADR 13.40% on Nov 5 (Massive). Wait for a calm week and a base.",
  "proxy": "EWY",
  "watch": [
   {
    "name": "KOSPI",
-   "value": "4,915.68",
-   "as_of": "2026-11-27 close",
-   "why": "Up 4.34% Friday after falling more than 6% on Nov 25 (CNBC)."
+   "value": "5,241.55",
+   "as_of": "2026-12-04 close",
+   "why": "Down 5.01%, ending a six day winning run; a sidecar paused program selling at 2:43pm (Korea JoongAng Daily)."
   },
   {
    "name": "Bank of Korea base rate",
@@ -448,6 +448,18 @@
    ],
    "bearish": [],
    "for_you": "No action. EWY's confirmed break down still stands until it closes back over its range on 1.5x volume, so still no puts on Korean names. One strong day after a 6% drop is a bounce until it holds."
+  },
+  {
+   "date": "2026-12-04",
+   "what": "The KOSPI fell 5.01% to 5,241.55 on Dec 4, ending a six session winning run, after the WSJ reported OpenAI is nearly 20% under its fourth quarter revenue target. Samsung Electronics fell 6.07% and SK hynix 6.28%, and the exchange paused program selling for five minutes (Korea JoongAng Daily).",
+   "tickers": [
+    "EWY"
+   ],
+   "bullish": [],
+   "bearish": [
+    "EWY"
+   ],
+   "for_you": "No puts on Korean names. Korea is the purest memory chip bet, so it swings hardest when AI spending is questioned."
   }
  ],
  "sources": [
@@ -590,6 +602,10 @@
   {
    "title": "Saxo: Market Quick Take, Brent tops USD 97 and Asian stocks extend rebound (Nov 27, 2026)",
    "url": "https://www.home.saxo/content/articles/macro/market-quick-take---brent-tops-usd-97-and-asian-stocks-extend-rebound---27-november-2026-27112026"
+  },
+  {
+   "title": "Korea JoongAng Daily: KOSPI plunges 5% as OpenAI revenue concerns trigger AI selloff (Dec 4, 2026)",
+   "url": "https://www.koreajoongangdaily.com/business/kospi-tumbles-5-to-end-6day-winning-streak/13007200"
   }
  ]
 }

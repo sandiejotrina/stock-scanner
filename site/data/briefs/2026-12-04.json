@@ -1,0 +1,531 @@
+{
+  "date": "2026-12-04",
+  "headline": "Payrolls fell 6,000 and yields eased, but a report that OpenAI's revenue stalled sends Nasdaq futures down about 1.4% on rally day 9; the gate stays red.",
+  "gate": {
+    "color": "red",
+    "text": "Correction. No new swings and no new puts. Long term buys only in small pieces at buy points.",
+    "agree": "yes. Rally day 8 on Thursday and still no follow through day. SPY (739.18) is under its falling 50 day (754.68) with 8 distribution days, holding its 200 day (732.18); the low to hold is 689.81. QQQ (672.16) is under both averages with 6 distribution days and a 19.9% correction. Breadth is better than the indexes: 58.1% of stocks over their 50 day, 46 new highs against 7 new lows. Nasdaq futures fell about 1.4% after the jobs report and the OpenAI revenue story, so today is unlikely to be a follow through day."
+  },
+  "trade_cards": [
+    {
+      "ticker": "ABBV",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Take it",
+      "why": "Small first piece only (the gate is red). It has held the 282.76 buy point for three days and closed at 285.60. Stop 223.67. Add more only near the zone bottom. Overhead supply sits at 300 to 303, so expect a stall there.",
+      "chart_read": "Holding over the buy point after Monday's heavy down day (11.6M shares, about 2x average). It is on today's Squeeze screen. Up about 1.5% premarket (290). Source: TradingView daily bars.",
+      "earnings": "2027-02-03 (Yahoo)",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "XYZ",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "The buy point is its 50 day, 77.92. Take a small first piece only if it holds 77.92 today. Stop 67.74.",
+      "chart_read": "Thursday dipped to 74.89 and closed near the high at 78.12 on 1.3x volume. Monday's up day came on 2.4x volume. Buyers are showing up, but it has not held the level for a full day yet. Source: TradingView daily bars.",
+      "earnings": "",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "DAL",
+      "setup": "Pullback to support",
+      "tier": "act",
+      "decision": "Pass",
+      "why": "The gate is red: no new swings. The pullback trigger (83.72) fired on only 0.61x volume, short of the 1.5x rule.",
+      "chart_read": "Closed 84.00, just over the trigger, on light volume. Cheaper oil helps the story. Source: TradingView.",
+      "earnings": "2027-01-13",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "APD",
+      "setup": "Base breakout",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 324.0, stop 310.13. It counts only on a close over it on 1.5x volume once the gate opens. A TradingView alert is set at 324.0.",
+      "chart_read": "TradingView's setup indicator shows the same pivot.",
+      "earnings": "2027-01-29",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "HON",
+      "setup": "Base breakout",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 237.48, stop 223.25. It counts only on a close over it on 1.5x volume once the gate opens. A TradingView alert is set at 237.48.",
+      "chart_read": "TradingView's setup indicator shows the same pivot.",
+      "earnings": "2027-01-28",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "MDT",
+      "setup": "Shakeout reclaim",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 93.04, stop 88.04. It counts only on a close over it on 1.5x volume once the gate opens. A TradingView alert is set at 93.04.",
+      "chart_read": "This is a reclaim of the 93.04 shakeout low, not the bigger 106.20 base pivot TradingView shows.",
+      "earnings": "2027-02-23",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "RPRX",
+      "setup": "Base breakout",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 72.4, stop 69.22. It counts only on a close over it on 1.5x volume once the gate opens. A TradingView alert is set at 72.4.",
+      "chart_read": "TradingView's setup indicator shows the same pivot.",
+      "earnings": "2027-02-10",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "SO",
+      "setup": "Base breakout",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 96.2, stop 93.08. It counts only on a close over it on 1.5x volume once the gate opens. A TradingView alert is set at 96.2.",
+      "chart_read": "TradingView's setup indicator shows the same pivot.",
+      "earnings": "2027-02-25",
+      "option": "",
+      "sources": []
+    }
+  ],
+  "summary": "Thursday was quiet at the index level: the S&P 500 rose 0.06% to 7,405.98 and the Nasdaq 100 0.89% to 27,610.99, while cyber and quantum stocks jumped on the encryption warning and Dexcom fell 15.92% on a Medicare draft rule (Capp Notes; Swingfolio). Overnight the Wall Street Journal reported OpenAI ended November near $50 billion of annualized revenue, nearly 20% under its own target; Korea's KOSPI fell 5.01% and Nvidia, AMD, ARM and CoreWeave fell 4% to 7.5% before the open (CNBC; Korea JoongAng Daily). Then the November jobs report showed payrolls down 6,000 against about 90,000 expected, with 78,000 of downward revisions; unemployment slipped to 4.0% only because fewer people looked for work, and wages rose 0.2% (BLS via The Company Chronicle). The 10 year fell to about 5.03% and the 2 year about 8 basis points, and traders trimmed Fed hike bets, though a quarter point hike on Dec 9 is still expected (Bloomberg; Reuters). Oil keeps easing on rising US stockpiles: WTI settled 84.36 Thursday, down 3.02%, and Brent near $92 Friday morning (Capp Notes; Reuters). After the report, S&P 500 futures were down 0.41% and Nasdaq 100 futures 1.38% (Reuters at 8:31am ET), so today looks unlikely to be a follow through day.",
+  "regime": {
+    "stance": "risk off",
+    "why": "No follow through day yet, and the Nasdaq points lower on the OpenAI report. Rates and oil moved the right way after the jobs miss, which is what a rally needs, but the AI leaders that carried the last uptrend are now the weak spot. Breadth is still healthier than the indexes (58.1% over the 50 day, 46 new highs against 7 lows).",
+    "levels": [
+      {
+        "name": "S&P 500",
+        "value": "7,405.98",
+        "change_1w": "+1.5% vs the Nov 27 close of 7,297.49; futures -0.41% after the jobs report",
+        "as_of": "2026-12-03 close"
+      },
+      {
+        "name": "Nasdaq 100",
+        "value": "27,610.99",
+        "change_1w": "1 week change not found; +0.89% Thursday; futures -1.38% after the jobs report",
+        "as_of": "2026-12-03 close"
+      },
+      {
+        "name": "10 year Treasury yield",
+        "value": "5.08%",
+        "change_1w": "about 5.03% after the Dec 4 jobs report; 1 week change not found",
+        "as_of": "2026-12-03 close"
+      },
+      {
+        "name": "VIX",
+        "value": "18.46",
+        "change_1w": "+0.44% Thursday; 1 week change not found",
+        "as_of": "2026-12-03 close"
+      },
+      {
+        "name": "WTI crude",
+        "value": "84.36",
+        "change_1w": "-3.02% Thursday; about 82 Friday morning; 1 week change not found",
+        "as_of": "2026-12-03 settle"
+      },
+      {
+        "name": "Brent crude",
+        "value": "92.94",
+        "change_1w": "-2.6% vs the Nov 27 settle of 95.44 (Reuters via mlq.ai); -2.51% Thursday; about 92.10 Friday morning",
+        "as_of": "2026-12-03 settle"
+      },
+      {
+        "name": "Gold (COMEX)",
+        "value": "3,743.80",
+        "change_1w": "+2.52% Thursday; sources differ (one has 3,764.10); 1 week change not found",
+        "as_of": "2026-12-03 settle"
+      },
+      {
+        "name": "Dollar index (DXY)",
+        "value": "105.04",
+        "change_1w": "+0.19% Thursday; 1 week change not found",
+        "as_of": "2026-12-03 close"
+      }
+    ]
+  },
+  "signals": [
+    {
+      "title": "OpenAI's revenue stalls near $50 billion, and chip stocks fall before the open",
+      "is_new": true,
+      "category": "AI",
+      "what_happened": "The Wall Street Journal reported OpenAI ended November near $50 billion of annualized revenue, roughly flat for two months and nearly 20% under its own fourth quarter target (CNBC, Dec 4). Before the open, Nasdaq futures were down about 2.6%, CoreWeave 7.5%, ARM 7.3%, Nebius 7%, AMD 5.7% and Nvidia 4% (CNBC). The KOSPI fell 5.01%, with SK hynix down 6.28% and Samsung 6.07% (Korea JoongAng Daily). Nvidia also carries the Senate hearing: the committee chair told it to preserve records back to January 2023 and confirm by Dec 10 (investingLive).",
+      "so_what": "Follow the money: the AI build is paid for by a few customers whose own revenue has to grow into the spending. If the biggest model seller is 20% short of plan, the next questions are who cuts orders first (neoclouds that lease chips on borrowed money) and who has the backlog to ride it out. A single anonymous source report is not a verdict; OpenAI's own numbers come after Dec 31. What would make this wrong: a strong AVGO guide on Dec 9 that shows custom chip orders still rising.",
+      "for_you": "Gate: the Nasdaq 100 is the weaker index (19.9% correction). QQQ must hold its 608.45 correction low (Nov 20) or the rally attempt resets to day 1. AVGO reports Dec 9: no AVGO swing entry or put across the report. No chip or neocloud entries or puts while the gate is red. Desk names ABBV, XYZ, RELY and DAL are not chip names.",
+      "beneficiaries": [],
+      "hurt": [
+        "NVDA",
+        "AMD",
+        "CRWV",
+        "NBIS",
+        "ARM"
+      ],
+      "timeframe": "weeks",
+      "confidence": "medium",
+      "sources": [
+        {
+          "title": "CNBC: Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth quarter revenue weakness (Dec 4, 2026)",
+          "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+        },
+        {
+          "title": "Korea JoongAng Daily: KOSPI plunges 5% as OpenAI revenue concerns trigger AI selloff (Dec 4, 2026)",
+          "url": "https://www.koreajoongangdaily.com/business/kospi-tumbles-5-to-end-6day-winning-streak/13007200"
+        },
+        {
+          "title": "investingLive: Morning Kickstart, jobs Friday, Nvidia slides after Huang's Senate hearing (Dec 4, 2026)",
+          "url": "https://investinglive.com/technical-analysis/morning-kickstart-it-s-jobs-friday-nvidia-stocks-slide-after-huang-s-senate-hearing/"
+        }
+      ]
+    },
+    {
+      "title": "Payrolls fall 6,000 and yields ease, but the Fed is still expected to hike Dec 9",
+      "is_new": true,
+      "category": "Macro",
+      "what_happened": "November payrolls fell 6,000 against about 90,000 expected. September and October were cut by 78,000 combined, so the 3 month average is about 47,000. Unemployment fell to 4.0% from 4.1%, but participation fell to 61.8%; wages rose 0.2% and 3.0% from a year ago (BLS via The Company Chronicle). The 10 year fell about 6 basis points to 5.03% and the 2 year about 8 to 4.8% (Bloomberg). Before the report CME odds were 91.5% for a quarter point hike Dec 9 (ABC7); traders trimmed hike bets after it (Bloomberg). Oil kept falling on rising US stockpiles: WTI settled 84.36 Thursday, down 3.02% (Capp Notes; Reuters).",
+      "so_what": "Second order: weak hiring with 3.0% wage growth and October PCE inflation at 3.8% (ABC7) is the worst mix for the Fed, which must choose between jobs and prices. Lower yields help long duration stocks and housing names; lower oil cuts fuel bills for airlines and truckers. Third order: if hiring keeps shrinking, consumer names that led the market lose their tailwind. What would make this wrong: a hot CPI on Dec 10 pushes the 10 year back over 5.1%.",
+      "for_you": "Swing: today is rally day 9, but Nasdaq futures point lower, so a follow through day today is unlikely. DAL's pullback card gets help from oil under $85, but it stays blocked by the red gate; no entry. Puts: none while the gate is red. Long term: ABBV is a defensive health name and less tied to jobs; small first pieces only at its buy point.",
+      "beneficiaries": [
+        "DAL"
+      ],
+      "hurt": [],
+      "timeframe": "weeks",
+      "confidence": "high",
+      "sources": [
+        {
+          "title": "The Company Chronicle: November jobs report, payrolls fall 6,000, unemployment 4.0%, revisions 78,000 (Dec 4, 2026)",
+          "url": "https://thecompanychronicle.com/story/november-jobs-report-payrolls-fall-6000-unemployment-4-0-percent-revisions-78000-december-4-2026"
+        },
+        {
+          "title": "Bloomberg: Treasuries rise after weak jobs report pares Fed rate hike bets (Dec 4, 2026)",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/treasuries-rise-after-weak-jobs-report-pares-fed-rate-hike-bets"
+        },
+        {
+          "title": "ABC7: Jobs report as Fed weighs interest rate hike (CME FedWatch odds, PCE) (Dec 4, 2026)",
+          "url": "https://abc7.com/story/jobs-report-provide-snapshot-hiring-fed-weighs-interest-rate-hike/20113244"
+        },
+        {
+          "title": "Reuters via Investing.com: S&P 500 futures trim losses after November jobs data (Dec 4, 2026)",
+          "url": "https://www.investing.com/news/economy-news/sp-500-futures-trim-losses-after-november-jobs-data-5067431"
+        },
+        {
+          "title": "Reuters via LB.ua: Oil prices extend losses as Brent falls to $92 (Dec 4, 2026)",
+          "url": "https://en.lb.ua/news/2026/12/04/52758_reuters_oil_prices_extend_losses.html"
+        }
+      ]
+    },
+    {
+      "title": "Medicare's draft glucose monitor rule sinks Dexcom 16% as the FDA clears three heart devices",
+      "is_new": true,
+      "category": "Health",
+      "what_happened": "Medicare's DME contractors posted a proposed Glucose Monitors LCD (DL33822) on Dec 3. A type 2 patient not on insulin qualifies only if A1c stays over 7%, or time in range under 70%, after at least three months on other glucose lowering drugs, with a practitioner visit in the prior six months. Comments close Jan 16, 2027, with an open meeting Jan 6 (CMS). DXCM fell 15.92% (Swingfolio); Baird cut it to Neutral with a $78 target, saying the draft could shrink the non insulin type 2 market 30% to 40%, and ABT fell about 5% (TIKR). In the same week the FDA approved Boston Scientific's coronary IVL catheter (Dec 2, US launch early 2027), Abbott's Amulet 360 left atrial appendage occluder (Dec 1) and Medtronic's radial access Symplicity Spyral+ (Nov 30).",
+      "so_what": "For a clinician this reads as Medicare paying for CGM where it changes treatment, not as a cheap add on for every type 2 patient. Who pays: Dexcom, whose growth story leaned on that market. Who gets paid: Medicare saves money; Abbott is hurt less because its whole Diabetes Care unit is about 17% of sales (TIKR) and it just won Amulet 360. Boston Scientific's IVL catheter is the first coronary rival to J&J's Shockwave, a chokepoint that loses its monopoly in 2027. What would make this wrong: the final rule loosens after comments; it is not due until about mid 2027.",
+      "for_you": "No DXCM buy or put now: a 16% gap down on a policy change needs a new base first. Healthcare stays one of the strongest groups, and ABBV, today's long term buy point, is a drug maker not touched by this rule. ABT is left out of both lists: CGM pressure against a new device approval. JNJ is left out: Shockwave keeps the US market until BSX launches.",
+      "beneficiaries": [
+        "BSX"
+      ],
+      "hurt": [
+        "DXCM"
+      ],
+      "timeframe": "months",
+      "confidence": "high",
+      "sources": [
+        {
+          "title": "CMS: Proposed LCD Glucose Monitors (DL33822), comment period Dec 3, 2026 to Jan 16, 2027",
+          "url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40282&ver=13"
+        },
+        {
+          "title": "TIKR: DexCom sinks 15% as Medicare proposes narrower glucose monitor coverage (Dec 3, 2026)",
+          "url": "https://www.tikr.com/blog/dexcom-sinks-15-as-medicare-proposes-narrower-than-expected-glucose-monitor-coverage"
+        },
+        {
+          "title": "Swingfolio: US close Dec 3, 2026",
+          "url": "https://swingfolio.com/daily/us/2026-12-03/afternoon"
+        },
+        {
+          "title": "Boston Scientific: FDA approval for the SEISMIQ 4CE coronary IVL catheter (Dec 2, 2026)",
+          "url": "https://www.prnewswire.com/news-releases/boston-scientific-receives-fda-approval-for-the-seismiq-4ce-coronary-intravascular-lithotripsy-catheter-302956022.html"
+        },
+        {
+          "title": "HCPLive: Amulet 360 receives FDA approval for stroke risk reduction in AFib (Dec 1, 2026)",
+          "url": "https://www.hcplive.com/view/amulet-360-receives-fda-approval-for-stroke-risk-reduction-in-afib"
+        }
+      ]
+    }
+  ],
+  "smart_money": [
+    {
+      "who": "CG Oncology (CGON) CEO Arthur Kuan",
+      "what": "Bought about $1.71 million at 85.32 on Dec 3, after $2.37 million at 78.88 on Nov 18; the chief commercial officer bought about $299,000 on Nov 18.",
+      "when": "Traded Dec 3, filed Dec 3 (1 day old)",
+      "why_it_matters": "A CEO adding at a higher price than his last buy is a strong sign. CGON is a bladder cancer drug developer, not on a theme or setup; a watch item that needs its own buy point.",
+      "source": {
+        "title": "SEC EDGAR: CGON Form 4 filings",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=CGON&type=4&dateb=&count=40"
+      }
+    },
+    {
+      "who": "JBS (JBS) directors Wesley and Joesley Batista",
+      "what": "Each bought about $4.75 million at 12.35 on Dec 1, about $9.5 million together.",
+      "when": "Traded Dec 1, filed Dec 3 (1 day old)",
+      "why_it_matters": "The controlling family buying its own meat company in size. Not a setup; a watch item. Food prices and the Brazil tariff fight are the risks.",
+      "source": {
+        "title": "SEC EDGAR: JBS Form 4 filings",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=JBS&type=4&dateb=&count=40"
+      }
+    },
+    {
+      "who": "Six Flags (FUN) director Rehan Jaffer, update",
+      "what": "Bought another $4.08 million at 11.82 on Dec 1; his buys since Nov 6 total about $38.9 million across five dates.",
+      "when": "Last traded Dec 1, filed Dec 3",
+      "why_it_matters": "New since our Nov 12 note ($14.9 million then): he kept buying as the price rose from 10.30. Consumer is a leading group, but FUN has no buy point on the dashboard.",
+      "source": {
+        "title": "SEC EDGAR: FUN Form 4 filings",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=FUN&type=4&dateb=&count=40"
+      }
+    },
+    {
+      "who": "Congress",
+      "what": "No party leader trades in the newest filings. The latest House and Senate filings (through Dec 2) are mostly small sales of consumer staples.",
+      "when": "Filed Nov 24 to Dec 2, trades up to 45 days old",
+      "why_it_matters": "Nothing to copy. Copying Congress as a whole has no proven edge; only leader trades count.",
+      "source": {
+        "title": "House Clerk financial disclosures",
+        "url": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+      }
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-04",
+      "event": "University of Michigan sentiment, December preliminary, 10am ET (forecast 53.0, prior 51.5).",
+      "why_it_matters": "A weak reading after the jobs miss would add to the case for a Fed pause in January."
+    },
+    {
+      "date": "2026-12-07",
+      "event": "Lilly Innovation Day, 9am to 1pm ET (webcast). NY Fed inflation expectations, 11am ET.",
+      "why_it_matters": "LLY fell 1.39% Thursday into the event. Pipeline and capital plans can move the whole GLP-1 group either way; no new LLY entry into it."
+    },
+    {
+      "date": "2026-12-08",
+      "event": "Synopsys (SNPS), Lululemon (LULU), Casey's (CASY) and AeroVironment (AVAV) report after the close; AutoZone (AZO) before the open. Q3 productivity and October trade, 8:30am ET.",
+      "why_it_matters": "SNPS is the chip design test after the OpenAI report. No entry or put across any report."
+    },
+    {
+      "date": "2026-12-09",
+      "event": "Fed decision 2pm ET, press conference 2:30pm. Broadcom (AVGO) and Adobe (ADBE) report after the close; Chewy (CHWY) before.",
+      "why_it_matters": "New since yesterday: a hike was 91.5% priced before the jobs miss and traders have since trimmed bets; the January guidance matters most. AVGO now has to answer the OpenAI revenue question; ADBE tells how AI shopping traffic is paying off."
+    },
+    {
+      "date": "2026-12-10",
+      "event": "November CPI and jobless claims, 8:30am ET (CPI forecast not found; October PCE inflation was 3.8%). Costco (COST) reports after the close; Ciena (CIEN) before. Nvidia's deadline to confirm records preservation to Senate Banking.",
+      "why_it_matters": "A hot CPI would undo Friday's drop in yields. CIEN is an AI networking read."
+    },
+    {
+      "date": "2026-12-11",
+      "event": "The government's stopgap funding, including the Pentagon, expires.",
+      "why_it_matters": "A shutdown or a lower defense topline hits defense contractors; an extension is the base case in coverage, but no deal was found yet."
+    }
+  ],
+  "inbox": {
+    "scanned": 14,
+    "kept": 3,
+    "items": [
+      {
+        "priority": "watch",
+        "source": "CNBC morning list",
+        "tickers": [
+          "NVDA",
+          "AMD",
+          "AVGO"
+        ],
+        "impact": "bearish",
+        "what": "The Wall Street Journal reported OpenAI's annualized revenue was about $50 billion at the end of November, flat for two months and about 20% under target. Chip stocks fell before the open, and NVDA fell further on a report of a delayed quarterly filing.",
+        "action": "Do: nothing today. No AI chip entries or puts until the Nasdaq stops falling. AVGO reports Dec 9 and was down about 4% premarket."
+      },
+      {
+        "priority": "watch",
+        "source": "ARK daily trades",
+        "tickers": [
+          "COIN",
+          "CRCL",
+          "NET",
+          "PLTR",
+          "CRWD"
+        ],
+        "impact": "neutral",
+        "what": "On Dec 3 ARK bought CRCL, COIN, ARKB and ARCT, and sold NET, PLTR, CRWD, RBRK and ILMN. A third day of trims in PLTR and CRWD.",
+        "action": "Do: nothing. Software leaders are still being sold by this buyer."
+      },
+      {
+        "priority": "fyi",
+        "source": "CNBC morning list",
+        "tickers": [
+          "F",
+          "HD",
+          "BAC",
+          "GEV",
+          "BIIB"
+        ],
+        "impact": "neutral",
+        "what": "Analyst calls: Morgan Stanley upgraded F to buy ($15 target) and cut BAC to hold and TFC to sell. Deutsche Bank cut KO and CHD to hold. Redburn cut GEV to neutral. TD Cowen named HD a top idea ($420). BIIB jumped 18% on a lupus skin trial. LLY and JNJ hold investor days next week.",
+        "action": "Do: nothing today. None of these is on the Act today or Get ready list."
+      }
+    ],
+    "skipped": "No Money Trail alert fired since the last run. Ignored a dropped TrendSpider email, analyst rating spam, real estate emails, sales offers and other newsletters. The rest of the market emails repeated the jobs report and the AI selloff."
+  },
+  "cycle": {
+    "quadrant": "Inflation rising, growth slowing (moved from 'growth holding up')",
+    "quadrant_why": "Growth: payrolls fell 6,000 in November and the 3 month average is about 47,000, though ISM services rose to 55.8 (BLS; Capp Notes). Inflation: October PCE ran at a 3.8% annual rate, up from 3.6% (ABC7), even as Brent eased to 92.94.",
+    "short_term_debt_cycle": "Late and tightening, but near the turn. A quarter point hike is still expected Dec 9, yet the jobs miss cut the 2 year about 8 basis points to 4.8% (Bloomberg). Markets are starting to price the end of hikes.",
+    "long_term_debt_cycle": "Late. The 10 year is still about 5.03%, and every month over 5% adds to the government's interest bill and leaves less room to cut when the slowdown comes.",
+    "big_cycle": "Technology is the force in motion: the AI build now has to be paid for by customer revenue, and OpenAI's stalled revenue is the first crack in that test. Internal order: a Democratic Congress takes over in January with a defense budget fight due Dec 11. External order: tariff proposals on 14 economies and Hormuz attacks, though oil is falling. Debt and money: yields over 5% with a hike due.",
+    "tailwinds": [
+      "The 10 year and oil both fell after the jobs report.",
+      "Breadth: 58.1% of stocks over their 50 day, 46 new highs against 7 lows.",
+      "Healthcare and consumer groups are leading, not just AI."
+    ],
+    "headwinds": [
+      "The AI leaders are breaking: Nasdaq futures down after the OpenAI report.",
+      "Hiring has stalled while inflation is 3.8%.",
+      "A Fed hike Dec 9 and CPI Dec 10.",
+      "Government funding runs out Dec 11."
+    ],
+    "history": [
+      {
+        "when": "September 2007",
+        "what": "The August 2007 jobs report showed payrolls down 4,000, the first drop in four years, after economists expected about 110,000; July was revised down to 68,000 (BLS; NPR).",
+        "lesson": "The first negative payroll print after a long run is often the turn in the labor market, and revisions usually confirm it, as they did today with 78,000 cut from two months.",
+        "source": {
+          "title": "BLS: The Employment Situation, August 2007 (released Sep 7, 2007)",
+          "url": "https://www.bls.gov/news.release/History/empsit_09072007.txt"
+        }
+      },
+      {
+        "when": "2000 to 2002",
+        "what": "Telecom companies spent more than $500 billion in five years to lay fiber and build networks, and capacity grew far faster than demand; the Nasdaq fell 78% from its March 10, 2000 peak by October 2002 (Wikipedia, Dot-com bubble).",
+        "lesson": "When the builders spend ahead of their customers' revenue, the market punishes the builders first and the most indebted ones hardest. Watch customer revenue, not capex announcements.",
+        "source": {
+          "title": "Wikipedia: Dot-com bubble (Nasdaq peak March 10, 2000; telecom overbuild)",
+          "url": "https://en.wikipedia.org/wiki/Dot-com_bubble"
+        }
+      }
+    ],
+    "differences": "Unlike 2007, the Fed is still hiking, not cutting, because inflation is near 3.8%; that makes a soft landing harder. Unlike 2000, today's AI leaders earn large real profits and most of the spending comes from cash rich giants, but the neoclouds that borrow to buy chips look more like the 2000 telecoms.",
+    "for_you": "Swing: no entries until a follow through day; today looks unlikely with Nasdaq futures down. Puts: none while the gate is red. Long term: lean on the leaders outside AI, like ABBV at its buy point, in small pieces; avoid adding to borrowed money AI builders.",
+    "principle": {
+      "text": "Pain plus reflection equals progress.",
+      "applied": "The AI trade is hurting again. Before buying the dip, write down what would have to be true for AI spending to keep rising, then check it against Broadcom's guide on Dec 9."
+    }
+  },
+  "actions": {
+    "swing": "Gate red: no new swings. DAL's pullback trigger fired but on 0.61x volume, so it is a pass on two counts. Watch for a follow through day: an index gain of 1.2% or more on higher volume. Today looks unlikely with Nasdaq futures down about 1.4%.",
+    "options": "No new puts while the gate is red. Avoid AI chip names (NVDA, AMD, AVGO, CRWV, ARM) while the OpenAI revenue story plays out. AVGO reports Dec 9 and SNPS Dec 8: no put that expires after the report. No PMCC candidate today.",
+    "long_term": "ABBV 285.60 holds its 282.76 buy point: small first piece. XYZ 78.12 sits on its 77.92 buy point: take a small piece only if it holds today. The gate is red, so small pieces only. Turning list: CMCSA, NVO and SYK need a close over their falling 200 day on 1.5x volume (alerts set at 24.96, 42.03 and 317.67)."
+  },
+  "sources": [
+    {
+      "title": "CNBC: Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth quarter revenue weakness (Dec 4, 2026)",
+      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+    },
+    {
+      "title": "CNBC: S&P 500 futures fall after OpenAI report, unexpected jobs loss in November (live updates, Dec 3 to 4, 2026)",
+      "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
+    },
+    {
+      "title": "Korea JoongAng Daily: KOSPI plunges 5% as OpenAI revenue concerns trigger AI selloff (Dec 4, 2026)",
+      "url": "https://www.koreajoongangdaily.com/business/kospi-tumbles-5-to-end-6day-winning-streak/13007200"
+    },
+    {
+      "title": "investingLive: Morning Kickstart, jobs Friday, Nvidia slides after Huang's Senate hearing (Dec 4, 2026)",
+      "url": "https://investinglive.com/technical-analysis/morning-kickstart-it-s-jobs-friday-nvidia-stocks-slide-after-huang-s-senate-hearing/"
+    },
+    {
+      "title": "Yahoo Finance live: Dow slips, S&P 500 and Nasdaq edge higher with Nvidia hearing in focus (Dec 3, 2026)",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
+    },
+    {
+      "title": "Capp Notes: Closing Look, Thursday, December 3, 2026",
+      "url": "https://cappnotes.substack.com/p/closing-look-thursday-december-3"
+    },
+    {
+      "title": "Swingfolio: US close Dec 3, 2026",
+      "url": "https://swingfolio.com/daily/us/2026-12-03/afternoon"
+    },
+    {
+      "title": "The Company Chronicle: November jobs report, payrolls fall 6,000, unemployment 4.0%, revisions 78,000 (Dec 4, 2026)",
+      "url": "https://thecompanychronicle.com/story/november-jobs-report-payrolls-fall-6000-unemployment-4-0-percent-revisions-78000-december-4-2026"
+    },
+    {
+      "title": "Bloomberg: Treasuries rise after weak jobs report pares Fed rate hike bets (Dec 4, 2026)",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/treasuries-rise-after-weak-jobs-report-pares-fed-rate-hike-bets"
+    },
+    {
+      "title": "Reuters via Investing.com: S&P 500 futures trim losses after November jobs data (Dec 4, 2026)",
+      "url": "https://www.investing.com/news/economy-news/sp-500-futures-trim-losses-after-november-jobs-data-5067431"
+    },
+    {
+      "title": "ABC7: Jobs report as Fed weighs interest rate hike (CME FedWatch odds, PCE) (Dec 4, 2026)",
+      "url": "https://abc7.com/story/jobs-report-provide-snapshot-hiring-fed-weighs-interest-rate-hike/20113244"
+    },
+    {
+      "title": "TT News: Oil prices ease as traders assess fighting over Hormuz (Dec 3, 2026)",
+      "url": "https://www.ttnews.com/articles/oil-prices-fighting-hormuz"
+    },
+    {
+      "title": "Reuters via LB.ua: Oil prices extend losses as Brent falls to $92 (Dec 4, 2026)",
+      "url": "https://en.lb.ua/news/2026/12/04/52758_reuters_oil_prices_extend_losses.html"
+    },
+    {
+      "title": "CMS: Proposed LCD Glucose Monitors (DL33822), comment period Dec 3, 2026 to Jan 16, 2027",
+      "url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40282&ver=13"
+    },
+    {
+      "title": "TIKR: DexCom sinks 15% as Medicare proposes narrower glucose monitor coverage (Dec 3, 2026)",
+      "url": "https://www.tikr.com/blog/dexcom-sinks-15-as-medicare-proposes-narrower-than-expected-glucose-monitor-coverage"
+    },
+    {
+      "title": "Boston Scientific: FDA approval for the SEISMIQ 4CE coronary IVL catheter (Dec 2, 2026)",
+      "url": "https://www.prnewswire.com/news-releases/boston-scientific-receives-fda-approval-for-the-seismiq-4ce-coronary-intravascular-lithotripsy-catheter-302956022.html"
+    },
+    {
+      "title": "HCPLive: Amulet 360 receives FDA approval for stroke risk reduction in AFib (Dec 1, 2026)",
+      "url": "https://www.hcplive.com/view/amulet-360-receives-fda-approval-for-stroke-risk-reduction-in-afib"
+    },
+    {
+      "title": "ITV/AP: Stocks jump to close out Wall Street's best week in more than a year (Nov 27, 2026)",
+      "url": "https://www.itv.com/news/2026-11-27/stocks-jump-to-close-out-an-erratic-week-that-was-also-wall-streets-best-in-more-than-a-year"
+    },
+    {
+      "title": "Investrade: Weekly event calendar, Dec 7 to 11, 2026",
+      "url": "https://investrade.com/weekly-event-calendar-12-07-2026-12-11-2026/"
+    },
+    {
+      "title": "Lilly to host Innovation Day 2026 (Nov 23, 2026)",
+      "url": "https://investingnews.com/lilly-to-host-innovation-day-2026/"
+    },
+    {
+      "title": "Military.com: Democrats plan to use NDAA and December funding deadline to shrink defense budget",
+      "url": "https://www.military.com/democrats-plan-to-use-ndaa-and-december-funding-deadline-to-shrink-trumps-15-trillion-defense-budget"
+    },
+    {
+      "title": "BLS: The Employment Situation, August 2007 (released Sep 7, 2007)",
+      "url": "https://www.bls.gov/news.release/History/empsit_09072007.txt"
+    },
+    {
+      "title": "NPR: Jobs report shows first decline in four years (Sep 7, 2007)",
+      "url": "https://www.npr.org/2007/09/07/14232848/jobs-report-shows-first-decline-in-four-years"
+    },
+    {
+      "title": "Wikipedia: Dot-com bubble (Nasdaq peak March 10, 2000; telecom overbuild)",
+      "url": "https://en.wikipedia.org/wiki/Dot-com_bubble"
+    }
+  ],
+  "alerts_fired": []
+}

@@ -1,7 +1,7 @@
 {
  "id": "glp1-obesity",
  "name": "GLP-1 and obesity",
- "updated": "2026-11-19",
+ "updated": "2026-12-04",
  "thesis": "Obesity drugs are moving from a supply constrained, high price injectable market to a mass market of cheaper pills and government covered access, so volume is exploding while price per patient falls. Lilly has pulled ahead of Novo on efficacy, supply and the oral launch, and its tirzepatide franchise is now the largest drug franchise in the world by quarterly sales. The 2026 policy turn (TrumpRx pricing, $50 Medicare copay via the GLP-1 Bridge starting July 2026, and the $274 negotiated Medicare semaglutide price in 2027) trades margin for volume. Picks and shovels shift as the mix moves to pills: peptide and small molecule API capacity, CDMOs and devices still grow, but the next leg of volume growth favors API and tablet capacity over pens. Second order effects on food, medtech, diagnostics and insurers are real but slower than headlines suggest.",
  "anchor": {
   "ticker": "LLY",
@@ -689,6 +689,10 @@
   {
    "title": "Yahoo Finance: UnitedHealth and other insurance stocks drag down the Dow after CMS proposes new anti-fraud rule (Nov 18, 2026)",
    "url": "https://finance.yahoo.com/healthcare/article/unitedhealth-and-other-insurance-stocks-drag-down-the-dow-after-cms-proposes-new-anti-fraud-rule-173851810.html"
+  },
+  {
+   "title": "Pharmacy Times: FDA approves higher 25 mg dose of oral semaglutide (Dec 2026)",
+   "url": "https://www.pharmacytimes.com/view/fda-approves-higher-25-mg-dose-of-oral-semaglutide-for-type-2-diabetes"
   }
  ],
  "changes": [
@@ -852,6 +856,19 @@
     "CNC"
    ],
    "for_you": "CI broke its range on volume Wednesday (285.37 on 1.54x) and kept falling, now 5.3% under its 288.40 long term point, so that point no longer holds. No puts on any insurer while the comment period runs."
+  },
+  {
+   "date": "2026-12-04",
+   "what": "The FDA approved a 25 mg dose of Novo's Ozempic pill (oral semaglutide) for type 2 diabetes, announced Dec 3; in PIONEER PLUS it cut A1c 1.8 points against 1.5 for 14 mg, and it ships in January 2027 (Pharmacy Times; Medscape). Novo has said US list prices for Wegovy, Ozempic and Rybelsus drop to $675 a month on Jan 1, 2027. LLY closed 1,390.95, down 1.39%, on Dec 3 ahead of its Innovation Day on Dec 7 (Yahoo Finance; Lilly).",
+   "tickers": [
+    "NVO",
+    "LLY"
+   ],
+   "bullish": [
+    "NVO"
+   ],
+   "bearish": [],
+   "for_you": "No action. A higher dose pill helps Novo defend diabetes share, but it is not an obesity label. LLY is left out: the dip is pre event de-risking. Avoid new LLY swing entries into the Dec 7 event."
   }
  ]
 }

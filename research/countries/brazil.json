@@ -1,8 +1,8 @@
 {
  "id": "brazil",
  "country": "Brazil",
- "updated": "2026-11-13",
- "summary": "Lula won the Oct 25 runoff and Brazilian assets had their worst week since March 2020. On Nov 4 Copom held the Selic at 13.75% in a unanimous vote and ended its cutting cycle, citing a stronger dollar, El Nino and inflation expectations above target (Poder360, Agencia Brasil via Sou Brasilia). About a third of forecasters had expected a cut. The next signals are the December meeting and any fiscal plan from the government.",
+ "updated": "2026-12-04",
+ "summary": "The USTR proposed an extra tariff on Brazilian sugar and a 10% duty on finished Brazilian aircraft on Nov 25; requests to speak are due Dec 7 and the hearing is Jan 14, 2027. Lula won the Oct 25 runoff and Brazilian assets had their worst week since March 2020. On Nov 4 Copom held the Selic at 13.75% in a unanimous vote and ended its cutting cycle, citing a stronger dollar, El Nino and inflation expectations above target (Poder360, Agencia Brasil via Sou Brasilia). About a third of forecasters had expected a cut. The next signals are the December meeting and any fiscal plan from the government.",
  "for_you": "No Brazil buys, swings or new puts until the Nov 3 to 4 decision. NU closed at 12.05 on Oct 29, 8.0% under its 13.10 'thesis broken' line, and stays Wait. An EWZ Nov 20 $37 put is 10.4% in the money at 33.14; with no verdict, do not roll.",
  "proxy": "EWZ",
  "watch": [
@@ -113,7 +113,7 @@
    "name": "Embraer",
    "exposure": "Brazil based plane maker, large share of sales to US airlines (company filings, approximate)",
    "how": "Sells planes in dollars with costs in reais, so a weaker real helps margins, but it trades with Brazil risk.",
-   "direction": "mixed"
+   "direction": "hurt"
   }
  ],
  "changes": [
@@ -497,6 +497,18 @@
     "PBR"
    ],
    "for_you": "No action. A weaker real cuts the dollar value of Brazilian sales; no Brazil name is a setup or a buy."
+  },
+  {
+   "date": "2026-12-04",
+   "what": "The USTR proposed an extra specific tariff of 44 to 60 US cents per kg on Brazilian sugar and a 10% duty on finished Brazilian aircraft (released Nov 25). Requests to appear are due Dec 7, comments Dec 30, and the hearing is Jan 14, 2027; no duty applies until a final notice. Brazil's presidency called it unacceptable (Wisevoter).",
+   "tickers": [
+    "EMBJ"
+   ],
+   "bullish": [],
+   "bearish": [
+    "EMBJ"
+   ],
+   "for_you": "EMBJ sells most of its jets to US airlines, so a 10% duty would cut its margin or its orders. No puts on EMBJ before the Jan 14 hearing."
   }
  ],
  "sources": [
@@ -707,6 +719,10 @@
   {
    "title": "Brazil stocks slip 0.4% as real weakens 1% (Rio Times, Nov 12, 2026)",
    "url": "https://www.riotimesonline.com/brazil-markets-ibovespa-real-thursday-november-12-2026/"
+  },
+  {
+   "title": "Wisevoter: USTR proposes sugar and aircraft tariffs on Brazil (Dec 4, 2026)",
+   "url": "https://wisevoter.com/world/2026/12/04/ustr-proposes-sugar-aircraft-tariffs-brazil"
   }
  ]
 }

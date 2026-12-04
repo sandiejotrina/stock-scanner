@@ -1,7 +1,7 @@
 {
   "id": "critical-materials",
   "name": "Critical materials and geopolitics",
-  "updated": "2026-11-24",
+  "updated": "2026-12-04",
   "thesis": "China's export controls on rare earths, gallium, germanium, antimony and graphite turned critical materials from a commodity trade into a national security trade, and the US government responded by becoming an equity owner, offtaker and price floor provider (MP Materials, Lithium Americas, Trilogy Metals, Vulcan Elements, Korea Zinc, Intel). Policy now underwrites the downside for selected Western producers, which changes the risk profile for long term holders and makes these names more attractive for put selling than their volatile history suggests. The near term swing factor is the expiry of China's suspensions. The October 2025 rare earth rules were due back on November 10, 2026, but the US China truce was extended to January 10, 2027 (Bessent on Sep 23, China's commerce ministry on Sep 28). The gallium, germanium and antimony ban suspension is dated November 27, 2026, and no source yet confirms it moved too. Copper is the large cap anchor: grid and data center demand plus the Grasberg disruption pushed prices to records in 2026.",
   "anchor": {
     "ticker": "MP",
@@ -737,6 +737,10 @@
     {
       "title": "Yahoo Finance live: Anthropic IPO and stock market today (Nov 19, 2026)",
       "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-november-19-dow-sp-500-nasdaq-anthropic-ipo-live-141306032.html"
+    },
+    {
+      "title": "The Star: Thailand curbs four mining chemicals, plans Myanmar ore checks (Dec 1, 2026)",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/01/thailand-curbs-four-mining-chemicals-plans-myanmar-ore-checks"
     }
   ],
   "changes": [
@@ -912,6 +916,20 @@
         "UAMY"
       ],
       "for_you": "Less urgency for US antimony and gallium supply in the next two months, which takes some air out of the scarcity story for UAMY. MP, UAMY and USAR still have no buy point (lower highs and lower lows). No action; the next date that matters is late January."
+    },
+    {
+      "date": "2026-12-04",
+      "what": "Thailand put four chemicals used in Myanmar's rare earth mines (ammonium sulphate, oxalic acid, ammonium nitrate, sulphuric acid) under export control in 15 border districts on Nov 30 and plans proof of origin checks on Myanmar ore (The Nation; The Star). About 80% of the chemicals used in Shan State mines move from or through Thailand, but China supplies most of the ammonium sulphate (Xenospectrum). MP and USAR rose about 6% on Dec 1 (24/7 Wall St).",
+      "tickers": [
+        "MP",
+        "USAR"
+      ],
+      "bullish": [
+        "MP",
+        "USAR"
+      ],
+      "bearish": [],
+      "for_you": "A small new squeeze on heavy rare earth supply outside China. MP and USAR still have no buy point; one day pops on headlines are not entries. No action."
     }
   ]
 }
