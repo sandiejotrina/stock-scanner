@@ -1,7 +1,7 @@
 {
   "id": "critical-materials",
   "name": "Critical materials and geopolitics",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "thesis": "China's export controls on rare earths, gallium, germanium, antimony and graphite turned critical materials from a commodity trade into a national security trade, and the US government responded by becoming an equity owner, offtaker and price floor provider (MP Materials, Lithium Americas, Trilogy Metals, Vulcan Elements, Korea Zinc, Intel). Policy now underwrites the downside for selected Western producers, which changes the risk profile for long term holders and makes these names more attractive for put selling than their volatile history suggests. The near term swing factor is the expiry of China's suspensions. The October 2025 rare earth rules were due back on November 10, 2026, but the US China truce was extended to January 10, 2027 (Bessent on Sep 23, China's commerce ministry on Sep 28). The gallium, germanium and antimony ban suspension is dated November 27, 2026, and no source yet confirms it moved too. Copper is the large cap anchor: grid and data center demand plus the Grasberg disruption pushed prices to records in 2026.",
   "anchor": {
     "ticker": "MP",
@@ -930,6 +930,20 @@
       ],
       "bearish": [],
       "for_you": "A small new squeeze on heavy rare earth supply outside China. MP and USAR still have no buy point; one day pops on headlines are not entries. No action."
+    },
+    {
+      "date": "2026-12-05",
+      "what": "Bloomberg reported Dec 4 that the Pentagon told contractors it will grant waivers to the ban on Chinese critical minerals even after stricter rules start Jan 1, because suppliers said they cannot meet missile, ammunition and engine needs from US and allied sources alone (via Mining.com). MP fell as much as 7% and USA Rare Earth as much as 9% on the news. Both still rose for the week: MP 10.75% and USAR 12.01% (Massive).",
+      "tickers": [
+        "MP",
+        "USAR"
+      ],
+      "bullish": [],
+      "bearish": [
+        "MP",
+        "USAR"
+      ],
+      "for_you": "Waivers weaken the forced demand case for US rare earth makers. Swings in MP or USAR: keep stops tight. Do not chase them."
     }
   ]
 }

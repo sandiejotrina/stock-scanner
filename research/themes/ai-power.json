@@ -1,7 +1,7 @@
 {
  "id": "ai-power",
  "name": "AI power and the grid",
- "updated": "2026-12-02",
+ "updated": "2026-12-05",
  "thesis": "AI data centers have turned flat US power demand into a growth market, and the binding constraint is now physical equipment, not chips: gas turbines are sold out for years, large transformers take three to four years, and PJM capacity auctions are clearing at the price cap. The best risk/reward sits with suppliers of scarce long lead hardware (turbines, transformers, switchgear, HV cable, grain oriented steel) and with owners of existing firm generation (nuclear and gas) that can sign long term contracts with hyperscalers. Speed to power is creating a parallel behind the meter market (fuel cells, aeroderivative and reciprocating engines, batteries) that bypasses slow grid interconnection. Nuclear is a slower, policy backed second wave (Westinghouse AP1000 program, SMRs, HALEU enrichment) where fuel supply is the chokepoint. The main risk is an AI capex pause that strands orders placed at peak lead times.",
  "anchor": {
   "ticker": "GEV",
@@ -1190,6 +1190,25 @@
    ],
    "bearish": [],
    "for_you": "No action while the gate is red. BE is extended after an 18% day, so no chase. ETN insider buying is a modest plus; it needs a buy point on the chart first."
+  },
+  {
+   "date": "2026-12-05",
+   "what": "Trump signed the bipartisan permitting law (Bipartisan American Affordability and Jobs Act) on Dec 3. It sets deadlines on environmental reviews, shortens the window to sue, limits permit revocation, limits state Clean Water Act vetoes and gives FERC more say on interstate power lines (CNBC, ABC). The wind and solar trade group says permits could take 2 to 3 years instead of 6 to 8 (ABC). For the week ending Dec 4, Quanta rose 12.79%, Vertiv 7.18%, GE Vernova 6.78% and Eaton 5.17% (Massive), even as chips fell.",
+   "tickers": [
+    "PWR",
+    "GEV",
+    "ETN",
+    "VRT",
+    "BE"
+   ],
+   "bullish": [
+    "PWR",
+    "GEV",
+    "ETN",
+    "VRT"
+   ],
+   "bearish": [],
+   "for_you": "The grid builders held up in a bad tape for AI. That is relative strength to note. No new swings while the gate is red; put PWR and GEV at the top of the list for when a follow through day comes."
   }
  ]
 }

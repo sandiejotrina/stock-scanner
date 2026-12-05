@@ -1,0 +1,749 @@
+{
+  "date": "2026-12-05",
+  "headline": "A flat week hid a sharp turn: chips broke on Friday after a jobs loss and Nvidia's late filing, while power, defense and health care held up.",
+  "gate": {
+    "color": "red",
+    "text": "Correction. No new swings and no new puts. Long term buys only in small pieces at buy points.",
+    "agree": "yes. Friday was a distribution day, not a follow through day: SPY fell 1.5% to 728.08 and closed under its 200 day (732.42) for the first time since the rally attempt began. QQQ fell 2.6% to 654.41, under both averages and 14.2% off its high. The lows to hold are 689.81 (SPY) and 608.45 (QQQ), both from Nov 20; under them the rally attempt starts over. Breadth is better than the indexes: 59.5% of stocks over their 50 day, 95 new highs against 11 new lows. That gap says the selling is in AI and chips, not everywhere."
+  },
+  "trade_cards": [
+    {
+      "ticker": "BLK",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "Good business (5 of 5 quality checks) at its 1136.89 buy point, its 50 day. But Friday closed near the low of the day. Take a small first piece only after a close that holds 1137 and finishes in the top half of the day's range. Stop 982.72.",
+      "chart_read": "Friday: 1158.02 open, 1164.53 high, 1139.15 low, 1144.70 close, down 1.2% on 0.86x the 30 day volume. The close sat in the bottom quarter of the range. Ten days of sideways trade between about 1140 and 1168 after the Nov 20 low of 1095. Overhead supply near 1220 to 1240. Source: TradingView daily bars.",
+      "earnings": "2027-01-14 (Yahoo, unconfirmed)",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "MPWR",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "It reached the buy point by falling 8.1% in one day with the AI chip group, onto its 200 day (1337.72). A buy point reached on a group selloff needs a day or two of holding first. AVGO reports Dec 9 and will move the whole group. Stop 1203.13 is 10% away.",
+      "chart_read": "Friday: 1380 open, 1386.51 high, 1320 low, 1339.74 close, down 8.1% on 0.80x volume. The lighter volume is the one good sign: no rush for the exits. This stock swings 5% to 15% a day, so size small even when it sets up. Source: TradingView daily bars.",
+      "earnings": "2027-02-04 (Yahoo, unconfirmed)",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "PYPL",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "Ranked first on the Top 3 score, but the business is the weakest of the three: revenue grew 2% and earnings fell 3.8% (Yahoo, Dec 1). It passes 3 of 5 quality checks, the minimum. Cheap on paper (about 10x forward earnings) because the market expects little growth. Better near the zone bottom (49.40) than at the top (58.42). Stop 46.93.",
+      "chart_read": "Friday: 58.13 open, 58.55 high, 56.98 low, 57.51 close, down 0.9% on 0.74x volume. Holding just over the 50 day (56.86), a third of the way up the day's range. Source: TradingView daily bars.",
+      "earnings": "2027-02-02 (Yahoo, unconfirmed)",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "DOCU",
+      "setup": "Base breakout",
+      "tier": "act",
+      "decision": "Pass",
+      "why": "The gate is red: no new swings. Up 15.1% Friday to 88.28 on about 3.7x volume. A real breakout, 2.8% over the trigger, but the gate is red. Trigger 85.9, stop 76.85.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "FTNT",
+      "setup": "Gap hold",
+      "tier": "act",
+      "decision": "Pass",
+      "why": "The gate is red: no new swings. Up 8.3% to 178.25 on 1.5x volume in the cyber rally. 4.7% over the trigger, near the 5% no-chase line. Trigger 170.31, stop 153.6.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "ETON",
+      "setup": "Drop base breakout",
+      "tier": "act",
+      "decision": "Pass",
+      "why": "The gate is red: no new swings. Up 6.9% to 72.16 on about 2.3x volume. Trigger 69.5, stop 61.86.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "AHR",
+      "setup": "Range breakout",
+      "tier": "act",
+      "decision": "Pass",
+      "why": "The gate is red: no new swings. Closed 61.99 on 1.6x volume, a confirmed range break. Trigger 60.77, stop 58.12.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "CALY",
+      "setup": "Range breakout",
+      "tier": "act",
+      "decision": "Pass",
+      "why": "The gate is red: no new swings. Closed 18.22 on 2.1x volume. Not on TradingView. Trigger 17.78, stop 16.37.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "AMGN",
+      "setup": "Base breakout",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 485.99, stop 459.42. Close 485.35, 0.1% under. Closed over its range on 1.27x volume: light. It counts only on a close over the trigger on 1.5x volume once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "CCEP",
+      "setup": "Base breakout",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 121.11, stop 116.53. Close 121.01, 0.1% under. It counts only on a close over the trigger on 1.5x volume once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "CPAY",
+      "setup": "Bull flag",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 466.23, stop 428.9. Close 465.63, 0.1% under. It counts only on a close over the trigger on 1.5x volume once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "PHG",
+      "setup": "Bull flag",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 30.19, stop 28.75. Close 30.17, 0.1% under. It counts only on a close over the trigger on 1.5x volume once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "COST",
+      "setup": "Base breakout",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 1107.16, stop 1071.69. Close Reports Dec 10: no entry before the report. It counts only on a close over the trigger on 1.5x volume once the gate opens.",
+      "chart_read": "",
+      "earnings": "2026-12-10",
+      "option": "",
+      "sources": []
+    }
+  ],
+  "summary": "The S&P 500 finished the week ending Dec 4 almost exactly where it started, at 7,297.07, but the path was rough. Friday brought a jobs loss of 6,000, OpenAI's flat revenue report and Nvidia's missed 10-Q deadline, and the chip index fell 6.40% in one day. Money moved to grid builders after the new permitting law, to cyber stocks after the encryption warning, and to health care on Friday. Bitcoin fell under $48,000 and crypto stocks lost 15% to 21% for the week. The market still prices a Fed rate hike on Dec 9, and Friday was a distribution day, not a follow through day, so the market gate stays red.",
+  "regime": {
+    "stance": "risk off",
+    "why": "SPY is under its 50 day and 200 day lines with 8 distribution days, the attempted rally has no follow through day, the 10 year yield sits near 5%, and a Fed hike is priced for Dec 9. Leadership is rotating out of AI chips into power, cyber and defensives.",
+    "levels": [
+      {
+        "name": "S&P 500",
+        "value": 7297.07,
+        "change_1w": "-0.01% (from 7,297.49 on Nov 27)",
+        "as_of": "2026-12-04 close"
+      },
+      {
+        "name": "Nasdaq 100",
+        "value": 26895.39,
+        "change_1w": "+0.63% (from 26,726.39, Massive)",
+        "as_of": "2026-12-04 close"
+      },
+      {
+        "name": "Dow",
+        "value": 50760.79,
+        "change_1w": "-0.03% (from 50,774.94)",
+        "as_of": "2026-12-04 close"
+      },
+      {
+        "name": "10 year Treasury yield %",
+        "value": 5.01,
+        "change_1w": "about +7 basis points (from 4.94)",
+        "as_of": "2026-12-04 close"
+      },
+      {
+        "name": "2 year Treasury yield %",
+        "value": 4.79,
+        "change_1w": "about +10 basis points (from 4.69)",
+        "as_of": "2026-12-04 midday"
+      },
+      {
+        "name": "VIX",
+        "value": 21.67,
+        "change_1w": "-9.0% (from 23.81)",
+        "as_of": "2026-12-04 close"
+      },
+      {
+        "name": "WTI crude $",
+        "value": 83.15,
+        "change_1w": "not found (Nov 27 settle not found)",
+        "as_of": "2026-12-04 settle"
+      },
+      {
+        "name": "Brent crude $",
+        "value": 91.63,
+        "change_1w": "-4.0% (from 95.44)",
+        "as_of": "2026-12-04 settle"
+      },
+      {
+        "name": "Gold futures $",
+        "value": 3810.1,
+        "change_1w": "not found for futures; GLD +3.74%",
+        "as_of": "2026-12-04 close"
+      },
+      {
+        "name": "Bitcoin $",
+        "value": 47762,
+        "change_1w": "about -20% (from 59,858 on Nov 27 UTC close, Massive)",
+        "as_of": "2026-12-04 4:31pm ET"
+      },
+      {
+        "name": "Dollar index",
+        "value": 104.94,
+        "change_1w": "not found (UUP +0.98%)",
+        "as_of": "2026-12-04 close"
+      }
+    ]
+  },
+  "signals": [
+    {
+      "title": "Nvidia misses its 10-Q deadline and chips crack",
+      "is_new": true,
+      "since_yesterday": "",
+      "category": "AI",
+      "what_happened": "Nvidia filed a notice on Dec 4 that its 10-Q will be late. It cited material weaknesses in internal control. It said management did not set the right tone at the top, and related party ties were not reported under policy. It says past results are not misstated. It plans to file within the extension, by about Dec 9. NVDA fell 7.81% to 138.81 and about 3.5% more after hours. The SOX fell 6.40%. AMD fell 8.02%, AVGO 7.82%, ORCL 9.44% and CRWV 12.23%.",
+      "so_what": "A control failure at the biggest AI company hits trust right when OpenAI's revenue stalled. Funds that own the whole AI chain sold together. The selling came on higher volume, which is what big funds leave behind when they exit.",
+      "for_you": "No new chip swings while the gate is red. If you sell puts, skip NVDA until the 10-Q is filed. AVGO reports Dec 9 after the close; let the report and the reaction settle first.",
+      "beneficiaries": [],
+      "hurt": [
+        "NVDA",
+        "AMD",
+        "AVGO",
+        "ORCL",
+        "CRWV"
+      ],
+      "timeframe": "weeks",
+      "confidence": "high",
+      "sources": [
+        {
+          "title": "Nvidia Form 12b-25 (SEC, Dec 4, 2026)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+        },
+        {
+          "title": "WSJ: Nvidia delays quarterly report due to material weaknesses (Dec 4, 2026)",
+          "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645"
+        },
+        {
+          "title": "SCMP: Nvidia crisis deepens (Dec 4, 2026)",
+          "url": "https://www.scmp.com/tech/big-tech/article/3376975/nvidia-crisis-deepens-material-weaknesses-financial-controls-emerge-delays-filing"
+        },
+        {
+          "title": "Reuters: Nvidia likely to delay quarterly report (Dec 4, 2026)",
+          "url": "https://www.reuters.com/world/china/nvidia-likely-delay-its-quarterly-financial-report-semafor-reports-2026-12-04/"
+        },
+        {
+          "title": "Swingfolio, US close Dec 4, 2026",
+          "url": "https://swingfolio.com/daily/us/2026-12-04/afternoon"
+        }
+      ]
+    },
+    {
+      "title": "New permitting law speeds up power and grid projects",
+      "is_new": true,
+      "since_yesterday": "",
+      "category": "Policy",
+      "what_happened": "Trump signed the bipartisan permitting law on Dec 3. It sets deadlines on environmental reviews and shortens the window to sue. It limits state vetoes under the Clean Water Act. It gives FERC more say over interstate power lines. A trade group says permits could take 2 to 3 years instead of 6 to 8. For the week, Quanta rose 12.79%, Vertiv 7.18%, GE Vernova 6.78% and Eaton 5.17%.",
+      "so_what": "Power is the slowest part of building AI data centers. Faster permits help the companies that build lines, turbines and substations. Unlike chips, these firms get paid even if one AI customer slows down.",
+      "for_you": "PWR and GEV showed relative strength in a weak week. Keep them at the top of the list for when the market gives a follow through day. No buys while the gate is red.",
+      "beneficiaries": [
+        "PWR",
+        "GEV",
+        "ETN",
+        "VRT"
+      ],
+      "hurt": [],
+      "timeframe": "months to years",
+      "confidence": "medium",
+      "sources": [
+        {
+          "title": "CNBC: Trump signs energy permitting bill (Dec 3, 2026)",
+          "url": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html"
+        },
+        {
+          "title": "ABC News: bipartisan permitting bill to reshape energy landscape (Dec 3, 2026)",
+          "url": "https://abcnews.com/US/bipartisan-permitting-bill-reshape-energy-landscape-including-data/story?id=138595782"
+        },
+        {
+          "title": "247wallst: GE Vernova climbs 6% as Trump moves to sign permitting bill (Dec 3, 2026)",
+          "url": "https://247wallst.com/investing/2026/12/03/ge-vernova-climbs-6-as-trump-moves-to-sign-energy-permitting-bill-vertiv-and-eaton-rise-3/"
+        },
+        {
+          "title": "Yahoo Finance: Quanta jumped 9% on permitting win (Dec 2026)",
+          "url": "https://finance.yahoo.com/energy/articles/quanta-jumped-9-wins-permitting-153835919.html"
+        },
+        {
+          "title": "Massive market data (daily aggregates, Nov 27 to Dec 4, 2026)",
+          "url": "https://massive.com"
+        }
+      ]
+    },
+    {
+      "title": "Three FDA heart device approvals as health care leads Friday",
+      "is_new": true,
+      "since_yesterday": "",
+      "category": "Health",
+      "what_happened": "The FDA approved Abbott's Amulet 360 left atrial appendage closure device. It showed 96.3% complete closure at 1 year. It approved Medtronic's Symplicity Spyral renal denervation system for wrist (radial) access. It approved J&J's VARIPULSE Pro pulsed field ablation catheter, with 100% acute success in 225 patients and a 0.4% adverse event rate. Health care was the best sector on Dec 4, up 1.57%.",
+      "so_what": "Structural heart and ablation keep getting new tools. Wrist access for renal denervation can make the procedure easier and shorter. Money rotated into large health care on the chip selloff. For the week, though, ABT fell 3.94%, JNJ 2.62% and MDT 1.41%.",
+      "for_you": "These help 2027 sales, not this quarter. Watch J&J's Enterprise Business Review on Dec 8 at 8:30am ET for its device growth targets. No new swings while the gate is red.",
+      "beneficiaries": [
+        "ABT",
+        "MDT",
+        "JNJ"
+      ],
+      "hurt": [],
+      "timeframe": "months",
+      "confidence": "medium",
+      "sources": [
+        {
+          "title": "RTTNews weekly buzz: JNJ, ABT win FDA nods (Dec 4, 2026)",
+          "url": "https://www.rttnews.com/3720656/weekly-buzz-jnj-abt-win-fda-nod-ardx-cut-jobs-kmda-gh-enter-deals-argx-urgn-post-trial-data.aspx"
+        },
+        {
+          "title": "J&J to host Enterprise Business Review (J&J IR)",
+          "url": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-to-Host-Enterprise-Business-Review/default.aspx"
+        },
+        {
+          "title": "Swingfolio, US close Dec 4, 2026",
+          "url": "https://swingfolio.com/daily/us/2026-12-04/afternoon"
+        },
+        {
+          "title": "Massive market data (daily aggregates, Nov 27 to Dec 4, 2026)",
+          "url": "https://massive.com"
+        }
+      ]
+    },
+    {
+      "title": "Pentagon will waive the ban on Chinese critical minerals",
+      "is_new": true,
+      "since_yesterday": "",
+      "category": "Geopolitics",
+      "what_happened": "Bloomberg reported Dec 4 that the Pentagon told contractors it will grant waivers to the Chinese minerals ban after stricter rules start Jan 1. Suppliers said they cannot build missiles, ammunition and engines for the Iran conflict from US and allied supply alone. MP fell as much as 7% and USA Rare Earth as much as 9%.",
+      "so_what": "The rare earth trade rested on forced demand for non Chinese supply. Waivers show the US cannot replace China yet, so that demand comes slower.",
+      "for_you": "Swings in MP or USAR: keep stops tight. Both still rose for the week (MP 10.75%, USAR 12.01%), so there is room to fall.",
+      "beneficiaries": [],
+      "hurt": [
+        "MP",
+        "USAR"
+      ],
+      "timeframe": "months",
+      "confidence": "medium",
+      "sources": [
+        {
+          "title": "Mining.com via Bloomberg: US to allow Chinese critical minerals despite Trump ban (Dec 4, 2026)",
+          "url": "https://www.mining.com/web/us-to-allow-chinese-critical-minerals-despite-trump-ban/"
+        },
+        {
+          "title": "Massive market data (daily aggregates, Nov 27 to Dec 4, 2026)",
+          "url": "https://massive.com"
+        }
+      ]
+    },
+    {
+      "title": "Scorecard: how the calls did",
+      "is_new": true,
+      "category": "Smart money",
+      "what_happened": "Since Oct 6. Swings: 62 calls, 25 never triggered. Under the grading fixed today (no chasing past 5%), 3 finished: ABBV +0.25R, BDX +0.86R, EOG -1R, an average of about +0.04R. LNG and WST no longer count: both confirmed 6% to 9% over the pivot, where your rules say do not chase, and WST then took a full stop. Puts: 10 finished, 4 kept the premium, 6 were assigned, average -9.3% on the strike. Long term buy zone calls: 52 of 120 beat the S&P 500 over 20 days, average 3.1 points behind it. Brief signals: 95 of 174 right over 20 days, average 1.5 points ahead.",
+      "so_what": "What worked: brief signals, and the few swings that triggered close to the pivot. What did not: puts. All 10 finished puts expired on Nov 20, the day of the correction low, so one bad week decided all of them. 5 of the 6 assigned puts came from the scanner (BHP, HPE, EWZ, IBKR, EWT), not from the brief, and four of those closed 18% to 26% under the strike at expiry: two country funds (EWZ, EWT), a miner (BHP) and HPE, not quality names at a fair price. The brief's own put picks went 2 for 3 (PFE and JPM kept, C assigned). Long term calls lagged because most were made in October, right before the correction.",
+      "for_you": "One rule change to consider: no two puts on the same expiry week, and scanner put ideas only after the brief checks them against the put rules (Buy zone now, quality, not a country fund). Small samples: under 20 finished calls in every group, so none of this proves anything yet.",
+      "beneficiaries": [],
+      "hurt": [],
+      "timeframe": "weeks",
+      "confidence": "medium",
+      "sources": [
+        {
+          "title": "Money Trail scorecard (site/data/scorecard.json), graded 2026-12-04",
+          "url": "https://sandiejotrina.github.io/stock-scanner/"
+        }
+      ]
+    },
+    {
+      "title": "Monthly review: what worked",
+      "is_new": true,
+      "category": "Smart money",
+      "what_happened": "The setup backtest was re-run today (2022-12-16 to 2026-12-04, 2705 trades). All setups together: 47% winners, profit factor 1.25, average 0.13R. By setup: Base breakout: 1168 trades, 51% winners, profit factor 1.33; when the gate allowed it, 662 trades at 1.39; Bull flag: 111 trades, 47% winners, profit factor 1.13; when the gate allowed it, 52 trades at 1.05; Drop base breakout: 23 trades, 44% winners, profit factor 1.02; when the gate allowed it, 6 trades at 0.41; Gap hold: 143 trades, 48% winners, profit factor 1.27; when the gate allowed it, 88 trades at 1.31; Pullback to support: 840 trades, 41% winners, profit factor 1.17; when the gate allowed it, 175 trades at 1.34; Range breakout: 93 trades, 44% winners, profit factor 1.16; when the gate allowed it, 46 trades at 0.67; Shakeout reclaim: 327 trades, 48% winners, profit factor 1.29; when the gate allowed it, 38 trades at 1.59. Live, the cards have only 2 finished trades so far (Shakeout reclaim +0.72R, Pullback to support -1R), far too few to compare.",
+      "so_what": "Did the gate keep you out of losers? In the backtest, mostly no for red, yes for yellow. Trades taken while the gate was red did nearly as well as green ones (profit factor 1.27 against 1.33); yellow was the weak zone (1.07). The red gate's real job is risk: in a correction a loss can be a gap through the stop, and the backtest's average hides that. Base breakout is the workhorse, with the most trades and a steady edge. Range breakout and Drop base breakout lose when the gate is green in this test, but the automatic block (profit factor under 1.1 over 20+ trades) looks at all markets, where they pass (1.16 and 1.13 for Range breakout and Bull flag). Only the gate allowed line matters for your trades, and there Range breakout is 0.67 over 46 trades and Bull flag 1.05 over 52. Best live trade of the month: BDX, a breakout that triggered 2.9% over its pivot and closed at the target for +0.86R. Worst: WST, which confirmed 8.6% over its pivot and then took a full stop. The lesson: the price you get matters as much as the setup.",
+      "for_you": "One rule change to consider: judge each setup's edge on the trades the gate would have allowed, not on all markets. That would block Range breakout (0.67) and Bull flag (1.05) as swing entries until they earn it. Drop base breakout also tests poorly when allowed (0.41) but on only 6 trades, too few to judge. Say the word and it gets built with a test. Separately, the no-chase rule on the cards (no buy more than 5% over the trigger) is now also how the scorecard grades, so the record matches what you would actually do. The high volume tracker has 33 open names, all under 2 weeks old: no verdict yet.",
+      "beneficiaries": [],
+      "hurt": [],
+      "timeframe": "months",
+      "confidence": "medium",
+      "sources": [
+        {
+          "title": "Money Trail setup backtest (research/setup_backtests.json)",
+          "url": "https://github.com/sandiejotrina/stock-scanner/blob/main/research/setup_backtests.json"
+        },
+        {
+          "title": "Money Trail scorecard (site/data/scorecard.json), graded 2026-12-04",
+          "url": "https://sandiejotrina.github.io/stock-scanner/"
+        }
+      ]
+    }
+  ],
+  "smart_money": [
+    {
+      "who": "Five9 (FIVN) CEO Amit Mathradas and director Sudhakar Ramakrishna",
+      "what": "CEO bought about $1.495M at 24.13 on Nov 27. The director bought $288,750 at 26.25 on Dec 2, raising his stake about 52%. Filed Dec 3.",
+      "when": "filed 2026-12-03",
+      "why_it_matters": "A CEO plus a director buying in the open market is a small cluster. FIVN rose 10.98% for the week to 26.17.",
+      "source": {
+        "title": "SEC EDGAR Form 4 filings, FIVN",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=FIVN&type=4&dateb=&count=40"
+      }
+    },
+    {
+      "who": "Claritev (CTEV), Ares Management (10% owner)",
+      "what": "Bought at 20.50 on Dec 2. The dashboard shows two rows of about $4.1M each, which may be one trade counted twice. The CEO bought $149,927 at 29.34 on Nov 11.",
+      "when": "filed 2026-12-04",
+      "why_it_matters": "A large owner adding to a health care cost management company. Check the filing before reading it as $8.2M.",
+      "source": {
+        "title": "SEC EDGAR Form 4 filings, CTEV",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=CTEV&type=4&dateb=&count=40"
+      }
+    },
+    {
+      "who": "Atlassian (TEAM) CEO",
+      "what": "More buying. The CEO total is now about $28.9M, last trade Dec 3.",
+      "when": "filed 2026-12-04",
+      "why_it_matters": "Update on a buy first covered Dec 3. A CEO still buying after a big drop.",
+      "source": {
+        "title": "SEC EDGAR Form 4 filings, TEAM",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=TEAM&type=4&dateb=&count=40"
+      }
+    },
+    {
+      "who": "Six Flags (FUN) director",
+      "what": "More buying. The director total is now about $40.8M.",
+      "when": "filed 2026-12-04",
+      "why_it_matters": "Update on a buy covered Dec 4. Large size from one director.",
+      "source": {
+        "title": "SEC EDGAR Form 4 filings, FUN",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=FUN&type=4&dateb=&count=40"
+      }
+    },
+    {
+      "who": "Palantir (PLTR) CTO Shyam Sankar",
+      "what": "Sold about $20.2M on Dec 1 under a 10b5-1 plan. Peter Thiel's $122.3M buy (Nov 20, also under a plan) was covered Nov 26.",
+      "when": "filed 2026-12-03",
+      "why_it_matters": "Planned sales carry little weight. Mixed signals from insiders.",
+      "source": {
+        "title": "247wallst: Thiel buys $122M, Sankar sells $20M (Dec 4, 2026)",
+        "url": "https://247wallst.com/investing/2026/12/04/thiel-buys-122m-sankar-sells-20m-mixed-signals-from-palantir-insiders/"
+      }
+    },
+    {
+      "who": "Congress and executive branch",
+      "what": "Filed this week: Rep. Hageman bought PEP (traded Nov 9, filed Dec 3); Rep. Dingell sold KO; Rep. Keating made small sales of ARMK, PANW, PEP, PG and TJX. No party leader trades. No executive branch trades found.",
+      "when": "filed 2026-11-30 to 2026-12-04",
+      "why_it_matters": "Copying Congress as a whole has no edge. Only party leaders count, and none filed.",
+      "source": {
+        "title": "House financial disclosures (periodic transaction reports)",
+        "url": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+      }
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-07",
+      "event": "Lilly Innovation Day 9am to 1pm ET; NY Fed 1 year inflation expectations 11am ET (prior 3.9%); 3 year note auction 1pm ET; Toll Brothers after the close",
+      "why_it_matters": "LLY sets the tone for obesity drug names. Inflation expectations feed the Fed debate."
+    },
+    {
+      "date": "2026-12-08",
+      "event": "Unit labor costs (revised Q3) and October trade balance 8:30am ET; J&J Enterprise Business Review from 8:30am ET; 10 year auction 1pm ET; AZO before the open; SNPS, LULU, CASY, AVAV after the close",
+      "why_it_matters": "The 10 year auction tests demand near 5%. J&J may set device growth targets."
+    },
+    {
+      "date": "2026-12-09",
+      "event": "Existing home sales 10am ET; Fed decision 2pm ET, press conference 2:30pm ET (25 basis point hike to 4.00% to 4.25% priced at roughly 90% to 100%); AVGO and ADBE after the close; Nvidia 10-Q expected by this date",
+      "why_it_matters": "The biggest day of the week. Watch for hints of more hikes in 2027. AVGO is the main AI read after Friday's selloff."
+    },
+    {
+      "date": "2026-12-10",
+      "event": "CPI 8:30am ET (forecast -0.1% m/m, 3.7% y/y; core 0.2% m/m, 2.9% y/y); jobless claims 8:30am ET (forecast 190K); 30 year auction 1pm ET; CIEN before the open; COST after the close; Nvidia records deadline to Senate Banking",
+      "why_it_matters": "A hot CPI the day after a hike would push yields up. CIEN reads AI optics demand."
+    },
+    {
+      "date": "2026-12-11",
+      "event": "Stopgap government funding expires; no bill released as of Dec 5; leaders weigh pairing it with the NDAA. Nasdaq-100 reconstitution list after the close.",
+      "why_it_matters": "A shutdown or a smaller Pentagon number would hit defense names. Anthropic joins the Nasdaq-100 before the open Dec 21."
+    }
+  ],
+  "inbox": {
+    "scanned": 13,
+    "kept": 2,
+    "items": [
+      {
+        "priority": "watch",
+        "source": "ARK daily trades",
+        "tickers": [
+          "PLTR",
+          "NET",
+          "AMZN",
+          "SHOP",
+          "BEAM"
+        ],
+        "impact": "neutral",
+        "what": "On Dec 4 ARK sold PLTR, NET, AMZN and SHOP, and bought a little BEAM. It is the fourth day in a row ARK trimmed PLTR, and NET was sold into Thursday's cyber rally.",
+        "action": "Do: nothing. A steady seller in software leaders. NET's 2.8x volume day on Dec 3 is in the high volume tracker as watch, not buy."
+      },
+      {
+        "priority": "watch",
+        "source": "News",
+        "tickers": [
+          "ACHR",
+          "BA"
+        ],
+        "impact": "neutral",
+        "what": "Archer closed its purchase of Boeing's Wisk, Insitu and SkyGrid units on Dec 2, paid for with Archer stock. Boeing is now Archer's largest shareholder. Insitu brings a profitable drone business with more than $200 million a year in sales (Archer press release, Dec 2).",
+        "action": "Do: nothing. Archer gains real revenue but issues shares; Boeing swaps small units for a stake. Neither has a buy point. Logged in the defense theme."
+      }
+    ],
+    "skipped": "No Money Trail alert fired since Friday's brief except the four intraday crosses listed in alerts_fired; none confirmed at the close. Ignored 3 leftover TrendSpider emails (not counted), a MarketBeat week in review from analystratings.net, brokerage and bank emails, sales offers, real estate, job and personal email. Other newsletters repeated the jobs report and the AI selloff."
+  },
+  "cycle": {
+    "quadrant": "Inflation rising, growth slowing",
+    "quadrant_why": "Payrolls fell 6,000 and October was revised down, so growth is slowing. CPI is still near 3.7% a year and the Fed is expected to hike again. That is the stagflation quadrant, which is the hardest one for stocks and long bonds.",
+    "short_term_debt_cycle": "Late. The Fed is still tightening into a weak job market. The 10 year yield is near 5% and the 2 year near 4.8%.",
+    "long_term_debt_cycle": "Late. Government debt is high and interest costs are rising. Congress is again up against a funding deadline on Dec 11.",
+    "big_cycle": "Rising conflict at home and abroad. The Iran war keeps the Strait of Hormuz in play. Washington is fighting over war funding and over Nvidia's China sales.",
+    "tailwinds": [
+      "Q3 S&P 500 earnings grew about 31% a year",
+      "Faster permits for power and grid projects",
+      "Oil fell 4% for the week as Gulf exports held above 80% of prewar levels"
+    ],
+    "headwinds": [
+      "A Fed hike into job losses",
+      "AI spending doubts after OpenAI's flat revenue and Nvidia's control weakness",
+      "Bitcoin's 20% weekly drop shows leverage being unwound",
+      "A possible shutdown Dec 11"
+    ],
+    "history": [
+      {
+        "when": "Aug 28, 2024",
+        "what": "Super Micro delayed its 10-K to review internal controls, a day after a short seller report. The stock fell about 19% to 26% that day.",
+        "lesson": "A late filing tied to controls hits a stock hard and the doubt lasts for months, even when past results stand. The rest of the AI chain recovered faster than the company itself.",
+        "source": {
+          "title": "ABC News/AP: Super Micro tumbles on 10-K delay (Aug 28, 2024)",
+          "url": "https://abcnews.go.com/Business/wireStory/super-micro-computer-tumbles-25-10k-reporting-delay-113216356"
+        }
+      },
+      {
+        "when": "1994 to 1995",
+        "what": "The Fed raised rates seven times, from 3% to 6%, ending with a 50 basis point hike on Feb 1, 1995. The S&P 500 fell about 1.5% in 1994, then rose about 34% in 1995 as growth slowed without a recession.",
+        "lesson": "Stocks often bottom before the last hike, not after the first cut. The best gains come once the market sees the end of hikes.",
+        "source": {
+          "title": "St. Louis Fed Review: risk management in the 1994 to 1995 tightening (Apr 2025)",
+          "url": "https://www.stlouisfed.org/publications/review/2025/apr/risk-management-monetary-policy-1994-95-fomc-tightening-episode"
+        }
+      }
+    ],
+    "differences": "In 1994 inflation was near 3% and falling, and jobs were growing. Now inflation is near 3.7% and payrolls are shrinking, so a soft landing is harder. Super Micro was a mid sized company; Nvidia is the biggest weight in the index, so its problem moves the whole market.",
+    "for_you": "Stay in cash or small while the gate is red. Watch for the end of the Fed's hikes as the setup for the next rally. If you sell puts, favor steady payers in power and health care over AI chips.",
+    "principle": {
+      "text": "Know what you don't know, and act on the probabilities, not on certainty.",
+      "applied": "No one knows yet how deep Nvidia's control problem goes or how many more hikes are coming. Keep positions small and wait for the market's own signal, a follow through day, before adding risk."
+    }
+  },
+  "actions": {
+    "swing": "Gate red: no new swings. Five swing cards triggered Friday on volume (DOCU, FTNT, ETON, AHR, CALY) and all are passes until the gate turns. Four alerts crossed intraday Friday and none confirmed at the close: HON and SO reversed under their triggers, WAT closed just over 485.52 on 0.89x volume, SCHW held its floor. Breakouts holding: VRNS (49.78, old ceiling 49.69) and DOCU (88.28 over 82.66) are the strongest, both from the Dec 3 to 4 cyber and software buying; a pullback that holds the old ceiling is the entry once the gate opens. High volume tracker: 21 new names this week, 10 of them cyber stocks on Dec 3 (CRWD, FTNT, NET, PANW, S, TENB, VRNS, ZS, RBRK, SAIL). That is a group move on one story: watch, not buy. Of the tracker's 33 open names, 21 beat the S&P 500 so far, all under 2 weeks old. What turns the gate: a follow through day, an index up 1.2% or more on higher volume, while SPY holds 689.81 and QQQ holds 608.45.",
+    "options": "No new puts while the gate is red. AVGO reports Dec 9 and COST Dec 10: no put that expires after the report. Avoid AI chip names while the group is breaking down. No PMCC candidate. Put strikes to have ready for the day the gate allows puts again (zone bottoms, never quoted from memory, check the live bid then): CF 114 (5 of 5 quality, earnings in February), PYPL 49, BLK 1034 (a large contract), MPWR 1266.",
+    "long_term": "Weekly review. In the buy zone with the chart ready (Buy zone now): BLK 1144.70, MPWR 1339.74, PYPL 57.51 and CF 120.31. All four arrived this week. Left the buy zone this week by rising above it, which is the good way to leave: ABBV (289.55, Thursday's small first piece at about 285.60 is up about 1.4%), AEP, TRU and RELY. Left by sliding: XYZ (76.94, under the 77.92 level Friday's brief said to hold; now down 8%+ in a month) and ADSK. Turning list, closest to repairing the chart: OKTA 228.41 (level 228.72), PWR 654.85 (657.14), SYK 316.29 (317.40), ISRG 421.63 (424.61); each needs a close over its level on 1.5x volume. The scan has 454 names with no buy point, most of them AI, chip and software names in lower highs and lower lows; what changes that is a higher low, then a close over the last swing high. Gate red: small first pieces only, and only after a strong close at the buy point."
+  },
+  "sources": [
+    {
+      "title": "Swingfolio, US close Dec 4, 2026",
+      "url": "https://swingfolio.com/daily/us/2026-12-04/afternoon"
+    },
+    {
+      "title": "Barchart via TradingView: Stocks end sharply lower on tech worries and weak US payrolls (Dec 4, 2026)",
+      "url": "https://www.tradingview.com/news/barchart:6a43095c8094b:0-stocks-end-sharply-lower-on-tech-worries-and-weak-us-payrolls/"
+    },
+    {
+      "title": "Investopedia, stock market today Dec 4, 2026",
+      "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12042026-12337012"
+    },
+    {
+      "title": "Yahoo Finance live, Dec 4, 2026",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+    },
+    {
+      "title": "EnergyNow: oil falls Friday, WTI 83.15, Brent 91.63 (Dec 4, 2026)",
+      "url": "https://energynow.com/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/"
+    },
+    {
+      "title": "Massive market data (daily aggregates, Nov 27 to Dec 4, 2026)",
+      "url": "https://massive.com"
+    },
+    {
+      "title": "Nvidia Form 12b-25 (SEC, Dec 4, 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+    },
+    {
+      "title": "WSJ: Nvidia delays quarterly report due to material weaknesses (Dec 4, 2026)",
+      "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645"
+    },
+    {
+      "title": "SCMP: Nvidia crisis deepens (Dec 4, 2026)",
+      "url": "https://www.scmp.com/tech/big-tech/article/3376975/nvidia-crisis-deepens-material-weaknesses-financial-controls-emerge-delays-filing"
+    },
+    {
+      "title": "Reuters: Nvidia likely to delay quarterly report (Dec 4, 2026)",
+      "url": "https://www.reuters.com/world/china/nvidia-likely-delay-its-quarterly-financial-report-semafor-reports-2026-12-04/"
+    },
+    {
+      "title": "CNBC: Trump signs energy permitting bill (Dec 3, 2026)",
+      "url": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html"
+    },
+    {
+      "title": "ABC News: bipartisan permitting bill to reshape energy landscape (Dec 3, 2026)",
+      "url": "https://abcnews.com/US/bipartisan-permitting-bill-reshape-energy-landscape-including-data/story?id=138595782"
+    },
+    {
+      "title": "247wallst: GE Vernova climbs 6% as Trump moves to sign permitting bill (Dec 3, 2026)",
+      "url": "https://247wallst.com/investing/2026/12/03/ge-vernova-climbs-6-as-trump-moves-to-sign-energy-permitting-bill-vertiv-and-eaton-rise-3/"
+    },
+    {
+      "title": "Yahoo Finance: Quanta jumped 9% on permitting win (Dec 2026)",
+      "url": "https://finance.yahoo.com/energy/articles/quanta-jumped-9-wins-permitting-153835919.html"
+    },
+    {
+      "title": "RTTNews weekly buzz: JNJ, ABT win FDA nods (Dec 4, 2026)",
+      "url": "https://www.rttnews.com/3720656/weekly-buzz-jnj-abt-win-fda-nod-ardx-cut-jobs-kmda-gh-enter-deals-argx-urgn-post-trial-data.aspx"
+    },
+    {
+      "title": "J&J to host Enterprise Business Review (J&J IR)",
+      "url": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-to-Host-Enterprise-Business-Review/default.aspx"
+    },
+    {
+      "title": "Mining.com via Bloomberg: US to allow Chinese critical minerals despite Trump ban (Dec 4, 2026)",
+      "url": "https://www.mining.com/web/us-to-allow-chinese-critical-minerals-despite-trump-ban/"
+    },
+    {
+      "title": "CME FedWatch",
+      "url": "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool"
+    },
+    {
+      "title": "TradingView economic calendar, Dec 7 to 11, 2026",
+      "url": "https://www.tradingview.com/economic-calendar/"
+    },
+    {
+      "title": "BLS CPI release schedule",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+    },
+    {
+      "title": "Opening Bell Daily: earnings week ahead, Broadcom and Costco (Dec 5, 2026)",
+      "url": "https://www.openingbelldailynews.com/p/earnings-week-ahead-broadcom-costco-dec-5-2026"
+    },
+    {
+      "title": "Portfolio Terminal earnings calendar, December 2026",
+      "url": "https://portfolio-terminal.com/earnings-calendar/december-2026"
+    },
+    {
+      "title": "Earnings Whispers, week of Dec 7, 2026",
+      "url": "https://www.earningswhispers.com/calweek/20261207"
+    },
+    {
+      "title": "Earnings Whispers: Ciena preview",
+      "url": "https://www.earningswhispers.com/article/CIEN/23382"
+    },
+    {
+      "title": "NBC: shutdown deadline nears, Congress has two paths on Iran war (Dec 2026)",
+      "url": "https://www.nbcnews.com/politics/congress/government-shutdown-deadline-nears-congress-two-paths-iran-war-rcna611985"
+    },
+    {
+      "title": "The Hill: lawmakers consider NDAA and CR combo (Dec 2026)",
+      "url": "https://thehill.com/homenews/senate/6255190-lawmakersconsiderndaacrcombo/"
+    },
+    {
+      "title": "CNBC: Anthropic will join the Nasdaq-100 on Dec 21 (Dec 3, 2026)",
+      "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html"
+    },
+    {
+      "title": "mlq.ai: Kospi sinks 5%, Nikkei falls 2.7% on OpenAI report (Dec 4, 2026)",
+      "url": "https://mlq.ai/news/kospi-sinks-5-and-nikkei-falls-27-as-openai-report-hits-ai-stocks/"
+    },
+    {
+      "title": "ABC News/AP: Super Micro tumbles on 10-K delay (Aug 28, 2024)",
+      "url": "https://abcnews.go.com/Business/wireStory/super-micro-computer-tumbles-25-10k-reporting-delay-113216356"
+    },
+    {
+      "title": "Fisher Investments: the basic lesson from the 1994 parallel",
+      "url": "https://www.fisherinvestments.com/en-us/marketminder/the-basic-lesson-from-the-1994-parallel"
+    },
+    {
+      "title": "St. Louis Fed Review: risk management in the 1994 to 1995 tightening (Apr 2025)",
+      "url": "https://www.stlouisfed.org/publications/review/2025/apr/risk-management-monetary-policy-1994-95-fomc-tightening-episode"
+    },
+    {
+      "title": "247wallst: Thiel buys $122M, Sankar sells $20M (Dec 4, 2026)",
+      "url": "https://247wallst.com/investing/2026/12/04/thiel-buys-122m-sankar-sells-20m-mixed-signals-from-palantir-insiders/"
+    },
+    {
+      "title": "Legal500: RBI's December 2026 policy, repo at 6%",
+      "url": "https://www.legal500.com/intelligence/india/government-public-sector/rbis-december-2026-policy-repo-at-6-corporate-bonds-opened-to-foreign-investors-what-borrowers-lenders-and-investors-must-do-now"
+    },
+    {
+      "title": "Taiwan News: TAIEX ends week below 41,000 (Dec 4, 2026)",
+      "url": "https://www.taiwannews.com.tw/en/news/6485002"
+    },
+    {
+      "title": "gCaptain via Reuters: three tankers hit mines in Hormuz (Dec 4, 2026)",
+      "url": "https://gcaptain.com/irans-revolutionary-guards-say-three-oil-tankers-hit-naval-mines-in-strait-of-hormuz/"
+    },
+    {
+      "title": "Advanced Television: Dec 30 for AST SpaceMobile launch (Dec 1, 2026)",
+      "url": "https://www.advanced-television.com/2026/12/01/dec-30th-for-ast-spacemobile-launch/"
+    }
+  ],
+  "alerts_fired": [
+    {
+      "ticker": "HON",
+      "level": 237.48,
+      "what": "Swing trigger crossed intraday Friday (high 238.24), then closed at 232.74, down 1.9%. Not confirmed."
+    },
+    {
+      "ticker": "SO",
+      "level": 96.2,
+      "what": "Swing trigger crossed intraday Friday (high 97.02), then closed at 95.82. Not confirmed."
+    },
+    {
+      "ticker": "WAT",
+      "level": 485.52,
+      "what": "Range break up: closed 486.44, just over the level, on 0.89x volume. Weak, not confirmed."
+    },
+    {
+      "ticker": "SCHW",
+      "level": 89.73,
+      "what": "Range break down touched intraday (low 89.34), then closed at 89.89, back over the floor. No break."
+    }
+  ]
+}

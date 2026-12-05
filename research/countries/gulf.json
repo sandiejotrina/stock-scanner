@@ -1,7 +1,7 @@
 {
  "id": "gulf",
  "country": "Gulf (Saudi Arabia, UAE, Qatar, Iran risk)",
- "updated": "2026-11-28",
+ "updated": "2026-12-05",
  "summary": "The US war on Iran is in its eighth month. On Nov 12 the Houthis claimed drone strikes on an Aramco site in Riyadh, the Yanbu refinery and an East West pipeline pumping station; the Saudi led coalition said it downed two drones and no damage was confirmed (House of Saud; The New Arab). Iran's military said four tankers caught fire in the Strait of Hormuz the same day, and Trump said the US does not need a deal with Iran. Brent settled up 3.3% at $95.82 (Reuters). On Nov 13 it held just under $96 after the IEA said supply now exceeds demand for the first time since the war began (Invezz). Earlier in the week Brent briefly traded under $90 on deal hopes. New on Nov 26 and 27: Kuwait's army said two Italian nationals were killed in alleged Iranian attacks, which Tehran denied, and Israel said it was ready to strike Iran again even without the US. Brent touched about $98 Friday, then settled 1.2% lower at $95.44, still up about 3% on the week (Reuters). Three sources told Reuters that OPEC+ has agreed in principle to keep first quarter 2027 output targets unchanged at its Sunday Nov 29 meeting, and Iraq says it is asking for a higher quota.",
  "for_you": "No oil swings: there are no energy setups on the dashboard. No puts on energy or airlines while Brent moves $4 a day on headlines. A failed Iran deal brings the oil premium back fast and hurts DAL first; a signed one could push Brent lower again.",
  "proxy": "KSA",
@@ -697,6 +697,17 @@
    "bullish": [],
    "bearish": [],
    "for_you": "A rollover is mostly priced in, so the bigger risk Monday is Iran headlines, not OPEC. Oil names lagged the S&P 500 Friday and DAL beat it, so oil is not driving these stocks day to day right now. DAL closed 84.82, near the top of its long term zone (85.19): no chase. No energy setups."
+  },
+  {
+   "date": "2026-12-05",
+   "what": "Iran's Revolutionary Guards said three more tankers hit naval mines in the Strait of Hormuz from Dec 3 to Dec 4, and a UK naval monitor confirmed an LNG tanker was struck by a projectile (Reuters via gCaptain, CBS). The UK monitor counted 17 tankers struck since Nov 1. The WSJ reported Iran is now attacking tugboats and struck Kuwait and Bahrain. Oil still fell: Brent settled at $91.63 on Dec 4, down about 4% for the week, as Gulf exports run above 80% of prewar levels and US stocks rise (EnergyNow).",
+   "tickers": [
+    "XOM",
+    "XLE"
+   ],
+   "bullish": [],
+   "bearish": [],
+   "for_you": "The market is ignoring Hormuz attacks for now because supply is ample. A big hit to flows would lift oil fast. No energy trades on headlines alone."
   }
  ],
  "sources": [

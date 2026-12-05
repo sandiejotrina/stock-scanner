@@ -1,7 +1,7 @@
 {
  "id": "communications",
  "industry": "Communications",
- "updated": "2026-11-10",
+ "updated": "2026-12-05",
  "summary": "The biggest new money in communications is AI traffic between data centers: Lumen has about $13B of AI fiber contracts and Ciena expects more than $10B of backlog, which is more certain than anything in consumer telecom. Space is the second flow: SpaceX (SPCX) closed at about a $2.26T market value on Oct 5, 2026, Starlink Mobile reached about 22M monthly users by August, and Amazon is spending to catch up (Leo plus an $11.6B Globalstar deal). All 56 state BEAD broadband plans are now approved, so rural fiber money moves from paperwork to construction. Open RAN and AI-RAN are still trials. Ericsson grew sales 7% organically in Q3 2026 but still expects a flat radio market this year.",
  "innovations": [
   {
@@ -9,7 +9,7 @@
    "name": "Direct to phone satellite",
    "what": "Satellites that talk straight to normal cell phones, so coverage works where there are no towers. Today it is mostly texting; voice and data are next.",
    "stage": "early adoption",
-   "stage_why": "Starlink Mobile is used at scale through carriers like T-Mobile (about 22M monthly users by August 2026), but mostly for text and light data. Broadband to phones from space (AST SpaceMobile, Starlink V2) is still ramping: AST had launched 13 BlueBirds by Aug 5, 2026 and its target of about 45 has slipped. As of Oct 16, 2026 AST had not announced a launch date for BlueBirds 14 to 16.",
+   "stage_why": "Starlink Mobile is used at scale through carriers like T-Mobile (about 22M monthly users by August 2026), but mostly for text and light data. Broadband to phones from space (AST SpaceMobile, Starlink V2) is still ramping: AST had launched 13 BlueBirds by Aug 5, 2026 and its target of about 45 has slipped. BlueBirds 14 to 16 are now set to launch on a Falcon 9 on Dec 30, 2026 (Advanced Television, Dec 1, 2026).",
    "evidence": {
     "cost": "",
     "approvals": "SpaceX agreed to buy 50 MHz of EchoStar S-band spectrum plus global satellite licenses for about $17B, its first owned satellite-to-phone spectrum in the US (2025). AST SpaceMobile holds FCC authority for its direct to cell system and uses partner carrier spectrum.",
@@ -513,8 +513,8 @@
    ],
    "bottleneck": "Fiber supply (Corning), coherent optical modules and lasers (Ciena, Nokia/Infinera, Coherent, Lumentum), and rights of way that take years to secure.",
    "next_milestone": {
-    "event": "Ciena fiscal Q4 results with backlog above $10B; Lumen Q3 update on PCF deals",
-    "timing": "early December 2026; late October 2026"
+    "event": "Ciena fiscal Q4 results: guide $1.75B plus or minus $50M, consensus about $2.05 EPS on $1.76B; watch backlog and the 2027 outlook",
+    "timing": "Dec 10, 2026 before the open (Ciena); Lumen Q3 update was late October 2026"
    },
    "thesis_broken_if": "Hyperscalers slow new campus construction and Ciena's backlog stops growing.",
    "stocks": [
@@ -853,6 +853,20 @@
     "ASTS"
    ],
    "for_you": "No action. ASTS (36.89 on Nov 9, Massive) has no usable verdict; a six month slip in coverage pushes out revenue."
+  },
+  {
+   "date": "2026-12-05",
+   "what": "AST SpaceMobile set a Falcon 9 launch for BlueBirds 14 to 16, its Block 2 satellites with about 10 times the capacity of the first ones, for Dec 30 (Advanced Television, Dec 1). It plans eight New Glenn launches in 2027 once that rocket returns to flight. Ciena reports fiscal Q4 on Dec 10 before the open; guidance is $1.75 billion of revenue (Ciena IR) and consensus is about $2.05 per share on $1.76 billion (Earnings Whispers). CIEN fell 5.25% on Dec 4 but rose 8.35% for the week; ASTS rose 4.06% for the week to 27.94 (Massive). No stage moves.",
+   "innovation": "direct-to-phone-satellite",
+   "tickers": [
+    "ASTS",
+    "CIEN"
+   ],
+   "bullish": [
+    "ASTS"
+   ],
+   "bearish": [],
+   "for_you": "No action. The Dec 30 launch is a test of AST's new build rate; a delay would push revenue out again. CIEN's Dec 10 report is the read on AI optical demand after a bad week for chips."
   }
  ]
 }

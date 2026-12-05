@@ -1,7 +1,7 @@
 {
   "id": "taiwan",
   "country": "Taiwan",
-  "updated": "2026-11-26",
+  "updated": "2026-12-05",
   "summary": "Taiwan's story is the AI chip boom. On Oct 15 TSMC reported Q3 revenue of $46.72 billion, up 41.2%, and guided Q4 to $52.3 to $54.3 billion, saying AI demand is far above supply. But investors now doubt the spenders will keep paying, and after the US midterms raised fears of limits on data centers, the TSMC ADR fell 10.78% to 353.10 and EWT 11.54% to 85.88 on Nov 5 (Massive). TSMC's own guidance has not changed. The main local risks remain China-Taiwan tension or US chip tariffs; no new tension was found this week. New on Nov 25: the USTR proposed tariffs of up to 15% on all Taiwanese goods, naming electronics, chips and telecom gear (USTR). TSM fell 2.0% to 342.34 (Massive). These are proposals: written comments are due Jan 5, 2027 and hearings start Jan 25, 2027 (USTR), so nothing takes effect before late January.",
   "for_you": "No new Taiwan puts or buys while the chip selloff runs. This is a price problem, not a business problem, until TSMC's monthly sales say otherwise.",
   "proxy": "EWT",
@@ -260,6 +260,20 @@
         "UMC"
       ],
       "for_you": "No chip entries. TSM fell for a second day after Monday's 14% jump. Wait for the AI group to stop making lower lows."
+    },
+    {
+      "date": "2026-12-05",
+      "what": "The Taiex fell 2.57% to 40,963.46 on Dec 4 and TSMC fell 2.38% to NT$2,260 after the OpenAI revenue report (Taiwan News). Foreign investors hold more than 103,000 futures contracts betting on a Taiex decline (Taiwan News). Foreign ownership of TSMC is about 68%, the lowest since 2005, after two months of record foreign outflows (BigGo Finance).",
+      "tickers": [
+        "TSM",
+        "EWT"
+      ],
+      "bullish": [],
+      "bearish": [
+        "TSM",
+        "EWT"
+      ],
+      "for_you": "Foreign money is leaving Taiwan. No new TSM or EWT swings while the gate is red and AI chip stocks are under pressure."
     }
   ],
   "sources": [

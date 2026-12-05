@@ -1,7 +1,7 @@
 {
   "id": "india",
   "country": "India",
-  "updated": "2026-11-26",
+  "updated": "2026-12-05",
   "summary": "Foreign money is coming back to India as it leaves the AI trade. Foreign investors bought more than Rs 1 lakh crore of Indian stocks in November, the first month they crossed that mark, after selling from May to October (Business Today; IndiaIPO). On Nov 19 the Sensex rose 990 points to 83,022 and the Nifty 286 points to 25,514 (Business Today). On Nov 20, while the S&P 500 fell 3.7%, the INDA fund rose to 52.90 on 1.71 times its normal volume (Massive). The RBI raised its repo rate to 5.50% on Oct 7 and may hike again in December. Cheaper oil helps an oil importer. A 10% US tariff still applies to most Indian goods. New on Nov 25: the US Trade Representative proposed tariffs of up to 25% on all Indian goods, or 17% if India signs a trade deal, and its India report names pharmaceuticals and medical devices first (USTR). These are proposals: written comments are due Jan 5, 2027 and hearings start Jan 25, 2027 (USTR), so nothing takes effect before late January.",
   "for_you": "INDA closed exactly at its 53.20 breakout level on Nov 25 on 11.8 million shares (Massive): volume passed, but a close at the level is not a close over it. With a 25% tariff now proposed and drug makers named, wait for a close over 53.20 on 9,700,000+ shares before any entry. RDY: no new swing entry until the tariff path is clearer.",
   "proxy": "INDA",
@@ -216,6 +216,19 @@
         "RDY"
       ],
       "for_you": "RDY is the most exposed name on the dashboard: a generic drug maker that ships from India to the US. Its Nov 25 close over the pivot came on 4,289,544 shares, a hair under the 4,298,000 needed, so it is not confirmed either way. No new RDY swing until the tariff path is clearer. Services exporters like INFY are not tariffed goods, so they are left out of both lists."
+    },
+    {
+      "date": "2026-12-05",
+      "what": "The Reserve Bank of India raised its repo rate by 50 basis points to 6.00% on Dec 4, its second hike in a row and more than most economists expected (Legal500 summary of the decision, Business Guardian). Of 40 economists Bloomberg surveyed, 31 expected 25 basis points (Kotak Neo). Rates are up 75 basis points since October and the RBI did not rule out more.",
+      "tickers": [
+        "INDA",
+        "HDB"
+      ],
+      "bullish": [],
+      "bearish": [
+        "INDA"
+      ],
+      "for_you": "Higher rates slow loan growth and weigh on Indian stocks. No India trades now; INDA stays on watch only."
     }
   ],
   "sources": [

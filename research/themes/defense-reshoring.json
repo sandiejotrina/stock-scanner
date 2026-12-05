@@ -1,7 +1,7 @@
 {
  "id": "defense-reshoring",
  "name": "Defense, drones and reshoring",
- "updated": "2026-11-05",
+ "updated": "2026-12-05",
  "thesis": "Western defense spending is in a multi year step up: the US FY2027 request is $1.5 trillion including $350 billion via reconciliation, and NATO allies committed to 5% of GDP by 2035 (3.5% core). The 2025 to 2026 conflicts burned interceptors faster than production lines could replace them, so the money is flowing first to munitions, missile defense, solid rocket motors and cheap mass (drones and counter drone). The constraint is industrial capacity, not budgets, which favors suppliers of chokepoint components (rocket motors, seekers, energetics, shipyard capacity) and the contractors building new plants. Reshoring of chips and defense production adds a parallel construction and automation wave, though CHIPS fab timelines have slipped. The government is also becoming an owner (Intel 9.9%, L3Harris Missile Solutions preferred), which reduces downside for chosen champions but adds policy risk.",
  "anchor": {
   "ticker": "LMT",
@@ -964,6 +964,19 @@
     "RTX"
    ],
    "for_you": "LHX, RTX and GD stay 'Accumulate on pullback' and all three are still above their zones (Nov 4: LHX 259.74, RTX 198.43, GD 364.87). No puts on defense into budget fights."
+  },
+  {
+   "date": "2026-12-05",
+   "what": "The stopgap funding law expires Dec 11 and leaders had not released a bill as of Dec 5 (NBC). Lawmakers are weighing a package that pairs the NDAA with the stopgap (The Hill), and Republicans are close to accepting Democratic language that bars funds for offensive operations against Iran (Yahoo). Appropriators have the Pentagon near $1.072 trillion against a $1.5 trillion request, and the NDAA topline is about $1.14 to $1.15 trillion (Admiral Markets). Defense stocks rose for the week: NOC 4.51%, RTX 3.92%, LMT 3.50%, LHX 1.53% (Massive).",
+   "tickers": [
+    "LMT",
+    "NOC",
+    "RTX",
+    "LHX"
+   ],
+   "bullish": [],
+   "bearish": [],
+   "for_you": "Wait for the Dec 11 outcome. A deal near $1.07 trillion is less than the request but still a record base. NOC is on the dashboard's get ready list; act only on a gate change and a volume breakout."
   }
  ]
 }
