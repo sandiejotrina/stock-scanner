@@ -200,3 +200,11 @@ def test_possible_buyout_never_reaches_act_today():
                                 "points": [pt("Base breakout", 100, 98, ready=True)]}}}
     a = actions.build(bp, GREEN, {}, {"AAA": {"vs_spy_3m": 5}}, {}, [], [], [], {}, date(2026, 12, 2), "2026-12-01")
     assert not a["act"] and a["check_news"][0]["ticker"] == "AAA"
+
+
+def test_heads_up_skips_a_break_down_that_closed_back_inside_the_range():
+    downs = {"breaks_down": [{"ticker": "BACK", "confirmed": True, "holding": False, "level": 58.12, "rvol": 1.75},
+                             {"ticker": "STILL", "confirmed": True, "holding": True, "level": 40, "rvol": 2.0}]}
+    v = {"BACK": {"verdict": "Buy zone now"}, "STILL": {"verdict": "Buy zone now"}}
+    h = actions.heads_up(GREEN, {"color": "green"}, {}, {}, downs, v, date(2026, 12, 4))
+    assert [x["tickers"] for x in h if x["kind"] == "breakdown"] == [["STILL"]]

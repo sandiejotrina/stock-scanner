@@ -2,7 +2,7 @@ from datetime import date
 
 import pandas as pd
 
-from stockscan.scorecard import grade, log_calls, summary
+from stockscan.scorecard import SWING_RULE, grade, log_calls, summary
 
 
 def bars(rows, start="2026-10-01"):
@@ -58,7 +58,7 @@ def test_old_intraday_win_is_graded_again_under_her_rule():
     df = swing_bars([(100, 108, 99, 100, 3e6)])  # the old rule called this a win on the intraday high
     old = {**swing_call(df), "status": "win", "result_r": 2.0, "closed": str(df.index[55].date())}
     g = grade([old], {"X": df}, None, date(2026, 10, 3))[0]
-    assert g["status"] == "waiting" and g["rule"] == "close_on_1.5x_volume" and "result_r" not in g
+    assert g["status"] == "waiting" and g["rule"] == SWING_RULE and "result_r" not in g
 
 
 def test_put_kept_or_assigned_at_expiry():
@@ -108,3 +108,13 @@ def test_card_filled_on_the_newest_close_grades_as_open_without_crashing():
          "stop": 98, "target_2r": 107, "entry_fill": 101.5}
     g = grade(log_calls([], [c]), {"X": df}, None, date(2026, 10, 7))[0]
     assert g["status"] == "open" and g["fill"] == 101.5 and "grade_error" not in g
+
+
+def test_swing_confirmed_more_than_5pct_over_entry_is_skipped_not_traded():
+    # Close 106.5 on heavy volume is 5.4% over the 101 entry: the cards say do not chase, so no trade is graded.
+    df = swing_bars([(104, 107, 103, 106.5, 3e6), (106, 106.5, 97, 97.5, 1e6)])
+    g = grade(log_calls([], [swing_call(df)]), {"X": df}, None, date(2026, 10, 3))[0]
+    assert g["status"] == "never_triggered" and "extended" in g["note"] and g["result_r"] == 0.0
+    ok = swing_bars([(101, 104, 100, 104, 3e6), (104, 104.5, 97, 97.5, 1e6)])  # 3% over: a real trade, stopped
+    g = grade(log_calls([], [swing_call(ok)]), {"X": ok}, None, date(2026, 10, 3))[0]
+    assert g["status"] == "loss" and g["fill"] == 104

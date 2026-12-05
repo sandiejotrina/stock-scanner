@@ -17,7 +17,8 @@ from datetime import date
 import pandas as pd
 
 SWING_WINDOW = 20         # trading days for a setup to trigger
-SWING_RULE = "close_on_1.5x_volume"  # calls graded under an older rule are graded again once, from the start
+SWING_RULE = "close_on_1.5x_volume_no_chase"  # calls graded under an older rule are graded again once, from the start
+CHASE = 0.05              # a confirming close more than 5% over the entry is extended: her rules skip it (PLAYBOOK 3.1)
 VOL_MULT, VOL_AVG_DAYS = 1.5, 50
 LONG_HORIZONS = (5, 20, 60)
 SIGNAL_HORIZONS = (5, 20)
@@ -77,6 +78,11 @@ def grade_swing(c: dict, df: pd.DataFrame) -> dict:
                 if fill >= c["target_2r"]:
                     return {**base, "status": "never_triggered", "result_r": 0.0, "triggered": str(ts.date()),
                             "note": "confirmed only after it was already past the target"}
+                # The cards refuse to chase past 5% (patterns.CHASE). Grading those fills as trades made the record
+                # worse than her rules: WST (Oct 2026) filled 8.6% over its pivot and took a full stop.
+                if fill > c["entry"] * (1 + CHASE):
+                    return {**base, "status": "never_triggered", "result_r": 0.0, "triggered": str(ts.date()),
+                            "note": f"confirmed only {100 * (fill / c['entry'] - 1):.1f}% over the entry: extended, her rules skip it"}
             continue
         risk = fill - c["stop"]
         if b["Low"] <= c["stop"]:

@@ -308,7 +308,10 @@ def heads_up(gate: dict, prev_gate: dict | None, earnings: dict, watch: dict[str
                      "text": f"Check news on {x['ticker']}: {x['why']} It is kept off Act today until you confirm."})
     for b in downs:
         v = verdicts.get(b.get("ticker")) or {}
-        if b.get("confirmed") and v.get("verdict") in ("Buy zone now", "Buy zone, wait for the chart"):
+        # holding False means it already closed back inside the range: a failed break, not a warning (COO and
+        # ACIW were flagged on 2026-12-04 while ranges.json called both failed breaks).
+        if (b.get("confirmed") and b.get("holding") is not False
+                and v.get("verdict") in ("Buy zone now", "Buy zone, wait for the chart")):
             out.append({"kind": "breakdown", "tone": "down", "tickers": [b["ticker"]],
                         "text": f"{b['ticker']} closed under its range ({b.get('level')}) on {b.get('rvol')}x volume. "
                                 "A confirmed break down on a buy zone name: no new puts or buys until it closes back in the range."})
