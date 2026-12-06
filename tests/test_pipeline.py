@@ -269,6 +269,14 @@ def test_bad_smart_money_rows_are_left_out_and_reported():
     assert [r["ticker"] for r in good] == ["MSFT"] and "DIS" in bad[0] and bad[0].startswith("House Clerk")
 
 
+
+def test_insider_buy_with_no_market_price_and_a_foreign_currency_price_is_left_out():
+    from stockscan.insiders import drop_price_mismatch
+    rows = [{"ticker": "LOMA", "avg_price": 90892.2}, {"ticker": "NVR", "avg_price": 7400.0},
+            {"ticker": "HSIC", "avg_price": 83.31}]
+    kept, notes = drop_price_mismatch(rows, {})
+    assert [r["ticker"] for r in kept] == ["NVR", "HSIC"] and "LOMA" in notes[0]
+
 def test_market_today_uses_new_york_not_utc():
     from datetime import date, datetime, timezone
 

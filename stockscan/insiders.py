@@ -101,6 +101,12 @@ def fetch(days: int = 30, min_value_k: int = 50) -> list[dict]:
     return summarize(parse_openinsider(resp.text))
 
 
+# Names not in the scan have no market price to compare. A US share over $5,000 is rare, so a higher price on one of
+# them is a foreign currency or another share class (LOMA showed 90,892 a share in pesos, Dec 2026), unless listed here.
+MAX_UNCHECKED_PRICE = 5000.0
+HIGH_PRICED = {"BRK.A", "BRK-A", "NVR", "SEB", "TPL", "MKL", "AZO", "BKNG", "FCNCA", "WTM", "CABO", "MTD"}
+
+
 def drop_price_mismatch(by_ticker: list[dict], market: dict, limit: float = 3.0) -> tuple[list[dict], list[str]]:
     """Leave out buys whose price is nowhere near the stock's price (more than 3x apart). That is a different share
     class, a unit or warrant, or a parsing error, not a real signal (BBD buys near $17 against a $2.55 ADR, 2026-10)."""
@@ -110,6 +116,10 @@ def drop_price_mismatch(by_ticker: list[dict], market: dict, limit: float = 3.0)
         if px and paid and not (1 / limit <= paid / px <= limit):
             notes.append(f"Insider buys: left out {r['ticker']}, bought near ${paid:g} while the stock is ${px:g} "
                          "(likely another share class or bad data)")
+            continue
+        if not px and paid and paid > MAX_UNCHECKED_PRICE and r["ticker"].upper() not in HIGH_PRICED:
+            notes.append(f"Insider buys: left out {r['ticker']}, bought near ${paid:g} a share with no market price to "
+                         "check it against (likely a foreign currency or another share class)")
             continue
         kept.append(r)
     return kept, notes
