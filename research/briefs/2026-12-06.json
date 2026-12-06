@@ -1,0 +1,443 @@
+{
+  "date": "2026-12-06",
+  "headline": "A quiet weekend for stocks but not for bitcoin, which broke $41,000 and bounced, while the Fed, CPI and a shutdown deadline all land this week.",
+  "gate": {
+    "color": "red",
+    "text": "Correction. No new swings and no new puts. Long term buys only in small pieces at buy points.",
+    "agree": "yes. Nothing trades on the weekend, so the gate stands from Friday. Friday was a distribution day, not a follow through day: SPY fell 1.5% to 728.08 and closed under its 200 day (732.42) for the first time since the rally attempt began. QQQ fell 2.6% to 654.41, under both averages and 14.2% off its high. The lows to hold are 689.81 (SPY) and 608.45 (QQQ), both from Nov 20; under them the rally attempt starts over. Breadth is better than the indexes: 59.5% of stocks over their 50 day, 95 new highs against 11 new lows. That gap says the selling is in AI and chips, not everywhere."
+  },
+  "trade_cards": [
+    {
+      "ticker": "BLK",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "Good business (5 of 5 quality checks) at its 1136.89 buy point, its 50 day. But Friday closed near the low of the day. Take a small first piece only after a close that holds 1137 and finishes in the top half of the day's range. Stop 982.72.",
+      "chart_read": "Friday: 1158.02 open, 1164.53 high, 1139.15 low, 1144.70 close, down 1.2% on 0.86x the 30 day volume. The close sat in the bottom quarter of the range. Ten days of sideways trade between about 1140 and 1168 after the Nov 20 low of 1095. Overhead supply near 1220 to 1240. Source: TradingView daily bars.",
+      "earnings": "2027-01-14 (Yahoo, unconfirmed)",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "MPWR",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "It reached the buy point by falling 8.1% in one day with the AI chip group, onto its 200 day (1337.72). A buy point reached on a group selloff needs a day or two of holding first. AVGO reports Dec 9 and will move the whole group. Stop 1203.13 is 10% away.",
+      "chart_read": "Friday: 1380 open, 1386.51 high, 1320 low, 1339.74 close, down 8.1% on 0.80x volume. The lighter volume is the one good sign: no rush for the exits. This stock swings 5% to 15% a day, so size small even when it sets up. Source: TradingView daily bars.",
+      "earnings": "2027-02-04 (Yahoo, unconfirmed)",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "PYPL",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "Ranked first on the Top 3 score, but the business is the weakest of the three: revenue grew 2% and earnings fell 3.8% (Yahoo, Dec 1). It passes 3 of 5 quality checks, the minimum. Cheap on paper (about 10x forward earnings) because the market expects little growth. Better near the zone bottom (49.40) than at the top (58.42). Stop 46.93.",
+      "chart_read": "Friday: 58.13 open, 58.55 high, 56.98 low, 57.51 close, down 0.9% on 0.74x volume. Holding just over the 50 day (56.86), a third of the way up the day's range. Source: TradingView daily bars.",
+      "earnings": "2027-02-02 (Yahoo, unconfirmed)",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "DOCU",
+      "setup": "Base breakout",
+      "tier": "act",
+      "decision": "Pass",
+      "why": "The gate is red: no new swings. Up 15.1% Friday to 88.28 on about 3.7x volume. A real breakout, 2.8% over the trigger, but the gate is red. Trigger 85.9, stop 76.85.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "FTNT",
+      "setup": "Gap hold",
+      "tier": "act",
+      "decision": "Pass",
+      "why": "The gate is red: no new swings. Up 8.3% to 178.25 on 1.5x volume in the cyber rally. 4.7% over the trigger, near the 5% no-chase line. Trigger 170.31, stop 153.6.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "ETON",
+      "setup": "Drop base breakout",
+      "tier": "act",
+      "decision": "Pass",
+      "why": "The gate is red: no new swings. Up 6.9% to 72.16 on about 2.3x volume. Trigger 69.5, stop 61.86.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "AHR",
+      "setup": "Range breakout",
+      "tier": "act",
+      "decision": "Pass",
+      "why": "The gate is red: no new swings. Closed 61.99 on 1.6x volume, a confirmed range break. Trigger 60.77, stop 58.12.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "CALY",
+      "setup": "Range breakout",
+      "tier": "act",
+      "decision": "Pass",
+      "why": "The gate is red: no new swings. Closed 18.22 on 2.1x volume. Not on TradingView. Trigger 17.78, stop 16.37.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "AMGN",
+      "setup": "Base breakout",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 485.99, stop 459.42. Close 485.35, 0.1% under. Closed over its range on 1.27x volume: light. It counts only on a close over the trigger on 1.5x volume once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "CCEP",
+      "setup": "Base breakout",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 121.11, stop 116.53. Close 121.01, 0.1% under. It counts only on a close over the trigger on 1.5x volume once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "CPAY",
+      "setup": "Bull flag",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 466.23, stop 428.9. Close 465.63, 0.1% under. It counts only on a close over the trigger on 1.5x volume once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "PHG",
+      "setup": "Bull flag",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 30.19, stop 28.75. Close 30.17, 0.1% under. It counts only on a close over the trigger on 1.5x volume once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "COST",
+      "setup": "Base breakout",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 1107.16, stop 1071.69. Close Reports Dec 10: no entry before the report. It counts only on a close over the trigger on 1.5x volume once the gate opens.",
+      "chart_read": "",
+      "earnings": "2026-12-10",
+      "option": "",
+      "sources": []
+    }
+  ],
+  "summary": "Bitcoin fell under $41,000 early Saturday, its lowest since January 2024, then bounced to about $46,600 by Sunday morning. In the Gulf, Iran said five tankers were hit Saturday; a UK monitor confirmed one, and another was hit Sunday while Saudi Arabia stopped Houthi drones aimed at Riyadh. Congress had no funding bill text out by Sunday morning, with the Dec 11 deadline five days away and Iran war limits still the sticking point. This week the Fed decides on Dec 9 with a quarter point hike priced as near certain, CPI comes Dec 10, Broadcom reports Dec 9 and Costco Dec 10, and Nvidia's 10-Q extension runs to Dec 9. Oracle is not this week: a Dec 4 report says it set Dec 14.",
+  "regime": {
+    "stance": "risk off",
+    "why": "SPY is under its 50 day and 200 day lines with 8 distribution days, the attempted rally has no follow through day, the 10 year yield sits near 5%, and a Fed hike is priced for Dec 9. Leadership is rotating out of AI chips into power, cyber and defensives. Over the weekend bitcoin broke under $41,000 before bouncing, and Gulf tanker attacks went on.",
+    "levels": [
+      {
+        "name": "S&P 500",
+        "value": 7297.07,
+        "change_1w": "-0.01% (from 7,297.49 on Nov 27)",
+        "as_of": "2026-12-04 close"
+      },
+      {
+        "name": "Nasdaq 100",
+        "value": 26895.39,
+        "change_1w": "+0.63% (from 26,726.39, Massive)",
+        "as_of": "2026-12-04 close"
+      },
+      {
+        "name": "Dow",
+        "value": 50760.79,
+        "change_1w": "-0.03% (from 50,774.94)",
+        "as_of": "2026-12-04 close"
+      },
+      {
+        "name": "10 year Treasury yield %",
+        "value": 5.01,
+        "change_1w": "about +7 basis points (from 4.94)",
+        "as_of": "2026-12-04 close"
+      },
+      {
+        "name": "2 year Treasury yield %",
+        "value": 4.79,
+        "change_1w": "about +10 basis points (from 4.69)",
+        "as_of": "2026-12-04 midday"
+      },
+      {
+        "name": "VIX",
+        "value": 21.67,
+        "change_1w": "-9.0% (from 23.81)",
+        "as_of": "2026-12-04 close"
+      },
+      {
+        "name": "WTI crude $",
+        "value": 83.15,
+        "change_1w": "not found (Nov 27 settle not found)",
+        "as_of": "2026-12-04 settle"
+      },
+      {
+        "name": "Brent crude $",
+        "value": 91.63,
+        "change_1w": "-4.0% (from 95.44)",
+        "as_of": "2026-12-04 settle"
+      },
+      {
+        "name": "Gold futures $",
+        "value": 3810.1,
+        "change_1w": "not found for futures; GLD +3.74%",
+        "as_of": "2026-12-04 close"
+      },
+      {
+        "name": "Bitcoin $",
+        "value": 46606,
+        "change_1w": "about -22% (from 59,858 on Nov 27 UTC close, Massive); weekend low 40,702.60 on Dec 5 UTC (Massive)",
+        "as_of": "2026-12-06 8:09am ET (crypto.news)"
+      },
+      {
+        "name": "Dollar index",
+        "value": 104.94,
+        "change_1w": "not found (UUP +0.98%)",
+        "as_of": "2026-12-04 close"
+      }
+    ]
+  },
+  "signals": [
+    {
+      "title": "Bitcoin breaks $41,000 on Saturday, then bounces",
+      "is_new": true,
+      "category": "Macro",
+      "what_happened": "Bitcoin fell under $41,000 early Saturday Dec 5, its lowest since January 2024. Massive's Dec 5 UTC bar shows a low of $40,702.60 and a close of $43,021.46, against about $47,762 at Friday's 4:31pm ET close of US trading. About $3.5 to $3.9 billion of crypto bets were wiped out in 24 hours, ether fell to about $1,242, and the Fear and Greed gauge hit a record low. By Sunday morning bitcoin was back near $46,600, up about 10% in 24 hours. US spot bitcoin funds lost $1.8 billion from Nov 30 to Dec 4. The selloff tied to AI and quantum fears about encryption; OpenAI researchers denied a rumor Friday that the company had a proof that breaks quantum's edge.",
+      "so_what": "Forced selling, not news, did most of the damage, and the bounce came on a thin weekend. Bitcoin is still about 22% under its Nov 27 level, so crypto stocks open Monday under Friday's mood. A Fed hike Wednesday is another weight on leveraged assets. If the bounce fails under $46,000, the low near $40,700 is the next test.",
+      "for_you": "No crypto trades. COIN, MSTR and IBIT are in downtrends with no base. If you sell puts, still skip COIN and MSTR. Watch whether bitcoin holds $46,000 into Monday's open.",
+      "beneficiaries": [],
+      "hurt": [
+        "MSTR",
+        "COIN",
+        "IBIT"
+      ],
+      "timeframe": "days",
+      "confidence": "medium",
+      "sources": [
+        {
+          "title": "Crypto Briefing: Bitcoin falls below $41,000 for the first time since 2024 (Dec 5, 2026)",
+          "url": "https://cryptobriefing.com/bitcoin-falls-below-41000-first-time-since-2024/"
+        },
+        {
+          "title": "crypto.news: Bitcoin price rebounds above $46K (Dec 6, 2026)",
+          "url": "https://crypto.news/bitcoin-price-starknet-algorand-weekend-market-watch/"
+        },
+        {
+          "title": "TokenPost: Bitcoin rebounds above $46,000 despite $1.8 billion ETF outflows",
+          "url": "https://www.tokenpost.com/news/investing/69833"
+        },
+        {
+          "title": "Yahoo Finance: Bitcoin keeps crashing after OpenAI denies Martin Shkreli's quantum rumor (Dec 5, 2026)",
+          "url": "https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html"
+        },
+        {
+          "title": "Massive: X:BTCUSD daily bars Dec 1 to 5, 2026",
+          "url": "https://massive.com/"
+        }
+      ]
+    },
+    {
+      "title": "More tanker attacks in the Gulf over the weekend",
+      "is_new": true,
+      "category": "Geopolitics",
+      "what_happened": "Iran's Revolutionary Guards said five tankers were hit and caught fire Saturday Dec 5 during ship to ship transfers in the eastern Strait of Hormuz. The UK monitor UKMTO confirmed one tanker hit by an unknown projectile in the Gulf of Oman, with the fire out and the crew safe, but did not confirm five. Another tanker was hit near the strait on Sunday. Saudi air defenses stopped Houthi drones aimed at Riyadh, and a Houthi missile hit a pier at Farasan port. The US is looking into an F-16 crash near the strait. Iran says its peace proposal has no US reply.",
+      "so_what": "Last week Brent fell about 4% to $91.63 through similar attacks, because Gulf exports still run above 80% of prewar levels. The risk is a hit that actually cuts flows, which would lift oil fast and feed the inflation number the Fed is fighting. For now the attacks are noise for prices but a reason the Fed stays hawkish.",
+      "for_you": "No action. Watch Brent at Monday's open against $91.63. No energy trades on headlines alone; a move in XOM or CVX needs a real change in supply.",
+      "beneficiaries": [],
+      "hurt": [],
+      "timeframe": "days",
+      "confidence": "low",
+      "sources": [
+        {
+          "title": "Gulf News (AFP): Iran's Guards say five tankers catch fire in Hormuz Strait (Dec 6, 2026)",
+          "url": "https://gulfnews.com/world/mena/irans-guards-say-five-tankers-catch-fire-in-hormuz-strait-1.500772686"
+        },
+        {
+          "title": "Gulf News live: Houthis target Riyadh as US and Iran talks face deadlock (Dec 6, 2026)",
+          "url": "https://gulfnews.com/uae/middle-east-war-houthis-target-riyadh-as-us-iran-talks-face-deadlock-1.500772797"
+        }
+      ]
+    }
+  ],
+  "smart_money": [
+    {
+      "who": "Henry Schein (HSIC) director William K. Daniel",
+      "what": "Bought about $833,130 at 83.31 on Dec 3, filed Dec 4. HSIC closed at 84.75 on Dec 4.",
+      "when": "filed 2026-12-04",
+      "why_it_matters": "One director buying a dental and medical supply distributor near the buy price. A single buyer is weaker than a cluster; watch for a second insider.",
+      "source": {
+        "title": "SEC EDGAR Form 4 filings, HSIC (Dec 4, 2026)",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=HSIC&type=4&dateb=&count=10"
+      }
+    },
+    {
+      "who": "Chiron Real Estate (XRN) director Charles Fitzgerald and CEO Mark Decker Jr",
+      "what": "The director bought about $1.30M at 32.51 and the CEO about $96,551 at 32.18, both on Dec 2, filed Dec 4.",
+      "when": "filed 2026-12-04",
+      "why_it_matters": "A small cluster: a CEO and a director buying the same day. It is a real estate name with no theme link here, so it is a watch item only.",
+      "source": {
+        "title": "SEC EDGAR Form 4 filings, XRN",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=XRN&type=4&dateb=&count=40"
+      }
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-07",
+      "event": "Bitcoin's weekend bounce meets the US open; Lilly Innovation Day as set Saturday",
+      "why_it_matters": "COIN, MSTR and IBIT open against a bitcoin price about 3% under Friday's 4pm level after a weekend low near $40,700."
+    },
+    {
+      "date": "2026-12-09",
+      "event": "Oracle is not reporting this week: a Dec 4 report says it set Dec 14 for its fiscal Q2 results, session not given. Fed, AVGO and the Nvidia 10-Q extension stay on Dec 9.",
+      "why_it_matters": "Takes one AI read off this week, so AVGO alone carries the AI tone after the Fed."
+    },
+    {
+      "date": "2026-12-11",
+      "event": "Stopgap funding expires. No bill text found by Sunday morning, though the Senate leader wanted it out this weekend. Democrats want limits on Iran war money; Republicans want munitions money; a stopgap of about one week is also on the table.",
+      "why_it_matters": "A shutdown or a short stopgap keeps defense budget doubt alive for LMT, NOC, RTX and LHX."
+    }
+  ],
+  "inbox": {
+    "scanned": 26,
+    "kept": 2,
+    "items": [
+      {
+        "priority": "watch",
+        "source": "Simply Wall St watchlist",
+        "tickers": [
+          "ALAB"
+        ],
+        "impact": "bearish",
+        "what": "Astera Labs chair Manuel Alba sold 183,000 shares on Dec 1 at about $226.54, about $41.5 million, through two family entities (Form 4). The sale ran under a pre-arranged 10b5-1 plan, filed with a Form 144 for 150,000 shares. ALAB last closed at $201.43, about 11% under his sale price.",
+        "action": "Do: nothing. A planned sale says less than an open market one, but it is the largest insider sale there in 3 months and it lands while AI chip names are breaking down. No buy point. Recheck after AVGO reports Dec 9."
+      },
+      {
+        "priority": "info",
+        "source": "News",
+        "tickers": [
+          "BA"
+        ],
+        "impact": "neutral",
+        "what": "A securities class action was filed against Boeing in New York federal court (Case No. 1:26-cv-10681). It covers buyers from July 28 to Oct 26, 2026 and claims the company overstated how fast it could raise 737 production. BA last closed at $169.49.",
+        "action": "Do: nothing. Suits like this are common after a stock drop and rarely change the business. What matters for Boeing is the monthly 737 delivery count. Logged in the defense theme."
+      }
+    ],
+    "skipped": "No Money Trail alert fired over the weekend: markets were closed. Skipped portfolio style emails (a Simply Wall St weekly portfolio recap and two Seeking Alpha single stock alerts), MarketBeat emails from analystratings.net, IBD and beehiiv sales offers, a real estate letter, brokerage, bank and personal email. The weekend letters mostly previewed the Fed meeting and the AVGO report, which are in the calendar."
+  },
+  "cycle": {
+    "quadrant": "Inflation rising, growth slowing",
+    "quadrant_why": "Payrolls fell 6,000 and October was revised down, so growth is slowing. CPI is still near 3.7% a year and the Fed is expected to hike again. That is the stagflation quadrant, which is the hardest one for stocks and long bonds.",
+    "short_term_debt_cycle": "Late. The Fed is still tightening into a weak job market. The 10 year yield is near 5% and the 2 year near 4.8%.",
+    "long_term_debt_cycle": "Late. Government debt is high and interest costs are rising. Congress is again up against a funding deadline on Dec 11.",
+    "big_cycle": "Rising conflict at home and abroad. The Iran war keeps the Strait of Hormuz in play. Washington is fighting over war funding and over Nvidia's China sales.",
+    "tailwinds": [
+      "Q3 S&P 500 earnings grew about 31% a year",
+      "Faster permits for power and grid projects",
+      "Oil fell 4% for the week as Gulf exports held above 80% of prewar levels"
+    ],
+    "headwinds": [
+      "A Fed hike into job losses",
+      "AI spending doubts after OpenAI's flat revenue and Nvidia's control weakness",
+      "Bitcoin's 20% weekly drop shows leverage being unwound",
+      "A possible shutdown Dec 11"
+    ],
+    "history": [
+      {
+        "when": "Aug 28, 2024",
+        "what": "Super Micro delayed its 10-K to review internal controls, a day after a short seller report. The stock fell about 19% to 26% that day.",
+        "lesson": "A late filing tied to controls hits a stock hard and the doubt lasts for months, even when past results stand. The rest of the AI chain recovered faster than the company itself.",
+        "source": {
+          "title": "ABC News/AP: Super Micro tumbles on 10-K delay (Aug 28, 2024)",
+          "url": "https://abcnews.go.com/Business/wireStory/super-micro-computer-tumbles-25-10k-reporting-delay-113216356"
+        }
+      },
+      {
+        "when": "1994 to 1995",
+        "what": "The Fed raised rates seven times, from 3% to 6%, ending with a 50 basis point hike on Feb 1, 1995. The S&P 500 fell about 1.5% in 1994, then rose about 34% in 1995 as growth slowed without a recession.",
+        "lesson": "Stocks often bottom before the last hike, not after the first cut. The best gains come once the market sees the end of hikes.",
+        "source": {
+          "title": "St. Louis Fed Review: risk management in the 1994 to 1995 tightening (Apr 2025)",
+          "url": "https://www.stlouisfed.org/publications/review/2025/apr/risk-management-monetary-policy-1994-95-fomc-tightening-episode"
+        }
+      }
+    ],
+    "differences": "In 1994 inflation was near 3% and falling, and jobs were growing. Now inflation is near 3.7% and payrolls are shrinking, so a soft landing is harder. Super Micro was a mid sized company; Nvidia is the biggest weight in the index, so its problem moves the whole market.",
+    "for_you": "Stay in cash or small while the gate is red. Watch for the end of the Fed's hikes as the setup for the next rally. If you sell puts, favor steady payers in power and health care over AI chips.",
+    "principle": {
+      "text": "Know what you don't know, and act on the probabilities, not on certainty.",
+      "applied": "No one knows yet how deep Nvidia's control problem goes or how many more hikes are coming. Keep positions small and wait for the market's own signal, a follow through day, before adding risk."
+    }
+  },
+  "actions": {
+    "swing": "Gate red: no new swings Monday. The five Friday breakouts (DOCU, FTNT, ETON, AHR, CALY) stay passes. Nothing to place before the open. What turns the gate: a follow through day, an index up 1.2% or more on higher volume, while SPY holds 689.81 and QQQ holds 608.45. A follow through day the day after the Fed (Dec 9) is common and often fails; wait for the close.",
+    "options": "No new puts while the gate is red. AVGO reports Dec 9 and COST Dec 10: no put that expires after either report. Put strikes to have ready for the day the gate allows (zone bottoms; check the live bid then): CF 114, PYPL 49, BLK 1034, MPWR 1266.",
+    "long_term": "Monday: BLK, MPWR and PYPL stay Wait. BLK needs a close that holds 1137 in the top half of the day's range. MPWR waits for AVGO's report on Dec 9. PYPL is better near 49.40. This week's calendar decides more than any chart: Fed decision Dec 9 at 2pm ET, AVGO after the close Dec 9, CPI and COST Dec 10, the government funding deadline Dec 11."
+  },
+  "sources": [
+    {
+      "title": "Crypto Briefing: Bitcoin falls below $41,000 (Dec 5, 2026)",
+      "url": "https://cryptobriefing.com/bitcoin-falls-below-41000-first-time-since-2024/"
+    },
+    {
+      "title": "CoinDesk: Bitcoin rebounds to $44,600 (Dec 5, 2026)",
+      "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat"
+    },
+    {
+      "title": "crypto.news: Bitcoin price rebounds above $46K (Dec 6, 2026)",
+      "url": "https://crypto.news/bitcoin-price-starknet-algorand-weekend-market-watch/"
+    },
+    {
+      "title": "Gulf News live (Dec 6, 2026)",
+      "url": "https://gulfnews.com/uae/middle-east-war-houthis-target-riyadh-as-us-iran-talks-face-deadlock-1.500772797"
+    },
+    {
+      "title": "Polialert: Government shutdown talks stall over Iran war funding limits (Dec 4, 2026)",
+      "url": "https://www.polialert.com/political-news/government-shutdown-deadline-iran-war-funding-talks/"
+    },
+    {
+      "title": "El Fondo: Oracle reports second quarter results on Monday Dec 14 (Dec 4, 2026)",
+      "url": "https://www.el-fondo.com/en/news/oracle-reports-second-quarter-results-on-monday"
+    },
+    {
+      "title": "CNBC: Huang told House lawmakers he couldn't recall key details about Megaspeed (Dec 5, 2026)",
+      "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html"
+    },
+    {
+      "title": "FinanceFeeds: Dow 50,760, futures reopen into Fed hike week (Dec 6, 2026)",
+      "url": "https://financefeeds.com/dow-jones-50760-sunday-futures-reopen-into-fed-hike-week-bull-51257-bear-50183/"
+    },
+    {
+      "title": "Motley Fool: What to watch when Broadcom reports Dec 9 (Dec 2, 2026)",
+      "url": "https://fool.com/investing/2026/12/02/what-to-watch-when-broadcom-reports-on-dec-9"
+    }
+  ],
+  "alerts_fired": []
+}

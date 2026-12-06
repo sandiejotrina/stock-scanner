@@ -1,16 +1,16 @@
 {
  "id": "gulf",
  "country": "Gulf (Saudi Arabia, UAE, Qatar, Iran risk)",
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "summary": "The US war on Iran is in its eighth month. On Nov 12 the Houthis claimed drone strikes on an Aramco site in Riyadh, the Yanbu refinery and an East West pipeline pumping station; the Saudi led coalition said it downed two drones and no damage was confirmed (House of Saud; The New Arab). Iran's military said four tankers caught fire in the Strait of Hormuz the same day, and Trump said the US does not need a deal with Iran. Brent settled up 3.3% at $95.82 (Reuters). On Nov 13 it held just under $96 after the IEA said supply now exceeds demand for the first time since the war began (Invezz). Earlier in the week Brent briefly traded under $90 on deal hopes. New on Nov 26 and 27: Kuwait's army said two Italian nationals were killed in alleged Iranian attacks, which Tehran denied, and Israel said it was ready to strike Iran again even without the US. Brent touched about $98 Friday, then settled 1.2% lower at $95.44, still up about 3% on the week (Reuters). Three sources told Reuters that OPEC+ has agreed in principle to keep first quarter 2027 output targets unchanged at its Sunday Nov 29 meeting, and Iraq says it is asking for a higher quota.",
  "for_you": "No oil swings: there are no energy setups on the dashboard. No puts on energy or airlines while Brent moves $4 a day on headlines. A failed Iran deal brings the oil premium back fast and hurts DAL first; a signed one could push Brent lower again.",
  "proxy": "KSA",
  "watch": [
   {
    "name": "Brent crude",
-   "value": "$95.44",
-   "as_of": "2026-11-27 settle",
-   "why": "Down 1.2% Friday after touching about $98, but up about 3% for the week, its first weekly gain in November (Reuters via mlq.ai). WTI settled 83.08, down 0.7% from Wednesday."
+   "value": "$91.63",
+   "as_of": "2026-12-04 settle",
+   "why": "Down about 4% for the week as Gulf exports ran above 80% of prewar levels (EnergyNow), even as tanker attacks went on."
   },
   {
    "name": "Hormuz ship transits",
@@ -708,6 +708,17 @@
    "bullish": [],
    "bearish": [],
    "for_you": "The market is ignoring Hormuz attacks for now because supply is ample. A big hit to flows would lift oil fast. No energy trades on headlines alone."
+  },
+  {
+   "date": "2026-12-06",
+   "what": "Weekend: Iran's Revolutionary Guards said five tankers were hit and caught fire on Saturday Dec 5 during ship to ship transfers in the eastern strait. The UK monitor UKMTO confirmed one tanker hit by an unknown projectile in the Gulf of Oman, with the fire put out and the crew safe, but not five. Another tanker was hit near the strait on Sunday, Saudi air defenses stopped Houthi drones aimed at Riyadh, a Houthi missile hit a pier at Farasan port, and the US is looking into an F-16 crash near the strait. Iran says its peace proposal through Qatar and Pakistan has no US reply (Gulf News live, Dec 6).",
+   "tickers": [
+    "XOM",
+    "CVX"
+   ],
+   "bullish": [],
+   "bearish": [],
+   "for_you": "Watch Brent at Monday's open against Friday's $91.63 settle. Last week oil fell through similar attacks because supply is ample, so the direction for XOM and CVX is unclear. No energy trades on headlines alone."
   }
  ],
  "sources": [
@@ -950,6 +961,14 @@
   {
    "title": "Saxo: Market Quick Take, Brent tops USD 97 (Nov 27, 2026)",
    "url": "https://www.home.saxo/content/articles/macro/market-quick-take---brent-tops-usd-97-and-asian-stocks-extend-rebound---27-november-2026-27112026"
+  },
+  {
+   "title": "Gulf News live: Houthis target Riyadh as US and Iran talks face deadlock (Dec 6, 2026)",
+   "url": "https://gulfnews.com/uae/middle-east-war-houthis-target-riyadh-as-us-iran-talks-face-deadlock-1.500772797"
+  },
+  {
+   "title": "Gulf News (AFP): Iran's Guards say five tankers catch fire in Hormuz Strait (Dec 6, 2026)",
+   "url": "https://gulfnews.com/world/mena/irans-guards-say-five-tankers-catch-fire-in-hormuz-strait-1.500772686"
   }
  ]
 }

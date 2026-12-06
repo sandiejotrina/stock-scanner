@@ -1,7 +1,7 @@
 {
   "id": "fintech-crypto-rails",
   "name": "Fintech and Crypto Rails: Stablecoins, Tokenization, Exchanges",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "thesis": "The GENIUS Act (signed July 18, 2025) made dollar stablecoins a regulated payment instrument backed by cash and short Treasuries, so stablecoin issuers are now large, rate sensitive buyers of T-bills, and banks, card networks and fintechs have a legal path to issue or settle in tokens. Implementation is arriving in 2026: Treasury's first interim final rule (Sep 30, 2026) set a $10 billion line above which issuers cannot use state regulation, and the OCC has said it will finalize its rule by November 2026. The broader market structure bill (CLARITY) failed a Senate cloture vote 49 to 50 on Sep 15, 2026, so exchange and token rules stay with the agencies for now. The money flows to whoever controls distribution and reserves (Tether, Circle and its distributor Coinbase), to incumbents that bought or built stablecoin rails (Mastercard closed BVNK, Visa settles in USDC), and to custodians. Higher for longer short rates help issuers. The losers are high fee rails (remittances still average 6.36% to send $200) and, more slowly, card interchange. Bitcoin treasury companies are a leveraged, reflexive side bet whose premiums can collapse when bitcoin stalls.",
   "money_source": "Stablecoin issuers earn interest on reserves (mostly T-bills and repo), so revenue scales with float times short rates. DefiLlama showed about $312 billion of dollar stablecoins on Oct 5, 2026, with USDT about $184 billion and USDC about $74 billion. Circle earned $668 million of reserve income in Q2 2026, 95% of its $701 million revenue. The Fed raised rates to 3.75% to 4.00% on Sep 16, 2026, which lifts reserve income. Bitcoin treasury companies are the other big inflow: Strategy held 848,000 BTC as of Oct 4, 2026, bought at an average of about $75,441. Banks and payment companies are spending on tokenized deposits and stablecoin settlement: JPMorgan's JPMD runs on Base, Visa's stablecoin settlement passed a $20 billion annualized run rate (September 2026), and Mastercard paid up to $1.8 billion for BVNK (closed Aug 3, 2026).",
   "anchor": {
@@ -809,6 +809,14 @@
     {
       "title": "Bitcoin slides below US$70,000 as inflation concerns hurt crypto (Free Malaysia Today, Nov 13, 2026)",
       "url": "https://www.freemalaysiatoday.com/category/business/2026/11/13/bitcoin-slides-below-us-70-000-as-inflation-concerns-hurt-crypto"
+    },
+    {
+      "title": "Crypto Briefing: Bitcoin falls below $41,000 for the first time since 2024 (Dec 5, 2026)",
+      "url": "https://cryptobriefing.com/bitcoin-falls-below-41000-first-time-since-2024/"
+    },
+    {
+      "title": "crypto.news: Bitcoin price rebounds above $46K (Dec 6, 2026)",
+      "url": "https://crypto.news/bitcoin-price-starknet-algorand-weekend-market-watch/"
     }
   ],
   "verified": true,
@@ -1114,6 +1122,22 @@
         "IBIT"
       ],
       "for_you": "No crypto trades. Crypto names are in a downtrend with no floor yet. If you sell puts, do not sell them on COIN or MSTR."
+    },
+    {
+      "date": "2026-12-06",
+      "what": "New over the weekend: bitcoin fell under $41,000 early Saturday Dec 5, its lowest since January 2024; the Dec 5 UTC bar low was $40,702.60 and it closed that day at $43,021.46 (Massive). About $3.5 to $3.9 billion of crypto bets were wiped out in 24 hours and ether fell to about $1,242 (Crypto Briefing). It bounced to about $46,600 by Sunday morning, up about 10% in 24 hours (crypto.news, Dec 6). US spot bitcoin funds lost $1.8 billion from Nov 30 to Dec 4 (TokenPost).",
+      "tickers": [
+        "MSTR",
+        "COIN",
+        "IBIT"
+      ],
+      "bullish": [],
+      "bearish": [
+        "MSTR",
+        "COIN",
+        "IBIT"
+      ],
+      "for_you": "No crypto trades. A weekend bounce inside a downtrend is not a floor. If you sell puts, still skip COIN and MSTR; watch whether bitcoin holds $46,000 into Monday's open."
     }
   ]
 }
