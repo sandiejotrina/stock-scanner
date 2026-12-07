@@ -1,7 +1,7 @@
 {
   "id": "energy",
   "industry": "Energy",
-  "updated": "2026-11-11",
+  "updated": "2026-12-07",
   "summary": "The money in energy innovation is chasing firm power for AI data centers. Behind the meter fuel cells and grid batteries already earn real revenue at scale. Enhanced geothermal just crossed into commercial service: Fervo's first 33 MW block at Cape Station, Utah began commercial operation on Sep 30, 2026. Advanced nuclear is building test reactors with first commercial power due 2028 to 2030, and fusion is still a science bet whose public listing (TAE with Trump Media) has not closed.",
   "innovations": [
     {
@@ -32,8 +32,8 @@
       ],
       "bottleneck": "Gas turbines and large engines are sold out into 2028 to 2031, and controlled by GE Vernova, Siemens Energy and Mitsubishi Heavy. Fuel cells scale faster, but Bloom needs scandium and solid oxide stack capacity.",
       "next_milestone": {
-        "event": "New Mexico air permit for Oracle's Project Jupiter campus: public hearing, then the state decision",
-        "timing": "Hearing starts Dec 7, 2026 in Sunland Park; decision deadline Nov 23, 2026, which may move to Dec 18 (Santa Fe New Mexican, Oct 26)"
+        "event": "New Mexico air permit for Oracle's Project Jupiter campus: the developer and state regulators asked to vacate the Dec 7 hearing until the state files a revised recommendation, and the Nov 23 decision deadline was waived",
+        "timing": "No new date set; no ruling on the request found as of Dec 7 (Organ Mountain News, Nov 5)"
       },
       "thesis_broken_if": "Thesis breaks if grid interconnection speeds up enough that hyperscalers stop paying a premium for on site power, or if AI capex guidance is cut.",
       "stocks": [
@@ -329,8 +329,8 @@
       ],
       "bottleneck": "HALEU fuel (high assay low enriched uranium). Centrus is the only US producer and Russia was the main foreign source. Second chokepoint is nuclear grade large forgings and NRC licensing time.",
       "next_milestone": {
-        "event": "A binding ENTRA1 and TVA power agreement for NuScale modules; Oklo's Aurora INL construction progress and NRC filing plan",
-        "timing": "TVA deal may slip into 2027 (24/7 Wall St); Aurora targeted for 2028"
+        "event": "A binding ENTRA1 and TVA power agreement for NuScale modules (still non binding); a securities class action against NuScale filed Dec 5 (lead plaintiff deadline Jan 11, 2027); Oklo's Aurora INL construction progress",
+        "timing": "No firm TVA timeline from management; Aurora targeted for 2028"
       },
       "thesis_broken_if": "Thesis breaks if first of a kind units blow through budgets the way Vogtle did, or if HALEU supply slips past 2030 with no Western replacement.",
       "stocks": [
@@ -645,8 +645,8 @@
       ],
       "bottleneck": "High temperature superconducting tape (REBCO) for magnets, made by a handful of firms such as Faraday Factory Japan, Fujikura, SuperOx and Furukawa's SuperPower. Tritium fuel supply is the second hard limit.",
       "next_milestone": {
-        "event": "SEC effectiveness of the DJT S-4 and the shareholder vote on the TAE merger; CFS update on SPARC magnet installation",
-        "timing": "Vote set for Dec 14, 2026 in an amended S-4/A (StockTitan summary; not yet confirmed effective); SPARC switch on 2027"
+        "event": "Trump Media shareholder vote on the TAE merger (the S-4 was declared effective Nov 5); CFS update on SPARC magnet installation",
+        "timing": "Special meeting Dec 14, 2026 at 9:15am ET; close targeted by year end 2026; SPARC switch on 2027"
       },
       "thesis_broken_if": "Thesis breaks if SPARC fails to reach energy gain by 2028 or Helion misses its 2028 Microsoft date with no working prototype.",
       "stocks": [
@@ -825,6 +825,25 @@
       ],
       "bearish": [],
       "for_you": "No action. FRVO (11.38 on Nov 10), OKLO (25.09) and SMR (5.22) are not on any buy list (Massive). SMR and OKLO are left out of both lists: cash is ample, but revenue and binding deals are still missing."
+    },
+    {
+      "date": "2026-12-07",
+      "innovation": "behind-the-meter-power",
+      "what": "Rotation check. Williams signed a 20 year deal on Dec 2 with an unnamed hyperscaler for Project Argo, 2.5 GW of on site gas power in Texas, first power late 2028 (Oil and Gas Journal). Oracle's Project Jupiter air permit is stalled: the Dec 7 hearing was asked to be put off with no new date. The TAE and Trump Media S-4 has been effective since Nov 5 (earlier logged as not confirmed), with the vote Dec 14. A class action was filed against NuScale on Dec 5 over its RoPower and TVA claims, and the TVA deal is still not binding. Form Energy's Georgia Power battery and Fervo's next GeoBlocks have no new public date. No stage moves.",
+      "tickers": [
+        "WMB",
+        "BE",
+        "SMR",
+        "DJT",
+        "FRVO"
+      ],
+      "bullish": [
+        "WMB"
+      ],
+      "bearish": [
+        "SMR"
+      ],
+      "for_you": "No action. Behind the meter power keeps winning real contracts. BE rose 32.2% and FRVO 21.4% in the week to Dec 4 (Massive); those are chases, not entries, while the gate is red. DJT is left out of both lists until the vote."
     }
   ]
 }

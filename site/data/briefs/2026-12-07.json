@@ -1,0 +1,491 @@
+{
+  "date": "2026-12-07",
+  "headline": "Taiwan's market fell 5% on Nvidia's shipment review and Tesla dropped about 10% before the open after its SpaceX merger talks ended, so AI and chip names start a Fed week on the back foot.",
+  "gate": {
+    "color": "red",
+    "text": "Correction. No new swings and no new puts. Long term buys only in small pieces at buy points.",
+    "agree": "yes. This brief was finished after the open because of a work session restart; every level is from the Friday Dec 4 close unless marked premarket. One data note: the gate says SPY is in an 11.5% correction and QQQ in a 19.9% one. Those are the deepest drops, to the Nov 20 low. Today SPY is about 6.5% under its 779.09 high and QQQ about 13.9% under 759.66. Friday was a distribution day, not a follow through day: SPY fell 1.5% to 728.08 and closed under its 200 day (732.42) for the first time since the rally attempt began. QQQ fell 2.6% to 654.41, under both averages and 14.2% off its high. The lows to hold are 689.81 (SPY) and 608.45 (QQQ), both from Nov 20; under them the rally attempt starts over. Breadth is better than the indexes: 59.5% of stocks over their 50 day, 95 new highs against 11 new lows. That gap says the selling is in AI and chips, not everywhere."
+  },
+  "trade_cards": [
+    {
+      "ticker": "BLK",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "Good business (5 of 5 quality checks) at its 1136.89 buy point, its 50 day. But Friday closed near the low of the day. Take a small first piece only after a close that holds 1137 and finishes in the top half of the day's range. Stop 982.72.",
+      "chart_read": "Friday: 1158.02 open, 1164.53 high, 1139.15 low, 1144.70 close, down 1.2% on 0.86x the 30 day volume. The close sat in the bottom quarter of the range. Ten days of sideways trade between about 1140 and 1168 after the Nov 20 low of 1095. Overhead supply near 1220 to 1240. Source: TradingView daily bars.",
+      "earnings": "2027-01-14 (Yahoo, unconfirmed)",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "MPWR",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "It reached the buy point by falling 8.1% in one day with the AI chip group, onto its 200 day (1337.72). A buy point reached on a group selloff needs a day or two of holding first. AVGO reports Dec 9 and will move the whole group. Stop 1203.13 is 10% away.",
+      "chart_read": "Friday: 1380 open, 1386.51 high, 1320 low, 1339.74 close, down 8.1% on 0.80x volume. The lighter volume is the one good sign: no rush for the exits. This stock swings 5% to 15% a day, so size small even when it sets up. Source: TradingView daily bars.",
+      "earnings": "2027-02-04 (Yahoo, unconfirmed)",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "PYPL",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "Ranked first on the Top 3 score, but the business is the weakest of the three: revenue grew 2% and earnings fell 3.8% (Yahoo, Dec 1). It passes 3 of 5 quality checks, the minimum. Cheap on paper (about 10x forward earnings) because the market expects little growth. Better near the zone bottom (49.40) than at the top (58.42). Stop 46.93.",
+      "chart_read": "Friday: 58.13 open, 58.55 high, 56.98 low, 57.51 close, down 0.9% on 0.74x volume. Holding just over the 50 day (56.86), a third of the way up the day's range. Source: TradingView daily bars.",
+      "earnings": "2027-02-02 (Yahoo, unconfirmed)",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "DOCU",
+      "setup": "Base breakout",
+      "tier": "act",
+      "decision": "Pass",
+      "why": "The gate is red: no new swings. Up 15.1% Friday to 88.28 on about 3.7x volume. A real breakout, 2.8% over the trigger, but the gate is red. Trigger 85.9, stop 76.85.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "FTNT",
+      "setup": "Gap hold",
+      "tier": "act",
+      "decision": "Pass",
+      "why": "The gate is red: no new swings. Up 8.3% to 178.25 on 1.5x volume in the cyber rally. 4.7% over the trigger, near the 5% no-chase line. Trigger 170.31, stop 153.6.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "ETON",
+      "setup": "Drop base breakout",
+      "tier": "act",
+      "decision": "Pass",
+      "why": "The gate is red: no new swings. Up 6.9% to 72.16 on about 2.3x volume. Trigger 69.5, stop 61.86.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "AHR",
+      "setup": "Range breakout",
+      "tier": "act",
+      "decision": "Pass",
+      "why": "The gate is red: no new swings. Closed 61.99 on 1.6x volume, a confirmed range break. Trigger 60.77, stop 58.12.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "CALY",
+      "setup": "Range breakout",
+      "tier": "act",
+      "decision": "Pass",
+      "why": "The gate is red: no new swings. Closed 18.22 on 2.1x volume. Not on TradingView. Trigger 17.78, stop 16.37.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "AMGN",
+      "setup": "Base breakout",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 485.99, stop 459.42. Close 485.35, 0.1% under. Closed over its range on 1.27x volume: light. It counts only on a close over the trigger on 1.5x volume once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "CCEP",
+      "setup": "Base breakout",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 121.11, stop 116.53. Close 121.01, 0.1% under. It counts only on a close over the trigger on 1.5x volume once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "CPAY",
+      "setup": "Bull flag",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 466.23, stop 428.9. Close 465.63, 0.1% under. It counts only on a close over the trigger on 1.5x volume once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "PHG",
+      "setup": "Bull flag",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 30.19, stop 28.75. Close 30.17, 0.1% under. It counts only on a close over the trigger on 1.5x volume once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "COST",
+      "setup": "Base breakout",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 1107.16, stop 1071.69. Close Reports Dec 10: no entry before the report. It counts only on a close over the trigger on 1.5x volume once the gate opens.",
+      "chart_read": "",
+      "earnings": "2026-12-10",
+      "option": "",
+      "sources": []
+    }
+  ],
+  "summary": "US futures were mixed early Monday: S&P 500 futures 7,303.50 (down 0.02% at 6:52am ET) and Nasdaq 100 futures down 0.34% at 26,846.50, with Dow futures slightly higher. Taiwan's Taiex fell 5.07% after Nvidia's late filing notice said it is re-checking certain shipments of controlled products in Taiwan, and Taiwan said it has sent AI server smuggling cases to prosecutors. Tesla and SpaceX ended merger talks, and TSLA traded about 9% to 11% lower before the open. Brent rose about 1% to $93.73 on more tanker attacks off the UAE, and the 10 year yield sat near 5.02% to 5.04%. The gate stays red, the last close is Friday Dec 4 (SPY 728.08, QQQ 654.41, Massive), and the week's tests are unchanged: the Fed and AVGO Dec 9, CPI and COST Dec 10, and the funding deadline Dec 11.",
+  "regime": {
+    "stance": "risk off",
+    "why": "SPY is under its 50 day and 200 day lines with no follow through day, and a Fed hike is priced for Dec 9 with the 10 year near 5%. The chip selloff spread to Taiwan overnight, and Tesla lost its SpaceX merger hope. Oil is firm on Gulf tanker attacks.",
+    "levels": [
+      {
+        "name": "S&P 500 ETF (SPY) $",
+        "value": 728.08,
+        "change_1w": "-0.03% (from 728.32 on Nov 27, Massive)",
+        "as_of": "2026-12-04 close"
+      },
+      {
+        "name": "Nasdaq 100 ETF (QQQ) $",
+        "value": 654.41,
+        "change_1w": "+0.53% (from 650.99, Massive)",
+        "as_of": "2026-12-04 close"
+      },
+      {
+        "name": "S&P 500 futures",
+        "value": 7303.5,
+        "change_1w": "-0.02% on the day at 6:52am ET (STL.News)",
+        "as_of": "2026-12-07 6:52am ET"
+      },
+      {
+        "name": "Nasdaq 100 futures",
+        "value": 26846.5,
+        "change_1w": "-0.34% on the day at 6:58am ET (STL.News)",
+        "as_of": "2026-12-07 6:58am ET"
+      },
+      {
+        "name": "10 year Treasury yield %",
+        "value": 5.03,
+        "change_1w": "about +9 basis points from 4.94; quoted as 5.02 to 5.04 early Monday (FX Leaders)",
+        "as_of": "2026-12-07 early"
+      },
+      {
+        "name": "Taiex",
+        "value": 38886.28,
+        "change_1w": "-5.07% on the day (Chip Dispatch)",
+        "as_of": "2026-12-07 close"
+      },
+      {
+        "name": "Brent crude $",
+        "value": 93.73,
+        "change_1w": "-1.8% (from 95.44 on Nov 27); +1.2% on the day (CNBC)",
+        "as_of": "2026-12-07 morning"
+      },
+      {
+        "name": "WTI crude $",
+        "value": 83.94,
+        "change_1w": "+1.0% on the day (CNBC)",
+        "as_of": "2026-12-07 morning"
+      },
+      {
+        "name": "Bitcoin $",
+        "value": 46390.51,
+        "change_1w": "about -22.5% (from 59,858 on Nov 27, Massive)",
+        "as_of": "2026-12-06 UTC close (Massive)"
+      },
+      {
+        "name": "VIX",
+        "value": 21.67,
+        "change_1w": "-9.0% (from 23.81)",
+        "as_of": "2026-12-04 close"
+      },
+      {
+        "name": "Gold ETF (GLD) $",
+        "value": 346.91,
+        "change_1w": "+3.74% (from 334.40, Massive)",
+        "as_of": "2026-12-04 close"
+      },
+      {
+        "name": "Dollar ETF (UUP) $",
+        "value": 30.01,
+        "change_1w": "+0.98% (from 29.72, Massive)",
+        "as_of": "2026-12-04 close"
+      }
+    ]
+  },
+  "signals": [
+    {
+      "title": "Nvidia's Taiwan shipment review sinks Taiwan's market 5%",
+      "is_new": false,
+      "since_yesterday": "Taiwan's Taiex fell 5.07% on Monday after the market focused on one line in Nvidia's Dec 4 late filing notice: it is re-checking certain shipments of controlled products in Taiwan. Taiwan also said it has sent AI server smuggling cases to prosecutors.",
+      "category": "AI",
+      "what_happened": "Nvidia's Dec 4 notice of a late 10-Q says it is re-evaluating certain shipments of controlled products in Taiwan for US export rules, and the accounting and control effects (SEC). On Monday Dec 7 the Taiex fell 5.07% to 38,886.28. TSMC fell 5.3% to NT$2,140, Hon Hai 4% and MediaTek 3.2% (Chip Dispatch). Late Sunday, Taiwan's economy ministry said it is working with US authorities on AI servers sent to China through third countries, has sent several cases to prosecutors, and may tighten its own chip export rules. It named no companies. Compal said Nvidia never asked it to halt shipments.",
+      "so_what": "The Nvidia story is no longer only about one company's paperwork. If Taiwan's server makers or Nvidia itself face export penalties, shipments could be held up while the cases run, and the AI server chain (TSMC, Foxconn, Quanta, Wistron, Wiwynn, then SMCI and DELL) carries the doubt. Who pays: anyone priced for smooth AI shipments in 2027. What would make this wrong: Nvidia files its 10-Q by about Dec 9 with no export finding, and AVGO's report the same night shows custom AI chips still selling.",
+      "for_you": "Swings: no chip entries while the gate is red. MPWR is an Act today long term buy point in this chain: only a small first piece, and only after a strong close at or above 1334.98; a weak chip open is a reason to wait, not to buy early. If you sell puts: no NVDA, TSM or AVGO puts across Dec 9.",
+      "beneficiaries": [],
+      "hurt": [
+        "NVDA",
+        "TSM",
+        "SMCI",
+        "DELL",
+        "AVGO"
+      ],
+      "timeframe": "weeks",
+      "confidence": "high",
+      "sources": [
+        {
+          "title": "SEC: NVIDIA Form NT 10-Q (Dec 4, 2026)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm"
+        },
+        {
+          "title": "Chip Dispatch: Nvidia's Taiwan export review knocks 5% off the Taiex (Dec 7, 2026)",
+          "url": "https://chipdispatch.com/articles/nvidia-s-five-words-knock-5-off-taiwan-s-taiex"
+        },
+        {
+          "title": "Mad Robot: Taiwan joins US hunt for AI servers smuggled to China (Dec 7, 2026)",
+          "url": "https://madrobot.blog/2026/12/07/taiwan-us-ai-servers-smuggled-china-stocks/"
+        },
+        {
+          "title": "Nikkei Asia: Nvidia probes Taiwan shipments, delays earnings filing (Dec 2026)",
+          "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/nvidia-probes-taiwan-shipments-delays-earnings-filing"
+        },
+        {
+          "title": "FX Leaders: Dow futures slip as AI trade faces fresh scrutiny, bonds retreat (Dec 7, 2026)",
+          "url": "https://www.fxleaders.com/news/2026/12/07/dow-futures-slip-as-ai-trade-faces-fresh-scrutiny-bonds-retreat/"
+        }
+      ]
+    },
+    {
+      "title": "Tesla and SpaceX end merger talks; Tesla drops about 10% before the open",
+      "is_new": true,
+      "category": "Earnings",
+      "what_happened": "Tesla and SpaceX called off merger talks on Dec 7 after failing to agree on terms, including price (Reuters). Tesla dissolved its special committee and let its advisers go. TSLA traded down more than 9% before the open by Reuters' count and 10.77% at 379.01 by Benzinga's, from a 410.65 close on Dec 4 (Massive). SpaceX (SPCX) was up about 2% in Reuters' report from a 132.01 close. Separately, about 800 million more SpaceX shares become free to sell on Dec 8 under the IPO lockup schedule (Motley Fool, Sep 15; TipRanks).",
+      "so_what": "Part of Tesla's price was a bet that holders would get a slice of SpaceX. That bet is off for now, and Tesla is left to stand on cars, energy storage and robots that reach customers around the end of 2027. SPCX gets a lift from staying independent but meets a big share unlock the next day. Second order: Tesla is a large index weight, so its drop adds to Nasdaq 100 weakness on a day chips are already soft.",
+      "for_you": "No TSLA swing or put while the gate is red and the stock is gapping down. Robotics theme: TSLA moves to the hurt side. SPCX: watch volume on Dec 8; earlier unlocks did not sink it. No action.",
+      "beneficiaries": [
+        "SPCX"
+      ],
+      "hurt": [
+        "TSLA"
+      ],
+      "timeframe": "days",
+      "confidence": "high",
+      "sources": [
+        {
+          "title": "Investing.com (Reuters): Tesla, SpaceX call off merger talks after valuation deadlock (Dec 7, 2026)",
+          "url": "https://www.investing.com/news/stock-market-news/tesla-spacex-end-merger-talks-5070553"
+        },
+        {
+          "title": "Benzinga: Tesla stock plunges as SpaceX merger falls apart (Dec 7, 2026)",
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63907736/tesla-stock-plunges-11-as-elon-musks-spacex-merger-dream-falls-apart"
+        },
+        {
+          "title": "Motley Fool: SpaceX's next share unlock is coming (Sep 15, 2026)",
+          "url": "https://fool.com/investing/2026/09/15/spacexs-next-share-unlock-is-coming-history-says-t"
+        },
+        {
+          "title": "TipRanks: Stock market today, Dec 7: markets turn to the Fed decision and CPI (Dec 7, 2026)",
+          "url": "https://www.tipranks.com/news/stock-market-today-dec-7-markets-turn-to-feds-interest-rate-decision-cpi-report"
+        }
+      ]
+    }
+  ],
+  "smart_money": [
+    {
+      "who": "Remitly (RELY) director Margaret Smyth",
+      "what": "Bought $99,955 at 22.80 on Dec 3, filed Dec 4, raising her stake about 5%. It follows the CEO's $1.09M buy at 21.78 on Nov 30, so it is now a two person cluster. RELY closed at 24.17 on Dec 4, up 10.67% for the week (Massive).",
+      "when": "filed 2026-12-04 (3 days old)",
+      "why_it_matters": "A second insider joining the CEO turns a single buy into a small cluster in a fintech theme name. RELY already rose above its buy zone this week, so this is confirmation, not a new entry while the gate is red.",
+      "source": {
+        "title": "SEC EDGAR Form 4 filings, Remitly (RELY)",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=RELY&type=4&dateb=&count=10"
+      }
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-07",
+      "event": "Tesla and SpaceX merger talks ended; TSLA opens about 10% lower. First week of the 23 hour trading day on Nasdaq and NYSE Arca (overnight session 9pm to 4am ET).",
+      "why_it_matters": "Overnight prices are thin and are not closes. Judge every trigger on the regular 4pm ET close only."
+    },
+    {
+      "date": "2026-12-08",
+      "event": "About 800 million more SpaceX shares become free to sell under the IPO lockup (date from a Sep 15 Motley Fool report; not reconfirmed).",
+      "why_it_matters": "Extra supply in SPCX and SATS the day after the merger news."
+    },
+    {
+      "date": "2026-12-09",
+      "event": "AVGO after the close: consensus EPS $3.82 on revenue of $34.86 billion; Broadcom guided to about $21.7 billion of AI chip revenue, about 62% of sales.",
+      "why_it_matters": "With Oracle moved to Dec 14, AVGO is the only big AI report this week, and it lands hours after the Fed and on Nvidia's 10-Q deadline."
+    },
+    {
+      "date": "2026-12-11",
+      "event": "Stopgap funding expires 11:59pm ET. As of Monday morning still no deal: Democrats want Iran war limits, Republicans want munitions money, and the vehicle is H.R. 2913.",
+      "why_it_matters": "A lapse starts 12:01am Dec 12. Defense names carry the risk."
+    },
+    {
+      "date": "2026-12-12",
+      "event": "ASH hematology meeting opens in New Orleans (Dec 12 to 15): Lilly, Gilead and Kite, and Merck have data.",
+      "why_it_matters": "Blood cancer data can move LLY, GILD and MRK the next week."
+    }
+  ],
+  "inbox": {
+    "scanned": 24,
+    "kept": 0,
+    "items": [],
+    "skipped": "Nothing passed the filter today. No Money Trail alert fired since Friday (the last ones were the four intraday crosses on Dec 4). Skipped a Seeking Alpha portfolio alert, a Simply Wall St watchlist update that repeated last week's Boeing lawsuit, IBD, CNBC and beehiiv sales offers and stock promotions, and personal email. The market letters covered the Tesla and SpaceX news, Nvidia and Taiwan, and the 23 hour trading start, all in the signals or calendar."
+  },
+  "cycle": {
+    "quadrant": "Inflation rising, growth slowing",
+    "quadrant_why": "Payrolls fell 6,000 in November, so growth is slowing. CPI is still near 3.7% a year and a Fed hike is priced for Dec 9. Oil firmed to about $93.73 Brent on Monday. That is the stagflation quadrant, the hardest one for stocks and long bonds.",
+    "short_term_debt_cycle": "Late. The Fed is still tightening into a weak job market, with the 10 year near 5.02% to 5.04% Monday. The Bank of Japan is also expected to hike to 1.50% on Dec 18, so global money is getting tighter, not looser.",
+    "long_term_debt_cycle": "Late. Government debt is high and interest costs keep rising. Congress has no funding deal four days before the Dec 11 deadline.",
+    "big_cycle": "Rising conflict at home and abroad. The Iran war keeps tankers under attack, now off the UAE coast. Export controls are tightening: Taiwan is sending AI server smuggling cases to prosecutors and may add its own chip rules.",
+    "tailwinds": [
+      "Q3 S&P 500 earnings grew about 31% a year",
+      "Faster permits for power and grid projects",
+      "The IEA still sees an oil surplus this quarter, and Aramco cut its January prices to Asia"
+    ],
+    "headwinds": [
+      "A Fed hike into job losses",
+      "Nvidia's control and export reviews now hit Taiwan's whole server chain",
+      "Tesla's SpaceX merger hope is gone",
+      "A possible shutdown Dec 11"
+    ],
+    "history": [
+      {
+        "when": "Aug 28, 2024",
+        "what": "Super Micro delayed its 10-K to review internal controls, a day after a short seller report. The stock fell about 19% to 26% that day.",
+        "lesson": "A late filing tied to controls hits a stock hard and the doubt lasts for months, even when past results stand. The rest of the AI chain recovered faster than the company itself.",
+        "source": {
+          "title": "ABC News/AP: Super Micro tumbles on 10-K delay (Aug 28, 2024)",
+          "url": "https://abcnews.go.com/Business/wireStory/super-micro-computer-tumbles-25-10k-reporting-delay-113216356"
+        }
+      },
+      {
+        "when": "1994 to 1995",
+        "what": "The Fed raised rates seven times, from 3% to 6%, ending with a 50 basis point hike on Feb 1, 1995. The S&P 500 fell about 1.5% in 1994, then rose about 34% in 1995 as growth slowed without a recession.",
+        "lesson": "Stocks often bottom before the last hike, not after the first cut. The best gains come once the market sees the end of hikes.",
+        "source": {
+          "title": "St. Louis Fed Review: risk management in the 1994 to 1995 tightening (Apr 2025)",
+          "url": "https://www.stlouisfed.org/publications/review/2025/apr/risk-management-monetary-policy-1994-95-fomc-tightening-episode"
+        }
+      }
+    ],
+    "differences": "In 1994 inflation was near 3% and falling, and jobs were growing. Now inflation is near 3.7% and payrolls are shrinking, so a soft landing is harder. Super Micro was a mid sized company; Nvidia is the biggest weight in the index, and its export review now touches Taiwan's whole server chain.",
+    "for_you": "Stay in cash or small while the gate is red. Watch for the end of the Fed's hikes as the setup for the next rally. If you sell puts once the gate allows, favor steady payers in power and health care over AI chips.",
+    "principle": {
+      "text": "Pain plus reflection equals progress.",
+      "applied": "A 5% drop in Taiwan is painful to watch, but it is information: the AI chain carries risks that were not in the price. Write down what would have to be true to buy chips again (a clean Nvidia 10-Q, a solid AVGO report, a follow through day) and wait for it."
+    }
+  },
+  "actions": {
+    "swing": "Gate red: no new swings. The five Friday breakouts stay passes: DOCU (88.28, 2.8% over its 85.90 trigger on 3.7x volume), FTNT (178.25, 4.7% over 170.31), ETON (72.16 over 69.50), AHR (61.99 over 60.77) and CALY (18.22 over 17.78). Breakouts holding: VRNS (49.78, 0.2% over its 49.69 ceiling, confirmed on 2.56x volume Dec 3) and DOCU (6.8% over its 82.66 ceiling) are the strongest; a pullback that holds the old ceiling is the entry once the gate opens. LIVN, DGX, LH and AMGN broke out on light volume (1.17x to 1.49x): weak, wait. Get ready, top 5, all 0.1% under their triggers on Friday: AMGN 485.99 (needs about 4.2M shares, 1.5x normal), CCEP 121.11, CPAY 466.23, PHG 30.19, SIRI 33.62. Premarket (TradingView, before the open): AMGN 487.98, CCEP 121.91 and CPAY 468.85 were over their triggers, but only a close on 1.5x volume counts, and the gate blocks the entry anyway. COST reports Dec 10: no entry before it. What turns the gate: a follow through day, an index up 1.2% or more on higher volume, while SPY holds 689.81 and QQQ holds 608.45.",
+    "options": "No new puts while the gate is red. No put that expires after AVGO (Dec 9) or COST (Dec 10) reports. No NVDA, TSM or AVGO puts across Dec 9. Put strikes to have ready for the day the gate allows (zone bottoms; check the live bid then): CF 114, PYPL 49, BLK 1034, MPWR 1266. No PMCC candidate.",
+    "long_term": "Act today long term cards all Wait. MPWR traded 1296.01 before the open (TradingView, down 3.3%), back under its 1334.98 buy point as chips sold off with Taiwan; wait for AVGO on Dec 9 and a strong close back over 1334.98. BLK (1139.50 premarket) needs a close that holds 1137 in the top half of the day's range. PYPL (57.65 premarket) is better near the zone bottom 49.40. Turning, closest to a buyable chart: OKTA 228.41 against its 228.72 level, SYK 316.29 against 317.40 (319.00 premarket); each needs a close over the level on 1.5x volume."
+  },
+  "sources": [
+    {
+      "title": "TipRanks: Stock market today, Dec 7: markets turn to the Fed decision and CPI (Dec 7, 2026)",
+      "url": "https://www.tipranks.com/news/stock-market-today-dec-7-markets-turn-to-feds-interest-rate-decision-cpi-report"
+    },
+    {
+      "title": "FX Leaders: Dow futures slip as AI trade faces fresh scrutiny, bonds retreat (Dec 7, 2026)",
+      "url": "https://www.fxleaders.com/news/2026/12/07/dow-futures-slip-as-ai-trade-faces-fresh-scrutiny-bonds-retreat/"
+    },
+    {
+      "title": "STL.News: Stock market today update, Dec 7, 2026, 7:30am ET",
+      "url": "https://www.stl.news/stock-market-today-update-december-7-2026-730-am-et/"
+    },
+    {
+      "title": "SEC: NVIDIA Form NT 10-Q (Dec 4, 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm"
+    },
+    {
+      "title": "Chip Dispatch: Nvidia's Taiwan export review knocks 5% off the Taiex (Dec 7, 2026)",
+      "url": "https://chipdispatch.com/articles/nvidia-s-five-words-knock-5-off-taiwan-s-taiex"
+    },
+    {
+      "title": "Mad Robot: Taiwan joins US hunt for AI servers smuggled to China (Dec 7, 2026)",
+      "url": "https://madrobot.blog/2026/12/07/taiwan-us-ai-servers-smuggled-china-stocks/"
+    },
+    {
+      "title": "Nikkei Asia: Nvidia probes Taiwan shipments, delays earnings filing (Dec 2026)",
+      "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/nvidia-probes-taiwan-shipments-delays-earnings-filing"
+    },
+    {
+      "title": "Investing.com (Reuters): Tesla, SpaceX call off merger talks after valuation deadlock (Dec 7, 2026)",
+      "url": "https://www.investing.com/news/stock-market-news/tesla-spacex-end-merger-talks-5070553"
+    },
+    {
+      "title": "Benzinga: Tesla stock plunges as SpaceX merger falls apart (Dec 7, 2026)",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63907736/tesla-stock-plunges-11-as-elon-musks-spacex-merger-dream-falls-apart"
+    },
+    {
+      "title": "Motley Fool: SpaceX's next share unlock is coming (Sep 15, 2026)",
+      "url": "https://fool.com/investing/2026/09/15/spacexs-next-share-unlock-is-coming-history-says-t"
+    },
+    {
+      "title": "CNBC: Oil rises 1% as tanker attacks add to supply concerns (Dec 7, 2026)",
+      "url": "https://www.cnbc.com/2026/12/07/wti-brent-oil-prices.html"
+    },
+    {
+      "title": "SEC EDGAR Form 4 filings, Remitly (RELY)",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=RELY&type=4&dateb=&count=10"
+    },
+    {
+      "title": "Motley Fool: What to watch when Broadcom reports on Dec 9 (Dec 2, 2026)",
+      "url": "https://fool.com/investing/2026/12/02/what-to-watch-when-broadcom-reports-on-dec-9"
+    },
+    {
+      "title": "Finviz: Broadcom must prove its $21.7 billion AI quarter (Dec 2026)",
+      "url": "https://finviz.com/news/428866/broadcom-must-prove-its-217-billion-ai-quarter-as-margins-thin-and-sentiment-sours"
+    },
+    {
+      "title": "HNGN: Shutdown deal hinges on cutting off Iran war funds (Dec 7, 2026)",
+      "url": "https://www.hngn.com/articles/274070/20261207/iran-war-limits-emerge-price-shutdown-deal.htm"
+    },
+    {
+      "title": "Axios: Overnight stock trading is coming: what to know (Dec 4, 2026)",
+      "url": "https://axios.com/2026/12/04/overnight-trading-stocks-sec"
+    },
+    {
+      "title": "StreetInsider: Gilead and Kite to present 23 abstracts at ASH 2026 (Dec 12 to 15)",
+      "url": "https://www.streetinsider.com/Corporate+News/Gilead+and+Kite+to+present+23+abstracts+at+ASH+2026+meeting/27287314.html"
+    },
+    {
+      "title": "investingLive: BOJ tipped to hike to 1.50% in December (Nov 18, 2026)",
+      "url": "https://investinglive.com/central-banks/boj-tipped-to-hike-to-1-50-in-december-its-first-three-hike-year-in-37-years/"
+    },
+    {
+      "title": "Oil and Gas Journal: Williams adds to gas to power strategy with 2.5 GW Texas project (Dec 2026)",
+      "url": "https://www.ogj.com/general-interest/companies/news/55423214/williams-adds-to-gas-to-power-strategy-with-25-gw-texas-project"
+    },
+    {
+      "title": "Genentech: FDA approves Gazyva for systemic lupus erythematosus (Dec 4, 2026)",
+      "url": "https://www.gene.com/media/press-releases/15146/2026-12-04/fda-approves-genentechs-gazyva-for-syste"
+    },
+    {
+      "title": "Massive: daily bars for US stocks and ETFs, Nov 27 and Dec 4, 2026; X:BTCUSD daily bars",
+      "url": "https://massive.com"
+    }
+  ],
+  "alerts_fired": []
+}

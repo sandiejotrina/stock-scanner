@@ -1,7 +1,7 @@
 {
  "id": "japan",
  "country": "Japan",
- "updated": "2026-12-04",
+ "updated": "2026-12-07",
  "summary": "Dec 4: the Nikkei fell 2.70% to 59,944.73 on the global AI chip selloff; the yen was near 161 per dollar. The Bank of Japan held at 1.25% on Oct 30 in an 8 to 1 vote, with one member wanting 1.5%, and for the first time since 2013 called inflation 'generally consistent' with its 2% target (CNBC). All 16 economists in a CNBC survey expect the BOJ to set up a hike in December or January. The Nikkei fell 2.12% to 63,290.11 on Oct 30, ending a four day run, as US tech results hit chip names: Advantest fell 5.43%, Tokyo Electron 3.93% and SoftBank 4.66% (CNBC). The yen is near 157 per dollar, still weak enough to help exporters. Higher rates help the big banks. On Nov 13 the yen weakened past 160 per dollar, a level that came before intervention twice this year, and the vice finance minister warned moves were too rapid (MLQ). New on Nov 25: the USTR proposed tariffs of up to 15% on all Japanese goods, net of normal duties, and said it accounts for the existing framework deal (USTR). The Nikkei 225 fell 2.88% that day (CNBC). These are proposals: written comments are due Jan 5, 2027 and hearings start Jan 25, 2027 (USTR), so nothing takes effect before late January.",
  "for_you": "No action. A December BOJ hike is now the base case, which can lift the yen and jolt US tech for a day or two. EWJ closed at 94.94 on Oct 29 (Massive); no Japan name is a setup.",
  "proxy": "EWJ",
@@ -16,7 +16,7 @@
    "name": "BOJ policy rate",
    "value": "1.25%",
    "as_of": "2026-10-30",
-   "why": "Held 8 to 1; Takata wanted 1.5%; inflation now judged consistent with the 2% target (CNBC)."
+   "why": "Held 8 to 1; Takata wanted 1.5%; inflation now judged consistent with the 2% target (CNBC). Next meeting Dec 17 to 18: 61 of 71 economists (86%) in a Reuters poll expect a hike to 1.50% (investingLive, Nov 18)."
   },
   {
    "name": "Nikkei 225",
@@ -301,6 +301,20 @@
     "EWJ"
    ],
    "for_you": "No action. A yen past 161 raises the odds of intervention, which would hit the dollar and help yen earners. SONY is left out: it is not a chip maker."
+  },
+  {
+   "date": "2026-12-07",
+   "what": "The Nikkei fell 0.54% and the Topix 0.60% on Dec 7 (TipRanks). The Bank of Japan meets Dec 17 to 18; a Reuters poll found 86% of economists expect a hike to 1.50%, which would be the first year with three hikes in 37 years (investingLive). The yen sits near 160 per dollar despite close to $100 billion of intervention this year.",
+   "tickers": [
+    "TM",
+    "SONY",
+    "MUFG"
+   ],
+   "bullish": [
+    "MUFG"
+   ],
+   "bearish": [],
+   "for_you": "A BOJ hike the week after a Fed hike can move the yen fast. Higher rates help Japanese banks like MUFG. No action."
   }
  ],
  "sources": [
@@ -379,6 +393,14 @@
   {
    "title": "MLQ: Kospi sinks 5% and Nikkei falls 2.7% as OpenAI report hits AI stocks (Dec 4, 2026)",
    "url": "https://mlq.ai/news/kospi-sinks-5-and-nikkei-falls-27-as-openai-report-hits-ai-stocks/"
+  },
+  {
+   "title": "investingLive: BOJ tipped to hike to 1.50% in December (Nov 18, 2026)",
+   "url": "https://investinglive.com/central-banks/boj-tipped-to-hike-to-1-50-in-december-its-first-three-hike-year-in-37-years/"
+  },
+  {
+   "title": "TipRanks: Stock market today, Dec 7 (Dec 7, 2026)",
+   "url": "https://www.tipranks.com/news/stock-market-today-dec-7-markets-turn-to-feds-interest-rate-decision-cpi-report"
   }
  ]
 }

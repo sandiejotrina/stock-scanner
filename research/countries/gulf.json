@@ -1,16 +1,16 @@
 {
  "id": "gulf",
  "country": "Gulf (Saudi Arabia, UAE, Qatar, Iran risk)",
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "summary": "The US war on Iran is in its eighth month. On Nov 12 the Houthis claimed drone strikes on an Aramco site in Riyadh, the Yanbu refinery and an East West pipeline pumping station; the Saudi led coalition said it downed two drones and no damage was confirmed (House of Saud; The New Arab). Iran's military said four tankers caught fire in the Strait of Hormuz the same day, and Trump said the US does not need a deal with Iran. Brent settled up 3.3% at $95.82 (Reuters). On Nov 13 it held just under $96 after the IEA said supply now exceeds demand for the first time since the war began (Invezz). Earlier in the week Brent briefly traded under $90 on deal hopes. New on Nov 26 and 27: Kuwait's army said two Italian nationals were killed in alleged Iranian attacks, which Tehran denied, and Israel said it was ready to strike Iran again even without the US. Brent touched about $98 Friday, then settled 1.2% lower at $95.44, still up about 3% on the week (Reuters). Three sources told Reuters that OPEC+ has agreed in principle to keep first quarter 2027 output targets unchanged at its Sunday Nov 29 meeting, and Iraq says it is asking for a higher quota.",
  "for_you": "No oil swings: there are no energy setups on the dashboard. No puts on energy or airlines while Brent moves $4 a day on headlines. A failed Iran deal brings the oil premium back fast and hurts DAL first; a signed one could push Brent lower again.",
  "proxy": "KSA",
  "watch": [
   {
    "name": "Brent crude",
-   "value": "$91.63",
-   "as_of": "2026-12-04 settle",
-   "why": "Down about 4% for the week as Gulf exports ran above 80% of prewar levels (EnergyNow), even as tanker attacks went on."
+   "value": "$93.73",
+   "as_of": "2026-12-07 Asia and Europe trading",
+   "why": "Up 1.2% after reports of up to six tanker attacks off the UAE in about 48 hours (CNBC). The IEA still sees a surplus this quarter."
   },
   {
    "name": "Hormuz ship transits",
@@ -719,6 +719,20 @@
    "bullish": [],
    "bearish": [],
    "for_you": "Watch Brent at Monday's open against Friday's $91.63 settle. Last week oil fell through similar attacks because supply is ample, so the direction for XOM and CVX is unclear. No energy trades on headlines alone."
+  },
+  {
+   "date": "2026-12-07",
+   "what": "New since Sunday: an Indian flagged tanker was reported hit by a projectile off Fujairah, and the risk service Marisks said up to six tankers may have been attacked off the UAE coast in about 48 hours. Brent rose 1.2% to $93.73 and WTI 1% to $83.94 on Monday (CNBC; Gotrade). Saudi Aramco cut January crude prices for Asian buyers to the lowest in decades on Saturday (CNBC). Houthis hit a power plant on Farasan Island Sunday, per the Saudi led coalition.",
+   "tickers": [
+    "XOM",
+    "CVX",
+    "FRO"
+   ],
+   "bullish": [
+    "FRO"
+   ],
+   "bearish": [],
+   "for_you": "Attacks now reach the UAE coast, the main bypass around Hormuz. Aramco's price cut says buyers are scarce, which caps oil. No action; oil names are not on Act today."
   }
  ],
  "sources": [
@@ -969,6 +983,14 @@
   {
    "title": "Gulf News (AFP): Iran's Guards say five tankers catch fire in Hormuz Strait (Dec 6, 2026)",
    "url": "https://gulfnews.com/world/mena/irans-guards-say-five-tankers-catch-fire-in-hormuz-strait-1.500772686"
+  },
+  {
+   "title": "CNBC: Oil rises 1% as tanker attacks add to supply concerns (Dec 7, 2026)",
+   "url": "https://www.cnbc.com/2026/12/07/wti-brent-oil-prices.html"
+  },
+  {
+   "title": "Gotrade: Oil price nears $93 after tanker attacks off Fujairah (Dec 7, 2026)",
+   "url": "https://www.heygotrade.com/en/news/oil-price-tanker-attacks-fujairah/"
   }
  ]
 }

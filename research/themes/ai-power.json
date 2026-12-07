@@ -1,7 +1,7 @@
 {
  "id": "ai-power",
  "name": "AI power and the grid",
- "updated": "2026-12-05",
+ "updated": "2026-12-07",
  "thesis": "AI data centers have turned flat US power demand into a growth market, and the binding constraint is now physical equipment, not chips: gas turbines are sold out for years, large transformers take three to four years, and PJM capacity auctions are clearing at the price cap. The best risk/reward sits with suppliers of scarce long lead hardware (turbines, transformers, switchgear, HV cable, grain oriented steel) and with owners of existing firm generation (nuclear and gas) that can sign long term contracts with hyperscalers. Speed to power is creating a parallel behind the meter market (fuel cells, aeroderivative and reciprocating engines, batteries) that bypasses slow grid interconnection. Nuclear is a slower, policy backed second wave (Westinghouse AP1000 program, SMRs, HALEU enrichment) where fuel supply is the chokepoint. The main risk is an AI capex pause that strands orders placed at peak lead times.",
  "anchor": {
   "ticker": "GEV",
@@ -912,6 +912,10 @@
   {
    "title": "Bloom Energy (BE) closed up 12.97% on Nov 11 (TradingKey, Nov 11, 2026)",
    "url": "https://www.tradingkey.com/news/market-movers/262301389-market-movers-be-20261111"
+  },
+  {
+   "title": "Oil and Gas Journal: Williams adds to gas to power strategy with 2.5 GW Texas project (Dec 2026)",
+   "url": "https://www.ogj.com/general-interest/companies/news/55423214/williams-adds-to-gas-to-power-strategy-with-25-gw-texas-project"
   }
  ],
  "changes": [
@@ -1209,6 +1213,20 @@
    ],
    "bearish": [],
    "for_you": "The grid builders held up in a bad tape for AI. That is relative strength to note. No new swings while the gate is red; put PWR and GEV at the top of the list for when a follow through day comes."
+  },
+  {
+   "date": "2026-12-07",
+   "what": "Williams signed definitive agreements on Dec 2 with an unnamed investment grade hyperscaler for Project Argo, 2.5 GW of gas fired power built on site in Texas, with pipelines to feed it (Oil and Gas Journal). First power is targeted for late 2028, ramping through 2030, on a 20 year contract. It is Williams' largest power project; it now has about $17 billion going into more than 5 GW of power projects. WMB rose 8.89% in the week to Dec 4, to 73.10 (Massive).",
+   "tickers": [
+    "WMB",
+    "KMI",
+    "EQT"
+   ],
+   "bullish": [
+    "WMB"
+   ],
+   "bearish": [],
+   "for_you": "More proof that AI campuses are building their own gas power instead of waiting for the grid. Pipeline owners get long contracts. No new swings while the gate is red; WMB is a name to check when the gate turns."
   }
  ]
 }

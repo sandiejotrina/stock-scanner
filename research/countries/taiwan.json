@@ -1,8 +1,8 @@
 {
   "id": "taiwan",
   "country": "Taiwan",
-  "updated": "2026-12-05",
-  "summary": "Taiwan's story is the AI chip boom. On Oct 15 TSMC reported Q3 revenue of $46.72 billion, up 41.2%, and guided Q4 to $52.3 to $54.3 billion, saying AI demand is far above supply. But investors now doubt the spenders will keep paying, and after the US midterms raised fears of limits on data centers, the TSMC ADR fell 10.78% to 353.10 and EWT 11.54% to 85.88 on Nov 5 (Massive). TSMC's own guidance has not changed. The main local risks remain China-Taiwan tension or US chip tariffs; no new tension was found this week. New on Nov 25: the USTR proposed tariffs of up to 15% on all Taiwanese goods, naming electronics, chips and telecom gear (USTR). TSM fell 2.0% to 342.34 (Massive). These are proposals: written comments are due Jan 5, 2027 and hearings start Jan 25, 2027 (USTR), so nothing takes effect before late January.",
+  "updated": "2026-12-07",
+  "summary": "Taiwan's story is the AI chip boom. On Oct 15 TSMC reported Q3 revenue of $46.72 billion, up 41.2%, and guided Q4 to $52.3 to $54.3 billion, saying AI demand is far above supply. But investors now doubt the spenders will keep paying, and after the US midterms raised fears of limits on data centers, the TSMC ADR fell 10.78% to 353.10 and EWT 11.54% to 85.88 on Nov 5 (Massive). TSMC's own guidance has not changed. The main local risks remain China-Taiwan tension or US chip tariffs; no new tension was found this week. New on Nov 25: the USTR proposed tariffs of up to 15% on all Taiwanese goods, naming electronics, chips and telecom gear (USTR). TSM fell 2.0% to 342.34 (Massive). These are proposals: written comments are due Jan 5, 2027 and hearings start Jan 25, 2027 (USTR), so nothing takes effect before late January. New on Dec 7: the Taiex fell 5.07% after Nvidia's late filing said it is re-checking certain shipments of controlled products in Taiwan, and Taiwan's economy ministry said it has sent several AI server transshipment cases to prosecutors.",
   "for_you": "No new Taiwan puts or buys while the chip selloff runs. This is a price problem, not a business problem, until TSMC's monthly sales say otherwise.",
   "proxy": "EWT",
   "watch": [
@@ -20,15 +20,15 @@
     },
     {
       "name": "TSMC share price (Taipei)",
-      "value": "NT$2,370",
-      "as_of": "2026-10-30 close",
-      "why": "Down 1.86% (Focus Taiwan)."
+      "value": "NT$2,140",
+      "as_of": "2026-12-07 close",
+      "why": "Down 5.3% (Chip Dispatch)."
     },
     {
       "name": "TAIEX index",
-      "value": "45,211.83",
-      "as_of": "2026-10-30 close",
-      "why": "Down 2.49% on AI spending worries; foreign net selling NT$112.47 billion (Focus Taiwan)."
+      "value": "38,886.28",
+      "as_of": "2026-12-07 close",
+      "why": "Down 5.07% after Nvidia said it is re-checking certain Taiwan shipments for US export rules (Chip Dispatch)."
     },
     {
       "name": "Taiwan dollar per US dollar",
@@ -274,6 +274,23 @@
         "EWT"
       ],
       "for_you": "Foreign money is leaving Taiwan. No new TSM or EWT swings while the gate is red and AI chip stocks are under pressure."
+    },
+    {
+      "date": "2026-12-07",
+      "what": "The Taiex fell 5.07% to 38,886.28 on Dec 7, TSMC 5.3% to NT$2,140 and Hon Hai 4% (Chip Dispatch), after Nvidia's Dec 4 filing said it is re-checking certain shipments of controlled products in Taiwan (SEC). Late Sunday the economy ministry said it is working with US authorities on AI servers shipped to China through third countries, has referred several cases to prosecutors, and is weighing tighter export rules on advanced chips (Mad Robot; Chip Dispatch). No companies were named.",
+      "tickers": [
+        "TSM",
+        "EWT",
+        "NVDA",
+        "ASX"
+      ],
+      "bullish": [],
+      "bearish": [
+        "TSM",
+        "EWT",
+        "NVDA"
+      ],
+      "for_you": "Expect TSM and EWT to open weak in the US. No new Taiwan swings or puts while the gate is red. Watch whether any named server maker turns up in the cases."
     }
   ],
   "sources": [
@@ -328,6 +345,14 @@
     {
       "title": "USTR: determinations and proposed actions in 14 Section 301 investigations (Nov 25, 2026)",
       "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
+    },
+    {
+      "title": "Chip Dispatch: Nvidia's Taiwan export review knocks 5% off the Taiex (Dec 7, 2026)",
+      "url": "https://chipdispatch.com/articles/nvidia-s-five-words-knock-5-off-taiwan-s-taiex"
+    },
+    {
+      "title": "Mad Robot: Taiwan joins US hunt for AI servers smuggled to China (Dec 7, 2026)",
+      "url": "https://madrobot.blog/2026/12/07/taiwan-us-ai-servers-smuggled-china-stocks/"
     }
   ]
 }

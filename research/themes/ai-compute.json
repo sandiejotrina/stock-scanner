@@ -1,7 +1,7 @@
 {
  "id": "ai-compute",
  "name": "AI compute: NVIDIA's supply chain",
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "thesis": "NVIDIA is still growing faster than its suppliers can add capacity: Q2 FY27 revenue was $96.2B (+106% y/y) with a $108B Q3 guide, and the Big 4 hyperscalers plan roughly $725B+ of 2026 capex with 2027 modeled above $1T. The money that flows through NVIDIA is now being captured by whoever owns the scarcest input, which in late 2026 is HBM and DRAM, CoWoS and substrates (ABF film, T-glass), lasers and fiber, and above all electric power (gas turbines, transformers, switchgear). The best risk/reward picks and shovels are chokepoint suppliers with pricing power and multiyear contracts (SK hynix, Micron, TSMC, ASML, Advantest, Amphenol, Credo, Lumentum, Corning, GE Vernova, Vertiv) rather than thin-margin assemblers. The Rubin transition (100% liquid cooled, HBM4, M9 boards, 1.6T optics) and Kyber (600 kW racks on 800V DC) raise content per rack for cooling, power, optics and boards, but Rubin's mainstream ramp may slip into 2027 on HBM. The main threats are a capex pause, custom ASICs (TPU, Trainium) taking share, and Taiwan concentration.",
  "anchor": {
   "ticker": "NVDA",
@@ -1571,6 +1571,14 @@
   {
    "title": "CNBC: Nvidia CEO Huang told House lawmakers he couldn't recall key details about Megaspeed (Dec 5, 2026)",
    "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html"
+  },
+  {
+   "title": "SEC: NVIDIA Form NT 10-Q (Dec 4, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm"
+  },
+  {
+   "title": "Chip Dispatch: Nvidia's Taiwan export review knocks 5% off the Taiex (Dec 7, 2026)",
+   "url": "https://chipdispatch.com/articles/nvidia-s-five-words-knock-5-off-taiwan-s-taiex"
   }
  ],
  "changes": [
@@ -2462,6 +2470,31 @@
     "NVDA"
    ],
    "for_you": "Adds to the doubt before the 10-Q. No NVDA swing or put until the filing is in and the board probe is clear."
+  },
+  {
+   "date": "2026-12-07",
+   "what": "New since Friday: Nvidia's Dec 4 late filing notice also says it is re-checking certain shipments of controlled products in Taiwan for US export rules (SEC NT 10-Q). On Monday Dec 7 Taiwan's Taiex fell 5.07% to 38,886.28, TSMC 5.3% to NT$2,140, Hon Hai 4% to NT$214 and MediaTek 3.2% (Chip Dispatch). Late Sunday, Taiwan's economy ministry said it is working with US authorities on AI servers shipped to China through third countries, has sent several cases to prosecutors, and may tighten its own chip export rules. Asus, Compal, Quanta and Wistron said operations are normal.",
+   "tickers": [
+    "NVDA",
+    "TSM",
+    "2317.TW",
+    "2382.TW",
+    "3231.TW",
+    "6669.TW",
+    "SMCI",
+    "DELL",
+    "MPWR"
+   ],
+   "bullish": [],
+   "bearish": [
+    "NVDA",
+    "TSM",
+    "2317.TW",
+    "2382.TW",
+    "3231.TW",
+    "6669.TW"
+   ],
+   "for_you": "The Nvidia problem is now a Taiwan server chain problem too. No new chip swings or puts while the gate is red. MPWR is an Act today long term buy point in this chain: only a small first piece, and only after a strong close at 1334.98, since chip names may open weak."
   }
  ]
 }
