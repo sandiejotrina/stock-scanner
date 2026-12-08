@@ -167,7 +167,13 @@ def verdict(ticker: str, f: dict, m: dict | None, premium: bool) -> dict:
     out["zone"] = {"low": round(zone_low, 2), "high": round(zone_high, 2)}
     out["put_strike_idea"] = round(zone_low, 0) if zone_low >= 20 else round(zone_low, 1)
     floor = (s200 or zone_low) * 0.9
-    out["thesis_broken_if"] = (f"Price closes below about {floor:.2f}, or revenue growth turns negative"
+    rev_known = _num(f.get("revenue_growth"))
+    if rev_known is not None and rev_known < 0:
+        # Revenue already shrinks, so "turns negative" would already be true. Watch for it getting worse.
+        rev_clause = f", or the revenue decline ({rev_known * 100:.1f}% a year) gets worse"
+    else:
+        rev_clause = ", or revenue growth turns negative"
+    out["thesis_broken_if"] = (f"Price closes below about {floor:.2f}{rev_clause}"
                                + (" or cash runs low" if early else "") + ".")
 
     falling = m.get("trend") == "downtrend"

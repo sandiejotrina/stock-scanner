@@ -155,3 +155,12 @@ def test_buy_zone_now_needs_the_close_inside_the_zone():
     assert verdict("X", GOOD, mkt(152, 148, 135), premium=False)["verdict"] == "Buy zone now"
     assert verdict("X", GOOD, mkt(154, 148, 135), premium=False)["verdict"] == "Accumulate on pullback"
     assert verdict("X", GOOD, mkt(130, 148, 135), premium=False)["verdict"] == "Wait"
+
+
+def test_thesis_break_line_is_not_already_true_when_revenue_shrinks():
+    # Revenue already falls 6.1% a year, so "revenue growth turns negative" would be broken on day one.
+    shrinking = dict(GOOD, revenue_growth=-0.061)
+    v = verdict("X", shrinking, mkt(150, 148, 135), premium=False)
+    assert "turns negative" not in v["thesis_broken_if"]
+    assert "-6.1% a year" in v["thesis_broken_if"] and "gets worse" in v["thesis_broken_if"]
+    assert "turns negative" in verdict("X", GOOD, mkt(150, 148, 135), premium=False)["thesis_broken_if"]
