@@ -1,0 +1,467 @@
+{
+  "date": "2026-12-08",
+  "headline": "Nvidia's board may let the 10-Q slip past Wednesday, the same day as the Fed decision and Broadcom's report, so chips start Fed day one under a cloud even as futures bounce.",
+  "gate": {
+    "color": "red",
+    "text": "Correction. No new swings and no new puts. Long term buys only in small pieces at buy points.",
+    "agree": "yes. SPY fell 1.0% Monday to 721.14 and closed under its 200 day (732.61) as well as its 50 day. QQQ fell 1.6% to 644.16. Both are on day 10 of a rally attempt with no follow through day. Today SPY is 7.4% under its 779.09 high and QQQ 15.2% under 759.66; the 11.5% and 19.9% figures in the gate are the deepest drops, to the Nov 20 low. Futures were a little higher before the open (SPY 722.82, QQQ 646.70)."
+  },
+  "trade_cards": [
+    {
+      "ticker": "CMCSA",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "Cheap (about 7x forward earnings) and cash rich (13.1B free cash flow), but revenue is shrinking 6.1% a year. The bet is cash flow and buybacks, not growth. Monday's close (25.16) is inside the zone (22.61 to 25.66) on its 200 day. Before the open it traded 26.00, over the zone top: do not chase. Take a small first piece only back inside the zone. Broken if price closes below about 22.42 or the revenue decline gets worse. Stop 21.48.",
+      "chart_read": "Monday: 24.76 open, 25.49 high, 24.36 low, 25.16 close, up 2.9% on 1.54x the 30 day volume. Closed in the upper two thirds of the range, back over the 200 day (24.91) and well over the 50 day (23.31). Premarket Tuesday 26.00, up 3.3%. Source: TradingView daily bars.",
+      "earnings": "2027-01-28 (Yahoo, unconfirmed)",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "AEP",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "A growing utility (revenue up 13.7%, earnings up 19.3%) that sells power to data centers, at a fair price (about 18.6x forward earnings). Free cash flow is negative because it is building out the grid, so debt is high. It passes 3 of 5 quality checks. Monday closed right on the 128.29 buy point after a down day, and it traded 128.01 premarket. Take a small first piece after a close back over 128.29 in the top half of the day's range. Stop 117.21.",
+      "chart_read": "Monday: 129.68 open, 130.13 high, 127.53 low, 128.36 close, down 1.0% on 0.86x volume. Closed in the bottom third of the range. Still over the 50 day (125.81) and the 200 day (127.20). Source: TradingView daily bars.",
+      "earnings": "2027-02-11 (Yahoo, unconfirmed)",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "PYPL",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "Same view as yesterday. The weakest business of the three: revenue up 2%, earnings down 3.8%. It passes 3 of 5 quality checks, the minimum. Cheap (about 10x forward earnings) because the market expects little growth. Better near the zone bottom (49.49) than at the top (58.48). Stop 47.02.",
+      "chart_read": "Monday: 57.88 open, 58.93 high, 57.62 low, 57.84 close, up 0.6% on 0.73x volume. Closed near the low of the day, on the 50 day (56.78). Premarket Tuesday 57.35. Source: TradingView daily bars.",
+      "earnings": "2027-02-02 (Yahoo, unconfirmed)",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "CCEP",
+      "setup": "Base breakout",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 122.32, stop 117.77. Close 122.21, 0.1% under. It counts only on a close over the trigger on 1.5x volume once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "ETSY",
+      "setup": "Pullback to support",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 82.51, stop 74.7. Close 82.45, 0.1% under, with volume drying up in the zone. It counts only on a close over the trigger on 1.5x volume once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "XHR",
+      "setup": "Base breakout",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 22.61, stop 21.67. Close 22.59, 0.1% under. It counts only on a close over the trigger on 1.5x volume once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "CON",
+      "setup": "Base breakout",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 44.64, stop 42.35. Close 44.54, 0.2% under. It counts only on a close over the trigger on 1.5x volume once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "PRGO",
+      "setup": "Base breakout",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 16.9, stop 15.54. Close 16.87, 0.2% under. It counts only on a close over the trigger on 1.5x volume once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    }
+  ],
+  "summary": "Monday Dec 7 closed lower: SPY fell 0.95% to 721.14 and QQQ 1.57% to 644.16 (Massive), with the chip index down close to 4%. SPY traded 40.0 million shares against 54.1 million on Friday, so lighter volume (Massive). Nvidia fell 5.72% to 130.87 and Tesla 10.36% to 368.12; overnight, Semafor reported some Nvidia directors want more time on the 10-Q due Dec 9, and an investor sued the board. Asia steadied Tuesday (Nikkei +0.7%, Kospi +2%, Taiex +0.23%) and US futures were up early (S&P 500 +0.5%, Nasdaq +0.8%, AP). The Fed's two day meeting starts today and ends Wednesday Dec 9 with a decision at 2pm ET, a quarter point hike about 94.6% priced as of Dec 4 (CME).",
+  "regime": {
+    "stance": "risk off",
+    "why": "Risk off. SPY is under its 50 day (752.89) and 200 day (732.61) lines with no follow through day, and the gate is red (dashboard). The 10 year sits near 5.01% into a Fed hike that is almost fully priced, with CPI expected at 3.7% on Thursday (AP). Monday's drop came on lighter volume than Friday, so it was a selling day without heavy institutional selling, but a one morning bounce in futures is not a turn.",
+    "levels": [
+      {
+        "name": "S&P 500 ETF (SPY) $",
+        "value": 721.14,
+        "change_1w": "-0.95% on the day; SPY volume 40.0M vs 54.1M Friday (Massive)",
+        "as_of": "2026-12-07 close"
+      },
+      {
+        "name": "Nasdaq 100 ETF (QQQ) $",
+        "value": 644.16,
+        "change_1w": "-1.57% on the day (Massive)",
+        "as_of": "2026-12-07 close"
+      },
+      {
+        "name": "S&P 500 index",
+        "value": 7222.54,
+        "change_1w": "-1.02% on the day (Yahoo Finance)",
+        "as_of": "2026-12-07 close"
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": 23826.04,
+        "change_1w": "-1.49% on the day (Yahoo Finance)",
+        "as_of": "2026-12-07 close"
+      },
+      {
+        "name": "S&P 500 futures",
+        "value": "+0.5%",
+        "change_1w": "Nasdaq futures +0.8%, Dow +0.2% (AP)",
+        "as_of": "2026-12-08 before the open"
+      },
+      {
+        "name": "10 year Treasury yield %",
+        "value": 5.01,
+        "change_1w": "steady (AP)",
+        "as_of": "2026-12-08 morning"
+      },
+      {
+        "name": "Brent crude $",
+        "value": 90.51,
+        "change_1w": "+$0.62 on the day (AP)",
+        "as_of": "2026-12-08 morning"
+      },
+      {
+        "name": "Bitcoin $",
+        "value": 47399.07,
+        "change_1w": "+2.17% on the day (Massive)",
+        "as_of": "2026-12-07 UTC close"
+      },
+      {
+        "name": "Taiex",
+        "value": 38976.81,
+        "change_1w": "+0.23% on the day (Chip Dispatch)",
+        "as_of": "2026-12-08 close"
+      },
+      {
+        "name": "Nikkei 225",
+        "value": 60012.33,
+        "change_1w": "+0.7% on the day (AP)",
+        "as_of": "2026-12-08 close"
+      }
+    ]
+  },
+  "signals": [
+    {
+      "title": "Nvidia's 10-Q may slip past its Dec 9 deadline; an investor sues the board",
+      "is_new": false,
+      "since_yesterday": "Semafor reported Monday that some Nvidia directors want more time rather than rush the 10-Q due Wednesday Dec 9, and an investor sued the board for reinstating Jensen Huang as CEO.",
+      "category": "AI",
+      "what_happened": "Nvidia's late filing notice cited material weaknesses in internal controls tied to the board's probe of Jensen Huang's ties to a former Megaspeed executive (CFO Dive). The five day extension ends Wednesday Dec 9. Semafor reported some directors would rather take more time to settle the reporting and controls questions; the finance team still aims to file Wednesday. An investor, Rob Jennis, sued the directors for reinstating Huang (Bloomberg, via Stocktwits). Missing the deadline could limit buybacks and capital raising; Nvidia announced a further $150 billion buyback in September. NVDA fell 5.72% Monday to 130.87, Micron 6.73% to 678.12, Dell 5.92% and the TSM ADR 4.91% (Massive). NVDA was up about 1.6% before Tuesday's open (AP).",
+      "so_what": "Wednesday now stacks three events on one stock group: the Fed decision at 2pm ET, a possible second Nvidia filing miss, and Broadcom's report after the close. A miss would turn a paperwork delay into a governance story and could keep the largest buyer of its own stock out of the market. Who pays: chip and server names priced for smooth shipments. What would make this wrong: a clean 10-Q on Wednesday with no restatement and no Megaspeed revenue change.",
+      "for_you": "Swings: no chip entries while the gate is red. MPWR, an Act today name in yesterday's brief, closed 1307.28 Monday, under its 1334.98 level, so it is a wait. If you sell puts: no NVDA, TSM, MU or AVGO puts across Dec 9.",
+      "beneficiaries": [],
+      "hurt": [
+        "NVDA",
+        "MU",
+        "DELL",
+        "TSM"
+      ],
+      "timeframe": "days",
+      "confidence": "medium",
+      "sources": [
+        {
+          "title": "Yahoo Finance (Stocktwits): Nvidia 10-Q delay, some board members seek more time ahead of Wednesday deadline amid investor lawsuit (Dec 7, 2026)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-delay-board-052603867.html"
+        },
+        {
+          "title": "Yahoo Finance: Some Nvidia directors want more time to submit delayed 10-Q, Semafor reports (Dec 2026)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-directors-want-more-time-032745864.html"
+        },
+        {
+          "title": "CFO Dive: Nvidia discloses material weaknesses, delays 10-Q (Dec 2026)",
+          "url": "https://www.cfodive.com/news/nvidia-discloses-material-weaknesses-delays-10-q-Jensen-Huang/876614/"
+        },
+        {
+          "title": "AP via WPTF: Before the bell, Wall Street follows global markets higher early Tuesday after two day AI sell off (Dec 8, 2026)",
+          "url": "https://www.wptf.com/2026/12/08/before-the-bell-10/"
+        },
+        {
+          "title": "Massive daily bars (SPY, QQQ, NVDA, AVGO, MU, TSM, SMH, TSLA, COST, GLXY, TEAM, X:BTCUSD), Dec 4 and Dec 7, 2026",
+          "url": "https://massive.com"
+        }
+      ]
+    },
+    {
+      "title": "Broadcom reports Wednesday night: options price about a 10% move",
+      "is_new": true,
+      "category": "Earnings",
+      "what_happened": "Broadcom reports fiscal Q4 after the close on Dec 9. Consensus is about $3.82 to $3.83 EPS on about $34.9 billion of revenue, against its own guide of about $34.8 billion and $21.7 billion of AI chip revenue, up 236% (TradingKey, Dec 5). Options price a move of about 9.8% to 10% either way (TradingKey; TipRanks). The swing factor is Google: on Nov 20 analyst Ming-Chi Kuo reported Google cut planned 2027 TPU 8i shipments by about 1 million units, about 20%, shifting volume to a MediaTek design; neither company has confirmed it (TradingKey). AVGO fell 2.19% Monday to 310.22, after 317.18 Friday (Massive).",
+      "so_what": "With Nvidia's filing in doubt, Broadcom is the only clean read on AI chip demand this week. A beat with steady Google commentary says custom AI chips are still selling, which would help the memory, optics and power suppliers in the AI compute map. A soft Google line would confirm that hyperscalers are shifting orders, and the whole chain would reprice on the same night as the Fed.",
+      "for_you": "No AVGO swing into the report, and no put that expires after Dec 9. Covered calls on chip names: a 10% implied move means rich premium, but assignment risk is real; check the live chain. Judge the reaction on Thursday's close, not the after hours print.",
+      "beneficiaries": [],
+      "hurt": [],
+      "timeframe": "days",
+      "confidence": "medium",
+      "sources": [
+        {
+          "title": "TradingKey: Broadcom earnings preview, options price a 10% move (Dec 5, 2026)",
+          "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262334945-broadcom-earnings-preview-options-10-percent-move-google-tpu-avgo-december-5-2026-tradingkey"
+        },
+        {
+          "title": "TipRanks: Broadcom Q4 earnings preview, what options traders and analysts expect",
+          "url": "https://tipranks.com/news/broadcom-q4-earnings-preview-heres-what-options-traders-and-analysts-expect-from-avgo-stock?amp="
+        },
+        {
+          "title": "Massive daily bars (SPY, QQQ, NVDA, AVGO, MU, TSM, SMH, TSLA, COST, GLXY, TEAM, X:BTCUSD), Dec 4 and Dec 7, 2026",
+          "url": "https://massive.com"
+        }
+      ]
+    }
+  ],
+  "smart_money": [
+    {
+      "who": "Galaxy Digital (GLXY) CEO Michael Novogratz",
+      "what": "Bought about $2.0 million at 9.92 on Dec 7, raising his stake about 12%. It follows $4.87 million at 11.73 on Nov 20 and $0.96 million at 10.99 on Nov 25, with the CFO also buying (dashboard, SEC Form 4; Unusual Whales). GLXY closed 9.91 on Dec 7 (Massive).",
+      "when": "traded and filed 2026-12-07 (1 day old)",
+      "why_it_matters": "A CEO who keeps buying lower is the strongest kind of insider signal, but the stock is still falling with bitcoin. Watch only: no buy point and no crypto puts while the gate is red.",
+      "source": {
+        "title": "SEC EDGAR Form 4 filings, Galaxy Digital (GLXY)",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=GLXY&type=4&dateb=&count=10"
+      }
+    },
+    {
+      "who": "Atlassian (TEAM) CEO and co-founder Mike Cannon-Brookes",
+      "what": "Kept buying about $1.9 to $2.0 million a day through Dec 4, the latest at 142.24, filed Dec 7. That is 16 buys worth about $30.8 million since Nov 11 (dashboard, SEC Form 4). TEAM closed 133.37 on Dec 7, under every one of those prices (Massive).",
+      "when": "last trade 2026-12-04, filed 2026-12-07 (1 day old)",
+      "why_it_matters": "Steady, large buying by a founder says he sees value, but the stock keeps falling through his buys. Not a theme name and no buy point; watch for a higher low before acting on it.",
+      "source": {
+        "title": "SEC EDGAR Form 4 filings, Atlassian (TEAM)",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=TEAM&type=4&dateb=&count=40"
+      }
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-08",
+      "event": "Fed's two day meeting begins. SpaceX's staged unlock brings tradable shares to about 40% of the total by today (Reuters, via Scripps).",
+      "why_it_matters": "No decision today. SPCX fell 2.89% Monday to 128.20 (Massive); watch its volume against the unlock."
+    },
+    {
+      "date": "2026-12-09",
+      "event": "Fed decision 2pm ET, Chair Warsh speaks 2:30pm ET, with new projections; a quarter point hike about 94.6% priced as of Dec 4 (CME). Nvidia's 10-Q extension ends. Broadcom reports after the close.",
+      "why_it_matters": "Three chip and rate events in one afternoon. Judge any move on Thursday's close."
+    },
+    {
+      "date": "2026-12-10",
+      "event": "November CPI, expected 3.7% a year (AP). Costco reports fiscal Q1 after the close, call 5pm ET (2pm Pacific); consensus EPS about $4.87 to $4.94, Q1 net sales already out at $74.36 billion, up 12.7%; options price about a 4.3% move.",
+      "why_it_matters": "A hot CPI the day after a hike would push the 10 year further over 5%. For COST, sales are known, so membership fees and margin decide the move."
+    },
+    {
+      "date": "2026-12-11",
+      "event": "Stopgap funding runs out 11:59pm ET; no final deal reported as of Monday (WJLA).",
+      "why_it_matters": "A lapse would start Dec 12. Defense names carry the risk."
+    }
+  ],
+  "inbox": {
+    "scanned": 37,
+    "kept": 2,
+    "items": [
+      {
+        "priority": "watch",
+        "source": "ARK daily trades (Dec 7)",
+        "tickers": [
+          "AMD",
+          "CRWV",
+          "CBRS",
+          "META",
+          "SHOP",
+          "PLTR"
+        ],
+        "impact": "neutral",
+        "what": "On the day Nvidia fell, ARK bought AI compute: AMD, CoreWeave, Cerebras and SpaceX in ARKK. It sold Meta and Shopify in ARKK and Palantir, CrowdStrike, Cloudflare and Roblox in ARKF. Small trades, 0.1% to 0.3% of each fund. Read it as ARK buying the dip in chips and trimming software winners.",
+        "action": "Do: nothing. One fund's small trades are not a signal by themselves."
+      },
+      {
+        "priority": "watch",
+        "source": "News (Simply Wall St)",
+        "tickers": [
+          "COST"
+        ],
+        "impact": "neutral",
+        "what": "Costco signed a 25 year lease for a new warehouse at Kungens Kurva near Stockholm. Small news.",
+        "action": "Do: nothing before Costco reports on Dec 10."
+      }
+    ],
+    "skipped": "Skipped a Seeking Alpha portfolio alert and an Alpha Picks model portfolio change, IBD and beehiiv sales offers and stock promotions, job and personal email. TrendSpider's own scans found nothing for the MT Breakout Trigger, MT Swing Setup and MT Put Candidates screens. The market letters covered the Tesla and SpaceX news, Nvidia and the Friday jobs report, which the signals already cover."
+  },
+  "cycle": {
+    "quadrant": "Inflation rising, growth slowing",
+    "quadrant_why": "November CPI is expected at 3.7% a year on Thursday (AP), and the Fed is set to hike on Wednesday into a job market that lost 6,000 payrolls in November. Brent eased to about $90.51 Tuesday morning from about $93.73 on Monday morning (AP; CNBC), which takes a little pressure off, but inflation is still well above 3% on every measure (AP).",
+    "short_term_debt_cycle": "Late and still tightening. A quarter point hike is about 94.6% priced (CME, Dec 4), and the 10 year holds near 5.01% (AP). President Trump is pushing for a cut, so the Fed is hiking against political pressure.",
+    "long_term_debt_cycle": "Late. Interest costs keep climbing with the 10 year at 5%, and Congress has three days to fund the government.",
+    "big_cycle": "Technology and internal order are colliding: the most valuable chip company faces a governance probe, a possible second filing miss and a shareholder suit, tied to chips reaching China. External conflict continues in the Gulf.",
+    "tailwinds": [
+      "Private buyers pay up for firm power: Capital Power at a 23% premium",
+      "Costco's Q1 net sales rose 12.7%, so the consumer at the warehouse is still spending",
+      "Asian chip stocks steadied Tuesday"
+    ],
+    "headwinds": [
+      "A Fed hike into job losses",
+      "Nvidia's 10-Q may miss its second deadline",
+      "Shutdown risk from Dec 12",
+      "Bitcoin is down about 21% from $59,858 on Nov 27 even after Monday's bounce (Massive)"
+    ],
+    "history": [
+      {
+        "when": "Aug 28, 2024",
+        "what": "Super Micro delayed its 10-K to review internal controls. The stock fell about 19% to 26% that day.",
+        "lesson": "A late filing tied to controls keeps doubt alive for months. The longer the delay, the worse; a clean filing ends it fast.",
+        "source": {
+          "title": "ABC News/AP: Super Micro tumbles on 10-K delay (Aug 28, 2024)",
+          "url": "https://abcnews.go.com/Business/wireStory/super-micro-computer-tumbles-25-10k-reporting-delay-113216356"
+        }
+      },
+      {
+        "when": "1994 to 1995",
+        "what": "The Fed raised rates seven times, from 3% to 6%, ending Feb 1, 1995. The S&P 500 fell about 1.5% in 1994, then rose about 34% in 1995.",
+        "lesson": "Stocks often bottom before the last hike. Wednesday's statement matters more for what it says about the next hike than for the hike itself.",
+        "source": {
+          "title": "St. Louis Fed Review: risk management in the 1994 to 1995 tightening (Apr 2025)",
+          "url": "https://www.stlouisfed.org/publications/review/2025/apr/risk-management-monetary-policy-1994-95-fomc-tightening-episode"
+        }
+      }
+    ],
+    "differences": "In 1994 inflation was near 3% and falling, with jobs growing. Now CPI is expected at 3.7% with payrolls shrinking. Super Micro was mid sized; Nvidia is the largest weight in the index and has a $150 billion buyback that a missed filing could freeze.",
+    "for_you": "Swings: cash while the gate is red. Puts: none, and none across Dec 9 on chips. Long term: the Act today names (PYPL, AEP, CMCSA) are not chip names, so Nvidia's filing does not change them; buy only in small pieces at their levels.",
+    "principle": {
+      "text": "Don't confuse what you wish were true with what is true.",
+      "applied": "Futures are up this morning and it is tempting to read that as the bottom. The facts say wait: no follow through day, a hike on Wednesday, and Nvidia's filing still open."
+    }
+  },
+  "actions": {
+    "swing": "Gate red: no new swings. Four Money Trail alerts fired during Monday's session, and none held at the close: CPAY touched its 466.23 trigger and closed 464.62; YUMC closed exactly on its 52.94 range top, not past it; MCD crossed 286.42 and closed 284.07; BAC dipped through 46.40 and closed 46.54. Get ready, top 5, all 0.1% to 0.2% under their triggers at Monday's close: CCEP 122.32 (closed 122.21), ETSY 82.51 (82.45, a pullback to support with volume drying up), XHR 22.61 (22.59), CON 44.64 (44.54), PRGO 16.90 (16.87). Each counts only on a close over the trigger on 1.5x volume, and only once the gate opens. What turns the gate: a follow through day, an index up 1.2% or more on higher volume, while SPY holds 689.81 and QQQ holds 608.45. SPY closed 721.14, now under its 200 day (732.61) too.",
+    "options": "No new puts while the gate is red. No put that expires after AVGO (Dec 9) or COST (Dec 10) reports. Put strikes to have ready for the day the gate allows (zone bottoms; check the live bid then): PYPL 49, AEP 123, CMCSA 23.",
+    "long_term": "The gate allows long term buys in small pieces at buy points. CMCSA is the best chart of the three: up 2.9% Monday on 1.54x volume, back over its 200 day (24.91). It traded 26.00 before the open (TradingView), over the 25.66 top of its zone: do not chase; a first piece only back inside the zone. AEP closed on its 128.29 swing low after a down day and traded 128.01 premarket: wait for a close back over 128.29 in the top half of the day's range. PYPL closed near the day's low on light volume and traded 57.35 premarket: the weakest business of the three, better near the 49.49 zone bottom."
+  },
+  "sources": [
+    {
+      "title": "AP via WPTF: Before the bell, Wall Street follows global markets higher early Tuesday after two day AI sell off (Dec 8, 2026)",
+      "url": "https://www.wptf.com/2026/12/08/before-the-bell-10/"
+    },
+    {
+      "title": "Yahoo Finance: Dow, S&P 500, Nasdaq fall as Nvidia leads chip stocks lower, Tesla sinks (Dec 7, 2026)",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html"
+    },
+    {
+      "title": "Benzinga: S&P 500 ends lower as Tesla, Nvidia shares plunge; Fear and Greed index in fear zone (Dec 7, 2026)",
+      "url": "https://www.benzinga.com/markets/market-summary/26/12/63943721/sp-500-ends-lower-as-tesla-nvidia-shares-plunge-investor-sentiment-weakens-further-fear-greed-index-in-fear-zone"
+    },
+    {
+      "title": "Yahoo Finance (Stocktwits): Nvidia 10-Q delay, some board members seek more time ahead of Wednesday deadline amid investor lawsuit (Dec 7, 2026)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-delay-board-052603867.html"
+    },
+    {
+      "title": "Yahoo Finance: Some Nvidia directors want more time to submit delayed 10-Q, Semafor reports (Dec 2026)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-directors-want-more-time-032745864.html"
+    },
+    {
+      "title": "CFO Dive: Nvidia discloses material weaknesses, delays 10-Q (Dec 2026)",
+      "url": "https://www.cfodive.com/news/nvidia-discloses-material-weaknesses-delays-10-q-Jensen-Huang/876614/"
+    },
+    {
+      "title": "Chip Dispatch: SoftBank leads Asian chip stock rebound after Nvidia sell off (Dec 8, 2026)",
+      "url": "https://chipdispatch.com/articles/softbank-soars-7-5-as-asian-chip-stocks-reverse-nvidia-led-slide"
+    },
+    {
+      "title": "CME Group: A 94.6% hike probability sets the stage for the Fed and CPI (Dec 4, 2026)",
+      "url": "https://www.cmegroup.com/videos/2026/12/04/a-94-6-hike-probability-sets-the-stage-for-the-fed-and-cpi-12-.html"
+    },
+    {
+      "title": "Regards of Wall Street: December 2026 Fed meeting dates and hike odds",
+      "url": "https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds"
+    },
+    {
+      "title": "TradingKey: Broadcom earnings preview, options price a 10% move (Dec 5, 2026)",
+      "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262334945-broadcom-earnings-preview-options-10-percent-move-google-tpu-avgo-december-5-2026-tradingkey"
+    },
+    {
+      "title": "TipRanks: Broadcom Q4 earnings preview, what options traders and analysts expect",
+      "url": "https://tipranks.com/news/broadcom-q4-earnings-preview-heres-what-options-traders-and-analysts-expect-from-avgo-stock?amp="
+    },
+    {
+      "title": "Costco Wholesale Corporation reports November sales results (Dec 2, 2026, via Finviz)",
+      "url": "https://finviz.com/news/429396/costco-wholesale-corporation-reports-november-sales-results"
+    },
+    {
+      "title": "Alphastreet: Costco Wholesale (COST) Q1 2027 preview, EPS est. $4.94, reports December 10",
+      "url": "https://news.alphastreet.com/costco-wholesale-cost-q1-2027-preview-eps-est-4-94-reports-december-10/"
+    },
+    {
+      "title": "GuruFocus: Costco stock faces a major Wall Street test ahead of earnings (Dec 2026)",
+      "url": "https://www.gurufocus.com/news/9241679/costco-stock-faces-a-major-wall-street-test-ahead-of-earnings"
+    },
+    {
+      "title": "Power Technology: Apollo and CPP Investments to acquire Capital Power (Dec 2026)",
+      "url": "https://www.power-technology.com/news/apollo-cpp-investments-capital-power/"
+    },
+    {
+      "title": "WJLA: Congress faces Dec. 11 deadline to avoid another government shutdown (Dec 2026)",
+      "url": "https://wjla.com/news/local/congress-government-shutdown-deadling-holidays-capitol-hill-extension-funding-gap-givernment-operations-defense-spending-iran-military-washington-dc-local-maryland"
+    },
+    {
+      "title": "Scripps News: More than 900 million SpaceX shares unlock, here is what to know (staged unlock schedule, Reuters)",
+      "url": "https://www.scrippsnews.com/business/company-news/more-than-900-million-spacex-shares-unlock-today-heres-what-to-know"
+    },
+    {
+      "title": "SEC EDGAR Form 4 filings, Galaxy Digital (GLXY)",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=GLXY&type=4&dateb=&count=10"
+    },
+    {
+      "title": "Unusual Whales: Galaxy Digital's CEO and CFO buy $6.09M of stock on the open market (Nov 26, 2026)",
+      "url": "https://unusualwhales.com/news/galaxy-digital-ceo-cfo-buy-stock-2026-11-26"
+    },
+    {
+      "title": "SEC EDGAR Form 4 filings, Atlassian (TEAM)",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=TEAM&type=4&dateb=&count=40"
+    },
+    {
+      "title": "Massive daily bars (SPY, QQQ, NVDA, AVGO, MU, TSM, SMH, TSLA, COST, GLXY, TEAM, X:BTCUSD), Dec 4 and Dec 7, 2026",
+      "url": "https://massive.com"
+    }
+  ],
+  "alerts_fired": [
+    {
+      "ticker": "CPAY",
+      "level": 466.23,
+      "what": "Swing trigger touched Monday afternoon. Closed 464.62, under it: does not count."
+    },
+    {
+      "ticker": "YUMC",
+      "level": 52.94,
+      "what": "Range top touched. Closed exactly 52.94, not past it: does not count."
+    },
+    {
+      "ticker": "MCD",
+      "level": 286.42,
+      "what": "Range top crossed intraday. Closed 284.07: does not count."
+    },
+    {
+      "ticker": "BAC",
+      "level": 46.4,
+      "what": "Range floor broken intraday. Closed 46.54, back over it: no break."
+    }
+  ]
+}

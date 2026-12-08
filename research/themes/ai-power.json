@@ -1,7 +1,7 @@
 {
  "id": "ai-power",
  "name": "AI power and the grid",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "thesis": "AI data centers have turned flat US power demand into a growth market, and the binding constraint is now physical equipment, not chips: gas turbines are sold out for years, large transformers take three to four years, and PJM capacity auctions are clearing at the price cap. The best risk/reward sits with suppliers of scarce long lead hardware (turbines, transformers, switchgear, HV cable, grain oriented steel) and with owners of existing firm generation (nuclear and gas) that can sign long term contracts with hyperscalers. Speed to power is creating a parallel behind the meter market (fuel cells, aeroderivative and reciprocating engines, batteries) that bypasses slow grid interconnection. Nuclear is a slower, policy backed second wave (Westinghouse AP1000 program, SMRs, HALEU enrichment) where fuel supply is the chokepoint. The main risk is an AI capex pause that strands orders placed at peak lead times.",
  "anchor": {
   "ticker": "GEV",
@@ -592,6 +592,18 @@
      "chokepoint": false,
      "us_tradable": true,
      "note": "Oct 16, 2026: Microsoft pays for all generation and transmission for its load, service starts in 2028, plus a 600 MW battery storage tolling deal. Contract value not disclosed."
+    },
+    {
+     "ticker": "CPX.TO",
+     "name": "Capital Power",
+     "listing": "TSX: CPX",
+     "role": "Canadian and US gas fired power producer; Genesee station near Edmonton could host up to 2 GW of data centers",
+     "exposure": "partial",
+     "chokepoint": false,
+     "us_tradable": false,
+     "note": "Dec 3, 2026: agreed to be taken private by Apollo funds and CPP Investments for C$85 a share in cash, about C$14 billion of equity (about C$21 billion with debt), a 23% premium to the Dec 2 close. Close expected in the second half of 2027.",
+     "buyout": true,
+     "exclude_from_lineup": true
     }
    ]
   }
@@ -916,6 +928,18 @@
   {
    "title": "Oil and Gas Journal: Williams adds to gas to power strategy with 2.5 GW Texas project (Dec 2026)",
    "url": "https://www.ogj.com/general-interest/companies/news/55423214/williams-adds-to-gas-to-power-strategy-with-25-gw-texas-project"
+  },
+  {
+   "title": "Power Technology: Apollo and CPP Investments to acquire Capital Power (Dec 2026)",
+   "url": "https://www.power-technology.com/news/apollo-cpp-investments-capital-power/"
+  },
+  {
+   "title": "Oilprice: Apollo and CPP Investments to buy Capital Power in C$14 billion deal (Dec 2026)",
+   "url": "https://oilprice.com/Company-News/Apollo-and-CPP-Investments-to-Buy-Capital-Power-in-C14-Billion-Deal.html"
+  },
+  {
+   "title": "The Logic: Capital Power deal means more energy for Alberta data centre development (Dec 2026)",
+   "url": "https://thelogic.co/news/capital-power-deal-alberta-data-centres/"
   }
  ],
  "changes": [
@@ -1227,6 +1251,24 @@
    ],
    "bearish": [],
    "for_you": "More proof that AI campuses are building their own gas power instead of waiting for the grid. Pipeline owners get long contracts. No new swings while the gate is red; WMB is a name to check when the gate turns."
+  },
+  {
+   "date": "2026-12-08",
+   "what": "Apollo funds and CPP Investments agreed on Dec 3 to take Capital Power private for C$85 a share in cash, about C$14 billion of equity and about C$21 billion with debt. That is a 23% premium to the Dec 2 close and 33% to the 30 day average (Power Technology, Oilprice). The CEO says the Genesee site near Edmonton could support up to 2 GW of data centers (The Logic). The vote is expected in February 2027 and the close in the second half of 2027.",
+   "tickers": [
+    "CPX.TO",
+    "VST",
+    "TLN",
+    "NRG",
+    "CEG"
+   ],
+   "bullish": [
+    "VST",
+    "TLN",
+    "NRG"
+   ],
+   "bearish": [],
+   "for_you": "Private money is paying a 23% premium for gas plants that can host data centers. That puts a floor under what public power producers with spare sites are worth. No new swings while the gate is red; VST, TLN and NRG stay watch names for when it turns."
   }
  ]
 }
