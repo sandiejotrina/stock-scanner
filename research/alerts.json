@@ -180,15 +180,15 @@
     "set": "2026-12-08"
   },
   {
-    "ticker": "RDY",
-    "level": 15.71,
+    "ticker": "BLK",
+    "level": 1137.52,
     "kind": "trigger",
-    "set": "2026-12-08"
+    "set": "2026-12-09"
   },
   {
-    "ticker": "RDY",
-    "level": 15.09,
+    "ticker": "BLK",
+    "level": 1075.69,
     "kind": "void",
-    "set": "2026-12-08"
+    "set": "2026-12-09"
   }
 ]
