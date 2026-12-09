@@ -1,0 +1,582 @@
+{
+  "date": "2026-12-09",
+  "headline": "Chips start Fed day lower with no Nvidia 10-Q yet and Broadcom down 2% before its report, while Samsung's $14.5 billion cash bid for cooling maker Modexus puts a price on an AI chokepoint.",
+  "gate": {
+    "color": "red",
+    "text": "Correction. No new swings and no new puts. Long term buys only in small pieces at buy points.",
+    "agree": "yes. SPY rose 0.45% Tuesday to 724.36 but on lower volume (33.8M against 40.0M shares), so day 11 of the rally attempt is still not a follow through day. SPY is under its 50 day (752.06) and 200 day (732.84); QQQ (649.73) is under its 50 day (694.55). SPY is 7.0% under its 779.09 high and QQQ 14.5% under 759.66; the 11.5% and 19.9% in the gate are the deepest drops, to the Nov 20 low. Futures were a little lower before the open (SPY 723.51, QQQ 647.89)."
+  },
+  "trade_cards": [
+    {
+      "ticker": "PYPL",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "At the 56.84 buy point (its 50 day), but the business is the weakest on the list: revenue up 2%, earnings down 3.8%, 3 of 5 quality checks. Cheap at about 10x forward earnings because the market expects little growth. Better near the 49.56 zone bottom. With the Fed at 2pm ET, wait for Thursday's close. Stop 47.08.",
+      "chart_read": "Tuesday: 57.54 open, 58.85 high, 56.83 low, 57.11 close, down 1.3% on 1.06x volume. Touched the 50 day and closed in the bottom fifth of the range. Premarket Wednesday 56.96. Source: TradingView daily bars.",
+      "earnings": "2027-02-02 (Yahoo, unconfirmed)",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "AIN",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "Albany International makes engineered fabrics for paper machines and composite parts for jet engines and airframes. Revenue grew 33.7% and it passes all 4 known quality checks, at about 21x forward earnings. The fair value (94 to 127) leans on that revenue growth with no earnings growth figure, so treat it as soft. At the 64.68 buy point. Take a small first piece after Fed day on a close that holds 64.68. Stop 57.81.",
+      "chart_read": "Tuesday: 66.87 open, 66.87 high, 64.53 low, 65.80 close, down 0.1% on 0.91x volume. Dipped under the 50 day and closed back over it, in the middle of the range. Source: TradingView daily bars.",
+      "earnings": "2027-02-23 (Yahoo, unconfirmed)",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "RBLX",
+      "setup": "Gap hold",
+      "tier": "act",
+      "decision": "Pass",
+      "why": "The gate is red: no new swings. Up 6.1% to 68.43 on 1.66x volume. Premarket 67.45, back near the trigger. Trigger 67.25, stop 59.36.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "TGLS",
+      "setup": "Bull flag",
+      "tier": "act",
+      "decision": "Pass",
+      "why": "The gate is red: no new swings. Up 2.9% to 57.46 on 1.86x volume, a clean flag break. Trigger 57.22, stop 52.05.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "NDAQ",
+      "setup": "Base breakout",
+      "tier": "act",
+      "decision": "Pass",
+      "why": "The gate is red: no new swings. Up 3.3% to 116.02 on 2.06x volume, the strongest volume of the five. Buy range to 119.35. Trigger 113.67, stop 108.15.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "IBM",
+      "setup": "Gap hold",
+      "tier": "act",
+      "decision": "Pass",
+      "why": "The gate is red: no new swings. Up 6.8% to 286.19 on 1.75x volume. Premarket 283.51. Trigger 281.0, stop 260.74.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "BR",
+      "setup": "Base breakout",
+      "tier": "act",
+      "decision": "Pass",
+      "why": "The gate is red: no new swings. Up 5.2% to 196.54 on 1.66x volume. Buy range to 205.83. Trigger 196.03, stop 185.2.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "MAR",
+      "setup": "Base breakout",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 432.56, stop 416.7. Close 432.09, 0.1% under. It counts only on a close over the trigger on 1.5x volume once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "PDD",
+      "setup": "Bull flag",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 89.2, stop 82.47. Close 89.15, 0.1% under. It counts only on a close over the trigger on 1.5x volume once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "BLK",
+      "setup": "Pullback to support",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 1137.52, stop 1075.69. Close 1135.08, in the zone with volume drying up. It counts only on a close over the trigger on 1.5x volume once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "CCEP",
+      "setup": "Base breakout",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 122.61, stop 117.93. Close 122.39, 0.2% under. It counts only on a close over the trigger on 1.5x volume once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "HSY",
+      "setup": "Base breakout",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 183.98, stop 173.3. Close 183.56, 0.2% under. It counts only on a close over the trigger on 1.5x volume once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    }
+  ],
+  "summary": "Tuesday Dec 8 bounced: SPY rose 0.45% to 724.36 and QQQ 0.86% to 649.73 on lighter volume than Monday, 33.8 million SPY shares against 40.0 million (Massive). Five gate blocked swing triggers closed over their levels, and four had real news: analyst target raises for IBM, NDAQ and RBLX, and Broadridge's investor day targets. Overnight the chip selloff came back in Asia (Nikkei down 1.1%, Tokyo Electron down 8%) and Nasdaq 100 futures were down 1.11% at 5:17am ET, with Nvidia and Broadcom lower before the open (AP; Reuters). The Fed decides at 2pm ET with a quarter point hike about 95% priced (CNBC), Nvidia's 10-Q is due today, and Broadcom reports after the close. The gate stays red: no new swings and no new puts.",
+  "regime": {
+    "stance": "risk off",
+    "why": "Risk off. Tuesday's bounce came on lighter volume, QQQ is still under its 50 day (694.55) and 200 day (684.77) with no follow through day, and the gate is red (dashboard). Futures fell overnight as chip worries returned before a Fed hike that is almost fully priced, with the 10 year near 5.01% (Motley Fool; Reuters).",
+    "levels": [
+      {
+        "name": "S&P 500 ETF (SPY) $",
+        "value": 724.36,
+        "change_1w": "-1.99% vs 739.05 on Dec 1; +0.45% Dec 8 on 33.8M shares vs 40.0M Dec 7 (Massive)",
+        "as_of": "2026-12-08 close"
+      },
+      {
+        "name": "Nasdaq 100 ETF (QQQ) $",
+        "value": 649.73,
+        "change_1w": "-3.03% vs 670.01 on Dec 1; +0.86% Dec 8 on 33.1M shares vs 39.5M (Massive)",
+        "as_of": "2026-12-08 close"
+      },
+      {
+        "name": "S&P 500 index",
+        "value": 7257.08,
+        "change_1w": "+0.48% on the day (CNBC)",
+        "as_of": "2026-12-08 close"
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": 24026.1,
+        "change_1w": "+0.84% on the day (CNBC)",
+        "as_of": "2026-12-08 close"
+      },
+      {
+        "name": "S&P 500 futures % change",
+        "value": -0.61,
+        "change_1w": "Nasdaq 100 futures -1.11%, Dow -0.45% at 5:17am ET (Reuters)",
+        "as_of": "2026-12-09 before the open"
+      },
+      {
+        "name": "10 year Treasury yield %",
+        "value": 5.01,
+        "change_1w": "held steady on the day (Motley Fool)",
+        "as_of": "2026-12-08 close"
+      },
+      {
+        "name": "Brent crude $",
+        "value": 88.7,
+        "change_1w": "+0.4% this morning; WTI $82.77 (AP)",
+        "as_of": "2026-12-09 morning"
+      },
+      {
+        "name": "VIX",
+        "value": 21.83,
+        "change_1w": "day change not checked (dashboard)",
+        "as_of": "2026-12-08 close"
+      },
+      {
+        "name": "Nikkei 225",
+        "value": 59354.99,
+        "change_1w": "-1.1% on the day (AP)",
+        "as_of": "2026-12-09"
+      },
+      {
+        "name": "KOSPI",
+        "value": 5260.88,
+        "change_1w": "-1.3% on the day (AP)",
+        "as_of": "2026-12-09"
+      },
+      {
+        "name": "Yen per US dollar",
+        "value": 161.24,
+        "change_1w": "up from 160.75 (AP)",
+        "as_of": "2026-12-09 morning"
+      }
+    ]
+  },
+  "signals": [
+    {
+      "title": "Samsung pays $14.5 billion cash for Modexus: a price tag on AI cooling",
+      "is_new": true,
+      "category": "AI",
+      "what_happened": "Samsung Electronics agreed on Dec 8 to buy Modexus Solutions (MOD, the former Modine), which makes data center chillers and liquid cooling, for $267.35 a share in cash, about $14.5 billion. There is no financing condition. It needs a two thirds shareholder vote, HSR and CFIUS clearance, and should close in mid 2027 (PR Newswire). The price is about 31% over MOD's 204.57 close on Dec 8 and about 87% over its 142.59 close on Dec 4, before Bloomberg reported the size (Massive; StockAnalysis; 24/7 Wall St). Samsung fell 2.5% in Seoul on Dec 9 (AP).",
+      "so_what": "A chip maker paid a large premium in cash to own cooling, a part of the AI build it does not make. Who gets paid: MOD holders now. What becomes scarce: independent listed cooling suppliers; Vertiv, nVent, Trane and Johnson Controls are what is left. The second order point is that the AI money now chases power and heat, not only chips, so the cooling layer in the AI compute map gets a higher floor. What would make this wrong: CFIUS blocks a foreign buyer of a US data center supplier, or AI capex is cut before the 2027 close.",
+      "for_you": "MOD is a deal stock now: no swing and no puts on it, since the upside is capped near 267.35. VRT, NVT, TT and JCI are worth a chart check, not a buy; the gate is red. No action today.",
+      "beneficiaries": [
+        "MOD"
+      ],
+      "hurt": [],
+      "timeframe": "months",
+      "confidence": "high",
+      "sources": [
+        {
+          "title": "PR Newswire: Modexus Solutions and Samsung announce definitive agreement for Samsung to acquire Modexus for $267.35 per share in cash (Dec 8, 2026)",
+          "url": "https://www.prnewswire.com/news-releases/modexus-solutions-and-samsung-announce-definitive-agreement-for-samsung-to-acquire-modexus-for-267-35-per-share-in-cash-302961163.html"
+        },
+        {
+          "title": "StockAnalysis: Samsung strikes $14.5B cash deal for AI data center cooling maker Modexus",
+          "url": "https://stockanalysis.com/news/samsung-to-buy-modexus-14-5b/"
+        },
+        {
+          "title": "24/7 Wall St: Samsung is buying AI cooling stock Modexus on an 87% premium (Dec 9, 2026)",
+          "url": "https://247wallst.com/investing/2026/12/09/samsung-is-buying-ai-cooling-stock-modexus-on-an-87-premium/"
+        },
+        {
+          "title": "AP via Rock FM: Before the bell, world stocks mixed after a rebound on Wall St ahead of the Fed's rate decision (Dec 9, 2026)",
+          "url": "https://www.rockfmtriangle.com/2026/12/09/before-the-bell-world-stocks-are-mixed-after-a-rebound-on-wall-st-ahead-of-the-feds-rate-decision/"
+        },
+        {
+          "title": "Massive daily bars and grouped daily (SPY, QQQ, IBM, BR, NDAQ, RBLX, TGLS, MOD, NVDA, AVGO, MU, MSFT, FTNT, CMCSA, CHTR, GLXY, BHVN), Nov 25 to Dec 8, 2026",
+          "url": "https://massive.com"
+        }
+      ]
+    },
+    {
+      "title": "Fed day opens with chips lower, no Nvidia 10-Q yet, Broadcom down before its report",
+      "is_new": false,
+      "since_yesterday": "Futures fell overnight: Nasdaq 100 futures were down 1.11% at 5:17am ET, Nvidia about 1% and Broadcom 2% before the open, and Tokyo Electron fell 8% in Japan. No 10-Q was reported filed as of the morning.",
+      "category": "Macro",
+      "what_happened": "The Fed decides at 2pm ET and Chair Warsh speaks at 2:30pm ET; a quarter point hike to 4% to 4.25% was about 95% priced on Dec 8 (CNBC). Warsh has said he will not give forward guidance, and StoneX expects the new projections to show a median of two more hikes next year (Reuters). Nvidia's five day extension on its 10-Q ends today, and no filing was reported as of the morning (Motley Fool; Reuters). Broadcom reports after the close against about $3.82 EPS on $34.86 billion of revenue and its own $21.7 billion AI chip guide (Earnings Whispers via Finviz; Motley Fool). NVDA closed 129.86 Tuesday, down 0.77% even as the Nasdaq rose, and AVGO 312.04 (Massive). In Asia the Nikkei fell 1.1%, the KOSPI 1.3% and Kioxia 5.7% (AP).",
+      "so_what": "Tuesday's bounce was led by software, not chips, and it came on lighter volume. That leaves the chip group as the weak spot into three events in one afternoon. A hike with projections for two more in 2027 would keep the 10 year near or above 5%, which weighs on the highest valued names first. A clean 10-Q plus a Broadcom beat would be the first good chip news in two weeks; a missed filing plus a soft Google line would extend the selloff. What would make the bear case wrong: Nvidia files on time with no revenue change.",
+      "for_you": "No chip swings and no chip puts across today. Covered call premiums on chip names are rich into tonight, but assignment risk is real. Judge everything on Thursday's close, after CPI, not on the after hours print.",
+      "beneficiaries": [],
+      "hurt": [
+        "NVDA",
+        "AVGO",
+        "MU",
+        "AMD"
+      ],
+      "timeframe": "days",
+      "confidence": "medium",
+      "sources": [
+        {
+          "title": "Reuters via Investing.com: US stock futures edge down after recovery; Fed in focus (Dec 9, 2026)",
+          "url": "https://www.investing.com/news/economy-news/us-stock-futures-edge-down-after-recovery-fed-in-focus-5075954"
+        },
+        {
+          "title": "CNBC: Stock market news for Dec. 8, 2026",
+          "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html"
+        },
+        {
+          "title": "AP via Rock FM: Before the bell, world stocks mixed after a rebound on Wall St ahead of the Fed's rate decision (Dec 9, 2026)",
+          "url": "https://www.rockfmtriangle.com/2026/12/09/before-the-bell-world-stocks-are-mixed-after-a-rebound-on-wall-st-ahead-of-the-feds-rate-decision/"
+        },
+        {
+          "title": "Motley Fool: Nvidia is supposed to submit its 10-Q by Dec. 9. Here's what would happen if it misses (Dec 8, 2026)",
+          "url": "https://www.fool.com/investing/2026/12/08/nvidia-is-supposed-to-submit-its-10-q-filing-by-dec-9-here-s-what-would-happen-if-it-misses-the-deadline/"
+        },
+        {
+          "title": "Finviz (Earnings Whispers): Broadcom must prove its $21.7 billion AI quarter as margins thin",
+          "url": "https://finviz.com/news/428866/broadcom-must-prove-its-217-billion-ai-quarter-as-margins-thin-and-sentiment-sours"
+        },
+        {
+          "title": "Nasdaq (Motley Fool): 1 thing I'll be watching when Broadcom reports Dec. 9",
+          "url": "https://www.nasdaq.com/articles/1-thing-ill-be-watching-when-broadcom-reports-dec-9"
+        },
+        {
+          "title": "Massive daily bars and grouped daily (SPY, QQQ, IBM, BR, NDAQ, RBLX, TGLS, MOD, NVDA, AVGO, MU, MSFT, FTNT, CMCSA, CHTR, GLXY, BHVN), Nov 25 to Dec 8, 2026",
+          "url": "https://massive.com"
+        }
+      ]
+    },
+    {
+      "title": "Four of Tuesday's five gate blocked triggers had real news behind them",
+      "is_new": true,
+      "category": "Earnings",
+      "what_happened": "IBM rose 6.76% to 286.19 on 9.43 million shares after RBC and BofA raised targets to $300 and demand for quantum safe encryption picked up; IBM holds a Quantum Day on Dec 10 (Massive; Investing.com). Broadridge rose 5.24% to 196.54 after its Dec 8 investor day set 7% to 9% recurring revenue growth and 9% to 13% adjusted EPS growth a year for fiscal 2027 to 2029 and raised fiscal 2027 guidance (SEC 8-K). Nasdaq Inc rose 3.26% to 116.02 on 7.01 million shares, more than twice Monday's, after RBC raised its target to $130 (Massive; GuruFocus). Roblox rose 6.09% to 68.43 after a BofA upgrade to Buy with an $80 target on Dec 7 and the US launch of its AI game builder on Dec 8 (Investing.com; Yahoo Finance). Tecnoglass rose 2.92% to 57.46 on about twice Monday's volume; no news was found (Massive).",
+      "so_what": "Breakouts with a reason behind them hold better than breakouts on nothing, so these are better quality than most of what the scanner finds in a correction. But they broke out on the day the index bounced on light volume, and the gate exists for this: in a correction most breakouts fail. The test is whether they hold the trigger through the Fed and CPI. If IBM, BR and NDAQ are still over their levels on Friday, that is real strength against a weak tape.",
+      "for_you": "All five stay Pass while the gate is red. IBM's Quantum Day on Dec 10 is a headline event right after the breakout. Watch whether each name closes over its trigger on Thursday and Friday (IBM 281.00, BR 196.03, NDAQ 113.67, RBLX 67.25, TGLS 57.22); a close back under means the breakout failed. No new puts.",
+      "beneficiaries": [
+        "IBM",
+        "BR",
+        "NDAQ",
+        "RBLX"
+      ],
+      "hurt": [],
+      "timeframe": "weeks",
+      "confidence": "medium",
+      "sources": [
+        {
+          "title": "Investing.com: Why is International Business Machines stock rallying today? (Dec 8, 2026)",
+          "url": "https://ng.investing.com/news/stock-market-news/why-is-international-business-machines-stock-rallying-today-93CH-2849828"
+        },
+        {
+          "title": "SEC 8-K Exhibit 99.1: Broadridge Investor Day 2026 targets for fiscal 2027 to 2029",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001383312/000114036126047409/ef20087354_ex99-1.htm"
+        },
+        {
+          "title": "GuruFocus: Nasdaq (NDAQ) stock is up 2.6% today on RBC Capital price target raise (Dec 8, 2026)",
+          "url": "https://www.gurufocus.com/news/9245525/nasdaq-ndaq-stock-is-up-26-today-rbc-capital-price-target-raise"
+        },
+        {
+          "title": "Investing.com: Roblox stock jumps on BofA upgrade to Buy",
+          "url": "https://www.investing.com/news/stock-market-news/roblox-stock-jumps-on-bofa-upgrade-to-buy-5070447"
+        },
+        {
+          "title": "Yahoo Finance: Roblox soars 7% as AI game builder hits the US (Dec 8, 2026)",
+          "url": "https://finance.yahoo.com/technology/ai/articles/roblox-soars-7-ai-game-200859273.html"
+        },
+        {
+          "title": "Massive daily bars and grouped daily (SPY, QQQ, IBM, BR, NDAQ, RBLX, TGLS, MOD, NVDA, AVGO, MU, MSFT, FTNT, CMCSA, CHTR, GLXY, BHVN), Nov 25 to Dec 8, 2026",
+          "url": "https://massive.com"
+        }
+      ]
+    }
+  ],
+  "smart_money": [
+    {
+      "who": "Galaxy Digital (GLXY) CEO Michael Novogratz",
+      "what": "Bought about $4.0 million more at 9.89 on Dec 8, raising his stake about 21%, double the size of his Dec 7 buy (dashboard, SEC Form 4). GLXY closed 9.90 on Dec 8 (Massive).",
+      "when": "traded and filed 2026-12-08 (1 day old)",
+      "why_it_matters": "New since yesterday: he doubled the size of his buying on two days in a row. The CEO keeps adding as the stock sits near 10, but the chart still has no buy point. Watch only; no crypto puts while the gate is red.",
+      "source": {
+        "title": "SEC EDGAR Form 4 filings, Galaxy Digital (GLXY)",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=GLXY&type=4&dateb=&count=10"
+      }
+    },
+    {
+      "who": "Biohaven (BHVN) director John Yetimoglu",
+      "what": "Bought about $4.48 million at 14.91 on Dec 7 after about $2.84 million at 14.24 on Dec 4, about $7.3 million in two buys (dashboard, SEC Form 4). BHVN fell 6.59% to 14.31 on Dec 8, under both prices (Massive).",
+      "when": "last trade 2026-12-07, filed 2026-12-08 (1 day old)",
+      "why_it_matters": "A large open market buy by one director in a biotech, not a cluster. Biotech insiders can know the pipeline well, but one buyer is weaker evidence than several. Not on the dashboard lists and no buy point: watch only.",
+      "source": {
+        "title": "SEC EDGAR Form 4 filings, Biohaven (BHVN)",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=BHVN&type=4&dateb=&count=10"
+      }
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-09",
+      "event": "Fed decision 2pm ET, Warsh press conference 2:30pm ET. Nvidia's 10-Q extension ends. Broadcom and Adobe report after the close. The House votes on a stopgap to March 19, 2027 (Political.org).",
+      "why_it_matters": "Rates, the biggest chip name and the AI chip bellwether in one afternoon. Wait for Thursday's close before acting on any move."
+    },
+    {
+      "date": "2026-12-10",
+      "event": "November CPI before the open. IBM Quantum Day at Yorktown Heights (Investing.com). Costco reports after the close.",
+      "why_it_matters": "A hot CPI the day after a hike would push the 10 year further over 5%. IBM is an Act today card blocked by the gate; its event lands inside the first days of a swing."
+    },
+    {
+      "date": "2026-12-11",
+      "event": "Government funding runs out at midnight. The Senate postponed its own vote over Iran war funding limits, which the House bill leaves out (Political.org).",
+      "why_it_matters": "A lapse would start Dec 12. Shipbuilding names HII and GD gain if the House bill passes as written."
+    },
+    {
+      "date": "2026-12-17",
+      "event": "Bank of Japan meets Dec 17 to 18, with the yen past 161 per dollar (AP).",
+      "why_it_matters": "A BOJ hike a week after a Fed hike can move the yen and US tech fast."
+    }
+  ],
+  "inbox": {
+    "scanned": 42,
+    "kept": 2,
+    "items": [
+      {
+        "priority": "watch",
+        "source": "ARK daily trades (Dec 8)",
+        "tickers": [
+          "NVDA",
+          "AMD",
+          "RKLB",
+          "KTOS",
+          "AVAV"
+        ],
+        "impact": "neutral",
+        "what": "For a second day ARK swapped Nvidia for AMD: it sold NVDA in two funds and bought AMD in three. It also bought Rocket Lab, Kratos and AeroVironment and sold HEICO, Garmin and L3Harris in its space fund, and bought Coinbase, Robinhood and Circle. Small trades, under 0.5% of each fund.",
+        "action": "Do: nothing. A two day pattern from one fund is worth noting, not acting on."
+      },
+      {
+        "priority": "watch",
+        "source": "IBD and The Markets Daily",
+        "tickers": [],
+        "impact": "neutral",
+        "what": "NYSE and Nasdaq have started 23 hour trading. Money Trail alerts can now fire on thin overnight prices.",
+        "action": "Do: judge every trigger on the regular session close and volume, as before. An overnight cross is not a close."
+      }
+    ],
+    "skipped": "Skipped a Seeking Alpha portfolio alert, IBD, TrendSpider and beehiiv sales offers and stock promotions, and personal email. TrendSpider's MT Breakout Trigger, MT Swing Setup and MT Put Candidates scans found nothing. The market letters previewed the Fed, Broadcom and Nvidia, which the signals cover."
+  },
+  "cycle": {
+    "quadrant": "Inflation rising, growth slowing",
+    "quadrant_why": "The Fed is set to hike today into a job market that lost payrolls in November, with CPI out Thursday and the 10 year at 5.01% (CNBC; Motley Fool). Brent is near $88.70, down from about $93.73 on Monday morning, which eases one source of inflation (AP).",
+    "short_term_debt_cycle": "Late and still tightening. A hike to 4% to 4.25% is about 95% priced (CNBC), and StoneX expects projections for two more hikes in 2027 (Reuters). Credit is tightening at the edges: the regional bank ETF fell for a seventh day on Dec 8 (CNBC).",
+    "long_term_debt_cycle": "Late. Interest costs rise with the 10 year at 5%, and Congress again needs a stopgap to keep the government open past Dec 11.",
+    "big_cycle": "Technology and external order are the active forces: chip makers are buying their way into AI power and cooling (Samsung and Modexus), while Nvidia's governance probe ties AI chips to export rules and China. The Gulf conflict keeps oil high and splits Congress over war funding.",
+    "tailwinds": [
+      "Buyers pay cash premiums for AI infrastructure: Samsung for Modexus at about 31% over market",
+      "Software and quality names led Tuesday's bounce: MSFT up 3.99%",
+      "Brent eased below $90"
+    ],
+    "headwinds": [
+      "A Fed hike with more priced for 2027",
+      "Nvidia's 10-Q still not filed on deadline day",
+      "Chip stocks fell again in Asia: Tokyo Electron down 8%",
+      "Shutdown risk from Dec 12"
+    ],
+    "history": [
+      {
+        "when": "Dec 19, 2018",
+        "what": "The Fed hiked into a falling market. The S&P 500 fell 1.5% to a 15 month low after the press conference, its worst Fed day since 2011, and the month was on track for the worst December since 1931.",
+        "lesson": "What the chair says about the next steps can matter more than the hike itself. The market turned only when the Fed signaled patience weeks later.",
+        "source": {
+          "title": "Bloomberg: S&P 500 suffers worst Fed rate decision day since 2011 (Dec 19, 2018)",
+          "url": "https://www.bloomberg.com/news/articles/2018-12-19/s-p-500-suffers-worst-fed-rate-decision-day-since-2011"
+        }
+      },
+      {
+        "when": "1994 to 1995",
+        "what": "The Fed raised rates seven times, from 3% to 6%. The S&P 500 fell about 1.5% in 1994, then rose about 34% in 1995.",
+        "lesson": "Stocks often bottom before the last hike, so watch the projections for the end point, not today's move.",
+        "source": {
+          "title": "St. Louis Fed Review: risk management in the 1994 to 1995 tightening (Apr 2025)",
+          "url": "https://www.stlouisfed.org/publications/review/2025/apr/risk-management-monetary-policy-1994-95-fomc-tightening-episode"
+        }
+      }
+    ],
+    "differences": "In 2018 inflation was near 2% and the Fed could pause quickly. Now inflation is well above 3% and Warsh says he will not give forward guidance, so a quick turn to patience is less likely. In 1994 jobs were growing; now payrolls are shrinking.",
+    "for_you": "Swings: cash while the gate is red, even with five triggers that closed over their levels. Puts: none, and none on chips across today. Long term: the Act today names (PYPL, AIN, BLK) are not chip names; buy only in small pieces at their levels, and not before the 2:30pm press conference settles.",
+    "principle": {
+      "text": "Pain plus reflection equals progress.",
+      "applied": "Five breakouts and no permission to take them is uncomfortable. Writing down how each one closes Thursday and Friday is the lesson: it shows whether the gate saved money or cost it this time."
+    }
+  },
+  "actions": {
+    "swing": "Gate red: no new swings. Five names closed over their triggers on Tuesday on 1.66x to 2.06x volume, and all are passes while the gate is red: RBLX (Gap hold, 68.43 over 67.25, stop 59.36), TGLS (Bull flag, 57.46 over 57.22, stop 52.05), NDAQ (Base breakout, 116.02 over 113.67, buy range to 119.35, stop 108.15), IBM (Gap hold, 286.19 over 281.00, stop 260.74) and BR (Base breakout, 196.54 over 196.03, buy range to 205.83, stop 185.20). If the gate turns, the ones still inside their buy range are the first to look at. Get ready, top 5, all 0.1% to 0.2% under: MAR 432.56, PDD 89.20, BLK 1137.52 (pullback to support), CCEP 122.61, HSY 183.98. Tuesday was not a follow through day: SPY rose 0.45% on lower volume than Monday (33.8M against 40.0M shares). What turns the gate: an index up 1.2% or more on higher volume, while SPY holds 689.81 and QQQ holds 608.45. Today's Fed decision at 2pm ET can produce that day, or break it.",
+    "options": "No new puts while the gate is red. No put that expires after AVGO reports tonight or COST reports Thursday. No NVDA, AVGO or TSM puts across today. Put strikes to have ready for the day the gate allows (zone bottoms; check the live bid then): PYPL 50, AIN 61.",
+    "long_term": "The gate allows long term buys in small pieces at buy points, but today is Fed day, the Nvidia filing deadline and Broadcom's report in one session. Waiting for Thursday's close costs little. PYPL sits on its 56.84 buy point (the 50 day) and traded 56.96 before the open; still the weakest business on the list, better near the 49.56 zone bottom. AIN (Albany International) is at its 64.68 buy point (the 50 day) with a better business, but its fair value leans on 34% revenue growth with no earnings growth figure, so treat the 94 to 127 fair value as soft."
+  },
+  "sources": [
+    {
+      "title": "CNBC: Stock market news for Dec. 8, 2026",
+      "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html"
+    },
+    {
+      "title": "Motley Fool: Stock Market Today, Dec. 8: Nasdaq rebounds as Microsoft surges 4%",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-today-dec-8-nasdaq-rebounds-as-microsoft-surges-4-and-ai-stocks-find-their-footing/"
+    },
+    {
+      "title": "Reuters via Investing.com: US stock futures edge down after recovery; Fed in focus (Dec 9, 2026)",
+      "url": "https://www.investing.com/news/economy-news/us-stock-futures-edge-down-after-recovery-fed-in-focus-5075954"
+    },
+    {
+      "title": "AP via Rock FM: Before the bell, world stocks mixed after a rebound on Wall St ahead of the Fed's rate decision (Dec 9, 2026)",
+      "url": "https://www.rockfmtriangle.com/2026/12/09/before-the-bell-world-stocks-are-mixed-after-a-rebound-on-wall-st-ahead-of-the-feds-rate-decision/"
+    },
+    {
+      "title": "PR Newswire: Modexus Solutions and Samsung announce definitive agreement for Samsung to acquire Modexus for $267.35 per share in cash (Dec 8, 2026)",
+      "url": "https://www.prnewswire.com/news-releases/modexus-solutions-and-samsung-announce-definitive-agreement-for-samsung-to-acquire-modexus-for-267-35-per-share-in-cash-302961163.html"
+    },
+    {
+      "title": "StockAnalysis: Samsung strikes $14.5B cash deal for AI data center cooling maker Modexus",
+      "url": "https://stockanalysis.com/news/samsung-to-buy-modexus-14-5b/"
+    },
+    {
+      "title": "24/7 Wall St: Samsung is buying AI cooling stock Modexus on an 87% premium (Dec 9, 2026)",
+      "url": "https://247wallst.com/investing/2026/12/09/samsung-is-buying-ai-cooling-stock-modexus-on-an-87-premium/"
+    },
+    {
+      "title": "Investing.com: Why is International Business Machines stock rallying today? (Dec 8, 2026)",
+      "url": "https://ng.investing.com/news/stock-market-news/why-is-international-business-machines-stock-rallying-today-93CH-2849828"
+    },
+    {
+      "title": "SEC 8-K Exhibit 99.1: Broadridge Investor Day 2026 targets for fiscal 2027 to 2029",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001383312/000114036126047409/ef20087354_ex99-1.htm"
+    },
+    {
+      "title": "GuruFocus: Nasdaq (NDAQ) stock is up 2.6% today on RBC Capital price target raise (Dec 8, 2026)",
+      "url": "https://www.gurufocus.com/news/9245525/nasdaq-ndaq-stock-is-up-26-today-rbc-capital-price-target-raise"
+    },
+    {
+      "title": "Investing.com: Roblox stock jumps on BofA upgrade to Buy",
+      "url": "https://www.investing.com/news/stock-market-news/roblox-stock-jumps-on-bofa-upgrade-to-buy-5070447"
+    },
+    {
+      "title": "Yahoo Finance: Roblox soars 7% as AI game builder hits the US (Dec 8, 2026)",
+      "url": "https://finance.yahoo.com/technology/ai/articles/roblox-soars-7-ai-game-200859273.html"
+    },
+    {
+      "title": "Motley Fool: Nvidia is supposed to submit its 10-Q by Dec. 9. Here's what would happen if it misses (Dec 8, 2026)",
+      "url": "https://www.fool.com/investing/2026/12/08/nvidia-is-supposed-to-submit-its-10-q-filing-by-dec-9-here-s-what-would-happen-if-it-misses-the-deadline/"
+    },
+    {
+      "title": "Finviz (Earnings Whispers): Broadcom must prove its $21.7 billion AI quarter as margins thin",
+      "url": "https://finviz.com/news/428866/broadcom-must-prove-its-217-billion-ai-quarter-as-margins-thin-and-sentiment-sours"
+    },
+    {
+      "title": "Nasdaq (Motley Fool): 1 thing I'll be watching when Broadcom reports Dec. 9",
+      "url": "https://www.nasdaq.com/articles/1-thing-ill-be-watching-when-broadcom-reports-dec-9"
+    },
+    {
+      "title": "Political.org: House to vote Wednesday on stopgap extending funding to March 19 (Dec 8, 2026)",
+      "url": "https://political.org/2026/12/08/house-to-vote-wednesday-on-stopgap-bill-extending-government-funding-to-march-19-as-friday-shutdown-deadline-nears/"
+    },
+    {
+      "title": "Motley Fool: Stock Market Today, Dec. 8: Comcast jumps on Wolfe Research upgrade to Outperform",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-today-dec-8-comcast-jumps-on-wolfe-research-upgrade-to-outperform/"
+    },
+    {
+      "title": "Massive daily bars and grouped daily (SPY, QQQ, IBM, BR, NDAQ, RBLX, TGLS, MOD, NVDA, AVGO, MU, MSFT, FTNT, CMCSA, CHTR, GLXY, BHVN), Nov 25 to Dec 8, 2026",
+      "url": "https://massive.com"
+    },
+    {
+      "title": "CNN: Stocks on track for worst December since the Great Depression (Dec 18, 2018)",
+      "url": "https://amp.cnn.com/cnn/2018/12/18/investing/stocks-worst-december-since-great-depression"
+    }
+  ],
+  "alerts_fired": [
+    {
+      "ticker": "SONY",
+      "level": 26.25,
+      "what": "Range floor broken. Closed 25.90 on 1.42x volume, just short of the 1.5x line: a weak break. A warning, not a short."
+    },
+    {
+      "ticker": "IBN",
+      "level": 37.56,
+      "what": "Range top crossed at the open. Closed 37.89 on 1.09x volume: over the level, but light."
+    },
+    {
+      "ticker": "OKTA",
+      "level": 228.72,
+      "what": "Turning level touched. Closed 223.47, under it: does not count."
+    },
+    {
+      "ticker": "LIVN",
+      "level": 97.61,
+      "what": "Pulled back to its old ceiling. Closed 98.43, holding over it."
+    },
+    {
+      "ticker": "DGX",
+      "level": 268.37,
+      "what": "Pulled back to its old ceiling. Closed 271.62, holding over it."
+    },
+    {
+      "ticker": "SCHW",
+      "level": 89.34,
+      "what": "Range floor touched at the open, then closed 94.17, up 3.3%: no break."
+    },
+    {
+      "ticker": "OPCH",
+      "level": 31.5,
+      "what": "Range floor touched. Closed 31.58, just over it: no break."
+    }
+  ]
+}

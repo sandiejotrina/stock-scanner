@@ -1,16 +1,16 @@
 {
  "id": "japan",
  "country": "Japan",
- "updated": "2026-12-07",
- "summary": "Dec 4: the Nikkei fell 2.70% to 59,944.73 on the global AI chip selloff; the yen was near 161 per dollar. The Bank of Japan held at 1.25% on Oct 30 in an 8 to 1 vote, with one member wanting 1.5%, and for the first time since 2013 called inflation 'generally consistent' with its 2% target (CNBC). All 16 economists in a CNBC survey expect the BOJ to set up a hike in December or January. The Nikkei fell 2.12% to 63,290.11 on Oct 30, ending a four day run, as US tech results hit chip names: Advantest fell 5.43%, Tokyo Electron 3.93% and SoftBank 4.66% (CNBC). The yen is near 157 per dollar, still weak enough to help exporters. Higher rates help the big banks. On Nov 13 the yen weakened past 160 per dollar, a level that came before intervention twice this year, and the vice finance minister warned moves were too rapid (MLQ). New on Nov 25: the USTR proposed tariffs of up to 15% on all Japanese goods, net of normal duties, and said it accounts for the existing framework deal (USTR). The Nikkei 225 fell 2.88% that day (CNBC). These are proposals: written comments are due Jan 5, 2027 and hearings start Jan 25, 2027 (USTR), so nothing takes effect before late January.",
+ "updated": "2026-12-09",
+ "summary": "Dec 9: the Nikkei fell 1.1% to 59,354.99 as chip stocks sold off before the Fed decision: Tokyo Electron fell 8%, Kioxia 5.7%. The dollar rose to 161.24 yen (AP). Dec 4: the Nikkei fell 2.70% to 59,944.73 on the global AI chip selloff; the yen was near 161 per dollar. The Bank of Japan held at 1.25% on Oct 30 in an 8 to 1 vote, with one member wanting 1.5%, and for the first time since 2013 called inflation 'generally consistent' with its 2% target (CNBC). All 16 economists in a CNBC survey expect the BOJ to set up a hike in December or January. The Nikkei fell 2.12% to 63,290.11 on Oct 30, ending a four day run, as US tech results hit chip names: Advantest fell 5.43%, Tokyo Electron 3.93% and SoftBank 4.66% (CNBC). The yen is near 157 per dollar, still weak enough to help exporters. Higher rates help the big banks. On Nov 13 the yen weakened past 160 per dollar, a level that came before intervention twice this year, and the vice finance minister warned moves were too rapid (MLQ). New on Nov 25: the USTR proposed tariffs of up to 15% on all Japanese goods, net of normal duties, and said it accounts for the existing framework deal (USTR). The Nikkei 225 fell 2.88% that day (CNBC). These are proposals: written comments are due Jan 5, 2027 and hearings start Jan 25, 2027 (USTR), so nothing takes effect before late January.",
  "for_you": "No action. A December BOJ hike is now the base case, which can lift the yen and jolt US tech for a day or two. EWJ closed at 94.94 on Oct 29 (Massive); no Japan name is a setup.",
  "proxy": "EWJ",
  "watch": [
   {
    "name": "Yen per US dollar",
-   "value": "159.85",
-   "as_of": "2026-11-12 close",
-   "why": "Reuters close; the yen weakened past 160 in Tokyo trading Nov 13, and Japan's vice finance minister warned moves were too rapid (MLQ). The dollar near 160 came before intervention twice this year."
+   "value": "161.24",
+   "as_of": "2026-12-09 morning",
+   "why": "Up from 160.75 (AP). The dollar near 160 came before intervention twice this year, and the Bank of Japan meets Dec 17 to 18."
   },
   {
    "name": "BOJ policy rate",
@@ -20,9 +20,9 @@
   },
   {
    "name": "Nikkei 225",
-   "value": "59,944.73",
-   "as_of": "2026-12-04 close",
-   "why": "Down 2.70% as AI chip stocks fell on the OpenAI revenue report (MLQ; Longbridge)."
+   "value": "59,354.99",
+   "as_of": "2026-12-09",
+   "why": "Down 1.1%; Tokyo Electron fell 8% and Kioxia 5.7% (AP)."
   },
   {
    "name": "10 year JGB yield",
@@ -315,6 +315,19 @@
    ],
    "bearish": [],
    "for_you": "A BOJ hike the week after a Fed hike can move the yen fast. Higher rates help Japanese banks like MUFG. No action."
+  },
+  {
+   "date": "2026-12-09",
+   "what": "The Nikkei fell 1.1% to 59,354.99 on Dec 9. Chip equipment and memory led: Tokyo Electron fell 8% and Kioxia 5.7%, as worries about Nvidia's delayed filing and AI spending returned before the Fed decision. The dollar rose to 161.24 yen from 160.75 (AP).",
+   "tickers": [
+    "TOELY",
+    "SONY"
+   ],
+   "bullish": [],
+   "bearish": [
+    "TOELY"
+   ],
+   "for_you": "No Japan chip trades. A yen past 161 raises the odds of intervention or a Bank of Japan hike on Dec 18, which can move the yen and Japanese exporters fast. No action."
   }
  ],
  "sources": [
