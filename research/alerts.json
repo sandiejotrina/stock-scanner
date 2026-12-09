@@ -1,65 +1,5 @@
 [
   {
-    "ticker": "AMGN",
-    "level": 485.99,
-    "kind": "trigger",
-    "set": "2026-12-07"
-  },
-  {
-    "ticker": "AMGN",
-    "level": 459.42,
-    "kind": "void",
-    "set": "2026-12-07"
-  },
-  {
-    "ticker": "CCEP",
-    "level": 121.11,
-    "kind": "trigger",
-    "set": "2026-12-07"
-  },
-  {
-    "ticker": "CCEP",
-    "level": 116.53,
-    "kind": "void",
-    "set": "2026-12-07"
-  },
-  {
-    "ticker": "CPAY",
-    "level": 466.23,
-    "kind": "trigger",
-    "set": "2026-12-07"
-  },
-  {
-    "ticker": "CPAY",
-    "level": 428.9,
-    "kind": "void",
-    "set": "2026-12-07"
-  },
-  {
-    "ticker": "PHG",
-    "level": 30.19,
-    "kind": "trigger",
-    "set": "2026-12-07"
-  },
-  {
-    "ticker": "PHG",
-    "level": 28.75,
-    "kind": "void",
-    "set": "2026-12-07"
-  },
-  {
-    "ticker": "SIRI",
-    "level": 33.62,
-    "kind": "trigger",
-    "set": "2026-12-07"
-  },
-  {
-    "ticker": "SIRI",
-    "level": 31.77,
-    "kind": "void",
-    "set": "2026-12-07"
-  },
-  {
     "ticker": "OKTA",
     "level": 228.72,
     "kind": "turning",
@@ -190,5 +130,65 @@
     "level": 45.74,
     "kind": "range_down",
     "set": "2026-12-07"
+  },
+  {
+    "ticker": "MAR",
+    "level": 432.56,
+    "kind": "trigger",
+    "set": "2026-12-08"
+  },
+  {
+    "ticker": "MAR",
+    "level": 416.71,
+    "kind": "void",
+    "set": "2026-12-08"
+  },
+  {
+    "ticker": "PDD",
+    "level": 89.2,
+    "kind": "trigger",
+    "set": "2026-12-08"
+  },
+  {
+    "ticker": "PDD",
+    "level": 82.47,
+    "kind": "void",
+    "set": "2026-12-08"
+  },
+  {
+    "ticker": "CCEP",
+    "level": 122.61,
+    "kind": "trigger",
+    "set": "2026-12-08"
+  },
+  {
+    "ticker": "CCEP",
+    "level": 117.93,
+    "kind": "void",
+    "set": "2026-12-08"
+  },
+  {
+    "ticker": "HSY",
+    "level": 183.98,
+    "kind": "trigger",
+    "set": "2026-12-08"
+  },
+  {
+    "ticker": "HSY",
+    "level": 173.31,
+    "kind": "void",
+    "set": "2026-12-08"
+  },
+  {
+    "ticker": "RDY",
+    "level": 15.71,
+    "kind": "trigger",
+    "set": "2026-12-08"
+  },
+  {
+    "ticker": "RDY",
+    "level": 15.09,
+    "kind": "void",
+    "set": "2026-12-08"
   }
 ]
