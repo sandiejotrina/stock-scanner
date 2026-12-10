@@ -1,7 +1,7 @@
 {
  "id": "ai-compute",
  "name": "AI compute: NVIDIA's supply chain",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "thesis": "NVIDIA is still growing faster than its suppliers can add capacity: Q2 FY27 revenue was $96.2B (+106% y/y) with a $108B Q3 guide, and the Big 4 hyperscalers plan roughly $725B+ of 2026 capex with 2027 modeled above $1T. The money that flows through NVIDIA is now being captured by whoever owns the scarcest input, which in late 2026 is HBM and DRAM, CoWoS and substrates (ABF film, T-glass), lasers and fiber, and above all electric power (gas turbines, transformers, switchgear). The best risk/reward picks and shovels are chokepoint suppliers with pricing power and multiyear contracts (SK hynix, Micron, TSMC, ASML, Advantest, Amphenol, Credo, Lumentum, Corning, GE Vernova, Vertiv) rather than thin-margin assemblers. The Rubin transition (100% liquid cooled, HBM4, M9 boards, 1.6T optics) and Kyber (600 kW racks on 800V DC) raise content per rack for cooling, power, optics and boards, but Rubin's mainstream ramp may slip into 2027 on HBM. The main threats are a capex pause, custom ASICs (TPU, Trainium) taking share, and Taiwan concentration.",
  "anchor": {
   "ticker": "NVDA",
@@ -1585,6 +1585,26 @@
   {
    "title": "Yahoo Finance (Stocktwits): Nvidia 10-Q delay, some board members seek more time ahead of Wednesday deadline (Dec 7, 2026)",
    "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-delay-board-052603867.html"
+  },
+  {
+   "title": "SEC 8-K Exhibit 99.1: Broadcom fourth quarter and fiscal 2026 results (Dec 9, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm"
+  },
+  {
+   "title": "Investing.com: Earnings call transcript, Broadcom tops Q4 2026 forecasts, lifts AI outlook",
+   "url": "https://za.investing.com/news/stock-market-news/earnings-call-transcript-broadcom-tops-q4-2026-forecasts-lifts-ai-outlook-93CH-4620757"
+  },
+  {
+   "title": "Investing.com: Nvidia shares muted after delayed 10-Q filing warns of material fines (Dec 10, 2026)",
+   "url": "https://www.investing.com/news/stock-market-news/nvidia-files-delayed-10q-ceo-jensen-huangs-base-salary-reduced-to-1-5077580"
+  },
+  {
+   "title": "SEC: NVIDIA Form 10-Q for the quarter ended Oct 25, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
+  },
+  {
+   "title": "StockAnalysis: Nscale pauses Anthropic data center in West Virginia, expects financing in Q1 2027 (Dec 10, 2026)",
+   "url": "https://stockanalysis.com/news/nscale-pauses-anthropic-data-center-west-virginia/"
   }
  ],
  "changes": [
@@ -2537,6 +2557,36 @@
    ],
    "bearish": [],
    "for_you": "A buyer paid about 31% over market for cooling, which says cooling capacity for AI racks is scarce and valued. MOD is now a deal stock: no swing or put on it. VRT, NVT, TT and JCI are the listed cooling names left; the deal is a reason to check their charts, not a buy. Left out of both lists because a takeover price for one does not change their own numbers."
+  },
+  {
+   "date": "2026-12-10",
+   "what": "Broadcom beat on Dec 9: fiscal Q4 revenue $35.44 billion, up 97%, with AI chip revenue of $22.3 billion, up 245%. It guided Q1 to about $38.7 billion with $26.0 billion from AI chips, and raised its fiscal 2027 AI outlook to $125 billion from $115 billion (SEC 8-K; earnings call via Investing.com). It also said wafers, memory and substrates stay tight, gross margin slips to about 71% as memory content rises, and it has extended vendor financing to two customers. Nvidia filed its late 10-Q on Dec 9 with material weaknesses in internal controls, possible material fines over Taiwan deliveries and export rules, and a warning that neocloud customers face financing delays (Investing.com). AVGO closed 316.37 and traded near 321.64 before the open on Dec 10; MU rose 11.11% to 739.08 on Dec 9 (Massive; Unusual Whales).",
+   "tickers": [
+    "AVGO",
+    "NVDA",
+    "MU"
+   ],
+   "bullish": [
+    "AVGO",
+    "MU"
+   ],
+   "bearish": [],
+   "for_you": "The chip bellwether cleared its bar, and the scarce inputs it names (memory, substrates) are the chokepoints on this map. No chip swings or puts while the gate is red. NVDA is left out of both lists: the filing removed the deadline risk but added fines and lawsuits."
+  },
+  {
+   "date": "2026-12-10",
+   "what": "Nscale paused construction of its Monarch Compute Campus in West Virginia, built to serve Anthropic, until project financing closes, which it expects in Q1 2027. Anthropic's contract is about $45 billion over six years and it can exit if capacity is late; finishing the campus needs at least $30 billion. Talks on an Nvidia guarantee for a bridge loan took longer than expected, Nscale postponed its IPO and dropped its $1.65 billion Anyscale deal (StockAnalysis, citing Bloomberg and the company statement, Dec 9 to 10).",
+   "tickers": [
+    "NVDA",
+    "CRWV",
+    "NBIS"
+   ],
+   "bullish": [],
+   "bearish": [
+    "CRWV",
+    "NBIS"
+   ],
+   "for_you": "The weak link in AI spending is now financing for the smaller builders, not chip demand. Neoclouds that borrow to build (CRWV, NBIS) carry that risk most. No action; watch whether other neocloud projects slip."
   }
  ]
 }

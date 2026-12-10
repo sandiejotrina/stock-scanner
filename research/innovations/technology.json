@@ -1,7 +1,7 @@
 {
  "id": "technology",
  "industry": "Technology",
- "updated": "2026-12-02",
+ "updated": "2026-12-10",
  "summary": "Most new tech money is still AI infrastructure, and the floor is still rising: Meta narrowed 2026 capex to $135 to $145 billion and TSMC guided Q4 revenue to $52.3 to $54.3 billion. What changed in October is how it is paid for: Meta had negative free cash flow in Q3 and is creating a non voting share class to raise money, and every AI report on Oct 21 was sold. The fastest growth is still in inference chips (Broadcom AI chip revenue up 221% y/y) and in parts that are sold out, namely advanced packaging and optics (Nokia AI and cloud sales up 123%). Quantum computing runs on government and equity money (IonQ raised about $2 billion in October), but revenue is still small. Edge AI devices ship in volume (AI PCs are over half of 2026 PC shipments) yet people rarely use the on-device AI.",
  "innovations": [
   {
@@ -32,8 +32,8 @@
    ],
    "bottleneck": "TSMC leading-edge wafers and CoWoS packaging plus HBM memory. TSMC, SK hynix, Samsung and Micron control them, and NVIDIA booked about 60% of 2026 CoWoS.",
    "next_milestone": {
-    "event": "Broadcom Q4 fiscal 2026 report and AI revenue guide (Dec 9), after Marvell's Dec 1 report was sold despite a higher outlook",
-    "timing": "Dec 9, 2026"
+    "event": "Broadcom fiscal Q1 2027 report: AI chip revenue against its $26.0 billion guide, and whether gross margin holds near 71%",
+    "timing": "March 2027 (date not set)"
    },
    "thesis_broken_if": "Hyperscaler 2027 capex guides come in flat or down while token prices keep falling, which would mean usage is not growing fast enough to pay for the chips.",
    "stocks": [
@@ -165,6 +165,10 @@
     {
      "title": "Meta Q3 2026 earnings release (Form 8-K exhibit, SEC, Oct 21, 2026)",
      "url": "https://www.sec.gov/Archives/edgar/data/0001326801/000162828026066700/meta-09302026xexhibit991.htm"
+    },
+    {
+     "title": "SEC 8-K Exhibit 99.1: Broadcom fourth quarter and fiscal 2026 results (Dec 9, 2026)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm"
     }
    ]
   },
@@ -894,6 +898,21 @@
    ],
    "bearish": [],
    "for_you": "No action. IBM has no buy verdict here. Watch whether outside researchers confirm or beat the claims with classical computers by year end."
+  },
+  {
+   "date": "2026-12-10",
+   "innovation": "ai-inference-chips",
+   "what": "Broadcom's custom AI chip and networking revenue was $22.3 billion in fiscal Q4, up 245%, and it guided $26.0 billion for Q1 and raised its fiscal 2027 AI outlook to $125 billion from $115 billion. It works with five US frontier model builders and said supply of wafers, memory and substrates is tight (SEC 8-K; earnings call via Investing.com). Custom chips keep gaining real revenue, so the stage stays early adoption with stronger evidence.",
+   "tickers": [
+    "AVGO",
+    "MU"
+   ],
+   "bullish": [
+    "AVGO",
+    "MU"
+   ],
+   "bearish": [],
+   "for_you": "No action while the gate is red. AVGO is the main listed custom chip name; a close back over its pre-report range on heavy volume would be the first sign the chip group is turning."
   }
  ],
  "sources": [
@@ -924,6 +943,10 @@
   {
    "title": "Yahoo Finance: Marvell shares fall 7% as Lumentum acquisition concerns overshadow record revenue",
    "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-shares-fall-7-lumentum-114716596.html"
+  },
+  {
+   "title": "Investing.com: Earnings call transcript, Broadcom tops Q4 2026 forecasts, lifts AI outlook",
+   "url": "https://za.investing.com/news/stock-market-news/earnings-call-transcript-broadcom-tops-q4-2026-forecasts-lifts-ai-outlook-93CH-4620757"
   }
  ]
 }

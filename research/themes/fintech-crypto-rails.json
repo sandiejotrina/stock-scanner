@@ -1,7 +1,7 @@
 {
   "id": "fintech-crypto-rails",
   "name": "Fintech and Crypto Rails: Stablecoins, Tokenization, Exchanges",
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "thesis": "The GENIUS Act (signed July 18, 2025) made dollar stablecoins a regulated payment instrument backed by cash and short Treasuries, so stablecoin issuers are now large, rate sensitive buyers of T-bills, and banks, card networks and fintechs have a legal path to issue or settle in tokens. Implementation is arriving in 2026: Treasury's first interim final rule (Sep 30, 2026) set a $10 billion line above which issuers cannot use state regulation, and the OCC has said it will finalize its rule by November 2026. The broader market structure bill (CLARITY) failed a Senate cloture vote 49 to 50 on Sep 15, 2026, so exchange and token rules stay with the agencies for now. The money flows to whoever controls distribution and reserves (Tether, Circle and its distributor Coinbase), to incumbents that bought or built stablecoin rails (Mastercard closed BVNK, Visa settles in USDC), and to custodians. Higher for longer short rates help issuers. The losers are high fee rails (remittances still average 6.36% to send $200) and, more slowly, card interchange. Bitcoin treasury companies are a leveraged, reflexive side bet whose premiums can collapse when bitcoin stalls.",
   "money_source": "Stablecoin issuers earn interest on reserves (mostly T-bills and repo), so revenue scales with float times short rates. DefiLlama showed about $312 billion of dollar stablecoins on Oct 5, 2026, with USDT about $184 billion and USDC about $74 billion. Circle earned $668 million of reserve income in Q2 2026, 95% of its $701 million revenue. The Fed raised rates to 3.75% to 4.00% on Sep 16, 2026, which lifts reserve income. Bitcoin treasury companies are the other big inflow: Strategy held 848,000 BTC as of Oct 4, 2026, bought at an average of about $75,441. Banks and payment companies are spending on tokenized deposits and stablecoin settlement: JPMorgan's JPMD runs on Base, Visa's stablecoin settlement passed a $20 billion annualized run rate (September 2026), and Mastercard paid up to $1.8 billion for BVNK (closed Aug 3, 2026).",
   "anchor": {
@@ -821,6 +821,10 @@
     {
       "title": "SEC EDGAR Form 4 filings, Galaxy Digital (GLXY)",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=GLXY&type=4&dateb=&count=10"
+    },
+    {
+      "title": "Yahoo Finance: Stock market today, Dec 9, 2026: Fed hikes, signals more in 2027",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html"
     }
   ],
   "verified": true,
@@ -1154,6 +1158,22 @@
       ],
       "bearish": [],
       "for_you": "The CEO keeps buying lower, which is a real signal, but the stock keeps falling with bitcoin. Watch only: no buy point, and no crypto puts while the gate is red."
+    },
+    {
+      "date": "2026-12-10",
+      "what": "Crypto names jumped on Dec 9 as bitcoin climbed back to about $50,000 for the first time since last week's selloff (Yahoo Finance). GLXY rose 8.99% to 10.79 on 12.6 million shares, COIN 8.84% to 107.39 and MSTR 8.85% to 70.10 (Massive). GLXY now trades above the 9.89 price CEO Michael Novogratz paid on Dec 8.",
+      "tickers": [
+        "GLXY",
+        "COIN",
+        "MSTR"
+      ],
+      "bullish": [
+        "GLXY",
+        "COIN",
+        "MSTR"
+      ],
+      "bearish": [],
+      "for_you": "One strong day is not a base. GLXY still has no buy point; watch for a higher low over 10 with volume. No crypto puts while the gate is red."
     }
   ]
 }

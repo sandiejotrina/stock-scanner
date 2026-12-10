@@ -1,0 +1,599 @@
+{
+  "date": "2026-12-10",
+  "headline": "The Fed hiked and Broadcom beat, but a $45 billion AI data center for Anthropic paused for lack of financing, and futures fell before a softer core CPI print.",
+  "gate": {
+    "color": "red",
+    "text": "Correction. No new swings and no new puts. Long term buys only in small pieces at buy points.",
+    "agree": "yes. SPY closed 724.75 Wednesday, up 0.05%, after a 714.55 low on the Fed's rate hike. Volume rose (46.6M against 33.8M shares) but the gain was far short of 1.2%, so day 12 of the rally attempt is not a follow through day. QQQ rose 0.61% to 653.69, also short. SPY is under its 50 day (751.28) and 200 day (735.21); QQQ is under its 50 day (692.87) and 200 day (685.88). SPY is 7.0% under its 779.09 high and QQQ 13.9% under 759.66; the 11.5% and 19.9% in the gate are the deepest drops, to the Nov 20 low. Futures were lower after the CPI report (SPY 717.41, down 1.0%; QQQ 645.30, down 1.3%)."
+  },
+  "trade_cards": [
+    {
+      "ticker": "BLK",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "BlackRock passes all 5 quality checks: revenue up 19.1%, earnings up 25.4%, about 17.5x forward earnings. It sits at the 1135.02 buy point (its 50 day, 1140.55). Fair value 1859 leans on that earnings growth, so treat it as generous. Premarket it traded 1127.93, under the buy point. Take a small first piece only on a close back over 1135. Stop 978.78.",
+      "chart_read": "Wednesday: 1131.91 open, 1151.30 high, 1124.20 low, 1139.51 close, up 0.4% on 0.87x volume. Closed just under the 50 day, in the middle of the range. Source: TradingView daily bars.",
+      "earnings": "2027-01-14",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "APD",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "Air Products makes industrial gases. Revenue grew 12.3% at about 20x forward earnings, but free cash flow is negative and debt is about 1.1x equity, so it passes 3 of 5 checks. The earnings growth figure (over 13,000%) is a rebound off a write down year, not real growth. Fair value 344. At the 303.87 buy point; premarket 305.00. A small piece only if it holds 303.87 at the close. Stop 277.81.",
+      "chart_read": "Wednesday: 310.55 open, 313.21 high, 306.64 low, 309.02 close, down 0.5% on 0.83x volume. Over its 50 day (303.91) and 200 day (295.20). Source: TradingView daily bars.",
+      "earnings": "2027-01-29",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "HP",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Pass",
+      "why": "Helmerich and Payne drills oil and gas wells. Operating margin is 4% and it trades at 36.16, over its 34.52 fair value. It sits under its 50 day (37.35) and 200 day (37.57). At a buy point, but not a buy.",
+      "chart_read": "Wednesday: 35.64 open, 36.73 high, 35.44 low, 36.16 close, up 1.5% on 0.55x volume, thin. Source: TradingView daily bars.",
+      "earnings": "2027-02-03",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "ICE",
+      "setup": "Base breakout",
+      "tier": "act",
+      "decision": "Pass",
+      "why": "The gate is red: no new swings. Up 1.7% to 184.09 on 1.49x volume. Buy range to 190.85. Premarket 184.00, holding. Trigger 181.76, stop 175.23.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "BLK",
+      "setup": "Pullback to support",
+      "tier": "act",
+      "decision": "Pass",
+      "why": "The gate is red: no new swings. Up 0.4% to 1139.51 on 0.87x volume, quiet. Premarket 1127.93, back under the trigger. Trigger 1136.52, stop 1073.14.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "LYFT",
+      "setup": "Shakeout reclaim",
+      "tier": "act",
+      "decision": "Pass",
+      "why": "The gate is red: no new swings. Up 2.3% to 15.76 on 1.23x volume after undercutting 15.65. Premarket 15.60, under it again. Trigger 15.65, stop 13.92.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "BEN",
+      "setup": "Pullback to support",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 33.85, stop 31.79. Close 33.83, in the zone with volume drying up. It counts only on a close over the trigger on 1.5x volume once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "SONY",
+      "setup": "Pullback to support",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 26.03, stop 24.72. Close 26.00, in the zone. Premarket 25.50. It counts only on a close over the trigger on 1.5x volume once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "LYV",
+      "setup": "Base breakout",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 193.93, stop 185.07. Close 193.55, 0.2% under. It counts only on a close over the trigger on 1.5x volume once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "RL",
+      "setup": "Pullback to support",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 392.59, stop 367.3. Close 391.92, in the zone on heavy selling volume. It counts only on a close over the trigger on 1.5x volume once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "CME",
+      "setup": "Base breakout",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 324.49, stop 313.23. Close 323.36, 0.3% under. It counts only on a close over the trigger on 1.5x volume once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    }
+  ],
+  "summary": "Wednesday Dec 9 ended almost flat after a hike: SPY rose 0.05% to 724.75 and QQQ 0.61% to 653.69, on more volume than Tuesday (46.6 million SPY shares against 33.8 million; Massive). The Fed raised rates a quarter point to 4% to 4.25% in a 12 to 0 vote and its projections show two more hikes in 2027 (Yahoo Finance). Broadcom beat and raised its fiscal 2027 AI outlook to $125 billion, and Nvidia filed its late 10-Q on deadline day with material weaknesses in its controls (SEC; Investing.com). Overnight, Nscale paused its West Virginia campus for Anthropic until financing closes, and S&P 500 futures fell about 0.7% (StockAnalysis; AP). November core CPI rose 0.2%, under the 0.3% forecast, with headline down 0.1% as expected; SPY still traded at 718.83 at 8:35am ET, 0.82% under Wednesday's close (Unusual Whales). The gate stays red.",
+  "regime": {
+    "stance": "risk off",
+    "why": "Risk off. Wednesday's close was flat after a hike and new projections for two more in 2027, and QQQ is still under its 50 day (692.87) and 200 day (685.01) with no follow through day (Massive; dashboard). Futures fell before a cooler core CPI on an AI financing scare, though the 10 year eased to about 4.95% (PreMarket Daily).",
+    "levels": [
+      {
+        "name": "S&P 500 ETF (SPY) $",
+        "value": 724.75,
+        "change_1w": "-1.93% vs 739.05 on Dec 1; +0.05% Dec 9 on 46.6M shares vs 33.8M Dec 8 (Massive)",
+        "as_of": "2026-12-09 close"
+      },
+      {
+        "name": "Nasdaq 100 ETF (QQQ) $",
+        "value": 653.69,
+        "change_1w": "-2.44% vs 670.01 on Dec 1; +0.61% Dec 9 on 44.8M shares vs 33.1M (Massive)",
+        "as_of": "2026-12-09 close"
+      },
+      {
+        "name": "SPY after CPI $",
+        "value": 718.83,
+        "change_1w": "-0.82% vs the Dec 9 close at 8:35am ET (Unusual Whales)",
+        "as_of": "2026-12-10 premarket"
+      },
+      {
+        "name": "S&P 500 futures",
+        "value": 7221,
+        "change_1w": "down 43 points before CPI; Nasdaq 100 futures 26,584, down 300 (PreMarket Daily)",
+        "as_of": "2026-12-10 premarket"
+      },
+      {
+        "name": "Fed funds target, top of range %",
+        "value": 4.25,
+        "change_1w": "raised a quarter point Dec 9, 12 to 0 vote (Yahoo Finance)",
+        "as_of": "2026-12-09"
+      },
+      {
+        "name": "CPI, year over year %",
+        "value": 3.7,
+        "change_1w": "Nov headline -0.1% on the month, as forecast; core +0.2% vs 0.3% forecast, 2.9% a year (Unusual Whales)",
+        "as_of": "2026-12-10"
+      },
+      {
+        "name": "10 year Treasury yield %",
+        "value": 4.947,
+        "change_1w": "5.01% on Dec 8; fell 4 bp to 4.96% on Dec 9 (Yahoo Finance; PreMarket Daily)",
+        "as_of": "2026-12-10 before CPI"
+      },
+      {
+        "name": "Brent crude $",
+        "value": 89.93,
+        "change_1w": "+0.2%; WTI $82.10 (AP)",
+        "as_of": "2026-12-10 morning"
+      },
+      {
+        "name": "VIX",
+        "value": 20.73,
+        "change_1w": "21.83 on Dec 8 (dashboard; PreMarket Daily)",
+        "as_of": "2026-12-09 close"
+      },
+      {
+        "name": "Nikkei 225",
+        "value": 59814.04,
+        "change_1w": "+0.8% on the day (AP)",
+        "as_of": "2026-12-10"
+      },
+      {
+        "name": "KOSPI",
+        "value": 5351.09,
+        "change_1w": "+1.7% on the day; SK Hynix +3.2%, Samsung +2.5% (AP)",
+        "as_of": "2026-12-10"
+      },
+      {
+        "name": "Yen per US dollar",
+        "value": 161.1,
+        "change_1w": "161.06 the day before (AP)",
+        "as_of": "2026-12-10 morning"
+      }
+    ]
+  },
+  "signals": [
+    {
+      "title": "The Fed hikes and signals two more; core CPI comes in cooler",
+      "is_new": false,
+      "since_yesterday": "The Fed hiked a quarter point in a 12 to 0 vote and projected two more hikes in 2027. November core CPI then rose 0.2%, under the 0.3% forecast.",
+      "category": "Macro",
+      "what_happened": "The Fed raised its target to 4% to 4.25% on Dec 9, with no dissents, and its projections show at least two more hikes in 2027 (Yahoo Finance; CNBC). Warsh said the committee \"will deliver price stability.\" Stocks fell about 0.9% after the projections, then recovered: SPY closed up 0.05% at 724.75 and QQQ up 0.61% at 653.69 (Yahoo Finance; Massive). The 10 year fell 4 basis points to 4.96% on the day (Yahoo Finance). On Dec 10, November CPI fell 0.1% on the month, as forecast, and rose 3.7% from a year ago. Core rose 0.2% against a 0.3% forecast (0.245% unrounded, after 0.296% in October) and 2.9% from a year ago. Gasoline fell 8.6% and shelter rose 0.4% (Unusual Whales; Agentic Tribune). Prediction market odds of a January hike were 68% after the print (Polymarket via Unusual Whales).",
+      "so_what": "The hike was fully expected; the news is the path. Two more hikes priced for 2027 keeps pressure on the most richly valued stocks. A cooler core print is the first small sign the hikes are working, and long yields fell after a hike, which is unusual and says bond buyers see slower growth ahead (existing home sales hit their lowest rate since July 2010, Yahoo Finance). What would make this wrong: services inflation. Supercore rose 0.445% on the month, so one soft core reading does not end the hiking cycle.",
+      "for_you": "The gate stays red: no new swings and no new puts, even with three swing triggers that closed over their levels on Dec 9. A cooler CPI does not count as a follow through day; that needs a strong up close on higher volume. If you sell puts, wait for the gate.",
+      "beneficiaries": [],
+      "hurt": [],
+      "timeframe": "weeks",
+      "confidence": "high",
+      "sources": [
+        {
+          "title": "Yahoo Finance: Stock market today, Dec 9, 2026: Fed hikes rates, signals more in 2027",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html"
+        },
+        {
+          "title": "CNBC: Fed interest rate decision December 2026, live updates",
+          "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+        },
+        {
+          "title": "Unusual Whales: November CPI dips 0.1% as forecast; core rises 0.2%, below forecast (Dec 10, 2026)",
+          "url": "https://unusualwhales.com/news/cpi-report-live-updates-november-2026"
+        },
+        {
+          "title": "Agentic Tribune: US consumer prices dip in November as gasoline falls; core inflation still rises (Dec 10, 2026)",
+          "url": "https://agentictribune.com/article/20261210-u-s-consumer-prices-dip-in-november-as-gasoline-falls-core-inflation-still-rises"
+        },
+        {
+          "title": "Massive daily bars and grouped daily (SPY, QQQ, ICE, BLK, LYFT, AVGO, NVDA, MU, ADBE, CRWV, NBIS, AVTR, BHVN, NE, GLXY), Dec 1 to Dec 9, 2026",
+          "url": "https://massive.com"
+        }
+      ]
+    },
+    {
+      "title": "Broadcom clears the bar and raises its AI outlook, but says inputs are tight",
+      "is_new": false,
+      "since_yesterday": "Broadcom reported: revenue $35.44 billion, up 97%, and its fiscal 2027 AI outlook rose to $125 billion from $115 billion. The stock traded up 1.7% before the open.",
+      "category": "Earnings",
+      "what_happened": "Broadcom's fiscal Q4 revenue was $35.44 billion, up 97%, and adjusted EPS was $3.91 against $3.83 expected. AI chip revenue was $22.3 billion, up 245%. It guided Q1 revenue to about $38.7 billion against a $36.98 billion consensus, with $26.0 billion from AI chips, raised the dividend 11% to $0.72 and approved a $20 billion buyback (SEC 8-K; Yahoo Finance). On the call it raised its fiscal 2027 AI outlook to $125 billion from $115 billion, guided gross margin to about 71% from 73% as memory content rises, said wafers, memory and substrates stay tight, and said it has extended vendor financing to two customers (Investing.com). AVGO closed 316.37 on Dec 9, traded as high as 329.85 after hours, and was 321.64 at 7:44am ET, up 1.7%, a smaller move than the 7.5% options priced (Investing.com; Unusual Whales). Micron rose 11.11% to 739.08 on Dec 9 on twice Tuesday's volume as a CHIPS Act limit on buybacks expired (Massive; Yahoo Finance).",
+      "so_what": "Demand for custom AI chips is not the problem. Who gets paid next: the makers of what Broadcom says is short, memory and substrates, which is why Micron and the memory layer of the AI map hold up. The cost shows in Broadcom's own margin: more memory per chip means a lower gross margin. The fading after hours gain says buyers want proof the money behind the orders is real, which ties to Nscale below. What would make this wrong: a customer cuts its 2027 order.",
+      "for_you": "No chip swings and no chip puts while the gate is red. Swings in AVGO: a close back over the after hours high of 329.85 on 1.5x normal volume would be the first sign the chip group is turning; until then, watch. MU is extended after an 11% day; do not chase it.",
+      "beneficiaries": [
+        "AVGO",
+        "MU"
+      ],
+      "hurt": [],
+      "timeframe": "weeks",
+      "confidence": "high",
+      "sources": [
+        {
+          "title": "SEC 8-K Exhibit 99.1: Broadcom fourth quarter and fiscal 2026 results (Dec 9, 2026)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm"
+        },
+        {
+          "title": "Investing.com: Earnings call transcript, Broadcom tops Q4 2026 forecasts, lifts AI outlook",
+          "url": "https://za.investing.com/news/stock-market-news/earnings-call-transcript-broadcom-tops-q4-2026-forecasts-lifts-ai-outlook-93CH-4620757"
+        },
+        {
+          "title": "Yahoo Finance (Investing.com): Broadcom surges as AI chip growth drives stronger than expected outlook (Dec 9, 2026)",
+          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-surges-ai-chip-growth-215220244.html"
+        },
+        {
+          "title": "Unusual Whales: Premarket brief, stock funds slip before the bell; Adobe falls 5.6% (Dec 10, 2026)",
+          "url": "https://unusualwhales.com/news/premarket-brief-stocks-futures-adobe-ciena-2026-12-10"
+        },
+        {
+          "title": "Yahoo Finance: Stock market today, Dec 9, 2026: Fed hikes rates, signals more in 2027",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html"
+        },
+        {
+          "title": "Massive daily bars and grouped daily (SPY, QQQ, ICE, BLK, LYFT, AVGO, NVDA, MU, ADBE, CRWV, NBIS, AVTR, BHVN, NE, GLXY), Dec 1 to Dec 9, 2026",
+          "url": "https://massive.com"
+        }
+      ]
+    },
+    {
+      "title": "Nscale pauses a $45 billion Anthropic data center for lack of financing",
+      "is_new": true,
+      "category": "AI",
+      "what_happened": "Nscale said on Dec 9 it is pausing work on its Monarch Compute Campus in West Virginia, built to serve Anthropic, until project financing closes, which it expects in Q1 2027. Anthropic's contract is about $45 billion over six years and it can walk away if the capacity is late. Finishing the campus needs at least $30 billion. Nscale's talks with Nvidia, an investor, over a guarantee for a bridge loan took longer than expected; it also postponed its IPO and dropped a $1.65 billion deal for Anyscale (StockAnalysis, citing Bloomberg and the company's statement). The same day Nvidia filed its late 10-Q, which warns that AI neocloud providers face financing delays and reports material weaknesses in its internal controls, possible material fines over Taiwan deliveries and export rules, and several securities lawsuits (SEC; Investing.com). NVDA rose 2.28% to 132.82 on Dec 9 and was about flat before the open; CRWV rose 4.61% and NBIS 8.19% on Dec 9, before the Nscale news spread (Massive; Investing.com). Futures fell about 0.7% overnight (AP).",
+      "so_what": "Who pays for the AI build is changing. The big cloud companies pay from cash flow, but the smaller builders borrow, and now their lenders want guarantees from the chip makers. Nvidia is asked to backstop a customer's loan and Broadcom already finances two customers. That is vendor financing, which inflates sales while credit is easy and hurts when it is not. What becomes scarce is not chips but cheap money for the builders. Second order: power and cooling suppliers to these projects can see orders slip. What would make this wrong: the financing closes in Q1 as Nscale says and Anthropic shifts the work to another builder, so total demand does not fall.",
+      "for_you": "No action, and a reason to keep the gate's caution on AI names. Swings in CRWV or NBIS: avoid while their financing peers stall. If you sell puts, no puts on neocloud or AI chip names while the gate is red. Watch for other neocloud projects to slip.",
+      "beneficiaries": [],
+      "hurt": [
+        "NVDA",
+        "CRWV",
+        "NBIS"
+      ],
+      "timeframe": "months",
+      "confidence": "medium",
+      "sources": [
+        {
+          "title": "StockAnalysis: Nscale pauses Anthropic data center in West Virginia, expects financing in Q1 2027 (Dec 10, 2026)",
+          "url": "https://stockanalysis.com/news/nscale-pauses-anthropic-data-center-west-virginia/"
+        },
+        {
+          "title": "Bloomberg: Nscale pauses construction of a major data center for Anthropic (Dec 9, 2026)",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic"
+        },
+        {
+          "title": "SEC: NVIDIA Form 10-Q for the quarter ended Oct 25, 2026 (filed Dec 9, 2026)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
+        },
+        {
+          "title": "Investing.com: Nvidia shares muted after delayed 10-Q filing warns of material fines (Dec 10, 2026)",
+          "url": "https://www.investing.com/news/stock-market-news/nvidia-files-delayed-10q-ceo-jensen-huangs-base-salary-reduced-to-1-5077580"
+        },
+        {
+          "title": "AP via BNN Bloomberg: US futures sink and global stocks are mixed after the Fed hikes rates (Dec 10, 2026, 6:28am ET)",
+          "url": "https://www.bnnbloomberg.ca/markets/2026/12/10/us-futures-sink-and-global-stocks-are-mixed-after-the-fed-hikes-rates/"
+        },
+        {
+          "title": "Massive daily bars and grouped daily (SPY, QQQ, ICE, BLK, LYFT, AVGO, NVDA, MU, ADBE, CRWV, NBIS, AVTR, BHVN, NE, GLXY), Dec 1 to Dec 9, 2026",
+          "url": "https://massive.com"
+        }
+      ]
+    }
+  ],
+  "smart_money": [
+    {
+      "who": "Avantor (AVTR) directors Sanjeev Mehra and Gregory Lucier",
+      "what": "Mehra bought about $2.82 million at 14.11 on Dec 8, raising his stake about 39%, and Lucier bought $142,500 at 14.25 the same day (dashboard, SEC Form 4). AVTR fell 4.26% to 13.71 on Dec 9, under both prices (Massive).",
+      "when": "traded 2026-12-08, filed 2026-12-09 (1 day old)",
+      "why_it_matters": "Two directors buying the same day is a small cluster, the kind with the best research record. Avantor sells lab and bioprocess supplies to drug makers and hospitals. It is not on the dashboard lists and has no buy point: watch for a higher low.",
+      "source": {
+        "title": "SEC EDGAR Form 4 filings, Avantor (AVTR)",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AVTR&type=4&dateb=&count=10"
+      }
+    },
+    {
+      "who": "Biohaven (BHVN) director John Yetimoglu",
+      "what": "Bought about $10.97 million more at 14.62 on Dec 8, his third buy in three trading days, about $18.3 million in all since Dec 4 (dashboard, SEC Form 4). BHVN closed 14.72 on Dec 9 (Massive).",
+      "when": "traded 2026-12-08, filed 2026-12-09 (1 day old)",
+      "why_it_matters": "New since yesterday: the buying more than doubled in size. It is still one director, not a cluster, in a biotech with binary pipeline risk. No buy point: watch only.",
+      "source": {
+        "title": "SEC EDGAR Form 4 filings, Biohaven (BHVN)",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=BHVN&type=4&dateb=&count=10"
+      }
+    },
+    {
+      "who": "Noble Corp (NE) 10% owner APMH Invest A/S",
+      "what": "Bought about $35.9 million at 39.86 on Dec 7, raising its stake about 3% (dashboard, SEC Form 4). NE rose 6.38% to 43.33 on Dec 9 (Massive).",
+      "when": "traded 2026-12-07, filed 2026-12-09 (2 days old)",
+      "why_it_matters": "A large owner adding to an offshore driller with Brent near $90 (AP). A 10% holder is less telling than a CEO buying, and the stock already ran past its price. No buy point checked: watch only.",
+      "source": {
+        "title": "SEC EDGAR Form 4 filings, Noble (NE)",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=NE&type=4&dateb=&count=10"
+      }
+    },
+    {
+      "who": "Congress",
+      "what": "No party leader trades and no buys over $15,000 were filed since Dec 4 (dashboard, House Clerk).",
+      "when": "filings through 2026-12-09",
+      "why_it_matters": "Nothing to follow from Congress this week.",
+      "source": {
+        "title": "House Clerk financial disclosure reports",
+        "url": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+      }
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-10",
+      "event": "Costco reports after the close; Street EPS about $4.89 on about $74.44 billion of revenue (Earnings Whispers via Yahoo Finance), options price about a 2.9% move (Unusual Whales). Jensen Huang gives closed door testimony to lawmakers (Investing.com).",
+      "why_it_matters": "COST is the clean read on the US shopper after a hike. A miss would add to the growth worry that pulled long yields lower."
+    },
+    {
+      "date": "2026-12-11",
+      "event": "Funding runs out at midnight. The House passed a stopgap to March 19, 2027 by 344 to 74 on Dec 9; the Senate's own package failed 45 to 50 and a new vote was postponed, with Iran war funding the sticking point (Pollar).",
+      "why_it_matters": "A lapse would start Dec 12, the fourth shutdown since January 2025. It delays data and contract payments; defense and government services names feel it first."
+    },
+    {
+      "date": "2026-12-15",
+      "event": "Nordson (NDSN) reports (dashboard heads up).",
+      "why_it_matters": "NDSN is on the Turning list: no new swing entry before it and no put that expires after it."
+    },
+    {
+      "date": "2026-12-16",
+      "event": "ICE goes ex dividend, $0.52 a share (StockAnalysis).",
+      "why_it_matters": "ICE closed over its 181.76 trigger on 4.77 million shares, just over the 4.72 million needed (Massive; dashboard), but the gate blocks it. The dividend date matters only if the gate turns and covered calls come into play."
+    }
+  ],
+  "inbox": {
+    "scanned": 25,
+    "kept": 2,
+    "items": [
+      {
+        "priority": "watch",
+        "source": "Bay Area Times, Seeking Alpha and IBD (Dec 9 to 10)",
+        "tickers": [
+          "NVDA"
+        ],
+        "impact": "bearish",
+        "what": "The Fed raised rates by a quarter point on Wednesday and signaled more may come. Stocks fell on the news, then erased the loss by the close. Nvidia filed its delayed 10-Q before the SEC's final deadline.",
+        "action": "Do: nothing new. A rate hike in a correction keeps the gate red. The signals cover what is in the filing."
+      },
+      {
+        "priority": "watch",
+        "source": "TrendSpider scans (Dec 9)",
+        "tickers": [],
+        "impact": "neutral",
+        "what": "The MT Breakout Trigger, MT Swing Setup and MT Put Candidates scans found nothing. The broad Russell 2000 pattern scan found 51 names.",
+        "action": "Do: nothing. Empty Money Trail scans match the red gate. The broad scan is not filtered for volume or the gate."
+      }
+    ],
+    "skipped": "Skipped a Seeking Alpha portfolio alert, Simply Wall St narrative notes, IBD and TrendSpider sales offers, a stock promotion, and personal email. The other market letters previewed CPI and Nvidia, which the signals cover."
+  },
+  "cycle": {
+    "quadrant": "Inflation high but cooling at the margin, growth slowing",
+    "quadrant_why": "Headline CPI is 3.7% a year and core 2.9%, but November core rose only 0.2% and headline fell 0.1% on cheaper gasoline (Unusual Whales). Growth is soft: existing home sales fell to a 3.49 million rate, the lowest since July 2010 (Yahoo Finance).",
+    "short_term_debt_cycle": "Late and tightening. The Fed hiked to 4% to 4.25% and projects two more hikes in 2027 (Yahoo Finance; CNBC). Credit is tightening at the edges: an AI builder cannot close project financing without a chip maker's guarantee (StockAnalysis).",
+    "long_term_debt_cycle": "Late. The 10 year is near 4.95% (PreMarket Daily) and Congress again needs a stopgap to keep the government open past Dec 11 (Pollar).",
+    "big_cycle": "Technology is the strongest force, but its financing is now the weak spot: Broadcom and Nvidia are lending or guaranteeing for customers. External order shows in Nvidia's 10-Q, which flags possible fines over export rules, and in the Iran war funding fight in Congress.",
+    "tailwinds": [
+      "Core inflation cooled: 0.2% in November against a 0.3% forecast",
+      "Broadcom raised its fiscal 2027 AI outlook to $125 billion",
+      "Long yields fell after the hike: the 10 year near 4.95%"
+    ],
+    "headwinds": [
+      "Two more Fed hikes projected for 2027",
+      "Nscale paused a $45 billion Anthropic campus over financing",
+      "Nvidia reported material weaknesses and possible export fines",
+      "Shutdown risk from Dec 12"
+    ],
+    "history": [
+      {
+        "when": "2000 to 2001",
+        "what": "Telecom equipment makers lent to their own customers to keep orders flowing. Lucent committed $5.7 billion of credit to customers, including $2 billion to Winstar, which then went bankrupt.",
+        "lesson": "When suppliers have to finance the buyers, demand is weaker than the order book says. Watch the financing, not only the orders.",
+        "source": {
+          "title": "eWeek: Vendor financing backfires (on Lucent, Cisco and Winstar, 2001)",
+          "url": "https://www.eweek.com/news/vendor-financing-backfires/"
+        }
+      },
+      {
+        "when": "1994 to 1995",
+        "what": "The Fed raised rates seven times, from 3% to 6%. The S&P 500 fell about 1.5% in 1994, then rose about 34% in 1995.",
+        "lesson": "Stocks often bottom before the last hike, so the end point of the projections matters more than one meeting.",
+        "source": {
+          "title": "St. Louis Fed Review: risk management in the 1994 to 1995 tightening (Apr 2025)",
+          "url": "https://www.stlouisfed.org/publications/review/2025/apr/risk-management-monetary-policy-1994-95-fomc-tightening-episode"
+        }
+      }
+    ],
+    "differences": "In 2000 the borrowers were small carriers with weak credit; today's AI demand is led by the largest companies, which pay from cash flow, so vendor financing is a smaller share of the money. In 1994 jobs were growing; now payrolls are shrinking and inflation is higher.",
+    "for_you": "Swings: cash while the gate is red; note how ICE, BLK and LYFT close Thursday and Friday over their triggers. Puts: none while the gate is red. Long term: BLK, APD and HP are at their buy points; buy only in small pieces, and none of them depend on AI financing.",
+    "principle": {
+      "text": "Don't confuse what you wish were true with what is really true.",
+      "applied": "A Broadcom beat and a cooler CPI feel like the turn. The tape says otherwise until an index closes higher on more volume, and Nscale shows the AI money has a weak link."
+    }
+  },
+  "actions": {
+    "swing": "Gate red: no new swings. Three names closed over their triggers on Wednesday, and all are passes while the gate is red: ICE (Base breakout, 184.09 over 181.76 on 1.49x volume, buy range to 190.85, stop 175.23), BLK (Pullback to support, 1139.51 over 1136.52 on quiet 0.87x volume, stop 1073.14) and LYFT (Shakeout reclaim, 15.76 over 15.65 on 1.23x volume, stop 13.92). ICE is the cleanest of the three. Get ready, top 5, all 0.2% to 0.3% under: BEN 33.85, SONY 26.03, LYV 193.93, RL 392.59, CME 324.49. What turns the gate: an index up 1.2% or more on higher volume, while SPY holds 689.81 and QQQ holds 608.45. With futures down 1% after CPI, today is more likely to test the lows than to make that day.",
+    "options": "No new puts while the gate is red. No put that expires after COST reports tonight. Put strikes to have ready for the day the gate allows (zone bottoms; check the live bid then): BLK 1030, APD 292, ICE 175.",
+    "long_term": "The gate allows long term buys in small pieces at buy points. BLK is the best business of the three at its buy point: 5 of 5 quality checks, at its 50 day (1140.55), but premarket 1127.93 puts it under. A first small piece only on a close back over 1135. APD passes 3 of 5 (free cash flow is negative and debt is high); it is at its 50 day (303.87) with fair value 344, so it is a slower, smaller buy. HP is a pass: it trades over its 34.52 fair value with thin margins and sits under its 50 and 200 day."
+  },
+  "sources": [
+    {
+      "title": "Yahoo Finance: Stock market today, Dec 9, 2026: Fed hikes rates, signals more in 2027",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html"
+    },
+    {
+      "title": "CNBC: Fed interest rate decision December 2026, live updates",
+      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+    },
+    {
+      "title": "AP via BNN Bloomberg: US futures sink and global stocks are mixed after the Fed hikes rates (Dec 10, 2026, 6:28am ET)",
+      "url": "https://www.bnnbloomberg.ca/markets/2026/12/10/us-futures-sink-and-global-stocks-are-mixed-after-the-fed-hikes-rates/"
+    },
+    {
+      "title": "Unusual Whales: November CPI dips 0.1% as forecast; core rises 0.2%, below forecast (Dec 10, 2026)",
+      "url": "https://unusualwhales.com/news/cpi-report-live-updates-november-2026"
+    },
+    {
+      "title": "Agentic Tribune: US consumer prices dip in November as gasoline falls; core inflation still rises (Dec 10, 2026)",
+      "url": "https://agentictribune.com/article/20261210-u-s-consumer-prices-dip-in-november-as-gasoline-falls-core-inflation-still-rises"
+    },
+    {
+      "title": "Unusual Whales: Premarket brief, stock funds slip before the bell; Adobe falls 5.6% (Dec 10, 2026)",
+      "url": "https://unusualwhales.com/news/premarket-brief-stocks-futures-adobe-ciena-2026-12-10"
+    },
+    {
+      "title": "PreMarket Daily: S&P 500 futures at 7,221 as November CPI follows Fed hike (Dec 10, 2026)",
+      "url": "https://premarketdaily.com/2026/12/10/sp-500-futures-test-7221-as-cpi-arrives-to-settle-the-fed-debate/"
+    },
+    {
+      "title": "SEC 8-K Exhibit 99.1: Broadcom fourth quarter and fiscal 2026 results (Dec 9, 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm"
+    },
+    {
+      "title": "Investing.com: Earnings call transcript, Broadcom tops Q4 2026 forecasts, lifts AI outlook",
+      "url": "https://za.investing.com/news/stock-market-news/earnings-call-transcript-broadcom-tops-q4-2026-forecasts-lifts-ai-outlook-93CH-4620757"
+    },
+    {
+      "title": "Yahoo Finance (Investing.com): Broadcom surges as AI chip growth drives stronger than expected outlook (Dec 9, 2026)",
+      "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-surges-ai-chip-growth-215220244.html"
+    },
+    {
+      "title": "SEC: NVIDIA Form 10-Q for the quarter ended Oct 25, 2026 (filed Dec 9, 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
+    },
+    {
+      "title": "Investing.com: Nvidia shares muted after delayed 10-Q filing warns of material fines (Dec 10, 2026)",
+      "url": "https://www.investing.com/news/stock-market-news/nvidia-files-delayed-10q-ceo-jensen-huangs-base-salary-reduced-to-1-5077580"
+    },
+    {
+      "title": "StockAnalysis: Nscale pauses Anthropic data center in West Virginia, expects financing in Q1 2027 (Dec 10, 2026)",
+      "url": "https://stockanalysis.com/news/nscale-pauses-anthropic-data-center-west-virginia/"
+    },
+    {
+      "title": "Bloomberg: Nscale pauses construction of a major data center for Anthropic (Dec 9, 2026)",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic"
+    },
+    {
+      "title": "Yahoo Finance: Adobe shares fall after Q4 beat as FY27 outlook disappoints (Dec 9, 2026)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/adobe-shares-fall-q4-beat-214330708.html"
+    },
+    {
+      "title": "Pollar: House passes US shutdown stopgap; Senate package stalls (Dec 9, 2026)",
+      "url": "https://pollar.news/en/event/house-passes-us-shutdown-stopgap"
+    },
+    {
+      "title": "Yahoo Finance: Here's what to expect from Costco Wholesale's next earnings report",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/heres-expect-costco-wholesale-next-111509686.html"
+    },
+    {
+      "title": "StockAnalysis: Intercontinental Exchange (ICE) overview, dividend and analyst data",
+      "url": "https://stockanalysis.com/stocks/ICE/"
+    },
+    {
+      "title": "eWeek: Vendor financing backfires (on Lucent, Cisco and Winstar, 2001)",
+      "url": "https://www.eweek.com/news/vendor-financing-backfires/"
+    },
+    {
+      "title": "St. Louis Fed Review: risk management in the 1994 to 1995 tightening (Apr 2025)",
+      "url": "https://www.stlouisfed.org/publications/review/2025/apr/risk-management-monetary-policy-1994-95-fomc-tightening-episode"
+    },
+    {
+      "title": "Massive daily bars and grouped daily (SPY, QQQ, ICE, BLK, LYFT, AVGO, NVDA, MU, ADBE, CRWV, NBIS, AVTR, BHVN, NE, GLXY), Dec 1 to Dec 9, 2026",
+      "url": "https://massive.com"
+    },
+    {
+      "title": "SEC EDGAR Form 4 filings, Avantor (AVTR)",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AVTR&type=4&dateb=&count=10"
+    },
+    {
+      "title": "SEC EDGAR Form 4 filings, Biohaven (BHVN)",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=BHVN&type=4&dateb=&count=10"
+    },
+    {
+      "title": "SEC EDGAR Form 4 filings, Noble (NE)",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=NE&type=4&dateb=&count=10"
+    },
+    {
+      "title": "House Clerk financial disclosure reports",
+      "url": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+    }
+  ],
+  "alerts_fired": [
+    {
+      "ticker": "BLK",
+      "level": 1137.52,
+      "what": "Swing trigger crossed many times. Closed 1139.51 on 0.87x volume: over the level, but not on 1.5x volume. Blocked by the gate."
+    },
+    {
+      "ticker": "PDD",
+      "level": 89.2,
+      "what": "Bull flag trigger crossed all day. Closed 89.12, just under: does not count."
+    },
+    {
+      "ticker": "CCEP",
+      "level": 122.61,
+      "what": "Base breakout trigger crossed in the morning. Closed 121.77, under: does not count."
+    },
+    {
+      "ticker": "HSY",
+      "level": 183.98,
+      "what": "Base breakout trigger crossed at the open, then fell. Closed 178.28, down 2.9%: a failed try."
+    },
+    {
+      "ticker": "MAR",
+      "level": 432.56,
+      "what": "Base breakout trigger crossed at the open, then fell. Closed 426.33, down 1.3% on 1.23x volume: a failed try."
+    }
+  ]
+}
