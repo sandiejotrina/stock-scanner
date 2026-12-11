@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "headline": "The Fed hiked and Broadcom beat, but a $45 billion AI data center for Anthropic paused for lack of financing, and futures fell before a softer core CPI print.",
+  "headline": "The Fed hiked and Broadcom beat, but a $45 billion AI data center for Anthropic paused for lack of financing, and futures fell before an in line core CPI print.",
   "gate": {
     "color": "red",
     "text": "Correction. No new swings and no new puts. Long term buys only in small pieces at buy points.",
@@ -129,10 +129,10 @@
       "sources": []
     }
   ],
-  "summary": "Wednesday Dec 9 ended almost flat after a hike: SPY rose 0.05% to 724.75 and QQQ 0.61% to 653.69, on more volume than Tuesday (46.6 million SPY shares against 33.8 million; Massive). The Fed raised rates a quarter point to 4% to 4.25% in a 12 to 0 vote and its projections show two more hikes in 2027 (Yahoo Finance). Broadcom beat and raised its fiscal 2027 AI outlook to $125 billion, and Nvidia filed its late 10-Q on deadline day with material weaknesses in its controls (SEC; Investing.com). Overnight, Nscale paused its West Virginia campus for Anthropic until financing closes, and S&P 500 futures fell about 0.7% (StockAnalysis; AP). November core CPI rose 0.2%, under the 0.3% forecast, with headline down 0.1% as expected; SPY still traded at 718.83 at 8:35am ET, 0.82% under Wednesday's close (Unusual Whales). The gate stays red.",
+  "summary": "Wednesday Dec 9 ended almost flat after a hike: SPY rose 0.05% to 724.75 and QQQ 0.61% to 653.69, on more volume than Tuesday (46.6 million SPY shares against 33.8 million; Massive). The Fed raised rates a quarter point to 4% to 4.25% in a 12 to 0 vote and its projections show two more hikes in 2027 (Yahoo Finance). Broadcom beat and raised its fiscal 2027 AI outlook to $125 billion, and Nvidia filed its late 10-Q on deadline day with material weaknesses in its controls (SEC; Investing.com). Overnight, Nscale paused its West Virginia campus for Anthropic until financing closes, and S&P 500 futures fell about 0.7% (StockAnalysis; AP). November core CPI rose 0.2%, in line with the 0.2% forecast (corrected Dec 11), with headline down 0.1% as expected; SPY still traded at 718.83 at 8:35am ET, 0.82% under Wednesday's close (Unusual Whales). The gate stays red.",
   "regime": {
     "stance": "risk off",
-    "why": "Risk off. Wednesday's close was flat after a hike and new projections for two more in 2027, and QQQ is still under its 50 day (692.87) and 200 day (685.01) with no follow through day (Massive; dashboard). Futures fell before a cooler core CPI on an AI financing scare, though the 10 year eased to about 4.95% (PreMarket Daily).",
+    "why": "Risk off. Wednesday's close was flat after a hike and new projections for two more in 2027, and QQQ is still under its 50 day (692.87) and 200 day (685.01) with no follow through day (Massive; dashboard). Futures fell before an in line core CPI on an AI financing scare, though the 10 year eased to about 4.95% (PreMarket Daily).",
     "levels": [
       {
         "name": "S&P 500 ETF (SPY) $",
@@ -167,7 +167,7 @@
       {
         "name": "CPI, year over year %",
         "value": 3.7,
-        "change_1w": "Nov headline -0.1% on the month, as forecast; core +0.2% vs 0.3% forecast, 2.9% a year (Unusual Whales)",
+        "change_1w": "Nov headline -0.1% on the month, as forecast; core +0.2%, in line with the 0.2% forecast, 2.9% a year (BLS; CNBC; corrected Dec 11)",
         "as_of": "2026-12-10"
       },
       {
@@ -210,13 +210,13 @@
   },
   "signals": [
     {
-      "title": "The Fed hikes and signals two more; core CPI comes in cooler",
+      "title": "The Fed hikes and signals two more; core CPI comes in as expected",
       "is_new": false,
-      "since_yesterday": "The Fed hiked a quarter point in a 12 to 0 vote and projected two more hikes in 2027. November core CPI then rose 0.2%, under the 0.3% forecast.",
+      "since_yesterday": "The Fed hiked a quarter point in a 12 to 0 vote and projected two more hikes in 2027. November core CPI then rose 0.2%, in line with the forecast (corrected Dec 11).",
       "category": "Macro",
-      "what_happened": "The Fed raised its target to 4% to 4.25% on Dec 9, with no dissents, and its projections show at least two more hikes in 2027 (Yahoo Finance; CNBC). Warsh said the committee \"will deliver price stability.\" Stocks fell about 0.9% after the projections, then recovered: SPY closed up 0.05% at 724.75 and QQQ up 0.61% at 653.69 (Yahoo Finance; Massive). The 10 year fell 4 basis points to 4.96% on the day (Yahoo Finance). On Dec 10, November CPI fell 0.1% on the month, as forecast, and rose 3.7% from a year ago. Core rose 0.2% against a 0.3% forecast (0.245% unrounded, after 0.296% in October) and 2.9% from a year ago. Gasoline fell 8.6% and shelter rose 0.4% (Unusual Whales; Agentic Tribune). Prediction market odds of a January hike were 68% after the print (Polymarket via Unusual Whales).",
-      "so_what": "The hike was fully expected; the news is the path. Two more hikes priced for 2027 keeps pressure on the most richly valued stocks. A cooler core print is the first small sign the hikes are working, and long yields fell after a hike, which is unusual and says bond buyers see slower growth ahead (existing home sales hit their lowest rate since July 2010, Yahoo Finance). What would make this wrong: services inflation. Supercore rose 0.445% on the month, so one soft core reading does not end the hiking cycle.",
-      "for_you": "The gate stays red: no new swings and no new puts, even with three swing triggers that closed over their levels on Dec 9. A cooler CPI does not count as a follow through day; that needs a strong up close on higher volume. If you sell puts, wait for the gate.",
+      "what_happened": "The Fed raised its target to 4% to 4.25% on Dec 9, with no dissents, and its projections show at least two more hikes in 2027 (Yahoo Finance; CNBC). Warsh said the committee \"will deliver price stability.\" Stocks fell about 0.9% after the projections, then recovered: SPY closed up 0.05% at 724.75 and QQQ up 0.61% at 653.69 (Yahoo Finance; Massive). The 10 year fell 4 basis points to 4.96% on the day (Yahoo Finance). On Dec 10, November CPI fell 0.1% on the month, as forecast, and rose 3.7% from a year ago. Core rose 0.2%, in line with the 0.2% forecast (corrected Dec 11; 0.245% unrounded, after 0.296% in October) and 2.9% from a year ago. Gasoline fell 8.6% and shelter rose 0.4% (Unusual Whales; Agentic Tribune). Prediction market odds of a January hike were 68% after the print (Polymarket via Unusual Whales).",
+      "so_what": "The hike was fully expected; the news is the path. Two more hikes priced for 2027 keeps pressure on the most richly valued stocks. An in line core print is not yet a sign the hikes are working, and long yields fell after a hike, which is unusual and says bond buyers see slower growth ahead (existing home sales hit their lowest rate since July 2010, Yahoo Finance). What would make this wrong: services inflation. Supercore rose 0.445% on the month, so one soft core reading does not end the hiking cycle.",
+      "for_you": "The gate stays red: no new swings and no new puts, even with three swing triggers that closed over their levels on Dec 9. An in line CPI does not count as a follow through day; that needs a strong up close on higher volume. If you sell puts, wait for the gate.",
       "beneficiaries": [],
       "hurt": [],
       "timeframe": "weeks",

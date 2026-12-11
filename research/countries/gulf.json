@@ -1,16 +1,16 @@
 {
  "id": "gulf",
  "country": "Gulf (Saudi Arabia, UAE, Qatar, Iran risk)",
- "updated": "2026-12-07",
- "summary": "The US war on Iran is in its eighth month. On Nov 12 the Houthis claimed drone strikes on an Aramco site in Riyadh, the Yanbu refinery and an East West pipeline pumping station; the Saudi led coalition said it downed two drones and no damage was confirmed (House of Saud; The New Arab). Iran's military said four tankers caught fire in the Strait of Hormuz the same day, and Trump said the US does not need a deal with Iran. Brent settled up 3.3% at $95.82 (Reuters). On Nov 13 it held just under $96 after the IEA said supply now exceeds demand for the first time since the war began (Invezz). Earlier in the week Brent briefly traded under $90 on deal hopes. New on Nov 26 and 27: Kuwait's army said two Italian nationals were killed in alleged Iranian attacks, which Tehran denied, and Israel said it was ready to strike Iran again even without the US. Brent touched about $98 Friday, then settled 1.2% lower at $95.44, still up about 3% on the week (Reuters). Three sources told Reuters that OPEC+ has agreed in principle to keep first quarter 2027 output targets unchanged at its Sunday Nov 29 meeting, and Iraq says it is asking for a higher quota.",
+ "updated": "2026-12-11",
+ "summary": "The US war on Iran is in its eighth month. On Nov 12 the Houthis claimed drone strikes on an Aramco site in Riyadh, the Yanbu refinery and an East West pipeline pumping station; the Saudi led coalition said it downed two drones and no damage was confirmed (House of Saud; The New Arab). Iran's military said four tankers caught fire in the Strait of Hormuz the same day, and Trump said the US does not need a deal with Iran. Brent settled up 3.3% at $95.82 (Reuters). On Nov 13 it held just under $96 after the IEA said supply now exceeds demand for the first time since the war began (Invezz). Earlier in the week Brent briefly traded under $90 on deal hopes. New on Nov 26 and 27: Kuwait's army said two Italian nationals were killed in alleged Iranian attacks, which Tehran denied, and Israel said it was ready to strike Iran again even without the US. Brent touched about $98 Friday, then settled 1.2% lower at $95.44, still up about 3% on the week (Reuters). Three sources told Reuters that OPEC+ has agreed in principle to keep first quarter 2027 output targets unchanged at its Sunday Nov 29 meeting, and Iraq says it is asking for a higher quota. New on Dec 10 and 11: Israel's parliament approved Gadi Eisenkot's minority government, ending Netanyahu's tenure, and the US House voted 213 to 208 for a resolution to stop the Iran war unless Congress authorizes it. Brent fell 5.97% to $84.80 and WTI 5.79% to $77.17 on Dec 11, the first Brent price under $85 since August. Hormuz clearances averaged 8.96 million barrels a day in the week to Dec 9, about 52% of prewar levels (The National, citing Kpler).",
  "for_you": "No oil swings: there are no energy setups on the dashboard. No puts on energy or airlines while Brent moves $4 a day on headlines. A failed Iran deal brings the oil premium back fast and hurts DAL first; a signed one could push Brent lower again.",
  "proxy": "KSA",
  "watch": [
   {
    "name": "Brent crude",
-   "value": "$93.73",
-   "as_of": "2026-12-07 Asia and Europe trading",
-   "why": "Up 1.2% after reports of up to six tanker attacks off the UAE in about 48 hours (CNBC). The IEA still sees a surplus this quarter."
+   "value": "$84.80",
+   "as_of": "2026-12-11, 4:18pm UAE",
+   "why": "Down 5.97% after Netanyahu left office and the US House voted to curb the Iran war; first time under $85 since August (The National)."
   },
   {
    "name": "Hormuz ship transits",
@@ -733,6 +733,27 @@
    ],
    "bearish": [],
    "for_you": "Attacks now reach the UAE coast, the main bypass around Hormuz. Aramco's price cut says buyers are scarce, which caps oil. No action; oil names are not on Act today."
+  },
+  {
+   "date": "2026-12-11",
+   "what": "Gadi Eisenkot replaced Benjamin Netanyahu as Israel's prime minister after parliament approved his minority government, and the US House voted 213 to 208 for a resolution to stop the Iran war unless Congress authorizes hostilities. Traders read both as lowering the odds of new strikes on Iran. Brent fell 5.97% to $84.80 and WTI 5.79% to $77.17 on Dec 11. Analysts warned neither step ends the war or reopens Hormuz: flows are about 52% of prewar (The National; Zawya).",
+   "tickers": [
+    "XOM",
+    "CVX",
+    "OXY",
+    "DAL",
+    "UAL"
+   ],
+   "bullish": [
+    "DAL",
+    "UAL"
+   ],
+   "bearish": [
+    "XOM",
+    "CVX",
+    "OXY"
+   ],
+   "for_you": "Lower oil eases fuel costs for airlines and takes some heat out of inflation. Neither changes a card today: the gate is red, so no airline or energy swings and no puts. A new tanker attack would reverse this fast."
   }
  ],
  "sources": [
@@ -991,6 +1012,14 @@
   {
    "title": "Gotrade: Oil price nears $93 after tanker attacks off Fujairah (Dec 7, 2026)",
    "url": "https://www.heygotrade.com/en/news/oil-price-tanker-attacks-fujairah/"
+  },
+  {
+   "title": "The National: Oil prices fall below $85 for the first time since August as Netanyahu departs as Israeli PM (Dec 11, 2026)",
+   "url": "https://www.thenationalnews.com/business/energy/2026/12/11/oil-prices-slide-4-after-netanyahu-departs-as-israeli-pm/"
+  },
+  {
+   "title": "Zawya: Oil falls after US House vote to curb Iran war, Netanyahu ouster (Dec 11, 2026)",
+   "url": "https://www.zawya.com/en/business/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-2909051"
   }
  ]
 }

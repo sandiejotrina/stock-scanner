@@ -132,63 +132,63 @@
     "set": "2026-12-07"
   },
   {
-    "ticker": "BEN",
-    "level": 33.85,
+    "ticker": "INSM",
+    "level": 171.13,
     "kind": "trigger",
-    "set": "2026-12-10"
+    "set": "2026-12-11"
   },
   {
-    "ticker": "BEN",
-    "level": 31.79,
+    "ticker": "INSM",
+    "level": 164.81,
     "kind": "void",
-    "set": "2026-12-10"
+    "set": "2026-12-11"
   },
   {
-    "ticker": "SONY",
-    "level": 26.03,
+    "ticker": "AWK",
+    "level": 159.3,
     "kind": "trigger",
-    "set": "2026-12-10"
+    "set": "2026-12-11"
   },
   {
-    "ticker": "SONY",
-    "level": 24.72,
+    "ticker": "AWK",
+    "level": 153.26,
     "kind": "void",
-    "set": "2026-12-10"
+    "set": "2026-12-11"
   },
   {
-    "ticker": "LYV",
-    "level": 193.93,
+    "ticker": "ADSK",
+    "level": 233.01,
     "kind": "trigger",
-    "set": "2026-12-10"
+    "set": "2026-12-11"
   },
   {
-    "ticker": "LYV",
-    "level": 185.07,
+    "ticker": "ADSK",
+    "level": 210.99,
     "kind": "void",
-    "set": "2026-12-10"
+    "set": "2026-12-11"
   },
   {
-    "ticker": "RL",
-    "level": 392.59,
+    "ticker": "MMYT",
+    "level": 53.69,
     "kind": "trigger",
-    "set": "2026-12-10"
+    "set": "2026-12-11"
   },
   {
-    "ticker": "RL",
-    "level": 367.3,
+    "ticker": "MMYT",
+    "level": 49.69,
     "kind": "void",
-    "set": "2026-12-10"
+    "set": "2026-12-11"
   },
   {
-    "ticker": "CME",
-    "level": 324.49,
+    "ticker": "WTRG",
+    "level": 48.11,
     "kind": "trigger",
-    "set": "2026-12-10"
+    "set": "2026-12-11"
   },
   {
-    "ticker": "CME",
-    "level": 313.23,
+    "ticker": "WTRG",
+    "level": 46.35,
     "kind": "void",
-    "set": "2026-12-10"
+    "set": "2026-12-11"
   }
 ]

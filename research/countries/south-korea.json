@@ -1,16 +1,16 @@
 {
  "id": "south-korea",
  "country": "South Korea",
- "updated": "2026-12-09",
- "summary": "Dec 9: the KOSPI fell 1.3% to 5,260.88 and Samsung Electronics 2.5% after Samsung agreed to buy US data center cooling maker Modexus for about $14.5 billion in cash, its push into AI infrastructure beyond chips; SK hynix fell 3.2% (AP). Dec 4: the KOSPI fell 5.01% to 5,241.55 as a report that OpenAI missed its revenue target hit chip stocks; Samsung fell 6.07% and SK hynix 6.28%. Korea is a memory chip market, and it swings hardest on AI news. After the US midterms raised fears of limits on AI data centers, the KOSPI fell 5.28% on Nov 5 and another 6.02% to 5,059.69 on Nov 6, when a circuit breaker halted trading three minutes after the open; SK hynix fell 10.44% and Samsung 6.35% (Korea Herald). The selloff is about whether AI spenders keep paying and who owns these stocks, not about current memory demand: both companies have said HBM supply stays tight into 2028. On Nov 11 the KOSPI rose 2.6% to 5,375.36 after CoreWeave's results (CNBC). On Nov 23 the KOSPI fell as much as about 5.8% intraday after a 5.21% drop on Nov 20, and Seoul said it is preparing its stabilization fund, unused since 2008 (Korea JoongAng Daily). New on Nov 25: the USTR proposed tariffs of up to 15% on all Korean goods, naming autos, chips and petrochemicals (USTR). The KOSPI fell more than 6% that day as the AI sell off resumed (CNBC). These are proposals: written comments are due Jan 5, 2027 and hearings start Jan 25, 2027 (USTR), so nothing takes effect before late January. New on Nov 27: the KOSPI rose 4.34% to 4,915.68 and the Kosdaq 8.13% as buyers came back to chip stocks (CNBC), with reports that Seoul may enlarge its stabilization fund (Saxo).",
+ "updated": "2026-12-11",
+ "summary": "Dec 11: the KOSPI fell 5.36% to 5,064.32 as foreign investors sold about 2.69 trillion won; SK hynix fell 8.12% and Samsung Electronics 5.89% on AI financing worries after the Fed's hike and the US chip sell-off (Digital Today; SBS). Dec 9: the KOSPI fell 1.3% to 5,260.88 and Samsung Electronics 2.5% after Samsung agreed to buy US data center cooling maker Modexus for about $14.5 billion in cash, its push into AI infrastructure beyond chips; SK hynix fell 3.2% (AP). Dec 4: the KOSPI fell 5.01% to 5,241.55 as a report that OpenAI missed its revenue target hit chip stocks; Samsung fell 6.07% and SK hynix 6.28%. Korea is a memory chip market, and it swings hardest on AI news. After the US midterms raised fears of limits on AI data centers, the KOSPI fell 5.28% on Nov 5 and another 6.02% to 5,059.69 on Nov 6, when a circuit breaker halted trading three minutes after the open; SK hynix fell 10.44% and Samsung 6.35% (Korea Herald). The selloff is about whether AI spenders keep paying and who owns these stocks, not about current memory demand: both companies have said HBM supply stays tight into 2028. On Nov 11 the KOSPI rose 2.6% to 5,375.36 after CoreWeave's results (CNBC). On Nov 23 the KOSPI fell as much as about 5.8% intraday after a 5.21% drop on Nov 20, and Seoul said it is preparing its stabilization fund, unused since 2008 (Korea JoongAng Daily). New on Nov 25: the USTR proposed tariffs of up to 15% on all Korean goods, naming autos, chips and petrochemicals (USTR). The KOSPI fell more than 6% that day as the AI sell off resumed (CNBC). These are proposals: written comments are due Jan 5, 2027 and hearings start Jan 25, 2027 (USTR), so nothing takes effect before late January. New on Nov 27: the KOSPI rose 4.34% to 4,915.68 and the Kosdaq 8.13% as buyers came back to chip stocks (CNBC), with reports that Seoul may enlarge its stabilization fund (Saxo).",
  "for_you": "No Korea or memory trades. EWY fell 13.46% to 131.65 and the SK hynix ADR 13.40% on Nov 5 (Massive). Wait for a calm week and a base.",
  "proxy": "EWY",
  "watch": [
   {
    "name": "KOSPI",
-   "value": "5,260.88",
-   "as_of": "2026-12-09",
-   "why": "Down 1.3% as chip stocks fell before the Fed decision and Samsung agreed to a $14.5 billion US cooling deal (AP)."
+   "value": "5,064.32",
+   "as_of": "2026-12-11",
+   "why": "Down 5.36%, foreign net selling about 2.69 trillion won (Digital Today)."
   },
   {
    "name": "Bank of Korea base rate",
@@ -475,6 +475,18 @@
     "EWY"
    ],
    "for_you": "No Korea trades or puts. Samsung paying cash for US cooling shows how much the chip makers want a piece of the data center build beyond memory. Watch EWY for a base before any entry."
+  },
+  {
+   "date": "2026-12-11",
+   "what": "The KOSPI fell 5.36% to 5,064.32 on Dec 11, its second 5% drop in a week. SK hynix fell 8.12% to 1,165,000 won and Samsung Electronics 5.89% to 175,900 won, and foreign investors sold a net 2.69 trillion won (Digital Today). EWY fell 5.26% to 142.93 in the US on Dec 10 (Massive).",
+   "tickers": [
+    "EWY"
+   ],
+   "bullish": [],
+   "bearish": [
+    "EWY"
+   ],
+   "for_you": "No Korea or memory trades or puts. Korea swings hardest on AI financing news; wait for a calm week and a base."
   }
  ],
  "sources": [
@@ -621,6 +633,14 @@
   {
    "title": "Korea JoongAng Daily: KOSPI plunges 5% as OpenAI revenue concerns trigger AI selloff (Dec 4, 2026)",
    "url": "https://www.koreajoongangdaily.com/business/kospi-tumbles-5-to-end-6day-winning-streak/13007200"
+  },
+  {
+   "title": "SBS: Kospi plummets across all sectors as foreign sell-off pushes index back to 5,000 (Dec 11, 2026)",
+   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008889458"
+  },
+  {
+   "title": "Digital Today: KOSPI sinks more than 5 percent as foreigners dump 2.7 trillion won (Dec 11, 2026)",
+   "url": "https://digitaltoday.co.kr/en/view/138330/kospi-sinks-more-than-5-percent-foreigners-dump-2-7-trillion-won"
   }
  ]
 }

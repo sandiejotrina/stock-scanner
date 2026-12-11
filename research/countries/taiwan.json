@@ -1,8 +1,8 @@
 {
   "id": "taiwan",
   "country": "Taiwan",
-  "updated": "2026-12-07",
-  "summary": "Taiwan's story is the AI chip boom. On Oct 15 TSMC reported Q3 revenue of $46.72 billion, up 41.2%, and guided Q4 to $52.3 to $54.3 billion, saying AI demand is far above supply. But investors now doubt the spenders will keep paying, and after the US midterms raised fears of limits on data centers, the TSMC ADR fell 10.78% to 353.10 and EWT 11.54% to 85.88 on Nov 5 (Massive). TSMC's own guidance has not changed. The main local risks remain China-Taiwan tension or US chip tariffs; no new tension was found this week. New on Nov 25: the USTR proposed tariffs of up to 15% on all Taiwanese goods, naming electronics, chips and telecom gear (USTR). TSM fell 2.0% to 342.34 (Massive). These are proposals: written comments are due Jan 5, 2027 and hearings start Jan 25, 2027 (USTR), so nothing takes effect before late January. New on Dec 7: the Taiex fell 5.07% after Nvidia's late filing said it is re-checking certain shipments of controlled products in Taiwan, and Taiwan's economy ministry said it has sent several AI server transshipment cases to prosecutors.",
+  "updated": "2026-12-11",
+  "summary": "Taiwan's story is the AI chip boom. On Oct 15 TSMC reported Q3 revenue of $46.72 billion, up 41.2%, and guided Q4 to $52.3 to $54.3 billion, saying AI demand is far above supply. But investors now doubt the spenders will keep paying, and after the US midterms raised fears of limits on data centers, the TSMC ADR fell 10.78% to 353.10 and EWT 11.54% to 85.88 on Nov 5 (Massive). TSMC's own guidance has not changed. The main local risks remain China-Taiwan tension or US chip tariffs; no new tension was found this week. New on Nov 25: the USTR proposed tariffs of up to 15% on all Taiwanese goods, naming electronics, chips and telecom gear (USTR). TSM fell 2.0% to 342.34 (Massive). These are proposals: written comments are due Jan 5, 2027 and hearings start Jan 25, 2027 (USTR), so nothing takes effect before late January. New on Dec 7: the Taiex fell 5.07% after Nvidia's late filing said it is re-checking certain shipments of controlled products in Taiwan, and Taiwan's economy ministry said it has sent several AI server transshipment cases to prosecutors. New on Dec 11: the Taiex fell 5.3% to 36,814.39 and TSMC 4.74% to NT$2,010 as AI financing worries and the Fed's hike hit chip stocks across Asia (Digital Today; SBS).",
   "for_you": "No new Taiwan puts or buys while the chip selloff runs. This is a price problem, not a business problem, until TSMC's monthly sales say otherwise.",
   "proxy": "EWT",
   "watch": [
@@ -20,15 +20,15 @@
     },
     {
       "name": "TSMC share price (Taipei)",
-      "value": "NT$2,140",
-      "as_of": "2026-12-07 close",
-      "why": "Down 5.3% (Chip Dispatch)."
+      "value": "NT$2,010",
+      "as_of": "2026-12-11 close",
+      "why": "Down 4.74% (Digital Today)."
     },
     {
       "name": "TAIEX index",
-      "value": "38,886.28",
-      "as_of": "2026-12-07 close",
-      "why": "Down 5.07% after Nvidia said it is re-checking certain Taiwan shipments for US export rules (Chip Dispatch)."
+      "value": "36,814.39",
+      "as_of": "2026-12-11 close",
+      "why": "Down 5.3% on AI financing worries and US rate hikes (Digital Today)."
     },
     {
       "name": "Taiwan dollar per US dollar",
@@ -291,6 +291,22 @@
         "NVDA"
       ],
       "for_you": "Expect TSM and EWT to open weak in the US. No new Taiwan swings or puts while the gate is red. Watch whether any named server maker turns up in the cases."
+    },
+    {
+      "date": "2026-12-11",
+      "what": "The Taiex fell 5.3% to 36,814.39 and TSMC 4.74% to NT$2,010 on Dec 11, after the US sell-off and Nvidia's testimony that its chips were diverted to China (Digital Today). In the US on Dec 10, TSM fell 5.03% to 324.26, EWT 5.31% to 83.20 and ASX 5.34% to 31.22 (Massive).",
+      "tickers": [
+        "TSM",
+        "EWT",
+        "ASX"
+      ],
+      "bullish": [],
+      "bearish": [
+        "TSM",
+        "EWT",
+        "ASX"
+      ],
+      "for_you": "No Taiwan swings or puts while the gate is red. TSMC's own sales numbers have not changed; this is selling on financing fear."
     }
   ],
   "sources": [
@@ -353,6 +369,10 @@
     {
       "title": "Mad Robot: Taiwan joins US hunt for AI servers smuggled to China (Dec 7, 2026)",
       "url": "https://madrobot.blog/2026/12/07/taiwan-us-ai-servers-smuggled-china-stocks/"
+    },
+    {
+      "title": "Digital Today: KOSPI sinks more than 5 percent as foreigners dump 2.7 trillion won (Dec 11, 2026)",
+      "url": "https://digitaltoday.co.kr/en/view/138330/kospi-sinks-more-than-5-percent-foreigners-dump-2-7-trillion-won"
     }
   ]
 }

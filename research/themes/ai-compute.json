@@ -1,7 +1,7 @@
 {
  "id": "ai-compute",
  "name": "AI compute: NVIDIA's supply chain",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "thesis": "NVIDIA is still growing faster than its suppliers can add capacity: Q2 FY27 revenue was $96.2B (+106% y/y) with a $108B Q3 guide, and the Big 4 hyperscalers plan roughly $725B+ of 2026 capex with 2027 modeled above $1T. The money that flows through NVIDIA is now being captured by whoever owns the scarcest input, which in late 2026 is HBM and DRAM, CoWoS and substrates (ABF film, T-glass), lasers and fiber, and above all electric power (gas turbines, transformers, switchgear). The best risk/reward picks and shovels are chokepoint suppliers with pricing power and multiyear contracts (SK hynix, Micron, TSMC, ASML, Advantest, Amphenol, Credo, Lumentum, Corning, GE Vernova, Vertiv) rather than thin-margin assemblers. The Rubin transition (100% liquid cooled, HBM4, M9 boards, 1.6T optics) and Kyber (600 kW racks on 800V DC) raise content per rack for cooling, power, optics and boards, but Rubin's mainstream ramp may slip into 2027 on HBM. The main threats are a capex pause, custom ASICs (TPU, Trainium) taking share, and Taiwan concentration.",
  "anchor": {
   "ticker": "NVDA",
@@ -1605,6 +1605,14 @@
   {
    "title": "StockAnalysis: Nscale pauses Anthropic data center in West Virginia, expects financing in Q1 2027 (Dec 10, 2026)",
    "url": "https://stockanalysis.com/news/nscale-pauses-anthropic-data-center-west-virginia/"
+  },
+  {
+   "title": "Particle: Nvidia to lease next gen AI systems after DOJ indictment over chips sent to China (Dec 10 to 11, 2026)",
+   "url": "https://particle.news/story/nvidia-to-lease-nextgen-ai-systems-after-doj-indictment-over-chips-sent-to-china"
+  },
+  {
+   "title": "Longbridge: Nvidia to lease, not sell, Vera Rubin AI systems to curb chip diversion to China",
+   "url": "https://longbridge.com/en/news/308429855"
   }
  ],
  "changes": [
@@ -2587,6 +2595,22 @@
     "NBIS"
    ],
    "for_you": "The weak link in AI spending is now financing for the smaller builders, not chip demand. Neoclouds that borrow to build (CRWV, NBIS) carry that risk most. No action; watch whether other neocloud projects slip."
+  },
+  {
+   "date": "2026-12-11",
+   "what": "Jensen Huang told the House Intelligence Committee on Dec 10 that Nvidia chips were diverted to China and that Nvidia will lease, not sell, its Vera Rubin systems to regional cloud providers, keep ownership for their useful life, require end user disclosure and inspect sites. The biggest cloud companies are exempt; the details are still being set with the Commerce Department (Particle; Longbridge, citing Bloomberg). The DOJ unsealed an indictment over servers diverted to China on Dec 8. NVDA fell 5.46% to 125.57, NBIS 9.87% and CRWV 6.41% on Dec 10, and SMH 5.11% (Massive).",
+   "tickers": [
+    "NVDA",
+    "CRWV",
+    "NBIS"
+   ],
+   "bullish": [],
+   "bearish": [
+    "NVDA",
+    "CRWV",
+    "NBIS"
+   ],
+   "for_you": "If Nvidia owns the systems, it carries the hardware on its own books and becomes the lender to the smaller clouds. That ties its sales more tightly to their financing, the weak spot Nscale showed this week. No chip or neocloud trades or puts while the gate is red."
   }
  ]
 }
