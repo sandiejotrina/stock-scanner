@@ -1,7 +1,7 @@
 {
  "id": "defense-reshoring",
  "name": "Defense, drones and reshoring",
- "updated": "2026-12-09",
+ "updated": "2026-12-12",
  "thesis": "Western defense spending is in a multi year step up: the US FY2027 request is $1.5 trillion including $350 billion via reconciliation, and NATO allies committed to 5% of GDP by 2035 (3.5% core). The 2025 to 2026 conflicts burned interceptors faster than production lines could replace them, so the money is flowing first to munitions, missile defense, solid rocket motors and cheap mass (drones and counter drone). The constraint is industrial capacity, not budgets, which favors suppliers of chokepoint components (rocket motors, seekers, energetics, shipyard capacity) and the contractors building new plants. Reshoring of chips and defense production adds a parallel construction and automation wave, though CHIPS fab timelines have slipped. The government is also becoming an owner (Intel 9.9%, L3Harris Missile Solutions preferred), which reduces downside for chosen champions but adds policy risk.",
  "anchor": {
   "ticker": "LMT",
@@ -785,6 +785,10 @@
   {
    "title": "Massive daily bars and grouped daily closes, Nov 3 to 4, 2026 (price source of record)",
    "url": "https://massive.com/"
+  },
+  {
+   "title": "Fox News: Government shutdown averted as funding measure heads to Trump's desk (Dec 11, 2026)",
+   "url": "https://www.foxnews.com/live-news/senate-house-votes-avoid-government-shutdown-midnight-deadline-12-11-26"
   }
  ],
  "changes": [
@@ -993,6 +997,24 @@
    ],
    "bearish": [],
    "for_you": "Shipbuilding money helps HII and GD (Electric Boat) if the bill passes, but the Senate is the hurdle. No defense entries until the Dec 11 outcome and a gate change. NOC stays a watch name."
+  },
+  {
+   "date": "2026-12-12",
+   "what": "Congress passed the stopgap. The Senate voted 82 to 14 on Dec 11 to fund most of the government through March 19, 2027, and sent it to the President, who was expected to sign it Saturday; the lapse was less than a day, so no real shutdown (Fox News). It keeps base Pentagon funding at current levels but leaves out the roughly $67 billion emergency request for Iran war operations and munitions, and the plan to pair it with the NDAA fell apart. Defense names fell with the market for the week: NOC 3.12%, LMT 2.67%, HII 2.05%, GD 1.29% (Massive).",
+   "tickers": [
+    "LMT",
+    "NOC",
+    "GD",
+    "HII",
+    "RTX",
+    "LHX"
+   ],
+   "bullish": [],
+   "bearish": [
+    "LMT",
+    "NOC"
+   ],
+   "for_you": "No action. A flat budget to March removes the shutdown risk but delays the munitions money that the Iran war case for LMT and NOC rests on. HII and LHX have no buy point (under a falling 200 day). The next test is the new Congress in January."
   }
  ]
 }

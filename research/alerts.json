@@ -132,63 +132,63 @@
     "set": "2026-12-07"
   },
   {
-    "ticker": "INSM",
-    "level": 171.13,
+    "ticker": "BALL",
+    "level": 64.84,
     "kind": "trigger",
-    "set": "2026-12-11"
+    "set": "2026-12-12"
   },
   {
-    "ticker": "INSM",
-    "level": 164.81,
+    "ticker": "BALL",
+    "level": 61.92,
     "kind": "void",
-    "set": "2026-12-11"
+    "set": "2026-12-12"
   },
   {
-    "ticker": "AWK",
-    "level": 159.3,
+    "ticker": "CHD",
+    "level": 111.73,
     "kind": "trigger",
-    "set": "2026-12-11"
+    "set": "2026-12-12"
   },
   {
-    "ticker": "AWK",
-    "level": 153.26,
+    "ticker": "CHD",
+    "level": 106.6,
     "kind": "void",
-    "set": "2026-12-11"
+    "set": "2026-12-12"
   },
   {
-    "ticker": "ADSK",
-    "level": 233.01,
+    "ticker": "LEVI",
+    "level": 22.33,
     "kind": "trigger",
-    "set": "2026-12-11"
+    "set": "2026-12-12"
   },
   {
-    "ticker": "ADSK",
-    "level": 210.99,
+    "ticker": "LEVI",
+    "level": 20.82,
     "kind": "void",
-    "set": "2026-12-11"
+    "set": "2026-12-12"
   },
   {
-    "ticker": "MMYT",
-    "level": 53.69,
+    "ticker": "GE",
+    "level": 346.82,
     "kind": "trigger",
-    "set": "2026-12-11"
+    "set": "2026-12-12"
   },
   {
-    "ticker": "MMYT",
-    "level": 49.69,
+    "ticker": "GE",
+    "level": 327.56,
     "kind": "void",
-    "set": "2026-12-11"
+    "set": "2026-12-12"
   },
   {
-    "ticker": "WTRG",
-    "level": 48.11,
+    "ticker": "PFGC",
+    "level": 113.43,
     "kind": "trigger",
-    "set": "2026-12-11"
+    "set": "2026-12-12"
   },
   {
-    "ticker": "WTRG",
-    "level": 46.35,
+    "ticker": "PFGC",
+    "level": 108.43,
     "kind": "void",
-    "set": "2026-12-11"
+    "set": "2026-12-12"
   }
 ]

@@ -1,0 +1,632 @@
+{
+  "date": "2026-12-12",
+  "headline": "Stocks lost about 3% in a week of a Fed hike, Nvidia's control and China problems and an AI financing pause, and Friday's chip led bounce came on lighter volume, so the gate stays red.",
+  "gate": {
+    "color": "red",
+    "text": "Correction. No new swings and no new puts. Long term buys only in small pieces at buy points.",
+    "agree": "yes. Friday was a weak bounce, not a turn. SPY rose 0.25% to 705.29 on 61.2M shares, lighter than Thursday's 69.8M. QQQ rose 1.26% to 640.57, but on 55.0M shares against 58.7M, so it does not count as a follow through day: that needs a gain of 1.2% or more on higher volume. SPY has 7 distribution days in 25 sessions and QQQ has 6. SPY is under its 50 day (748.92) and 200 day (733.24); QQQ is under its 50 day (688.70) and 200 day (685.27). The rally attempt from the Nov 20 low is on day 14: SPY is 2.2% over its 689.81 low and QQQ 5.3% over 608.45. A close under either low ends the attempt. Breadth is still weak: 46.1% of stocks over their 50 day, 10 new highs against 30 new lows, 2 breakouts against 8 breakdowns."
+  },
+  "trade_cards": [
+    {
+      "ticker": "PDD",
+      "setup": "Bull flag",
+      "tier": "act",
+      "decision": "Pass",
+      "why": "PDD runs the Temu and Pinduoduo shopping apps. It closed 91.52 over the 90.77 trigger on 1.81x volume, a real trigger by the rule. The gate is red, so no new swings. If you note it for later: stop 83.27, 2R target 105.77. Only 1 fundamental check is known here.",
+      "chart_read": "Friday: 89.36 open, 93.03 high, 88.97 low, 91.52 close, up 4.6%. Source: TradingView daily bars.",
+      "earnings": "2027-03-25",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "BR",
+      "setup": "Base breakout",
+      "tier": "act",
+      "decision": "Pass",
+      "why": "Broadridge runs proxy voting and trade processing for banks and brokers. It closed 196.97 over the 196.50 buy point on 1.58x volume, near its high in a weak market. The gate is red, so no new swings. Earnings fell 41% last quarter and it passes 1 of 5 swing checks. Stop 186.32.",
+      "chart_read": "Friday: 193.32 open, 199.90 high, 193.32 low, 196.97 close, up 1.25%. Source: TradingView daily bars.",
+      "earnings": "2027-02-02",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "GEHC",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Take it",
+      "why": "GE HealthCare makes imaging, ultrasound and patient monitoring systems. It passes all 5 quality checks. It held its 76.97 buy point (its 50 day) on Friday's close at 78.41, after a 3.3% drop Thursday. The gate allows long term buys in small pieces. A first small piece is reasonable; add only near the zone bottom (67.86). Stop 64.47.",
+      "chart_read": "Friday: 78.00 open, 79.07 high, 77.84 low, 78.41 close, up 0.7%. Over its 50 day (76.98). Source: TradingView daily bars.",
+      "earnings": "2027-02-03",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "SO",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "Southern Company is a Southeast power utility with rising data center demand. It passes 3 of 5 quality checks: free cash flow is negative and debt is high, as usual for a utility building plants. One member of Congress bought. It closed 92.47, near the 91.64 buy point, but fell 1.6% and closed under its 200 day (92.89). Wait for a close back over the 200 day. Stop 84.35.",
+      "chart_read": "Friday: 94.23 open, 94.58 high, 92.33 low, 92.47 close, down 1.6%, near the low. 50 day 92.10, 200 day 92.89. Source: TradingView daily bars.",
+      "earnings": "2027-02-25",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "BALL",
+      "setup": "Pullback",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 64.84, stop 61.92. Close 64.75, 0.1% under. It counts only on a close over the trigger on 1.5x volume once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "CHD",
+      "setup": "Pullback",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 111.73, stop 106.6. Close 111.59, 0.1% under. It counts only on a close over the trigger on 1.5x volume once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "LEVI",
+      "setup": "Shakeout reclaim",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 22.33, stop 20.82. Close 22.31, 0.1% under. It counts only on a close over the trigger on 1.5x volume once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "GE",
+      "setup": "Base breakout",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 346.82, stop 327.56. Close 346.19, 0.2% under. It counts only on a close over the trigger on 1.5x volume once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "PFGC",
+      "setup": "Base breakout",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 113.43, stop 108.43. Close 113.17, 0.2% under. It counts only on a close over the trigger on 1.5x volume once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    }
+  ],
+  "summary": "The S&P 500 fell 3.2% for the week to 7,066.17 and the Nasdaq Composite 2.5% to 23,587.96 (AP via La Nacion). The Fed hiked to 4% to 4.25% and projected two more hikes in 2027, core CPI was in line at 0.2%, and Thursday's 2.93% SPY drop on heavy volume was the week's turn (Yahoo Finance; BLS; Massive). Nvidia filed its late 10-Q with material weaknesses and admitted its chips reached China, while Nscale paused a $45 billion Anthropic campus for lack of financing; Broadcom beat and rose 10.6% for the week (SEC; StockAnalysis; Massive). Oil fell about 7% and the 10 year eased to 4.88%, and Congress passed a stopgap to March 19 (Company Chronicle; US Treasury; Fox News). Friday's QQQ gain of 1.26% came on lower volume than Thursday, so it was not a follow through day, and SPY sits 2.2% over its Nov 20 low of 689.81 on rally day 14 (Massive; dashboard).",
+  "regime": {
+    "stance": "risk off",
+    "why": "SPY is 9.8% off its high, under its 50 day (748.92) and 200 day (733.24) with 7 distribution days in 25 sessions, and QQQ is 16.0% off its high (dashboard). Friday's bounce was narrow: chips rose but about as many stocks fell as rose, and volume was lighter than Thursday (Massive). Falling oil and yields help at the margin, but the Fed is still hiking.",
+    "levels": [
+      {
+        "name": "S&P 500",
+        "value": 7066.17,
+        "change_1w": "-3.2% (from 7,297.07); +0.28% Friday (AP via La Nacion)",
+        "as_of": "2026-12-11 close"
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": 23587.96,
+        "change_1w": "-2.5%; +1.1% Friday (AP via La Nacion)",
+        "as_of": "2026-12-11 close"
+      },
+      {
+        "name": "Dow",
+        "value": 48993.88,
+        "change_1w": "-3.5%; -0.3% Friday (AP via La Nacion)",
+        "as_of": "2026-12-11 close"
+      },
+      {
+        "name": "Russell 2000",
+        "value": 2646.16,
+        "change_1w": "-4.6% (AP via La Nacion)",
+        "as_of": "2026-12-11 close"
+      },
+      {
+        "name": "S&P 500 ETF (SPY) $",
+        "value": 705.29,
+        "change_1w": "-3.13% from 728.08; +0.25% Friday on 61.2M shares vs 69.8M Thursday (Massive)",
+        "as_of": "2026-12-11 close"
+      },
+      {
+        "name": "Nasdaq 100 ETF (QQQ) $",
+        "value": 640.57,
+        "change_1w": "-2.11% from 654.41; +1.26% Friday on 55.0M shares vs 58.7M Thursday (Massive)",
+        "as_of": "2026-12-11 close"
+      },
+      {
+        "name": "10 year Treasury yield %",
+        "value": 4.88,
+        "change_1w": "-13 basis points from 5.01 (US Treasury)",
+        "as_of": "2026-12-11"
+      },
+      {
+        "name": "2 year Treasury yield %",
+        "value": 4.74,
+        "change_1w": "-5 basis points from 4.79 (US Treasury)",
+        "as_of": "2026-12-11"
+      },
+      {
+        "name": "WTI crude $",
+        "value": 77.2,
+        "change_1w": "-7.2%; -5.8% Friday (Company Chronicle)",
+        "as_of": "2026-12-11 settle"
+      },
+      {
+        "name": "Brent crude $",
+        "value": 84.77,
+        "change_1w": "-7.5%; lowest close since August (Company Chronicle)",
+        "as_of": "2026-12-11 settle"
+      },
+      {
+        "name": "Gold futures $",
+        "value": 3743.7,
+        "change_1w": "-1.0%; GLD -1.76% (Company Chronicle; Massive)",
+        "as_of": "2026-12-11 close"
+      },
+      {
+        "name": "Bitcoin $",
+        "value": 46934.52,
+        "change_1w": "+3.31% from 45,429.12 (Massive, UTC daily closes Dec 4 to Dec 11)",
+        "as_of": "2026-12-11 UTC close"
+      },
+      {
+        "name": "VIX",
+        "value": 23.25,
+        "change_1w": "from 21.67 on Dec 4 (dashboard)",
+        "as_of": "2026-12-11 close"
+      },
+      {
+        "name": "Fed funds target, top of range %",
+        "value": 4.25,
+        "change_1w": "+0.25 on Dec 9; two more hikes projected for 2027 (Yahoo Finance)",
+        "as_of": "2026-12-09"
+      }
+    ]
+  },
+  "signals": [
+    {
+      "title": "A Fed hike, a heavy Thursday, and a Friday bounce that does not count",
+      "is_new": false,
+      "since_yesterday": "Friday closed with QQQ up 1.26% but on lower volume than Thursday, so no follow through day; Congress passed the stopgap.",
+      "category": "Macro",
+      "what_happened": "The Fed raised rates a quarter point to 4% to 4.25% on Dec 9 and its projections show two more hikes in 2027 (Yahoo Finance). November core CPI rose 0.2%, in line with the forecast, and headline CPI is 3.7% a year (BLS; CNBC). On Dec 10 SPY fell 2.93% to 703.50 on 69.8 million shares, up from 46.6 million, the week's distribution day (Massive). On Dec 11 SPY rose 0.25% to 705.29 on 61.2 million shares and QQQ rose 1.26% to 640.57 on 55.0 million against 58.7 million (Massive). Chips led: SMH rose 3.27% and AVGO 8.72%, while energy fell 4.81% and utilities 2.50% (Massive). About 2,492 US stocks rose and 2,334 fell, and the equal weight S&P 500 fell 0.18% (Massive grouped daily; Strategitz). The Senate passed the stopgap 82 to 14 late Friday, funding the government to March 19, 2027 (Fox News).",
+      "so_what": "A follow through day needs a gain of about 1.2% or more on higher volume than the day before. QQQ had the gain but not the volume, and SPY had neither. A bounce led by a handful of chip names while the average stock falls is how bear market rallies often look. The good news is under the surface: the 10 year fell 13 basis points for the week and oil about 7%, which eases the pressure that sent the Fed to hike. If that holds into PPI and retail sales, a real follow through day gets more likely.",
+      "for_you": "No new swings and no new puts while the gate is red. Watch for an up day of 1.2% or more on higher volume while SPY holds 689.81 and QQQ holds 608.45. SPY is only 2.2% above that low, so a break under it resets the rally count.",
+      "beneficiaries": [],
+      "hurt": [],
+      "timeframe": "days to weeks",
+      "confidence": "high",
+      "sources": [
+        {
+          "title": "Yahoo Finance: Stock market today, Dec 9, 2026: Fed hikes rates, signals more in 2027",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html"
+        },
+        {
+          "title": "BLS: Consumer Price Index, November 2026 (released Dec 10, 2026)",
+          "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm"
+        },
+        {
+          "title": "CNBC: U.S. consumer prices dip in November, but annual rate still 3.7% (Dec 10, 2026)",
+          "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+        },
+        {
+          "title": "Massive daily bars and grouped daily (SPY, QQQ, IWM, SMH, sector ETFs, NVDA, AVGO, MU, CRWV, NBIS, DELL, XOM, CVX, UAL, DAL, GEHC, SO, APD, PYPL, AIN, D, CF, BLK, MPWR, PDD, BR, CLF, TEAM, BG, UTI, SKYD), Dec 4 to Dec 11, 2026",
+          "url": "https://massive.com"
+        },
+        {
+          "title": "Strategitz: Global markets close 12/11/26, chips bounce, oil craters",
+          "url": "https://strategitz.substack.com/p/global-markets-close-121126-chips"
+        },
+        {
+          "title": "La Nacion (AP): How major US stock indexes fared Friday 12/11/2026",
+          "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"
+        },
+        {
+          "title": "Fox News: Government shutdown averted as funding measure heads to Trump's desk (Dec 11, 2026)",
+          "url": "https://www.foxnews.com/live-news/senate-house-votes-avoid-government-shutdown-midnight-deadline-12-11-26"
+        },
+        {
+          "title": "Money Trail dashboard: actions.json, longterm.json and buypoints.json, as of the Dec 11 close",
+          "url": "https://sandiejotrina.github.io/stock-scanner/"
+        }
+      ]
+    },
+    {
+      "title": "AI money: Broadcom's orders are real, but the financing and Nvidia's controls are the weak link",
+      "is_new": false,
+      "since_yesterday": "Broadcom rose 8.72% on Friday, while CoreWeave fell 7.24% and Nebius 6.58%; for the week the gap between the payers and the borrowers widened.",
+      "category": "AI",
+      "what_happened": "Broadcom's fiscal Q4 revenue rose 97% to $35.44 billion and AI chip revenue 245% to $22.3 billion; it raised its fiscal 2027 AI outlook to $125 billion from $115 billion, but said wafers, memory and substrates stay tight and that it has extended vendor financing to two customers (SEC 8-K; Investing.com). Nvidia filed its late 10-Q on Dec 9 with material weaknesses in internal control and a warning that AI neocloud providers face financing delays (SEC). On Dec 10 Jensen Huang told the House that Nvidia chips were diverted to China and said Nvidia will lease, not sell, its newest systems to regional clouds (Particle; Longbridge). Nscale paused its West Virginia campus for Anthropic, a contract of about $45 billion over six years, until financing closes, which it expects in Q1 2027 (StockAnalysis). For the week: AVGO rose 10.60% and MU 4.08%, while NVDA fell 8.13%, CRWV 15.00%, NBIS 17.08% and DELL 15.31% (Massive).",
+      "so_what": "The money for AI is still being spent by the biggest cloud companies, which pay from cash flow, and that shows up in Broadcom's numbers. The strain is in the smaller clouds that borrow to build, which is where Nscale, CoreWeave and Nebius sit. When suppliers start lending to customers (Broadcom) or keeping ownership of the hardware (Nvidia), demand is weaker than the order book says. Who wins: the chip and memory makers with tight supply and big cash buyers. Who pays: lenders and the leveraged neoclouds. What would make this wrong: Nscale closing its financing early, or Oracle on Monday showing that its own AI build is funded.",
+      "for_you": "No new swings while the gate is red. Oracle reports Monday Dec 14 after the close and Micron Thursday Dec 17: both are the next read on AI financing and memory. AVGO has no buy point (lower highs and lower lows); a close over 369.82 on 1.5x volume would change that. Avoid puts on the neoclouds.",
+      "beneficiaries": [
+        "AVGO",
+        "MU"
+      ],
+      "hurt": [
+        "NVDA",
+        "CRWV",
+        "NBIS",
+        "DELL"
+      ],
+      "timeframe": "weeks to months",
+      "confidence": "medium",
+      "sources": [
+        {
+          "title": "SEC 8-K Exhibit 99.1: Broadcom fourth quarter and fiscal 2026 results (Dec 9, 2026)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm"
+        },
+        {
+          "title": "Investing.com: Earnings call transcript, Broadcom tops Q4 2026 forecasts, lifts AI outlook",
+          "url": "https://za.investing.com/news/stock-market-news/earnings-call-transcript-broadcom-tops-q4-2026-forecasts-lifts-ai-outlook-93CH-4620757"
+        },
+        {
+          "title": "SEC: NVIDIA Form 10-Q for the quarter ended Oct 25, 2026 (filed Dec 9, 2026)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
+        },
+        {
+          "title": "Particle: Nvidia to lease next gen AI systems after DOJ indictment over chips sent to China",
+          "url": "https://particle.news/story/nvidia-to-lease-nextgen-ai-systems-after-doj-indictment-over-chips-sent-to-china"
+        },
+        {
+          "title": "Longbridge: Nvidia to lease, not sell, Vera Rubin AI systems to curb chip diversion to China",
+          "url": "https://longbridge.com/en/news/308429855"
+        },
+        {
+          "title": "StockAnalysis: Nscale pauses Anthropic data center in West Virginia, expects financing in Q1 2027 (Dec 10, 2026)",
+          "url": "https://stockanalysis.com/news/nscale-pauses-anthropic-data-center-west-virginia/"
+        },
+        {
+          "title": "Motley Fool: Stock market today, Dec 11: Broadcom jumps nearly 9% as Nasdaq bounces, but Dow slips",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"
+        },
+        {
+          "title": "Massive daily bars and grouped daily (SPY, QQQ, IWM, SMH, sector ETFs, NVDA, AVGO, MU, CRWV, NBIS, DELL, XOM, CVX, UAL, DAL, GEHC, SO, APD, PYPL, AIN, D, CF, BLK, MPWR, PDD, BR, CLF, TEAM, BG, UTI, SKYD), Dec 4 to Dec 11, 2026",
+          "url": "https://massive.com"
+        }
+      ]
+    },
+    {
+      "title": "Oil falls about 7% on hopes for an end to the Iran war; airlines up, producers down",
+      "is_new": false,
+      "since_yesterday": "Oil held its drop into the weekend, and a new tanker was hit in the Strait of Hormuz on Dec 12.",
+      "category": "Geopolitics",
+      "what_happened": "Brent settled at $84.77 on Dec 11, down 7.5% for the week, and WTI at $77.20, down 7.2%, the lowest closes since August (Company Chronicle). The drop came after Gadi Eisenkot replaced Benjamin Netanyahu as Israel's prime minister and the House voted 213 to 208 for a resolution to curb the Iran war (The National; US News America). On Dec 12 the UK monitor UKMTO said a projectile hit an outbound tanker in the Strait of Hormuz, with the crew safe (Anadolu). For the week XLE fell 6.50%, XOM 6.01% and CVX 6.52%, while UAL rose 5.82% and DAL 2.64% (Massive).",
+      "so_what": "Cheaper oil lowers inflation pressure, which is what the Fed needs to see before it stops hiking. It also cuts fuel costs for airlines and shippers. But the strait is still not safe, Hormuz flows were about half of prewar in early December (The National, citing Kpler), so oil can jump back on one attack.",
+      "for_you": "No action while the gate is red. DAL was a gate blocked card that hit its stop on Dec 8; airlines are a trade on oil, not a long term story. Energy producers lose their tailwind; skip puts on oil names while crude is falling.",
+      "beneficiaries": [
+        "UAL",
+        "DAL"
+      ],
+      "hurt": [
+        "XOM",
+        "CVX"
+      ],
+      "timeframe": "weeks",
+      "confidence": "medium",
+      "sources": [
+        {
+          "title": "The Company Chronicle: Weekend brief, Dec 12, 2026: oil down 7% on the week, stocks down 3%, three central banks up next",
+          "url": "https://thecompanychronicle.com/story/weekend-brief-december-12-2026"
+        },
+        {
+          "title": "The National: Oil prices fall below $85 for the first time since August as Netanyahu departs as Israeli PM (Dec 11, 2026)",
+          "url": "https://www.thenationalnews.com/business/energy/2026/12/11/oil-prices-slide-4-after-netanyahu-departs-as-israeli-pm/"
+        },
+        {
+          "title": "US News America: The Morning Briefing, Dec 12, 2026",
+          "url": "https://usnewsamerica.com/the-morning-briefing-december-12-2026/"
+        },
+        {
+          "title": "Anadolu Agency: Morning Briefing, Dec 12, 2026",
+          "url": "https://aa.com.tr/en/world/morning-briefing-dec-12-2026/4156447"
+        },
+        {
+          "title": "Massive daily bars and grouped daily (SPY, QQQ, IWM, SMH, sector ETFs, NVDA, AVGO, MU, CRWV, NBIS, DELL, XOM, CVX, UAL, DAL, GEHC, SO, APD, PYPL, AIN, D, CF, BLK, MPWR, PDD, BR, CLF, TEAM, BG, UTI, SKYD), Dec 4 to Dec 11, 2026",
+          "url": "https://massive.com"
+        }
+      ]
+    },
+    {
+      "title": "Scorecard: how the calls did",
+      "is_new": true,
+      "category": "Smart money",
+      "what_happened": "Since Oct 6, graded Dec 12. Old swing calls: 71, of which 42 never triggered; 3 finished (ABBV +0.25R, BDX +0.86R, EOG -1R), an average of +0.04R, unchanged from last week. NDAQ triggered Dec 8 at 116.02 and is open at about -0.5R. Desk cards since Dec 1: 5 finished, all while the gate was red and blocked: 1 win (CHEOY, Shakeout reclaim, +0.72R) and 4 stops (EL Base breakout, CBC and DAL Pullback to support, ETON Drop base breakout), an average of -0.66R. Another 24 triggered cards are open, averaging -0.2R, with only 4 in profit. Puts: 12 finished, 4 kept the premium, 8 assigned, average -12.5% on the strike. New this week: HOOD (-17.5%) and MSTR (-39.2%), both scanner ideas that expired Dec 4. The brief's own puts are 2 of 3 (average -1.5%); the scanner's are 2 of 9 (average -16.1%). Long term buy zone calls: 54 of 124 beat the S&P 500 over 20 days, average 3.0 points behind (last week 52 of 120, 3.1 behind). Brief signals: 117 of 221 right over 20 days, average 1.1 points ahead (last week 95 of 174, 1.5 ahead).",
+      "so_what": "What worked: the red gate. Every finished card it blocked, 4 of 5 lost a full 1R, so staying out saved money. Brief signals are still slightly ahead of the market. What did not: scanner put ideas, now 2 of 9 with an average loss of 16.1%, mostly crypto linked, country fund and miner names sold before the correction. Pullback to support is 0 for 2 live against a 41% win rate and 1.17 profit factor in the 5 year backtest; 2 trades say nothing yet. Thirteen put ideas on the scorecard expire Dec 18, and 4 were under their strike at the last grading (PWR, TTE, WFC, KKR).",
+      "for_you": "One rule change to consider: make scanner put ideas watch only, so only the brief's put screen (Buy zone now, quality, not a country or crypto fund) can produce a put idea. Dec 18 is monthly options expiration. Out of the money puts expire; roll an in the money put only for a net credit and only if the name is still Buy zone now. Small samples: every group has fewer than 20 finished calls, so none of this proves anything yet.",
+      "beneficiaries": [],
+      "hurt": [],
+      "timeframe": "weeks",
+      "confidence": "medium",
+      "sources": [
+        {
+          "title": "Money Trail scorecard (site/data/scorecard.json), graded 2026-12-12",
+          "url": "https://sandiejotrina.github.io/stock-scanner/"
+        }
+      ]
+    }
+  ],
+  "smart_money": [
+    {
+      "who": "Cleveland-Cliffs (CLF) CEO, CFO and an EVP",
+      "what": "Bought about $2.32 million together on Dec 10 at 11.04 to 11.19 (dashboard, SEC Form 4). CLF fell 12.36% for the week to 10.42, under all three prices (Massive).",
+      "when": "traded and filed 2026-12-10 (2 days old)",
+      "why_it_matters": "Update on Friday's note: a CEO and CFO buying together is a real cluster, but the stock kept falling after it. Steel is in a downtrend and CLF has no buy point: watch only.",
+      "source": {
+        "title": "SEC EDGAR Form 4 filings, Cleveland-Cliffs (CLF)",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=CLF&type=4&dateb=&count=10"
+      }
+    },
+    {
+      "who": "Bunge (BG) directors",
+      "what": "Three directors bought about $1.98 million since Nov 19; the latest, Adrian Isman, bought $149,617 at 88.01 on Dec 9, raising his stake about 51% (dashboard, SEC Form 4). BG closed 87.86, down 3.46% for the week (Massive).",
+      "when": "latest trade 2026-12-09, filed 2026-12-11 (3 days old)",
+      "why_it_matters": "A slow cluster of three outside directors in a grain trader. Directors carry less weight than a CEO. Farm names fell this week (ADM 6.30%), so they are buying into weakness. No buy point: watch only.",
+      "source": {
+        "title": "SEC EDGAR Form 4 filings, Bunge (BG)",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=BG&type=4&dateb=&count=10"
+      }
+    },
+    {
+      "who": "Universal Technical Institute (UTI), Coliseum Capital (a director)",
+      "what": "Bought about $32.5 million at 21.01 on Dec 8, raising its stake about 78% (dashboard, SEC Form 4). UTI rose 9.70% for the week to 21.94 (Massive).",
+      "when": "traded 2026-12-08, filed 2026-12-10 (4 days old)",
+      "why_it_matters": "A large fund on the board adding in size. One buyer, not a cluster, and a fund insider can have reasons other than price. Not on any theme or list.",
+      "source": {
+        "title": "SEC EDGAR Form 4 filings, Universal Technical Institute (UTI)",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=UTI&type=4&dateb=&count=10"
+      }
+    },
+    {
+      "who": "Atlassian (TEAM) CEO and co-founder Michael Cannon-Brookes",
+      "what": "Kept buying about $1.76 million to $1.88 million a day through Dec 10, the last at 131.05; his total on the dashboard is about $36.1 million (dashboard, SEC Form 4). TEAM fell 10.42% for the week to 122.23 (Massive).",
+      "when": "latest trade 2026-12-10, filed 2026-12-11 (2 days old)",
+      "why_it_matters": "Update: a founder buying every day while the stock falls is a strong vote, but the chart has not turned. No buy point: watch only.",
+      "source": {
+        "title": "SEC EDGAR Form 4 filings, Atlassian (TEAM)",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=TEAM&type=4&dateb=&count=10"
+      }
+    },
+    {
+      "who": "Congress",
+      "what": "No party leader trades this week. The newest filings in the dashboard pull are small: a Rep. David Taylor sale of T (traded Dec 9, filed Dec 10) and a Rep. Salazar buy of PFE (traded Nov 5, filed Dec 8, 33 days old).",
+      "when": "filings through 2026-12-10",
+      "why_it_matters": "Copying Congress as a whole has no edge; only leaders count, and none filed.",
+      "source": {
+        "title": "House Clerk financial disclosure reports",
+        "url": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+      }
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-12",
+      "event": "Weekend: Trump expected to sign the stopgap that funds the government to March 19, 2027 (Fox News).",
+      "why_it_matters": "Removes the shutdown risk for now. The $67 billion Iran war request and the NDAA wait for the new Congress."
+    },
+    {
+      "date": "2026-12-14",
+      "event": "G20 summit in Doral, Florida, Dec 14 and 15; Trump meets Xi, and said Dec 10 he will extend the trade truce past Jan 10 (SCMP). White House hearing on Fed Governor Lisa Cook, who will skip it (Company Chronicle). Oracle (ORCL) reports after the close; consensus EPS $1.56 (StockTitan).",
+      "why_it_matters": "A truce extension helps PDD and Chinese ADRs, which rose this week. Oracle is the main read on whether AI data center spending is funded after Nscale's pause."
+    },
+    {
+      "date": "2026-12-15",
+      "event": "November PPI 8:30am ET, forecast -0.2% headline and +0.2% core, after +0.3% and +0.3% (investingLive). Albany International (AIN) investor day. HEICO and Nordson report after the close (StockTitan).",
+      "why_it_matters": "A soft PPI after an in line CPI would ease rate fears. AIN is on the long term buy list."
+    },
+    {
+      "date": "2026-12-16",
+      "event": "November retail sales 8:30am ET, forecast 0.0% after +0.2%; ex autos -0.1% after +0.6% (investingLive). Flash PMIs (Company Chronicle). Jabil before the open, Lennar after the close (StockTitan).",
+      "why_it_matters": "Shows whether shoppers held up after the hike. A weak number with soft PPI could start talk of an end to hikes."
+    },
+    {
+      "date": "2026-12-17",
+      "event": "Bank of England 7:00am ET (hike to 4.25% expected) and ECB 8:15am ET (hike to 2.90% expected) (investingLive). Jobless claims and housing starts. Accenture, General Mills, FactSet and CarMax before the open; Nike after the close; Micron, time not announced, guiding about $61.5 billion of revenue (StockTitan). Bank of Japan decision overnight, a hike to 1.50% expected (investingLive).",
+      "why_it_matters": "Three central banks still hiking keep global yields up. Micron is the memory read for the whole AI chain."
+    },
+    {
+      "date": "2026-12-18",
+      "event": "Quarterly options and futures expiration (Company Chronicle). Darden before the open; Carnival, time not announced (StockTitan).",
+      "why_it_matters": "Expect bigger swings and volume Friday. Thirteen scorecard put ideas expire. The Nasdaq 100 changes take effect before the open Monday Dec 21."
+    }
+  ],
+  "inbox": {
+    "scanned": 11,
+    "kept": 2,
+    "items": [
+      {
+        "priority": "watch",
+        "source": "TrendSpider scans (Dec 11)",
+        "tickers": [],
+        "impact": "bullish",
+        "what": "The broad Russell 2000 breakout scan jumped to 55 names on Friday from 8 the day before, all 55 new. The MT Breakout Trigger, MT Swing Setup, MT Put Candidates and S&P 500 momentum scans still found nothing.",
+        "action": "Do: nothing yet. One day of small cap breakouts is a first sign of life, not a turn. The gate still needs a follow through day."
+      },
+      {
+        "priority": "watch",
+        "source": "Seeking Alpha Alpha Picks recap (Dec 11)",
+        "tickers": [],
+        "impact": "bearish",
+        "what": "The service's weekly recap: the Fed raised rates to 4.00% to 4.25% and projected two more hikes in 2027. It has sold seven of its own picks since Nov 18 under its stop rules.",
+        "action": "Do: nothing. A rules based service cutting losers matches what the red gate says."
+      }
+    ],
+    "skipped": "Skipped a Seeking Alpha portfolio digest, IBD sales offers, and opinion pieces on Nvidia, Meta and a dividend ETF. The weekly market wrap and the AI financing letter cover what the signals already cover."
+  },
+  "cycle": {
+    "quadrant": "Inflation high but easing at the margin, growth slowing",
+    "quadrant_why": "Headline CPI is 3.7% a year and core 2.9%, with November core in line at 0.2% (BLS). Oil fell about 7% this week, which takes pressure off prices (Company Chronicle). Growth signs are soft: retail sales are forecast flat for November and small caps fell 4.6% for the week (investingLive; AP via La Nacion).",
+    "short_term_debt_cycle": "Late and tightening. The Fed hiked to 4% to 4.25% and projects two more hikes in 2027 (Yahoo Finance), and the ECB, Bank of England and Bank of Japan are all expected to hike next week (investingLive). Credit is tight for borrowers who build AI data centers: Nscale paused for financing and Broadcom is lending to two customers (StockAnalysis; Investing.com).",
+    "long_term_debt_cycle": "Late. The 10 year is 4.88% after 5.01% a week ago (US Treasury). Congress could pass only a short stopgap to March 19 and left out a $67 billion war funding request (Fox News).",
+    "big_cycle": "External order eased a little: Israel changed leaders, the House voted to curb the Iran war, and Trump says he will extend the China truce before meeting Xi at the G20 (The National; SCMP). Technology and external order collide at Nvidia, which admitted chips reached China. Internal order: Washington governs by stopgap and is fighting over a Fed governor (Fox News; Company Chronicle).",
+    "tailwinds": [
+      "Oil down about 7% for the week, Brent $84.77 (Company Chronicle)",
+      "10 year yield down 13 basis points to 4.88% (US Treasury)",
+      "Broadcom raised its fiscal 2027 AI outlook to $125 billion (Investing.com)",
+      "Shutdown avoided; funding runs to March 19 (Fox News)"
+    ],
+    "headwinds": [
+      "Two more Fed hikes projected and three more central banks expected to hike next week",
+      "AI financing strain: Nscale paused, CoreWeave fell 15% and Nebius 17% for the week (Massive)",
+      "Nvidia's control weaknesses and the China diversion",
+      "Narrow rally: Friday's bounce left the average stock and small caps lower (Strategitz; Massive)"
+    ],
+    "history": [
+      {
+        "when": "December 2018",
+        "what": "The Fed hiked on Dec 19, its fourth hike of 2018, and pointed to two more in 2019. The S&P 500 fell 2.7% on Christmas Eve, almost 20% under its September peak. On Jan 4, 2019 Powell said the Fed would be patient, and stocks turned up.",
+        "lesson": "In 2018 stocks bottomed when the Fed signaled it could stop, not when it cut. The trigger to watch is a change in Fed language, which softer inflation and lower oil make possible.",
+        "source": {
+          "title": "Bloomberg: Trump's self inflicted economic damage could cause Fed to pause (Dec 26, 2018)",
+          "url": "https://www.bloomberg.com/news/articles/2018-12-26/trump-s-self-inflicted-economic-damage-could-cause-fed-to-pause"
+        }
+      },
+      {
+        "when": "1994 to 1995",
+        "what": "The Fed raised rates seven times, from 3% to 6%. The S&P 500 fell about 1.5% in 1994, then rose about 34% in 1995 once the hikes ended without a recession.",
+        "lesson": "The best gains came once the market could see the end of hikes. Waiting for that signal cost little.",
+        "source": {
+          "title": "St. Louis Fed Review: risk management in the 1994 to 1995 tightening (Apr 2025)",
+          "url": "https://www.stlouisfed.org/publications/review/2025/apr/risk-management-monetary-policy-1994-95-fomc-tightening-episode"
+        }
+      }
+    ],
+    "differences": "In 2018 inflation was near 2% and the Fed could stop fast; now inflation is 3.7%, so the Fed has less room to turn. In 1994 jobs were growing; now payrolls fell 6,000 in the last report (Dec 5 brief). And the AI build adds a credit story that neither episode had.",
+    "for_you": "Swings: cash while the gate is red; the first follow through day is the signal. Puts: none while the gate is red; on Dec 18 let out of the money puts expire. Long term: GEHC and SO are at their buy points; small pieces only after a close that holds.",
+    "principle": {
+      "text": "Don't confuse what you wish were true with what is true.",
+      "applied": "Friday felt like a turn because chips jumped. The data says otherwise: lighter volume and as many stocks down as up. Wait for the market to prove it with a follow through day."
+    }
+  },
+  "actions": {
+    "swing": "Gate red: no new swings. Two names triggered on Friday's close and are blocked by the gate: PDD (Bull flag, closed 91.52 over 90.77 on 1.81x volume, stop 83.27) and BR (Base breakout, closed 196.97 over 196.50 on 1.58x volume, stop 186.32). MMYT jumped 13.2% to 60.20 on about 2.6x volume, far past its 53.69 trigger; it is now 12% over the level, too far to chase even once the gate opens. AWK and WTRG crossed their triggers intraday but closed under. Get ready, top 5 for next week, all within 0.2% of the trigger: BALL 64.84 (Pullback), CHD 111.73 (Pullback), LEVI 22.33 (Shakeout reclaim), GE 346.82 (Base breakout), PFGC 113.43 (Base breakout). What turns the gate: SPY or QQQ up 1.2% or more on higher volume while both hold their Nov 20 lows.",
+    "options": "No new puts while the gate is red. Strikes to have ready for the day it allows (check the live bid then): GEHC 76, SO 91.",
+    "long_term": "Weekly review, numbers as of the Dec 11 close (dashboard; Massive). Six names are in the buy zone with the chart ready (Buy zone now): GEHC 78.41, SO 92.47, APD 294.32, PYPL 55.49, AIN 64.98 and D 63.72. Five of them arrived this week by falling into their zones, not by breaking out: GEHC fell 6.75% for the week, APD 7.59%, D 7.88%, AIN 5.46% and SO 3.50%. PYPL stayed in (down 3.51%). Two are at their Long term buy points and are Act today cards: GEHC (buy point 76.97, zone 67.86 to 79.28, 5 of 5 quality checks, earnings Feb 3) and SO (buy point 91.64, zone 88.79 to 94.39, 3 of 5 checks: free cash flow and debt fail, earnings Feb 25). SO fell 1.55% on Friday on 1.5x Thursday's volume, so wait for a close that holds 91.64. The gate allows small first pieces only. Left the buy zone this week, all by sliding: BLK (1087.12, now down 10.9% in a month, which fails the not sliding check), MPWR (1361.21, sellers outweigh buyers by volume) and CF (107.03, under its 114 zone bottom after an 11.04% weekly drop). Put strikes worth selling next week, only if the gate turns and allows puts (zone bottoms; check the live bid then): GEHC 68 and AIN 61 are the best quality; PYPL 50 is cheap to fair value but revenue and earnings growth fail; SO 89, D 62 and APD 292 fail the free cash flow and debt checks, and the put rules avoid heavily indebted names. Confirm each earnings date is after the expiry. Turning list, closest to a buy point: CRS 312.26 (level 313.50), HSY 179.65 (181.14), CSCO 117.58 (118.65) and TEL 206.20 (208.97); each needs a close over its level on 1.5x volume. No buy point: 23 of the 77 names on the long term list and 471 of the 903 scanned names. Most are AI, chip and network names making lower highs and lower lows, such as AVGO (needs a higher low over 278, then a close over 369.82 on 1.5x volume), ANET (over 212.15), COHR (over 341.76) and APH (over 85.66). Others sit under a falling 200 day: BSX (needs a close over 50.92 and the 200 day turning up), HII (315.73), LHX (289.83), ZTS (86.26) and BKNG (171.59)."
+  },
+  "sources": [
+    {
+      "title": "La Nacion (AP): How major US stock indexes fared Friday 12/11/2026",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"
+    },
+    {
+      "title": "Massive daily bars and grouped daily (SPY, QQQ, IWM, SMH, sector ETFs, NVDA, AVGO, MU, CRWV, NBIS, DELL, XOM, CVX, UAL, DAL, GEHC, SO, APD, PYPL, AIN, D, CF, BLK, MPWR, PDD, BR, CLF, TEAM, BG, UTI, SKYD), Dec 4 to Dec 11, 2026",
+      "url": "https://massive.com"
+    },
+    {
+      "title": "Motley Fool: Stock market today, Dec 11: Broadcom jumps nearly 9% as Nasdaq bounces, but Dow slips",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"
+    },
+    {
+      "title": "Strategitz: Global markets close 12/11/26, chips bounce, oil craters",
+      "url": "https://strategitz.substack.com/p/global-markets-close-121126-chips"
+    },
+    {
+      "title": "US Treasury: Daily Treasury par yield curve rates, 2026",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026"
+    },
+    {
+      "title": "The Company Chronicle: Weekend brief, Dec 12, 2026: oil down 7% on the week, stocks down 3%, three central banks up next",
+      "url": "https://thecompanychronicle.com/story/weekend-brief-december-12-2026"
+    },
+    {
+      "title": "US News America: The Morning Briefing, Dec 12, 2026",
+      "url": "https://usnewsamerica.com/the-morning-briefing-december-12-2026/"
+    },
+    {
+      "title": "Fox News: Government shutdown averted as funding measure heads to Trump's desk (Dec 11, 2026)",
+      "url": "https://www.foxnews.com/live-news/senate-house-votes-avoid-government-shutdown-midnight-deadline-12-11-26"
+    },
+    {
+      "title": "Yahoo Finance: Stock market today, Dec 9, 2026: Fed hikes rates, signals more in 2027",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html"
+    },
+    {
+      "title": "BLS: Consumer Price Index, November 2026 (released Dec 10, 2026)",
+      "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm"
+    },
+    {
+      "title": "CNBC: U.S. consumer prices dip in November, but annual rate still 3.7% (Dec 10, 2026)",
+      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+    },
+    {
+      "title": "SEC: NVIDIA Form 10-Q for the quarter ended Oct 25, 2026 (filed Dec 9, 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
+    },
+    {
+      "title": "Particle: Nvidia to lease next gen AI systems after DOJ indictment over chips sent to China",
+      "url": "https://particle.news/story/nvidia-to-lease-nextgen-ai-systems-after-doj-indictment-over-chips-sent-to-china"
+    },
+    {
+      "title": "Longbridge: Nvidia to lease, not sell, Vera Rubin AI systems to curb chip diversion to China",
+      "url": "https://longbridge.com/en/news/308429855"
+    },
+    {
+      "title": "StockAnalysis: Nscale pauses Anthropic data center in West Virginia, expects financing in Q1 2027 (Dec 10, 2026)",
+      "url": "https://stockanalysis.com/news/nscale-pauses-anthropic-data-center-west-virginia/"
+    },
+    {
+      "title": "SEC 8-K Exhibit 99.1: Broadcom fourth quarter and fiscal 2026 results (Dec 9, 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm"
+    },
+    {
+      "title": "Investing.com: Earnings call transcript, Broadcom tops Q4 2026 forecasts, lifts AI outlook",
+      "url": "https://za.investing.com/news/stock-market-news/earnings-call-transcript-broadcom-tops-q4-2026-forecasts-lifts-ai-outlook-93CH-4620757"
+    },
+    {
+      "title": "The National: Oil prices fall below $85 for the first time since August as Netanyahu departs as Israeli PM (Dec 11, 2026)",
+      "url": "https://www.thenationalnews.com/business/energy/2026/12/11/oil-prices-slide-4-after-netanyahu-departs-as-israeli-pm/"
+    },
+    {
+      "title": "Anadolu Agency: Morning Briefing, Dec 12, 2026",
+      "url": "https://aa.com.tr/en/world/morning-briefing-dec-12-2026/4156447"
+    },
+    {
+      "title": "SCMP: Trump says US will extend China trade truce ahead of G20 meeting with Xi in Miami (Dec 10, 2026)",
+      "url": "https://www.scmp.com/news/us/economy-trade-business/article/3377639/trump-says-us-will-extend-china-trade-truce-ahead-g20-meeting-xi-miami"
+    },
+    {
+      "title": "StockTitan: Micron, Oracle and Nike report earnings in the week of December 14, 2026",
+      "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-14-2026"
+    },
+    {
+      "title": "investingLive: What's on tap next week? US retail sales and three big central bank decisions",
+      "url": "https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/"
+    },
+    {
+      "title": "Money Trail scorecard (site/data/scorecard.json), graded 2026-12-12",
+      "url": "https://sandiejotrina.github.io/stock-scanner/"
+    },
+    {
+      "title": "Money Trail dashboard: actions.json, longterm.json and buypoints.json, as of the Dec 11 close",
+      "url": "https://sandiejotrina.github.io/stock-scanner/"
+    },
+    {
+      "title": "Bloomberg: Trump's self inflicted economic damage could cause Fed to pause (Dec 26, 2018)",
+      "url": "https://www.bloomberg.com/news/articles/2018-12-26/trump-s-self-inflicted-economic-damage-could-cause-fed-to-pause"
+    },
+    {
+      "title": "St. Louis Fed Review: risk management in the 1994 to 1995 tightening (Apr 2025)",
+      "url": "https://www.stlouisfed.org/publications/review/2025/apr/risk-management-monetary-policy-1994-95-fomc-tightening-episode"
+    },
+    {
+      "title": "SEC EDGAR Form 4 filings (CLF, BG, UTI, TEAM)",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=CLF&type=4&dateb=&count=10"
+    }
+  ],
+  "alerts_fired": []
+}

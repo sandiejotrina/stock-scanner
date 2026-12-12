@@ -1,16 +1,16 @@
 {
  "id": "gulf",
  "country": "Gulf (Saudi Arabia, UAE, Qatar, Iran risk)",
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "summary": "The US war on Iran is in its eighth month. On Nov 12 the Houthis claimed drone strikes on an Aramco site in Riyadh, the Yanbu refinery and an East West pipeline pumping station; the Saudi led coalition said it downed two drones and no damage was confirmed (House of Saud; The New Arab). Iran's military said four tankers caught fire in the Strait of Hormuz the same day, and Trump said the US does not need a deal with Iran. Brent settled up 3.3% at $95.82 (Reuters). On Nov 13 it held just under $96 after the IEA said supply now exceeds demand for the first time since the war began (Invezz). Earlier in the week Brent briefly traded under $90 on deal hopes. New on Nov 26 and 27: Kuwait's army said two Italian nationals were killed in alleged Iranian attacks, which Tehran denied, and Israel said it was ready to strike Iran again even without the US. Brent touched about $98 Friday, then settled 1.2% lower at $95.44, still up about 3% on the week (Reuters). Three sources told Reuters that OPEC+ has agreed in principle to keep first quarter 2027 output targets unchanged at its Sunday Nov 29 meeting, and Iraq says it is asking for a higher quota. New on Dec 10 and 11: Israel's parliament approved Gadi Eisenkot's minority government, ending Netanyahu's tenure, and the US House voted 213 to 208 for a resolution to stop the Iran war unless Congress authorizes it. Brent fell 5.97% to $84.80 and WTI 5.79% to $77.17 on Dec 11, the first Brent price under $85 since August. Hormuz clearances averaged 8.96 million barrels a day in the week to Dec 9, about 52% of prewar levels (The National, citing Kpler).",
  "for_you": "No oil swings: there are no energy setups on the dashboard. No puts on energy or airlines while Brent moves $4 a day on headlines. A failed Iran deal brings the oil premium back fast and hurts DAL first; a signed one could push Brent lower again.",
  "proxy": "KSA",
  "watch": [
   {
    "name": "Brent crude",
-   "value": "$84.80",
-   "as_of": "2026-12-11, 4:18pm UAE",
-   "why": "Down 5.97% after Netanyahu left office and the US House voted to curb the Iran war; first time under $85 since August (The National)."
+   "value": "$84.77",
+   "as_of": "2026-12-11 settle",
+   "why": "Down $5.41 on the day and 7.5% for the week, the lowest close since August, after Netanyahu left office and the House voted to curb the Iran war (Company Chronicle; US News America)."
   },
   {
    "name": "Hormuz ship transits",
@@ -754,6 +754,26 @@
     "OXY"
    ],
    "for_you": "Lower oil eases fuel costs for airlines and takes some heat out of inflation. Neither changes a card today: the gate is red, so no airline or energy swings and no puts. A new tanker attack would reverse this fast."
+  },
+  {
+   "date": "2026-12-12",
+   "what": "Oil's drop held into the weekend, but the war has not stopped. Brent settled at $84.77 on Dec 11, down 7.5% for the week, and WTI at $77.20, down 7.2% (Company Chronicle). On Dec 12 the UK monitor UKMTO said an unidentified projectile hit the port side of an outbound tanker in the Strait of Hormuz, with all crew safe (Anadolu). For the week XLE fell 6.50%, XOM 6.01% and CVX 6.52%, while UAL rose 5.82% and DAL 2.64% (Massive).",
+   "tickers": [
+    "XOM",
+    "CVX",
+    "UAL",
+    "DAL",
+    "FRO"
+   ],
+   "bullish": [
+    "UAL",
+    "DAL"
+   ],
+   "bearish": [
+    "XOM",
+    "CVX"
+   ],
+   "for_you": "No action. Lower oil helps airlines and hurts producers, but a new tanker hit shows the strait is still not safe, so oil can bounce fast. No new swings or puts while the gate is red."
   }
  ],
  "sources": [
@@ -1020,6 +1040,14 @@
   {
    "title": "Zawya: Oil falls after US House vote to curb Iran war, Netanyahu ouster (Dec 11, 2026)",
    "url": "https://www.zawya.com/en/business/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-2909051"
+  },
+  {
+   "title": "Anadolu Agency: Morning Briefing, Dec 12, 2026",
+   "url": "https://aa.com.tr/en/world/morning-briefing-dec-12-2026/4156447"
+  },
+  {
+   "title": "The Company Chronicle: Weekend brief, Dec 12, 2026",
+   "url": "https://thecompanychronicle.com/story/weekend-brief-december-12-2026"
   }
  ]
 }
