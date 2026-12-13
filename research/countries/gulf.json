@@ -1,7 +1,7 @@
 {
  "id": "gulf",
  "country": "Gulf (Saudi Arabia, UAE, Qatar, Iran risk)",
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "summary": "The US war on Iran is in its eighth month. On Nov 12 the Houthis claimed drone strikes on an Aramco site in Riyadh, the Yanbu refinery and an East West pipeline pumping station; the Saudi led coalition said it downed two drones and no damage was confirmed (House of Saud; The New Arab). Iran's military said four tankers caught fire in the Strait of Hormuz the same day, and Trump said the US does not need a deal with Iran. Brent settled up 3.3% at $95.82 (Reuters). On Nov 13 it held just under $96 after the IEA said supply now exceeds demand for the first time since the war began (Invezz). Earlier in the week Brent briefly traded under $90 on deal hopes. New on Nov 26 and 27: Kuwait's army said two Italian nationals were killed in alleged Iranian attacks, which Tehran denied, and Israel said it was ready to strike Iran again even without the US. Brent touched about $98 Friday, then settled 1.2% lower at $95.44, still up about 3% on the week (Reuters). Three sources told Reuters that OPEC+ has agreed in principle to keep first quarter 2027 output targets unchanged at its Sunday Nov 29 meeting, and Iraq says it is asking for a higher quota. New on Dec 10 and 11: Israel's parliament approved Gadi Eisenkot's minority government, ending Netanyahu's tenure, and the US House voted 213 to 208 for a resolution to stop the Iran war unless Congress authorizes it. Brent fell 5.97% to $84.80 and WTI 5.79% to $77.17 on Dec 11, the first Brent price under $85 since August. Hormuz clearances averaged 8.96 million barrels a day in the week to Dec 9, about 52% of prewar levels (The National, citing Kpler).",
  "for_you": "No oil swings: there are no energy setups on the dashboard. No puts on energy or airlines while Brent moves $4 a day on headlines. A failed Iran deal brings the oil premium back fast and hurts DAL first; a signed one could push Brent lower again.",
  "proxy": "KSA",
@@ -774,6 +774,20 @@
     "CVX"
    ],
    "for_you": "No action. Lower oil helps airlines and hurts producers, but a new tanker hit shows the strait is still not safe, so oil can bounce fast. No new swings or puts while the gate is red."
+  },
+  {
+   "date": "2026-12-13",
+   "what": "Two weekend claims, both unconfirmed. On Dec 12 the Houthis said they hit Jeddah's port and a pumping station on Saudi Arabia's East-West pipeline, the main route around Hormuz (Reuters via Company Chronicle). Saudi Arabia had not commented. On Dec 13 Iran's Revolutionary Guards said three tankers hit mines in the Strait of Hormuz and caught fire despite a US escort (AP via Company Chronicle). UKMTO's alert list, checked Sunday morning, showed nothing new for Dec 12 or 13. Brent last settled at $84.77 on Dec 11, so neither claim is in the price yet.",
+   "tickers": [
+    "XOM",
+    "CVX",
+    "UAL",
+    "DAL",
+    "FRO"
+   ],
+   "bullish": [],
+   "bearish": [],
+   "for_you": "No action. A claim is not an outage. On Nov 12 a similar pipeline claim lifted Brent 3.3% in a day. Watch Sunday night oil futures and whether Saudi Arabia or UKMTO confirms damage."
   }
  ],
  "sources": [
@@ -1048,6 +1062,14 @@
   {
    "title": "The Company Chronicle: Weekend brief, Dec 12, 2026",
    "url": "https://thecompanychronicle.com/story/weekend-brief-december-12-2026"
+  },
+  {
+   "title": "Company Chronicle: Houthis claim hits on Jeddah port and Saudi oil pipeline (Dec 12, 2026)",
+   "url": "https://thecompanychronicle.com/story/houthi-claims-jeddah-port-east-west-pipeline-december-12-2026"
+  },
+  {
+   "title": "Company Chronicle: Iran says 3 tankers hit mines in Hormuz; UK monitor's list shows no new alert (Dec 13, 2026)",
+   "url": "https://thecompanychronicle.com/story/iran-says-3-tankers-hit-mines-hormuz-december-13-2026"
   }
  ]
 }
