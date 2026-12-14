@@ -1,7 +1,7 @@
 {
  "id": "gulf",
  "country": "Gulf (Saudi Arabia, UAE, Qatar, Iran risk)",
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "summary": "The US war on Iran is in its eighth month. On Nov 12 the Houthis claimed drone strikes on an Aramco site in Riyadh, the Yanbu refinery and an East West pipeline pumping station; the Saudi led coalition said it downed two drones and no damage was confirmed (House of Saud; The New Arab). Iran's military said four tankers caught fire in the Strait of Hormuz the same day, and Trump said the US does not need a deal with Iran. Brent settled up 3.3% at $95.82 (Reuters). On Nov 13 it held just under $96 after the IEA said supply now exceeds demand for the first time since the war began (Invezz). Earlier in the week Brent briefly traded under $90 on deal hopes. New on Nov 26 and 27: Kuwait's army said two Italian nationals were killed in alleged Iranian attacks, which Tehran denied, and Israel said it was ready to strike Iran again even without the US. Brent touched about $98 Friday, then settled 1.2% lower at $95.44, still up about 3% on the week (Reuters). Three sources told Reuters that OPEC+ has agreed in principle to keep first quarter 2027 output targets unchanged at its Sunday Nov 29 meeting, and Iraq says it is asking for a higher quota. New on Dec 10 and 11: Israel's parliament approved Gadi Eisenkot's minority government, ending Netanyahu's tenure, and the US House voted 213 to 208 for a resolution to stop the Iran war unless Congress authorizes it. Brent fell 5.97% to $84.80 and WTI 5.79% to $77.17 on Dec 11, the first Brent price under $85 since August. Hormuz clearances averaged 8.96 million barrels a day in the week to Dec 9, about 52% of prewar levels (The National, citing Kpler).",
  "for_you": "No oil swings: there are no energy setups on the dashboard. No puts on energy or airlines while Brent moves $4 a day on headlines. A failed Iran deal brings the oil premium back fast and hurts DAL first; a signed one could push Brent lower again.",
  "proxy": "KSA",
@@ -788,6 +788,20 @@
    "bullish": [],
    "bearish": [],
    "for_you": "No action. A claim is not an outage. On Nov 12 a similar pipeline claim lifted Brent 3.3% in a day. Watch Sunday night oil futures and whether Saudi Arabia or UKMTO confirms damage."
+  },
+  {
+   "date": "2026-12-14",
+   "what": "No weekend claim was confirmed. US Central Command said no ship hit a mine in the main lanes, which it said remain clear, and the Joint Maritime Information Center called the mine claims unconfirmed (CNBC, Dec 14). Saudi Arabia still had not commented on the Houthi pipeline and Jeddah claims (Reuters, Dec 14). One new attack is real: UKMTO said a tanker was struck off Oman on Monday Dec 14 and caught fire, and Vanguard said its cargo was leaking (CNBC; Reuters). CNBC counts at least 10 attacks on ships in Hormuz and the Gulf of Oman this month. Correction: the JMIC named the tanker hit near Oman on Friday Dec 11 as the Captain Leon. UKMTO put that hit at 1535 GMT Dec 11; Anadolu reported it early Dec 12, so our Dec 12 entry gave the report date, not the hit date (Anadolu; CNBC). Trump said Sunday the US may 'go offensive' against Iran and would veto a defense bill that limits operations (CNBC). Brent was up 0.91% to $85.54 and WTI up 0.85% to $77.86 at 8:43am ET Monday (CNBC quotes).",
+   "tickers": [
+    "XOM",
+    "CVX",
+    "UAL",
+    "DAL",
+    "FRO"
+   ],
+   "bullish": [],
+   "bearish": [],
+   "for_you": "Oil added about 1%, not the 3% jump of Nov 12, so traders are pricing ships hit, not lost barrels. Watch for Saudi word on the pipeline. No energy or airline trades while the gate is red."
   }
  ],
  "sources": [
@@ -1070,6 +1084,18 @@
   {
    "title": "Company Chronicle: Iran says 3 tankers hit mines in Hormuz; UK monitor's list shows no new alert (Dec 13, 2026)",
    "url": "https://thecompanychronicle.com/story/iran-says-3-tankers-hit-mines-hormuz-december-13-2026"
+  },
+  {
+   "title": "CNBC: Trump says U.S. could go on the 'offensive' against Iran; CENTCOM disputes mine claims (Dec 14, 2026)",
+   "url": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html"
+  },
+  {
+   "title": "Reuters: Oil rebounds from 4-month lows on continued attacks in Middle East (Dec 14, 2026)",
+   "url": "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/"
+  },
+  {
+   "title": "Anadolu: Tanker struck by unidentified projectile in Strait of Hormuz, UK maritime agency (Dec 12, 2026)",
+   "url": "https://www.aa.com.tr/en/middle-east/tanker-struck-by-unidentified-projectile-in-strait-of-hormuz-uk-maritime-agency/4156437"
   }
  ]
 }

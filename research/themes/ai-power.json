@@ -1,7 +1,7 @@
 {
  "id": "ai-power",
  "name": "AI power and the grid",
- "updated": "2026-12-08",
+ "updated": "2026-12-14",
  "thesis": "AI data centers have turned flat US power demand into a growth market, and the binding constraint is now physical equipment, not chips: gas turbines are sold out for years, large transformers take three to four years, and PJM capacity auctions are clearing at the price cap. The best risk/reward sits with suppliers of scarce long lead hardware (turbines, transformers, switchgear, HV cable, grain oriented steel) and with owners of existing firm generation (nuclear and gas) that can sign long term contracts with hyperscalers. Speed to power is creating a parallel behind the meter market (fuel cells, aeroderivative and reciprocating engines, batteries) that bypasses slow grid interconnection. Nuclear is a slower, policy backed second wave (Westinghouse AP1000 program, SMRs, HALEU enrichment) where fuel supply is the chokepoint. The main risk is an AI capex pause that strands orders placed at peak lead times.",
  "anchor": {
   "ticker": "GEV",
@@ -940,6 +940,10 @@
   {
    "title": "The Logic: Capital Power deal means more energy for Alberta data centre development (Dec 2026)",
    "url": "https://thelogic.co/news/capital-power-deal-alberta-data-centres/"
+  },
+  {
+   "title": "Reuters: With markets reeling and investors in limbo over Nvidia, uncertainty shrouds AI buildout (Dec 14, 2026)",
+   "url": "https://www.reuters.com/business/with-markets-reeling-investors-limbo-over-nvidia-uncertainty-shrouds-ai-buildout-2026-12-14/"
   }
  ],
  "changes": [
@@ -1269,6 +1273,19 @@
    ],
    "bearish": [],
    "for_you": "Private money is paying a 23% premium for gas plants that can host data centers. That puts a floor under what public power producers with spare sites are worth. No new swings while the gate is red; VST, TLN and NRG stay watch names for when it turns."
+  },
+  {
+   "date": "2026-12-14",
+   "what": "ERCOT, the Texas grid operator, said on Dec 11 it disqualified 18 data center projects seeking to connect to the grid, and that two thirds of the data center developers it surveyed had no end user under contract (Reuters, Dec 14). Barclays estimates six of the biggest tech firms spend $767 billion on AI build out in 2026 and over $1.3 trillion in 2027 (Reuters).",
+   "tickers": [
+    "VST",
+    "NRG",
+    "TLN",
+    "CEG"
+   ],
+   "bullish": [],
+   "bearish": [],
+   "for_you": "Grid requests overstate real demand: many are projects with no tenant. Power names with signed contracts from the largest buyers are safer than those counting on the queue. No new trades while the gate is red."
   }
  ]
 }
