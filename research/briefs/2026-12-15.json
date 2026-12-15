@@ -1,0 +1,531 @@
+{
+  "date": "2026-12-15",
+  "headline": "Monday fell 1.1% on lighter volume, so no distribution day and no follow through, and the gate stays red as Oracle jumps 5% before the open and core PPI comes in hot at 0.4%.",
+  "gate": {
+    "color": "red",
+    "text": "Correction. No new swings and no new puts. Long term buys only in small pieces at buy points.",
+    "agree": "yes. Monday fell on lighter volume, so it was neither a distribution day nor a follow through day. SPY fell 1.11% to 697.43 on 51.8M shares against Friday's 61.2M, and closed at the low after opening at 707.55. QQQ fell 1.37% to 631.80 on 39.0M against 55.0M. Both stayed over their Nov 20 lows (SPY 689.81, QQQ 608.45), so the rally attempt is alive on day 16 today. SPY is 1.1% over its low and QQQ 3.8%. A close under either low ends the attempt. The gate needs SPY or QQQ up 1.2% or more on higher volume than the day before. Core producer prices rose 0.4% in November against 0.2% expected, which keeps more Fed hikes on the table. Before the open: About 8:45 to 8:55am ET Tuesday Dec 15: S&P 500 futures +0.5%, Nasdaq 100 futures +0.7%, Dow futures +140 points (CNBC, 8:45am). SPY 701.99 (+0.65%), QQQ 637.43 (+0.89%) (TradingView, about 8:55am). ORCL 103.75 (+5.2%) after its beat (TradingView); NET 327.54 (+5.1%) after a deal of more than $8.6 billion (TradingView; Cloudflare 8-K); ANT 124.65 (+1.2%) on its first unlock day (TradingView); NVDA 123.98 (+0.3%) (TradingView); PDD 86.62 (+0.6%) (TradingView). CNBC also reports Tesla about +2.5% on EU approval of its Assisted Driving, and Micron and Marvell about +2% (CNBC, 8:45am). PPI at 8:30am: headline -0.1%, core +0.4% vs 0.2% expected (BLS). 10 year 4.867%, Brent 85.49, WTI 77.93, DXY 106.03, bitcoin 45,876 (TradingView, about 8:55am)."
+  },
+  "trade_cards": [
+    {
+      "ticker": "PRGO",
+      "setup": "Shakeout reclaim",
+      "tier": "act",
+      "decision": "Pass",
+      "why": "Perrigo makes store brand over the counter medicines. It dipped 1.2% under its 14.85 low and closed back over it at 15.37 on about 1.15x volume, a trigger by the rule. The gate is red, so no new swings. Only 1 fundamental check is known and it fails (no insider or Congress buying). If you note it for later: stop 13.51, 2R target 17.53.",
+      "chart_read": "Monday Dec 14: 15.43 open, 15.505 high, 14.865 low, 15.37 close, up 0.3%. Closed near the high after testing the level. 2.48M shares. Source: TradingView daily bars.",
+      "earnings": "2027-02-25",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "LLY",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Take it",
+      "why": "Eli Lilly makes the leading obesity and diabetes drugs. It passes all 5 quality checks and sits in its buy zone (1273.17 to 1376.79), which meets the 50 day. It closed 1363.35, 2% over the 1336.69 buy point. The gate allows long term buys in small pieces: a first small piece near 1336.69 is reasonable; add only near the zone bottom. Stop 1209.51. The thesis breaks under about 1028.",
+      "chart_read": "Monday Dec 14: 1368.95 open, 1377.65 high, 1356.54 low, 1363.35 close, down 0.8%, on 3.21M shares, about normal. Source: TradingView daily bars.",
+      "earnings": "2027-02-03",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "SO",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "Southern Company is a Southeast power utility with rising data center demand. It passes 3 of 5 quality checks: free cash flow is negative and debt is high, as usual for a utility building plants. One member of Congress bought. The refresh moved the buy point to 91.83 and it closed 92.40, but that is still under its 200 day (92.89) for a second day. Wait for a close back over the 200 day. Stop 84.34.",
+      "chart_read": "Monday Dec 14: 92.91 open, 93.30 high, 92.38 low, 92.40 close, at the low, on 4.61M shares, light. Source: TradingView daily bars.",
+      "earnings": "2027-02-25",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "AIN",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "Albany International makes engineered fabrics for paper machines and composite parts for jet engines. It passes 4 of 4 known quality checks, but earnings growth is unknown, so its fair value is less certain. It closed 63.74 in its buy zone (61.02 to 67.04), which meets the 200 day, but under its 50 day, which acts as a ceiling. It holds an investor day today. Wait for the investor day and a close that holds 62.91. Stop 57.97.",
+      "chart_read": "Monday Dec 14: 65.02 open, 65.33 high, 63.66 low, 63.74 close, down 1.9%, near the low, on 201,000 shares, about normal. Source: TradingView daily bars.",
+      "earnings": "2027-02-23",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "EPC",
+      "setup": "Shakeout reclaim",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 26.55, stop 24.83. Close 26.53, 0.1% under. It counts only on a close that meets the setup's volume rule, once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "AZTA",
+      "setup": "Pullback to support",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 46.26, stop 41.86. Close 46.16, 0.2% under. It counts only on a close that meets the setup's volume rule, once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "VTRS",
+      "setup": "Pullback to support",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 19.64, stop 18.47. Close 19.61, 0.2% under. It counts only on a close that meets the setup's volume rule, once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "INDA",
+      "setup": "Base breakout",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 53.47, stop 52.33. Close 53.30, 0.3% under. It counts only on a close that meets the setup's volume rule, once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "VLTO",
+      "setup": "Pullback to support",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 116.9, stop 110.06. Close 116.52, 0.3% under. It counts only on a close that meets the setup's volume rule, once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    }
+  ],
+  "summary": "Stocks fell Monday: the S&P 500 lost 1.2% to 6,984.58, the Nasdaq Composite 1.2% to 23,308.75 and the Dow 1.0% to 48,499.55 (AP via La Nacion). Tech and banks led the drop on worries about paying for AI build outs and more Fed hikes next year (CNBC). SPY fell 1.11% to 697.43 on 51.8M shares, less than Friday's 61.2M, and QQQ fell 1.37% to 631.80 on 39.0M against 55.0M (Massive). Lower volume means no distribution day, and the Nov 20 lows held, so the rally attempt is alive on day 16 today (Massive). Nvidia fell 3.1% to 123.62, its lowest close since May 2025 (CNBC). Oracle beat after the close: revenue $22.1 billion, up 38%, and adjusted EPS $2.04 against $1.89 expected, but its backlog fell to $638 billion from $664 billion and free cash flow was negative $24.4 billion (CNBC; Yahoo Finance). ORCL was 103.75, up 5.2%, before the open (TradingView). November PPI fell 0.1% against a -0.2% forecast, and core excluding food, energy and trade rose 0.4%, double the 0.2% forecast (BLS; CNBC; investingLive). At 8:45am ET S&P 500 futures were up 0.5%, Nasdaq 100 futures up 0.7% and the Dow up 140 points (CNBC). On the first unlock day for up to 303 million shares, Anthropic was 124.65, up 1.2%, before the open after closing up 1.3% Monday (TradingView; FinanceFeeds). The 10 year was 4.867%, Brent 85.49, the dollar index 106.03 and bitcoin 45,876 (TradingView). None of the nine watched breakout names closed over its trigger Monday, and PDD fell back under its trigger on 1.6 times normal volume (TradingView). Trump and Xi hold trade talks and a private dinner today as the G20 ends; the truce runs to Jan 10 (Reuters via Yahoo Finance).",
+  "regime": {
+    "stance": "risk off",
+    "why": "SPY closed at 697.43 and QQQ at 631.80 on Dec 14, both under their 50 and 200 day averages per the Dec 11 dashboard (Massive; dashboard). Monday's 1.1% drop came on lower volume than Friday, so it was not a distribution day, and both stayed above the Nov 20 lows of 689.81 and 608.45 (Massive). Today is rally day 16. The gate needs a follow through day: SPY or QQQ up 1.2% or more on higher volume than the day before. Core PPI rose 0.4% in November against 0.2% expected, which supports the case for more Fed hikes (BLS; CNBC).",
+    "levels": [
+      {
+        "name": "S&P 500",
+        "value": 6984.58,
+        "change_1w": "-81.59 (-1.2%) Monday from 7,066.17 (AP via La Nacion)",
+        "as_of": "2026-12-14 close"
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": 23308.75,
+        "change_1w": "-279.21 (-1.2%) Monday (AP via La Nacion)",
+        "as_of": "2026-12-14 close"
+      },
+      {
+        "name": "Dow",
+        "value": 48499.55,
+        "change_1w": "-494.33 (-1.0%) Monday (AP via La Nacion)",
+        "as_of": "2026-12-14 close"
+      },
+      {
+        "name": "Russell 2000",
+        "value": 2620.58,
+        "change_1w": "-25.58 (-1.0%) Monday (AP via La Nacion)",
+        "as_of": "2026-12-14 close"
+      },
+      {
+        "name": "S&P 500 ETF (SPY) $",
+        "value": 697.43,
+        "change_1w": "-1.11% Monday on 51.8M shares vs 61.2M Friday; low 697.33 (Massive). Premarket 701.99, +0.65% (TradingView, about 8:55am ET Dec 15)",
+        "as_of": "2026-12-14 close"
+      },
+      {
+        "name": "Nasdaq 100 ETF (QQQ) $",
+        "value": 631.8,
+        "change_1w": "-1.37% Monday on 39.0M shares vs 55.0M Friday; low 631.74 (Massive). Premarket 637.43, +0.89% (TradingView, about 8:55am ET Dec 15)",
+        "as_of": "2026-12-14 close"
+      },
+      {
+        "name": "S&P 500 futures",
+        "value": null,
+        "change_1w": "+0.5% at 8:45am ET; Nasdaq 100 futures +0.7%, Dow futures +140 points (+0.3%) (CNBC). No level recorded: TradingView's continuous contract showed +1.49%, which does not match SPY premarket, likely a contract roll artifact",
+        "as_of": "2026-12-15 8:45am ET"
+      },
+      {
+        "name": "10 year Treasury yield %",
+        "value": 4.867,
+        "change_1w": "+2.0 basis points on the day (TradingView, about 8:55am ET, after PPI); 4.851 Monday, down 3.2 basis points (CNBC)",
+        "as_of": "2026-12-15 8:55am ET"
+      },
+      {
+        "name": "2 year Treasury yield %",
+        "value": 4.74,
+        "change_1w": "+2.1 basis points (TradingView); 4.723 Monday, down 3.4 basis points (CNBC)",
+        "as_of": "2026-12-15 8:55am ET"
+      },
+      {
+        "name": "WTI crude $",
+        "value": 77.93,
+        "change_1w": "+0.73 (+0.95%) against 77.20, which TradingView shows as the prior settle and which equals the Dec 11 settle; Monday's settle not confirmed",
+        "as_of": "2026-12-15 8:55am ET"
+      },
+      {
+        "name": "Brent crude $",
+        "value": 85.49,
+        "change_1w": "+0.72 (+0.85%) against 84.77, also the Dec 11 settle (TradingView, 10 minute delay); Monday's settle not confirmed",
+        "as_of": "2026-12-15 8:55am ET"
+      },
+      {
+        "name": "Gold futures $",
+        "value": 3713.5,
+        "change_1w": "-0.81% on the day (TradingView)",
+        "as_of": "2026-12-15 8:55am ET"
+      },
+      {
+        "name": "Bitcoin $",
+        "value": 45876.07,
+        "change_1w": "+0.40% on the day (TradingView, Bitstamp); 47,010 on Dec 14 morning per Coin Metrics via CNBC",
+        "as_of": "2026-12-15 8:55am ET"
+      },
+      {
+        "name": "VIX",
+        "value": 23.5,
+        "change_1w": "-1.10 on the day (TradingView); 23.34 Dec 14 morning (CNBC quotes)",
+        "as_of": "2026-12-15 8:55am ET"
+      },
+      {
+        "name": "Fed funds target, top of range %",
+        "value": 4.25,
+        "change_1w": "+0.25 on Dec 9; two more hikes projected for 2027 (Yahoo Finance)",
+        "as_of": "2026-12-09"
+      },
+      {
+        "name": "US dollar index (DXY)",
+        "value": 106.029,
+        "change_1w": "+0.10% on the day (TradingView); 105.744 Dec 14 morning (CNBC quotes)",
+        "as_of": "2026-12-15 8:55am ET"
+      }
+    ]
+  },
+  "signals": [
+    {
+      "title": "Oracle beats and says it is fully funded, but its backlog shrank and it burned $24 billion in one quarter",
+      "is_new": false,
+      "since_yesterday": "Oracle reported: revenue and EPS beat, RPO fell 4% to $638 billion, capex $30.8 billion, and the stock is up 5.2% before the open.",
+      "category": "AI",
+      "what_happened": "Oracle's fiscal Q2 revenue was $22.1 billion, up 38%, against $21.32 billion expected; adjusted EPS was $2.04 against $1.89, helped by a $2.7 billion pre-tax gain on its Ampere stake (CNBC, LSEG). Cloud revenue rose 80% to $14.3 billion and cloud infrastructure rose 146% (CNBC). Remaining performance obligations fell to $638 billion from $664 billion, under the $691.83 billion StreetAccount estimate; the CFO said some bookings were removed because of new US rules on China (CNBC; ChainCatcher). Capex was $30.8 billion and free cash flow was negative $24.4 billion; Oracle sees up to $95 billion of capex this fiscal year and about negative $5 billion of free cash flow in the second half (Yahoo Finance; CNBC). For next quarter it guides revenue growth of 36% to 40% and adjusted EPS of $2.03 to $2.11 against $2.03 expected (CNBC). The CFO said Oracle is fully funded and, apart from refinancing, plans no new capital raise through fiscal 2030; debt is near $135 billion (CNBC). ORCL closed Monday at 98.60 and was 103.75, up 5.2%, before the open (TradingView).",
+      "so_what": "The fear going in was funding. Saying no new equity or debt beyond refinancing through 2030 answers that for now, which is why the stock is up. The backlog drop is the part to watch: China rules took some contracts out, so part of the $638 billion is not as firm as it looked. Cloudflare's deal of more than $8.6 billion with a US AI company, signed the same day, says the big AI buyers are still signing (Cloudflare 8-K). Micron Thursday is the next read on the chain.",
+      "for_you": "No action. The gate is red, so no new swings or puts in AI names. A 5% gap on earnings is information about the AI chain, not a buy point.",
+      "beneficiaries": [
+        "ORCL",
+        "NET"
+      ],
+      "hurt": [],
+      "timeframe": "days to weeks",
+      "confidence": "medium",
+      "sources": [
+        {
+          "title": "CNBC: Oracle beats on earnings and guidance as cloud revenue jumps 80% (Dec 14, 2026)",
+          "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+        },
+        {
+          "title": "Yahoo Finance: Oracle stock jumps after beat on earnings and revenue (Dec 15, 2026)",
+          "url": "https://finance.yahoo.com/markets/stocks/article/oracle-stock-jumps-after-beat-on-earnings-and-revenue-132151584.html"
+        },
+        {
+          "title": "ChainCatcher: Oracle Q2 capital expenditure and backlog (Dec 15, 2026)",
+          "url": "https://www.chaincatcher.com/en/article/2312964"
+        },
+        {
+          "title": "Cloudflare Form 8-K exhibit 99.1: deal of more than $8.6 billion with a US AI company (Dec 14, 2026)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm"
+        },
+        {
+          "title": "TradingView daily bars and quotes (NYSE, Nasdaq, futures, Bitstamp), read about 8:55am ET Dec 15, 2026",
+          "url": "https://www.tradingview.com/"
+        }
+      ]
+    },
+    {
+      "title": "Monday fell 1.1% on lighter volume: not a distribution day, not a follow through, and core PPI runs hot",
+      "is_new": true,
+      "category": "Markets",
+      "what_happened": "SPY fell 1.11% to 697.43 on 51.8M shares, below Friday's 61.2M; QQQ fell 1.37% to 631.80 on 39.0M against 55.0M (Massive). SPY's low was 697.33 and QQQ's 631.74, both well above the Nov 20 lows of 689.81 and 608.45 (Massive). Both closed near the day's low. Tech and banks led on AI financing worries and higher odds of Fed hikes next year (CNBC). This morning November PPI fell 0.1%, but final demand less food, energy and trade rose 0.4%, same as October, against a 0.2% forecast; services rose 0.5% while energy fell 6.8% (BLS; investingLive). Producer prices are up 5.7% from a year ago (BLS).",
+      "so_what": "A drop on lower volume is selling without heavy institutional size, so the rally attempt from Nov 20 is still alive on day 16. But closing at the lows is weak, and hot core producer prices make it harder for the Fed to stop hiking. Today's futures gain is not a follow through day. It counts only if SPY or QQQ closes up 1.2% or more on more volume than Monday: above 51.8M shares for SPY or 39.0M for QQQ (Massive).",
+      "for_you": "Gate red: no new swings and no new puts. Check after the close whether SPY or QQQ closed up 1.2% or more on higher volume. A close under 689.81 on SPY or 608.45 on QQQ would end the rally attempt.",
+      "beneficiaries": [],
+      "hurt": [],
+      "timeframe": "days",
+      "confidence": "high",
+      "sources": [
+        {
+          "title": "Massive: SPY and QQQ daily bars, Dec 9 to Dec 14, 2026",
+          "url": "https://massive.com/"
+        },
+        {
+          "title": "BLS: Producer Price Index news release, November 2026 (Dec 15, 2026)",
+          "url": "https://www.bls.gov/news.release/ppi.nr0.htm"
+        },
+        {
+          "title": "CNBC: Stock market today live updates, Dec 14 to 15, 2026 (read 8:45am ET Dec 15)",
+          "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+        },
+        {
+          "title": "investingLive: What's on tap next week: US retail sales and three big central bank decisions",
+          "url": "https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/"
+        },
+        {
+          "title": "AP via La Nacion: How major US stock indexes fared Monday 12/14/2026",
+          "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-12142026-nid14122026/"
+        }
+      ]
+    },
+    {
+      "title": "No watched breakout cleared Monday, and PDD and BR fell back under their triggers on heavy volume",
+      "is_new": true,
+      "category": "Trade desk",
+      "what_happened": "PDD fell 5.94% to 86.08 on 11.26M shares, 1.59 times its 50 day average, back under its 90.77 trigger; low 85.91, above the 83.27 stop (TradingView). BR fell 1.59% to 193.83 on 1.64M shares, 1.51 times average, under its 196.50 trigger; low 193.32, above the 186.32 stop (TradingView). GEHC closed 76.54, under 76.97, on 0.88 times average (stop 64.47). SO closed 92.40, still under its 200 day of 92.89 (TradingView). BALL 64.49, CHD 110.07, LEVI 22.01, GE 338.40 and PFGC 112.64 all closed under their triggers on 0.65 to 1.19 times average volume. GE's high of 346.33 and PFGC's high of 114.60 touched near or over the trigger and faded. No name hit its void level (TradingView).",
+      "so_what": "Breakouts that reverse on heavy volume the next day are the most common failure in a red gate market. PDD and BR both did it at 1.5 times normal volume, which is sellers, not a quiet pause. The other seven stayed above their voids on mostly light volume, so their setups are intact but not triggered.",
+      "for_you": "No action today. A failed breakout needs a new close over the trigger on 1.5 times volume before it counts again. The other names left the Get ready list after Monday's drop, and their alerts were replaced with the new list.",
+      "beneficiaries": [],
+      "hurt": [
+        "PDD",
+        "BR"
+      ],
+      "timeframe": "days",
+      "confidence": "high",
+      "sources": [
+        {
+          "title": "TradingView daily bars and quotes (NYSE, Nasdaq, futures, Bitstamp), read about 8:55am ET Dec 15, 2026",
+          "url": "https://www.tradingview.com/"
+        }
+      ]
+    }
+  ],
+  "smart_money": [
+    {
+      "who": "Atlassian (TEAM) CEO and co-founder Michael Cannon-Brookes",
+      "what": "Bought 13,400 shares on Dec 11 at weighted average prices of $122.52 to $128.03, about $1.69 million in all, through a family trust. The filing says the buys were made under a Rule 10b5-1 plan adopted Aug 9, 2026 (SEC Form 4).",
+      "when": "traded 2026-12-11, filed 2026-12-14 (1 day old)",
+      "why_it_matters": "A CEO buying with his own money is a positive sign, but these buys were scheduled in August, so they say less about today's price than an open choice would. TEAM is not in our themes. Watch only.",
+      "source": {
+        "title": "SEC EDGAR Form 4: Atlassian (TEAM), Michael Cannon-Brookes, filed Dec 14, 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000054/primarydocument.xml"
+      }
+    },
+    {
+      "who": "Other insiders and Congress since Dec 11",
+      "what": "We could not run a full scan this morning: OpenInsider returned errors and the dashboard data is still from the Dec 11 close. No new Congress filings were checked.",
+      "when": "checked 2026-12-15 about 8:55am ET",
+      "why_it_matters": "The evening refresh should pick up Monday's SEC filings. Nothing new to act on.",
+      "source": {
+        "title": "SEC EDGAR Form 4 search",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=4"
+      }
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-15",
+      "event": "November PPI out at 8:30am ET: headline -0.1%, core less food, energy and trade +0.4% (BLS). Up to 303 million Anthropic shares can be sold from today (FinanceFeeds). G20 ends; Trump and Xi hold trade talks and a private dinner (Reuters via Yahoo Finance). Albany International (AIN) investor day. HEICO and Nordson after the close (StockTitan).",
+      "why_it_matters": "Hot core PPI keeps hike talk alive. Any truce extension or chip news from the dinner lands Wednesday. HEICO is an aerospace parts read."
+    },
+    {
+      "date": "2026-12-16",
+      "event": "November retail sales 8:30am ET, forecast 0.0%; ex autos -0.1% (investingLive). Flash PMIs (Company Chronicle). Jabil before the open, Lennar after the close (StockTitan).",
+      "why_it_matters": "Weak spending with hot producer prices is the stagflation mix the Fed least wants."
+    },
+    {
+      "date": "2026-12-17",
+      "event": "Bank of England 7:00am ET and ECB 8:15am ET, hikes expected (investingLive). Commerce Secretary Lutnick before the Senate Banking Committee on Nvidia chips reaching China (Reuters). Jobless claims and housing starts. Accenture, General Mills, FactSet and CarMax before the open; Micron and Nike report (StockTitan). Bank of Japan decision overnight (investingLive).",
+      "why_it_matters": "Micron is the memory read for the AI chain. The Lutnick hearing can bring new Nvidia headlines with the stock at its lowest close since May 2025."
+    },
+    {
+      "date": "2026-12-18",
+      "event": "Quarterly options and futures expiration (Company Chronicle). Darden before the open; Carnival, time not announced (StockTitan). Nasdaq 100 changes, including Anthropic, take effect before the open Monday Dec 21 (CNBC, Dec 14 brief).",
+      "why_it_matters": "Expect bigger swings and volume Friday. Index buying of Anthropic is due by Friday's close."
+    }
+  ],
+  "inbox": {
+    "scanned": 14,
+    "kept": 2,
+    "items": [
+      {
+        "priority": "watch",
+        "source": "IBD Big Picture (Dec 14)",
+        "tickers": [
+          "ORCL",
+          "MU"
+        ],
+        "impact": "bearish",
+        "what": "IBD said Monday's market reversed lower and asked whether one weak industry group could pull the indexes to new lows. It also covered Oracle's 38% revenue jump.",
+        "action": "Do: nothing before the close. The test is the Nov 20 lows: SPY 689.81 and QQQ 608.45."
+      },
+      {
+        "priority": "watch",
+        "source": "Exec Sum (Dec 15)",
+        "tickers": [
+          "NVDA"
+        ],
+        "impact": "neutral",
+        "what": "The newsletter said Nvidia's CEO was invited to the G20, where Trump and Xi meet today. A US official said export controls will not be discussed (Reuters).",
+        "action": "Do: nothing. Watch for chip headlines after the dinner; Lutnick testifies on Nvidia chips Thursday."
+      }
+    ],
+    "skipped": "Skipped a Seeking Alpha portfolio digest, a Simply Wall St screener email, IBD and Alpha Picks sales offers, a Bollinger promo and opinion pieces. Leftover TrendSpider scan emails were not counted."
+  },
+  "cycle": {
+    "quadrant": "Inflation high but easing at the margin, growth slowing",
+    "quadrant_why": "Headline CPI is 3.7% a year and core 2.9%, with November core in line at 0.2% (BLS). Oil fell about 7% this week, which takes pressure off prices (Company Chronicle). Growth signs are soft: retail sales are forecast flat for November and small caps fell 4.6% for the week (investingLive; AP via La Nacion). New Dec 15: November core producer prices rose 0.4% for a second month against a 0.2% forecast, while energy fell 6.8% (BLS). Inflation pressure in services is not easing yet.",
+    "short_term_debt_cycle": "Late and tightening. The Fed hiked to 4% to 4.25% and projects two more hikes in 2027 (Yahoo Finance), and the ECB, Bank of England and Bank of Japan are all expected to hike next week (investingLive). Credit is tight for borrowers who build AI data centers: Nscale paused for financing and Broadcom is lending to two customers (StockAnalysis; Investing.com). New Dec 14: CoreWeave bonds sold at 9.625% now yield about 15.7% (Reuters, LSEG data), and the gap between 2 and 10 year yields is the narrowest in two years (CNBC).",
+    "long_term_debt_cycle": "Late. The 10 year is 4.88% after 5.01% a week ago (US Treasury). Congress could pass only a short stopgap to March 19 and left out a $67 billion war funding request (Fox News).",
+    "big_cycle": "External order eased a little: Israel changed leaders, the House voted to curb the Iran war, and Trump says he will extend the China truce before meeting Xi at the G20 (The National; SCMP). Technology and external order collide at Nvidia, which admitted chips reached China. Internal order: Washington governs by stopgap and is fighting over a Fed governor (Fox News; Company Chronicle).",
+    "tailwinds": [
+      "Oil down about 7% for the week, Brent $84.77 (Company Chronicle)",
+      "10 year yield down 13 basis points to 4.88% (US Treasury)",
+      "Broadcom raised its fiscal 2027 AI outlook to $125 billion (Investing.com)",
+      "Shutdown avoided; funding runs to March 19 (Fox News)"
+    ],
+    "headwinds": [
+      "Two more Fed hikes projected and three more central banks expected to hike next week",
+      "AI financing strain: Nscale paused, CoreWeave fell 15% and Nebius 17% for the week (Massive)",
+      "Nvidia's control weaknesses and the China diversion",
+      "Narrow rally: Friday's bounce left the average stock and small caps lower (Strategitz; Massive)",
+      "Core PPI +0.4% in November, double the forecast (BLS)"
+    ],
+    "history": [
+      {
+        "when": "December 2018",
+        "what": "The Fed hiked on Dec 19, its fourth hike of 2018, and pointed to two more in 2019. The S&P 500 fell 2.7% on Christmas Eve, almost 20% under its September peak. On Jan 4, 2019 Powell said the Fed would be patient, and stocks turned up.",
+        "lesson": "In 2018 stocks bottomed when the Fed signaled it could stop, not when it cut. The trigger to watch is a change in Fed language, which softer inflation and lower oil make possible.",
+        "source": {
+          "title": "Bloomberg: Trump's self inflicted economic damage could cause Fed to pause (Dec 26, 2018)",
+          "url": "https://www.bloomberg.com/news/articles/2018-12-26/trump-s-self-inflicted-economic-damage-could-cause-fed-to-pause"
+        }
+      },
+      {
+        "when": "1994 to 1995",
+        "what": "The Fed raised rates seven times, from 3% to 6%. The S&P 500 fell about 1.5% in 1994, then rose about 34% in 1995 once the hikes ended without a recession.",
+        "lesson": "The best gains came once the market could see the end of hikes. Waiting for that signal cost little.",
+        "source": {
+          "title": "St. Louis Fed Review: risk management in the 1994 to 1995 tightening (Apr 2025)",
+          "url": "https://www.stlouisfed.org/publications/review/2025/apr/risk-management-monetary-policy-1994-95-fomc-tightening-episode"
+        }
+      }
+    ],
+    "differences": "In 2018 inflation was near 2% and the Fed could stop fast; now inflation is 3.7%, so the Fed has less room to turn. In 1994 jobs were growing; now payrolls fell 6,000 in the last report (Dec 5 brief). And the AI build adds a credit story that neither episode had.",
+    "for_you": "Swings: cash while the gate is red; the first follow through day is the signal. Puts: no new puts while the gate is red. Long term: LLY is in its buy zone for a small first piece; SO waits for a close over its 200 day; GEHC closed under its 76.97 buy point Monday and left the list.",
+    "principle": {
+      "text": "Don't confuse what you wish were true with what is true.",
+      "applied": "Friday felt like a turn because chips jumped. The data says otherwise: lighter volume and as many stocks down as up. Wait for the market to prove it with a follow through day."
+    }
+  },
+  "actions": {
+    "swing": "Gate red: no new swings. Levels are from Monday's close (Dec 14). PRGO (Shakeout reclaim) closed 15.37 over 14.85 on about 1.15x volume, a trigger by the rule, but the gate blocks it. Get ready, all within 0.5% of the trigger: EPC 26.55 (Shakeout reclaim, about 560,000 shares to confirm), AZTA 46.26 (Pullback to support), VTRS 19.64 (Pullback to support), INDA 53.47 (Base breakout, 10,274,000 shares), VLTO 116.90 (Pullback to support). INSM is on the list as a bull flag, but Sanofi agreed to buy Insmed for about $41 billion, so the price is pinned to the deal: not a real setup and no alert. TradingView alerts are set on the other five. Last week's five (BALL, CHD, LEVI, GE, PFGC) left the list after Monday's drop; their alerts were removed. What turns the gate: SPY or QQQ up 1.2% or more on higher volume while SPY holds 689.81 and QQQ holds 608.45.",
+    "options": "No new puts while the gate is red. Strikes to have ready for the day it allows: LLY 1335, SO 91, AIN 62. Friday Dec 18 is quarterly expiration.",
+    "long_term": "LLY is the one long term buy today: a small first piece near 1336.69, stop 1209.51. SO waits for a close over its 200 day (92.89). AIN waits for its investor day and a close over 62.91. GEHC closed 76.54 Monday, under its 76.97 buy point, and left the Act list: no add until it closes back over it."
+  },
+  "sources": [
+    {
+      "title": "Massive: SPY and QQQ daily bars, Dec 9 to Dec 14, 2026",
+      "url": "https://massive.com/"
+    },
+    {
+      "title": "TradingView daily bars and quotes (NYSE, Nasdaq, futures, Bitstamp), read about 8:55am ET Dec 15, 2026",
+      "url": "https://www.tradingview.com/"
+    },
+    {
+      "title": "AP via La Nacion: How major US stock indexes fared Monday 12/14/2026",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-12142026-nid14122026/"
+    },
+    {
+      "title": "CNBC: Stock market today live updates, Dec 14 to 15, 2026 (read 8:45am ET Dec 15)",
+      "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+    },
+    {
+      "title": "CNBC: Oracle beats on earnings and guidance as cloud revenue jumps 80% (Dec 14, 2026)",
+      "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+    },
+    {
+      "title": "Yahoo Finance: Oracle stock jumps after beat on earnings and revenue (Dec 15, 2026)",
+      "url": "https://finance.yahoo.com/markets/stocks/article/oracle-stock-jumps-after-beat-on-earnings-and-revenue-132151584.html"
+    },
+    {
+      "title": "ChainCatcher: Oracle Q2 capital expenditure and backlog (Dec 15, 2026)",
+      "url": "https://www.chaincatcher.com/en/article/2312964"
+    },
+    {
+      "title": "BLS: Producer Price Index news release, November 2026 (Dec 15, 2026)",
+      "url": "https://www.bls.gov/news.release/ppi.nr0.htm"
+    },
+    {
+      "title": "Cloudflare Form 8-K exhibit 99.1: deal of more than $8.6 billion with a US AI company (Dec 14, 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm"
+    },
+    {
+      "title": "CNBC: Nvidia shares erase all gains since Jensen Huang returned as CEO (Dec 14, 2026)",
+      "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html"
+    },
+    {
+      "title": "Yahoo Finance (Reuters): Trump, Xi take centre stage at G20 as trade truce nears expiry (Dec 15, 2026)",
+      "url": "https://ca.finance.yahoo.com/news/trump-xi-centre-stage-g20-124901830.html"
+    },
+    {
+      "title": "Al Jazeera: Trump and Xi set for fourth meeting of 2026 (Dec 15, 2026)",
+      "url": "https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-closer"
+    },
+    {
+      "title": "Al Jazeera: Iran war live, vessels hit in Hormuz; Houthi missile downed near Riyadh (Dec 15, 2026)",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks"
+    },
+    {
+      "title": "FinanceFeeds: Anthropic lock-up expiration, 303M shares unlock Tuesday (Dec 2026)",
+      "url": "https://financefeeds.com/anthropic-lock-up-expiration-303-million-shares-december-15/"
+    },
+    {
+      "title": "SEC EDGAR Form 4: Atlassian (TEAM), Michael Cannon-Brookes, filed Dec 14, 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000054/primarydocument.xml"
+    },
+    {
+      "title": "investingLive: What's on tap next week: US retail sales and three big central bank decisions",
+      "url": "https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/"
+    },
+    {
+      "title": "StockTitan: Earnings calendar, week of December 14, 2026",
+      "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-14-2026"
+    },
+    {
+      "title": "Company Chronicle: Weekend brief, December 12, 2026",
+      "url": "https://thecompanychronicle.com/story/weekend-brief-december-12-2026"
+    },
+    {
+      "title": "Reuters: Five questions US lawmakers are likely to ask Lutnick (Dec 14, 2026)",
+      "url": "https://www.reuters.com/world/china/five-questions-us-lawmakers-are-likely-ask-lutnick-2026-12-14/"
+    }
+  ],
+  "alerts_fired": [
+    {
+      "ticker": "BALL",
+      "level": 64.84,
+      "what": "Crossed its trigger during Monday's session, then closed 64.49, under it. Does not count."
+    },
+    {
+      "ticker": "CHD",
+      "level": 111.73,
+      "what": "Crossed during the session (high 112.72), closed 110.07, down 2.3%. Does not count."
+    },
+    {
+      "ticker": "PFGC",
+      "level": 113.43,
+      "what": "Crossed during the session (high 114.60), closed 112.64. Does not count."
+    },
+    {
+      "ticker": "LEVI",
+      "level": 22.33,
+      "what": "Crossed during the session (high 22.79), closed 22.01. Does not count."
+    }
+  ]
+}

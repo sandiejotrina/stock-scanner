@@ -132,63 +132,63 @@
     "set": "2026-12-07"
   },
   {
-    "ticker": "BALL",
-    "level": 64.84,
+    "ticker": "EPC",
+    "level": 26.55,
     "kind": "trigger",
-    "set": "2026-12-12"
+    "set": "2026-12-15"
   },
   {
-    "ticker": "BALL",
-    "level": 61.92,
+    "ticker": "EPC",
+    "level": 24.83,
     "kind": "void",
-    "set": "2026-12-12"
+    "set": "2026-12-15"
   },
   {
-    "ticker": "CHD",
-    "level": 111.73,
+    "ticker": "AZTA",
+    "level": 46.26,
     "kind": "trigger",
-    "set": "2026-12-12"
+    "set": "2026-12-15"
   },
   {
-    "ticker": "CHD",
-    "level": 106.6,
+    "ticker": "AZTA",
+    "level": 41.86,
     "kind": "void",
-    "set": "2026-12-12"
+    "set": "2026-12-15"
   },
   {
-    "ticker": "LEVI",
-    "level": 22.33,
+    "ticker": "VTRS",
+    "level": 19.64,
     "kind": "trigger",
-    "set": "2026-12-12"
+    "set": "2026-12-15"
   },
   {
-    "ticker": "LEVI",
-    "level": 20.82,
+    "ticker": "VTRS",
+    "level": 18.47,
     "kind": "void",
-    "set": "2026-12-12"
+    "set": "2026-12-15"
   },
   {
-    "ticker": "GE",
-    "level": 346.82,
+    "ticker": "INDA",
+    "level": 53.47,
     "kind": "trigger",
-    "set": "2026-12-12"
+    "set": "2026-12-15"
   },
   {
-    "ticker": "GE",
-    "level": 327.56,
+    "ticker": "INDA",
+    "level": 52.33,
     "kind": "void",
-    "set": "2026-12-12"
+    "set": "2026-12-15"
   },
   {
-    "ticker": "PFGC",
-    "level": 113.43,
+    "ticker": "VLTO",
+    "level": 116.9,
     "kind": "trigger",
-    "set": "2026-12-12"
+    "set": "2026-12-15"
   },
   {
-    "ticker": "PFGC",
-    "level": 108.43,
+    "ticker": "VLTO",
+    "level": 110.06,
     "kind": "void",
-    "set": "2026-12-12"
+    "set": "2026-12-15"
   }
 ]

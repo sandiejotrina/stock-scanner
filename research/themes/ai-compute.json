@@ -1,7 +1,7 @@
 {
  "id": "ai-compute",
  "name": "AI compute: NVIDIA's supply chain",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "thesis": "NVIDIA is still growing faster than its suppliers can add capacity: Q2 FY27 revenue was $96.2B (+106% y/y) with a $108B Q3 guide, and the Big 4 hyperscalers plan roughly $725B+ of 2026 capex with 2027 modeled above $1T. The money that flows through NVIDIA is now being captured by whoever owns the scarcest input, which in late 2026 is HBM and DRAM, CoWoS and substrates (ABF film, T-glass), lasers and fiber, and above all electric power (gas turbines, transformers, switchgear). The best risk/reward picks and shovels are chokepoint suppliers with pricing power and multiyear contracts (SK hynix, Micron, TSMC, ASML, Advantest, Amphenol, Credo, Lumentum, Corning, GE Vernova, Vertiv) rather than thin-margin assemblers. The Rubin transition (100% liquid cooled, HBM4, M9 boards, 1.6T optics) and Kyber (600 kW racks on 800V DC) raise content per rack for cooling, power, optics and boards, but Rubin's mainstream ramp may slip into 2027 on HBM. The main threats are a capex pause, custom ASICs (TPU, Trainium) taking share, and Taiwan concentration.",
  "anchor": {
   "ticker": "NVDA",
@@ -1625,6 +1625,22 @@
   {
    "title": "Reuters: With markets reeling and investors in limbo over Nvidia, uncertainty shrouds AI buildout (Dec 14, 2026)",
    "url": "https://www.reuters.com/business/with-markets-reeling-investors-limbo-over-nvidia-uncertainty-shrouds-ai-buildout-2026-12-14/"
+  },
+  {
+   "title": "CNBC: Oracle beats on earnings and guidance as cloud revenue jumps 80% (Dec 14, 2026)",
+   "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+  },
+  {
+   "title": "Yahoo Finance: Oracle stock jumps after beat on earnings and revenue (Dec 15, 2026)",
+   "url": "https://finance.yahoo.com/markets/stocks/article/oracle-stock-jumps-after-beat-on-earnings-and-revenue-132151584.html"
+  },
+  {
+   "title": "Cloudflare Form 8-K exhibit 99.1: deal of more than $8.6 billion with a US AI company (Dec 14, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm"
+  },
+  {
+   "title": "CNBC: Nvidia shares erase all gains since Jensen Huang returned as CEO (Dec 14, 2026)",
+   "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html"
   }
  ],
  "changes": [
@@ -2637,6 +2653,23 @@
     "CRWV"
    ],
    "for_you": "The money at the top keeps flowing: the big spenders are still raising budgets. The strain is in the middle, where neoclouds borrow at junk rates. Oracle tonight shows which side it is on. No AI trades or puts while the gate is red."
+  },
+  {
+   "date": "2026-12-15",
+   "what": "Oracle reported fiscal Q2 on Dec 14: revenue $22.1 billion, up 38%, against $21.32 billion expected; adjusted EPS $2.04 against $1.89, helped by a $2.7 billion pre-tax gain on its Ampere stake; cloud revenue $14.3 billion, up 80%, with cloud infrastructure up 146% (CNBC). Remaining performance obligations fell to $638 billion from $664 billion last quarter, under the $691.83 billion StreetAccount consensus; the CFO said some bookings were removed because of new US rules on China (CNBC; ChainCatcher). Capex was $30.8 billion in the quarter and free cash flow was negative $24.4 billion; Oracle guides up to $95 billion of capex this fiscal year (Yahoo Finance). The CFO said Oracle is fully funded and, apart from refinancing, plans no new capital raise through fiscal 2030; debt is near $135 billion (CNBC). ORCL closed Dec 14 at 98.60 and traded at 103.75, up 5.2%, before the open Dec 15 (TradingView, about 8:55am ET). Also Dec 14: Cloudflare signed a deal of more than $8.6 billion with an unnamed US AI company, including a $7.9 billion contract for CPU compute (Cloudflare 8-K); NET closed 311.54 and was up 5.1% at 327.54 before the open (TradingView). Nvidia fell 3.1% to 123.62, its lowest close since May 2025 (CNBC).",
+   "tickers": [
+    "ORCL",
+    "NET",
+    "NVDA"
+   ],
+   "bullish": [
+    "ORCL",
+    "NET"
+   ],
+   "bearish": [
+    "NVDA"
+   ],
+   "for_you": "The top of the AI money chain is still paying: Oracle's cloud revenue grew 80% and Cloudflare won a large compute contract. The warning is the shrinking backlog and $24 billion of cash burn in one quarter. A good report does not change the gate; no new swings or puts in AI names while it is red."
   }
  ]
 }
