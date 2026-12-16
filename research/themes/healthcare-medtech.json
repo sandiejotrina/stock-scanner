@@ -1,7 +1,7 @@
 {
  "id": "healthcare-medtech",
  "name": "Healthcare and Medtech: Aging, Heart, Sugar, Hearing, Sight",
- "updated": "2026-12-07",
+ "updated": "2026-12-16",
  "thesis": "The single biggest payer in the world, Medicare, is growing faster than the rest of US health spending because 70 million plus people are enrolled and the 75 to 84 cohort is swelling. That money flows disproportionately to procedures and devices that treat age-related disease: aortic stenosis, atrial fibrillation, diabetes, hearing loss, cataract and retinal disease. The durable winners are platform owners with clinical data moats and reimbursement codes (da Vinci, CGM, anti-VEGF, structural heart) and the consumable and component suppliers that every platform needs. 2026 has shown the cracks too: Watchman and pulsed field ablation competition cut Boston Scientific guidance twice, Integer cut guidance on customer adoption misses and is now being taken private, and tariff and drug pricing policy is a live wildcard.",
  "money_source": "US national health expenditures were about $5.7 trillion in 2025 (18.4% of GDP) and are projected at $6.0 trillion in 2026 and $9.0 trillion by 2034 (CMS Office of the Actuary). Medicare spending growth is projected to accelerate from 7.7% in 2025 to 9.2% in 2026, the fastest of the major payers. Medicare enrollment passed 70 million in early 2026 (70.3 million in April 2026 CMS data), with Medicare Advantage above 51% of enrollees. Hospitals and Medicare Advantage plans are therefore the main buyers of devices; consumers are now a second buyer in hearing (OTC and AirPods) and myopia lenses.",
  "anchor": {
@@ -1230,6 +1230,20 @@
    ],
    "bearish": [],
    "for_you": "Gazyva is an old drug with a new, large use, which helps Roche slowly. No action. Health care is holding up better than chips; that is where to look first when the gate turns."
+  },
+  {
+   "date": "2026-12-16",
+   "what": "Two theme suppliers reported. Nordson's fiscal Q4 sales rose 12.8% to $848.1 million with adjusted EPS of $3.52, above estimates; it guided fiscal 2027 sales of $3.245 to $3.365 billion and adjusted EPS of $12.85 to $13.55, and enters the year with about $815 million of backlog, up 36% (Nordson via TradingView). Jabil's fiscal Q1 revenue was $12.546 billion against $8.305 billion a year earlier, core EPS $4.96; it raised fiscal 2027 to $50.4 billion revenue and $22.25 core EPS, with seven of eight end markets growing (Jabil 8-K, Dec 16). Before the open Dec 16, JBL was up 18.9% and NDSN up 2.4% on thin trade (TradingView, about 8:54am ET).",
+   "tickers": [
+    "NDSN",
+    "JBL"
+   ],
+   "bullish": [
+    "NDSN",
+    "JBL"
+   ],
+   "bearish": [],
+   "for_you": "No action. Both are partial medtech suppliers; Jabil's jump is mostly about AI hardware, not health care. A gap on earnings is not a buy point, and the gate is red."
   }
  ]
 }

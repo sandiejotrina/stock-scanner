@@ -1,7 +1,7 @@
 {
   "id": "materials",
   "industry": "Materials",
-  "updated": "2026-11-23",
+  "updated": "2026-12-16",
   "summary": "Materials innovation money is mostly government money aimed at breaking China's hold on rare earths, magnets, gallium and graphite, with price floors, equity stakes and loans doing the work that markets will not. Two November 2026 deadlines on China's export controls are the swing factor. Battery and chip materials are the commercial frontier: sodium ion is reaching scale in China, while SiC has turned into a commodity and GaN and glass substrates ride the AI data center power shift.",
   "innovations": [
     {
@@ -848,6 +848,19 @@
       "bullish": [],
       "bearish": [],
       "for_you": "No action. Left out of both lists: a lapse on Nov 27 helps US processors on policy but raises costs for chip and defense buyers. MP and AA had range breaks lower this month; no puts on them."
+    },
+    {
+      "date": "2026-12-16",
+      "what": "Albany International renamed itself Albany Innovative Materials and held its investor day Dec 15. It kept 2026 guidance at $1.315 to $1.325 billion revenue and $3.75 to $3.85 adjusted EPS, but guided 2027 adjusted EPS to $2.75 to $3.25 on revenue of $1.325 to $1.425 billion (AIN 8-K, Dec 15). Its 2030 aim is about $1.8 billion of revenue and $350 million of adjusted EBITDA, led by aerospace composites, its industrial business and a new AEGIX body armor line it hopes reaches $100 million of revenue in five years (Quartr via TradingView). AIN fell 6.18% to 59.80 on 1.95 times its 50 day volume (TradingView). No stage move.",
+      "innovation": "advanced-composites",
+      "tickers": [
+        "AIN"
+      ],
+      "bullish": [],
+      "bearish": [
+        "AIN"
+      ],
+      "for_you": "AIN fell under its 62.91 long term buy point on heavy volume, so it is no longer a buy point; it sits about 3% over its 57.97 stop. A lower 2027 profit guide is a reason to wait for a new base."
     }
   ],
   "sources": [

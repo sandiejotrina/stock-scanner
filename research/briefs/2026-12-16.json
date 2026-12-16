@@ -1,0 +1,547 @@
+{
+  "date": "2026-12-16",
+  "headline": "Tuesday was a distribution day on both SPY and QQQ, and SPY closed under its Nov 20 low, so the rally attempt failed on SPY and the gate stays red even as Nasdaq futures rise 1.3% on China chip talk and Jabil's raise.",
+  "gate": {
+    "color": "red",
+    "text": "Correction. No new swings and no new puts. Long term buys only in small pieces at buy points.",
+    "agree": "yes. Tuesday was a distribution day on both. SPY fell 1.27% to 688.57 on 75.8M shares against Monday's 51.8M, and QQQ fell 0.83% to 626.53 on 42.9M against 39.0M. SPY closed under its Nov 20 low of 689.81, so its rally attempt failed and the count restarts. QQQ held its 608.45 low and is on rally day 17 today, so a QQQ gain of 1.2% or more on higher volume would still count as a follow through day. SPY now has 8 distribution days in 25 sessions and QQQ 7. Breadth is weak: 35.9% of stocks over their 50 day, 9 new highs against 56 new lows. Before the open: At about 8:54am ET Wednesday Dec 16, S&P 500 futures were up 0.56% and Nasdaq 100 futures up 1.30% (TradingView). SPY was 692.60, up 0.59%, and QQQ 634.94, up 1.34%, before the open (TradingView). November retail sales came in at 0.0%, as forecast, with ex autos 0.0% against -0.1% expected (Census via TradingView); flash PMIs are due at 9:45am ET, forecast 54.0 manufacturing and 54.4 services (TradingView calendar). Movers: JBL 282.44, up 18.9%, after a beat and raise with AI revenue seen up 92% (Jabil 8-K); MU 776.78, up 4.5%, ahead of Thursday's report; NVDA 121.26, up 1.7%, after Xinhua said Trump and Xi agreed to cooperate on chips (Bloomberg via Stocktwits); ORCL 111.90, up 3.3%, after closing up 9.86% Tuesday (TradingView). HEICO beat on Q4 sales of $1,459.1 million against $1,432 million expected and guided growth for fiscal 2027, but traded down 4.7% on only about 4,000 shares (Reuters; TradingView). Nordson beat and guided fiscal 2027 EPS of $12.85 to $13.55 with backlog up 36%; it was up 2.4% on about 3,000 shares (TradingView). Anthropic (ANT) closed Tuesday's unlock day up 4.9% at 129.22 on 173.4M shares and was 133.50, up 3.3%, before the open; Piper Sandler started it at Overweight with a $170 target, and four states sued Anthropic, OpenAI, Google, Meta and others Wednesday seeking court ordered safety oversight (TradingView; Reuters). The 10 year yield was 4.871%, Brent 85.51 (up 2.8% on intensifying Gulf tanker attacks, per Dow Jones; no single new attack confirmed), WTI 78.09, the dollar index 106.25, gold 3,663 and bitcoin 43,720 (TradingView)."
+  },
+  "trade_cards": [
+    {
+      "ticker": "CDW",
+      "setup": "Pullback to support",
+      "tier": "act",
+      "decision": "Pass",
+      "why": "CDW resells IT hardware, software and cloud services to businesses and schools. Its 21 day average pulled back to the 50 day, and Tuesday it closed 170.33 over the prior day's high and the 170.12 trigger, up 2.2% on a down day. The gate is red, so no new swings. Only 1 fundamental check is known and it fails (no insider or Congress buying). If you note it for later: stop 154.51, 2R target 201.34.",
+      "chart_read": "Tuesday Dec 15: 167.32 open, 172.75 high, 165.00 low, 170.33 close, up 2.2%, on 1.58M shares, about normal. Source: TradingView daily bars.",
+      "earnings": "2027-02-03",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "LLY",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "Eli Lilly passes all 5 quality checks and sits in its buy zone (1273.17 to 1381.02). The buy point moved to 1340.80. It closed 1347.48, down 1.2% on light volume, and was about 1333 before the open, just under it. Wait for a close over 1340.80 before a small first piece. Stop 1209.51.",
+      "chart_read": "Tuesday Dec 15: 1366.59 open, 1371.00 high, 1341.49 low, 1347.48 close, down 1.2%, on 2.50M shares, light. Source: TradingView daily bars.",
+      "earnings": "2027-02-03",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "MA",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "Mastercard runs a global card payment network. It passes all 5 quality checks and reached its 638.58 buy point, in a zone (537.75 to 657.74) that meets the 50 day. It fell 2.6% Tuesday to 639.88, at the low of the day, and was about 635 before the open. Wait for a close over 638.58 before a small first piece. Stop 510.86.",
+      "chart_read": "Tuesday Dec 15: 655.00 open, 656.85 high, 639.72 low, 639.88 close, down 2.6%, on 2.99M shares, about normal. Source: TradingView daily bars.",
+      "earnings": "2027-01-28",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "V",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "Visa runs the largest card payment network. It passes all 5 quality checks and reached its 413.72 buy point, in a zone (346.04 to 426.13) that meets the 50 day. It fell 2.7% Tuesday to 417.06 on about 1.4 times normal volume, near the low, which is selling. Wait for a close that holds 413.72 before a small first piece. Stop 328.74.",
+      "chart_read": "Tuesday Dec 15: 428.65 open, 428.99 high, 416.29 low, 417.06 close, down 2.7%, on 9.64M shares, heavy. Source: TradingView daily bars.",
+      "earnings": "2027-01-26",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "FA",
+      "setup": "Shakeout reclaim",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 20.81, stop 19.16. Close 20.76, 0.2% under. It counts only on a close that meets the setup's volume rule, once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "JNJ",
+      "setup": "Shakeout reclaim",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 256.7, stop 244.64. Close 255.67, 0.4% under. It counts only on a close that meets the setup's volume rule, once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "HDB",
+      "setup": "Base breakout",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 28.99, stop 27.7. Close 28.86, 0.5% under. It counts only on a close that meets the setup's volume rule, once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "INDA",
+      "setup": "Base breakout",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 53.47, stop 52.41. Close 53.23, 0.5% under. It counts only on a close that meets the setup's volume rule, once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "WRB",
+      "setup": "Shakeout reclaim",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 73.19, stop 70.34. Close 72.77, 0.6% under. It counts only on a close that meets the setup's volume rule, once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    }
+  ],
+  "summary": "Stocks fell again Tuesday: the S&P 500 lost 1.3% to 6,893.46, the Dow 1.6% to 47,713.51 and the Nasdaq Composite 0.9% to 23,106.43, with Nvidia, Apple and Microsoft the biggest drags (AP via La Nacion). SPY fell 1.27% to 688.57 on 75.8M shares, more than Monday's 51.8M, and QQQ fell 0.83% to 626.53 on 42.9M against 39.0M, so both logged a distribution day (Massive). SPY's close and its 688.45 low were under the Nov 20 low of 689.81, so the rally attempt from Nov 20 failed on SPY; QQQ stayed 3.0% over its 608.45 low (Massive). SPY is down 4.9% from its Dec 8 close of 724.36 (Massive). The dashboard is still on Dec 14 prices because the feed missed Dec 15; every level below is from TradingView Dec 15 bars. None of the 14 watched names made a valid trigger Tuesday: VRDN and CBLL closed over their levels on only 0.63 and 0.81 times normal volume, and AIN fell 6.2% on 1.95 times volume after guiding 2027 profit lower (TradingView; AIN 8-K). Before the open, Nasdaq 100 futures were up 1.3% and S&P 500 futures 0.6% after China said Trump and Xi agreed to cooperate on chips, and Jabil was up 18.9% after raising its AI revenue outlook (TradingView; Bloomberg via Stocktwits; Jabil 8-K). November retail sales came in flat, as forecast, and ex autos also flat against a 0.1% drop expected (Census via TradingView). Traders price an 81% chance of a Fed hike in January (CME FedWatch via Reuters).",
+  "regime": {
+    "stance": "risk off",
+    "why": "Two distribution days in a week on SPY (Dec 10 and Dec 15) and a close under the Nov 20 low ended the rally attempt on SPY (Massive). QQQ still holds its low, so a QQQ follow through day could still count, but SPY needs a new low to hold and a fresh up day to start over. The Fed is hiking: New York Fed President Williams said Tuesday higher rates will likely be needed next year, and the dollar index sits near its highest since March 2025 (Reuters).",
+    "levels": [
+      {
+        "name": "S&P 500",
+        "value": "6,893.46",
+        "change_1w": "-91.12 (-1.3%) Tuesday (AP via La Nacion)",
+        "as_of": "2026-12-15 close"
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "23,106.43",
+        "change_1w": "-202.32 (-0.9%) Tuesday (AP via La Nacion)",
+        "as_of": "2026-12-15 close"
+      },
+      {
+        "name": "Dow",
+        "value": "47,713.51",
+        "change_1w": "-786.04 (-1.6%) Tuesday (AP via La Nacion)",
+        "as_of": "2026-12-15 close"
+      },
+      {
+        "name": "Russell 2000",
+        "value": "2,585.55",
+        "change_1w": "-35.03 (-1.3%) Tuesday (AP via La Nacion)",
+        "as_of": "2026-12-15 close"
+      },
+      {
+        "name": "S&P 500 ETF (SPY) $",
+        "value": "688.57",
+        "change_1w": "-4.94% from 724.36 on Dec 8; -1.27% Tuesday on 75.8M shares vs 51.8M Monday; low 688.45 (Massive). Premarket 692.60, +0.59% (TradingView, about 8:54am ET)",
+        "as_of": "2026-12-15 close"
+      },
+      {
+        "name": "Nasdaq 100 ETF (QQQ) $",
+        "value": "626.53",
+        "change_1w": "-3.57% from 649.73 on Dec 8; -0.83% Tuesday on 42.9M vs 39.0M (Massive). Premarket 634.94, +1.34% (TradingView)",
+        "as_of": "2026-12-15 close"
+      },
+      {
+        "name": "S&P 500 futures",
+        "value": "6,998.75",
+        "change_1w": "+0.56% on the day; Nasdaq 100 futures 26,354, +1.30% (TradingView, front contract)",
+        "as_of": "2026-12-16 8:54am ET"
+      },
+      {
+        "name": "10 year Treasury yield %",
+        "value": "4.871",
+        "change_1w": "+3.2 basis points on the day (TradingView)",
+        "as_of": "2026-12-16 8:54am ET"
+      },
+      {
+        "name": "2 year Treasury yield %",
+        "value": "4.687",
+        "change_1w": "+0.8 basis points on the day (TradingView)",
+        "as_of": "2026-12-16 8:54am ET"
+      },
+      {
+        "name": "WTI crude $",
+        "value": "78.09",
+        "change_1w": "+2.01 (+2.64%) on the day (TradingView)",
+        "as_of": "2026-12-16 8:54am ET"
+      },
+      {
+        "name": "Brent crude $",
+        "value": "85.51",
+        "change_1w": "+2.34 (+2.81%) from 83.17 (TradingView, 10 minute delay); down about 10% for the month (Dow Jones)",
+        "as_of": "2026-12-16 8:54am ET"
+      },
+      {
+        "name": "Gold futures $",
+        "value": "3,663.00",
+        "change_1w": "-2.01% on the day (TradingView)",
+        "as_of": "2026-12-16 8:54am ET"
+      },
+      {
+        "name": "Bitcoin $",
+        "value": "43,719.86",
+        "change_1w": "-1.18% on the day (TradingView, Bitstamp)",
+        "as_of": "2026-12-16 8:54am ET"
+      },
+      {
+        "name": "VIX",
+        "value": "24.37",
+        "change_1w": "-1.02 on the day (TradingView)",
+        "as_of": "2026-12-16 8:54am ET"
+      },
+      {
+        "name": "US dollar index (DXY)",
+        "value": "106.249",
+        "change_1w": "+0.42% on the day (TradingView)",
+        "as_of": "2026-12-16 8:54am ET"
+      },
+      {
+        "name": "Fed funds target, top of range %",
+        "value": "4.25",
+        "change_1w": "81% odds of a January hike (CME FedWatch via Reuters)",
+        "as_of": "2026-12-09"
+      }
+    ]
+  },
+  "signals": [
+    {
+      "title": "Tuesday was a distribution day, and SPY closed under its Nov 20 low: the rally attempt failed on SPY",
+      "is_new": true,
+      "category": "Markets",
+      "what_happened": "SPY fell 1.27% to 688.57 on 75.8M shares, up from 51.8M Monday; its low was 688.45, under the Nov 20 low of 689.81 (Massive). QQQ fell 0.83% to 626.53 on 42.9M, up from 39.0M, and stayed 3.0% over its 608.45 low (Massive). The S&P 500 fell 1.3% to 6,893.46 and the Dow 1.6% (AP via La Nacion). It is the second SPY distribution day in a week after Dec 10, when SPY fell 2.9% on 69.8M against 46.6M (Massive). New York Fed President Williams said higher rates will likely be needed next year, and markets price an 81% chance of a January hike (Reuters). November retail sales were flat, as forecast (Census via TradingView).",
+      "so_what": "A close under the rally low resets the count on SPY: there is no day 17. A new attempt needs SPY to hold a new low, then a follow through day of 1.2% or more on higher volume, on day 4 or later. QQQ held its low, so a QQQ follow through still counts, which is a split worth watching: tech is holding up better than the broad market today. Rising volume on down days is institutions selling, and the Fed is still hiking into it.",
+      "for_you": "Gate red: no new swings and no new puts. Today's futures gain is not a follow through day by itself. Watch whether QQQ closes up 1.2% or more on more than 42.9M shares, and whether SPY makes a new low under 688.45.",
+      "beneficiaries": [],
+      "hurt": [],
+      "timeframe": "days",
+      "confidence": "high",
+      "sources": [
+        {
+          "title": "Massive: SPY and QQQ daily bars, Dec 8 to Dec 15, 2026",
+          "url": "https://massive.com/"
+        },
+        {
+          "title": "AP via La Nacion: How major US stock indexes fared Tuesday 12/15/2026",
+          "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-tuesday-12152026-nid15122026/"
+        },
+        {
+          "title": "Reuters via TradingView: Asian stocks struggle as worries over AI, US rates sap sentiment (Dec 16, 2026)",
+          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47R04M:0-asian-stocks-struggle-as-worries-over-ai-us-rates-sap-sentiment/"
+        },
+        {
+          "title": "TradingView economic calendar (Census, S&P Global, Fed), Dec 16 to 18, 2026",
+          "url": "https://www.tradingview.com/economic-calendar/"
+        }
+      ]
+    },
+    {
+      "title": "Albany guided 2027 profit about 20% lower at its investor day, and AIN fell 6.2% on twice normal volume, under its buy point",
+      "is_new": false,
+      "since_yesterday": "The investor day happened: 2027 adjusted EPS guide of $2.75 to $3.25 against $3.75 to $3.85 for 2026, and AIN closed 59.80, under its 62.91 buy point.",
+      "category": "Earnings",
+      "what_happened": "Albany International, now called Albany Innovative Materials, kept 2026 guidance at $1.315 to $1.325 billion of revenue and $3.75 to $3.85 adjusted EPS, then guided 2027 to $1.325 to $1.425 billion of revenue and $2.75 to $3.25 adjusted EPS (AIN 8-K; Dow Jones). Its 2030 aim is about $1.8 billion of revenue and $350 million of adjusted EBITDA, built on aerospace composites, its industrial business and a new AEGIX body armor line targeted at $100 million of revenue in five years (Quartr via TradingView). AIN fell 6.18% to 59.80 on 444,024 shares, 1.95 times its 50 day average; its low was 59.00, above the 57.97 stop (TradingView).",
+      "so_what": "Revenue rises next year but profit per share falls by roughly a fifth at the midpoint, so the company is spending now for growth later. The market sold it on heavy volume, which is institutions leaving, not a quiet dip. The long term buy point at 62.91 is now overhead supply, and the stock sits 3.2% over its stop.",
+      "for_you": "AIN is no longer at a long term buy point: wait for a new base and a close back over 62.91 on volume. A close under 57.97 voids the setup. No puts while the gate is red.",
+      "beneficiaries": [],
+      "hurt": [
+        "AIN"
+      ],
+      "timeframe": "weeks",
+      "confidence": "high",
+      "sources": [
+        {
+          "title": "SEC EDGAR: Albany International 8-K, Dec 15, 2026 (investor day outlook)",
+          "url": "https://www.sec.gov/Archives/edgar/data/819793/000162828026079083/ain-20261215.htm"
+        },
+        {
+          "title": "Dow Jones via TradingView: Albany International sees prelim 2027 adj EPS $2.75 to $3.25 (Dec 14, 2026)",
+          "url": "https://www.tradingview.com/news/DJN_DN20261214006857_20261214007057:0-albany-international-sees-prelim-2027-adj-eps-2-75-adj-eps-3-25-ain/"
+        },
+        {
+          "title": "Quartr via TradingView: AIN 2030 ambition, $1.8B revenue, $350M adjusted EBITDA and new growth platforms (Dec 15, 2026)",
+          "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5503492:0-ain-2030-ambition-1-8b-revenue-350m-adjusted-ebitda-and-new-growth-platforms/"
+        },
+        {
+          "title": "TradingView daily bars (1D, 60 bars) and quotes, read about 8:54am ET Dec 16, 2026",
+          "url": "https://www.tradingview.com/"
+        }
+      ]
+    },
+    {
+      "title": "AI hardware money is still flowing: Jabil sees AI revenue up 92%, and China says Trump agreed to chip cooperation",
+      "is_new": true,
+      "category": "AI",
+      "what_happened": "Jabil's fiscal Q1 revenue was $12.546 billion against $8.305 billion a year ago, with core EPS of $4.96; it raised fiscal 2027 to $50.4 billion of revenue and $22.25 of core EPS and expects about $27.6 billion of AI related revenue, up 92% (Jabil 8-K). JBL was 282.44, up 18.9%, before the open (TradingView). After Trump and Xi met over dinner Tuesday, China's Xinhua said both sides agreed to cooperate in the chip sector, with no detail on which chips (Bloomberg via Stocktwits). Reuters reported the same day that Nvidia told Chinese customers it is suspending shipments of several export compliant AI chips, and NVDA fell 3.56% to 119.22, about 50% under its Oct 6 record (Reuters; TradingView). Before the open MU was up 4.5% and NVDA 1.7% (TradingView). BofA cut its NVDA target to $180 and its MU target to $950 while keeping Buy on both (Stocktwits).",
+      "so_what": "Jabil builds the racks and power gear inside AI data centers, so its guide says the big buyers are still placing orders for next year. That fits Oracle's 80% cloud growth on Monday. The China chip line is words without detail; Nvidia's actual China shipments are shrinking. The test is Micron Thursday after the close: memory prices for 2027 are the next read on whether AI spending holds.",
+      "for_you": "No action. The gate is red, so no new swings or puts in chip or AI hardware names. A 19% earnings gap is information, not a buy point. Watch MU into Thursday's report.",
+      "beneficiaries": [
+        "JBL",
+        "MU"
+      ],
+      "hurt": [
+        "NVDA"
+      ],
+      "timeframe": "weeks",
+      "confidence": "medium",
+      "sources": [
+        {
+          "title": "SEC EDGAR: Jabil 8-K, Dec 16, 2026 (Q1 fiscal 2027 results)",
+          "url": "https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/jbl-20261216.htm"
+        },
+        {
+          "title": "TradingView: Jabil posts $12.5 billion revenue and $4.96 core EPS, raises FY2027 outlook (Dec 16, 2026)",
+          "url": "https://www.tradingview.com/news/tradingview:7657606a2cd89:0-jabil-posts-12-5-billion-revenue-and-4-96-core-eps-raises-fy2027-outlook/"
+        },
+        {
+          "title": "Stocktwits via TradingView: NVDA, AVGO, MU, AMD jump overnight; China says Trump open to more chip exports (Dec 16, 2026)",
+          "url": "https://www.tradingview.com/news/stocktwits:367f02cc9094b:0-nvda-avgo-mu-amd-jump-overnight-china-reportedly-says-trump-is-open-to-more-chip-exports-nvidia-misses-bofa-s-top-5-for-2027/"
+        },
+        {
+          "title": "TradingView daily bars (1D, 60 bars) and quotes, read about 8:54am ET Dec 16, 2026",
+          "url": "https://www.tradingview.com/"
+        }
+      ]
+    }
+  ],
+  "smart_money": [
+    {
+      "who": "GE Vernova (GEV) director Stephen F. Angel",
+      "what": "Bought 1,500 shares on Dec 11 at $690.56 to $696.25, about $1.04 million, in the open market (code P). No 10b5-1 plan is noted. He holds 5,463 shares directly after the buys (SEC Form 4).",
+      "when": "traded 2026-12-11, filed 2026-12-15 (1 day old)",
+      "why_it_matters": "GEV makes gas turbines and grid gear, a chokepoint in our AI power theme. One director buying about $1 million on a pullback is a positive sign, but it is one insider, not a cluster. Watch only while the gate is red.",
+      "source": {
+        "title": "SEC EDGAR Form 4: GE Vernova (GEV), Stephen F. Angel, filed Dec 15, 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/1996810/000162828026079346/0001628280-26-079346-index.htm"
+      }
+    },
+    {
+      "who": "Sen. Mitch McConnell (spouse)",
+      "what": "Bought Wells Fargo (WFC), $15,001 to $50,000, on Dec 1 (Senate eFD).",
+      "when": "traded 2026-12-01, filed 2026-12-15 (14 days late to file, 15 days old)",
+      "why_it_matters": "He is no longer a party leader, and copying Congress as a group has no proven edge. WFC is not in our themes. No action.",
+      "source": {
+        "title": "Senate eFD periodic transaction report: A. Mitchell McConnell, Jr., filed Dec 15, 2026",
+        "url": "https://efdsearch.senate.gov/search/view/ptr/8025fb1f-7af2-4781-8bfc-4e6baa319996/"
+      }
+    },
+    {
+      "who": "Other insiders since Monday",
+      "what": "The overnight refresh logged small cluster buys in BHR, CAPL and NSPR and single buys in banks and REITs, none in a theme chokepoint or a trade card (site/data/insiders.json, as of Dec 16).",
+      "when": "filed 2026-12-14 to 2026-12-15",
+      "why_it_matters": "Nothing to act on. None of them touches a trade card.",
+      "source": {
+        "title": "SEC EDGAR Form 4 current filings",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=4"
+      }
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-16",
+      "event": "Retail sales out at 8:30am ET: 0.0% vs 0.0% forecast; ex autos 0.0% vs -0.1% (Census via TradingView). Still to come: S&P Global flash PMIs 9:45am ET (manufacturing forecast 54.0, services 54.4), industrial production 9:15am (forecast +0.1%), NAHB 10:00am (forecast 25), EIA oil stocks 10:30am (forecast +0.8M barrels) (TradingView calendar). Lennar after the close (StockTitan, Dec 15 brief).",
+      "why_it_matters": "Flat spending with hot producer prices keeps the Fed hiking. Lennar is the read on housing with 30 year mortgage rates at 7.32% (MBA via TradingView)."
+    },
+    {
+      "date": "2026-12-17",
+      "event": "Bank of England and ECB decisions; Bank of Japan overnight (Reuters). Jobless claims 8:30am ET (forecast 195K), housing starts (forecast 1.254M), Philly Fed (forecast 12) (TradingView calendar). Lutnick testifies on export controls to the Senate Banking Committee (Stocktwits). Micron reports after the close (Stocktwits).",
+      "why_it_matters": "Micron is the next test of AI spending after Jabil's raise. Lutnick can put detail on, or walk back, the China chip line."
+    },
+    {
+      "date": "2026-12-18",
+      "event": "Quarterly options and futures expiration. University of Michigan sentiment final, forecast 55.7 (TradingView calendar).",
+      "why_it_matters": "Expect heavy volume Friday; a high volume day on expiration is not a clean read on distribution or follow through."
+    }
+  ],
+  "inbox": {
+    "scanned": 14,
+    "kept": 3,
+    "items": [
+      {
+        "priority": "watch",
+        "source": "ARK daily trades (Dec 15)",
+        "tickers": [
+          "NVDA",
+          "TSM"
+        ],
+        "impact": "neutral",
+        "what": "ARK's flagship fund sold 353,619 Nvidia shares, about 0.8% of the fund, and bought Taiwan Semiconductor. It also bought Caterpillar and Deere in its robotics fund and sold Palantir.",
+        "action": "Do: nothing. A shift inside the AI chain from the chip designer to the chip maker, not a vote against AI. Micron reports Thursday."
+      },
+      {
+        "priority": "watch",
+        "source": "IBD Big Picture (Dec 15)",
+        "tickers": [
+          "ORCL"
+        ],
+        "impact": "bearish",
+        "what": "IBD said the market reversed lower even with Oracle's strong report. IBD's tech report said Nvidia hit a new low.",
+        "action": "Do: nothing. It matches the distribution day and the failed SPY rally attempt."
+      },
+      {
+        "priority": "watch",
+        "source": "News",
+        "tickers": [
+          "BA",
+          "GE"
+        ],
+        "impact": "bearish",
+        "what": "Simply Wall St reported that a GE engine fix failed, pushing Boeing 777X deliveries further back.",
+        "action": "Do: nothing. Note it for the defense and aerospace chain."
+      }
+    ],
+    "skipped": "Skipped a Seeking Alpha portfolio digest, IBD sales offers, stock promotions and opinion pieces. Leftover TrendSpider scan emails were not counted."
+  },
+  "cycle": {
+    "quadrant": "Inflation high but easing at the margin, growth slowing",
+    "quadrant_why": "Headline CPI is 3.7% a year and core PPI rose 0.4% in November for a second month (BLS). Growth is soft: November retail sales were flat and industrial production fell 0.4% in October (Census and Fed via TradingView). Oil is down about 10% this month (Dow Jones), which helps at the margin.",
+    "short_term_debt_cycle": "Late and tightening. The Fed is at 4% to 4.25% after its Dec 9 hike; Williams said Dec 15 higher rates will likely be needed next year, and traders price an 81% chance of a January hike (Reuters). The BoE, ECB and BoJ are all expected to hike this week (Reuters). Credit for AI builders is tight, and the 30 year mortgage rate is 7.32% (MBA via TradingView).",
+    "long_term_debt_cycle": "Late. The 10 year is 4.87% with the Fed still hiking (TradingView; Reuters), and the government runs on a stopgap to March 19, so there is little room to cut or spend.",
+    "big_cycle": "External order: Trump and Xi met for the fourth time this year and China says they agreed to chip cooperation, while attacks on Gulf tankers have intensified (Bloomberg via Stocktwits; Dow Jones). Technology: four US states sued the biggest AI labs on Dec 16 to force independent safety oversight (Reuters), and Nvidia keeps losing China sales. Internal order: governing by stopgap.",
+    "tailwinds": [
+      "Jabil raised fiscal 2027 and sees AI revenue up 92% (Jabil 8-K)",
+      "Oil down about 10% this month (Dow Jones)",
+      "QQQ still holds its Nov 20 low (Massive)",
+      "Retail sales flat, not falling (Census)"
+    ],
+    "headwinds": [
+      "SPY closed under its Nov 20 low on higher volume: the rally attempt failed (Massive)",
+      "81% odds of a January Fed hike (CME FedWatch via Reuters)",
+      "Dollar near its highest since March 2025 (Reuters)",
+      "Nvidia down about 50% from its record and losing China sales (TradingView; Reuters)",
+      "Core PPI +0.4% in November, double the forecast (BLS)"
+    ],
+    "history": [
+      {
+        "when": "December 2018",
+        "what": "The Fed hiked on Dec 19, its fourth hike of 2018, and pointed to two more in 2019. The S&P 500 fell 2.7% on Christmas Eve, almost 20% under its September peak. On Jan 4, 2019 Powell said the Fed would be patient, and stocks turned up.",
+        "lesson": "Stocks bottomed when the Fed signaled it could stop, not when it cut. Today Williams is signaling the opposite, so that trigger is not here yet.",
+        "source": {
+          "title": "Bloomberg: Trump's self inflicted economic damage could cause Fed to pause (Dec 26, 2018)",
+          "url": "https://www.bloomberg.com/news/articles/2018-12-26/trump-s-self-inflicted-economic-damage-could-cause-fed-to-pause"
+        }
+      },
+      {
+        "when": "1994 to 1995",
+        "what": "The Fed raised rates seven times, from 3% to 6%. The S&P 500 fell about 1.5% in 1994, then rose about 34% in 1995 once the hikes ended without a recession.",
+        "lesson": "The best gains came once the market could see the end of hikes. Waiting for that signal cost little.",
+        "source": {
+          "title": "St. Louis Fed Review: risk management in the 1994 to 1995 tightening (Apr 2025)",
+          "url": "https://www.stlouisfed.org/publications/review/2025/apr/risk-management-monetary-policy-1994-95-fomc-tightening-episode"
+        }
+      }
+    ],
+    "differences": "In 2018 inflation was near 2% and the Fed could stop fast; now headline inflation is 3.7% and Fed officials still talk of more hikes. In 1994 jobs were growing; now payrolls fell in the last report (Dec 5 brief). The AI build adds a credit story neither episode had.",
+    "for_you": "Swings: cash while the gate is red; the rally count restarts on SPY. Puts: no new puts while the gate is red. Long term: LLY, MA and V are at their buy points; wait for a close that holds the level. AIN and SO left the list.",
+    "principle": {
+      "text": "Pain plus reflection equals progress.",
+      "applied": "The Nov 20 rally attempt failed on SPY. The lesson is not to guess the bottom but to let the market prove a turn with a follow through day, which is what the gate is built to wait for."
+    }
+  },
+  "actions": {
+    "swing": "Gate red: no new swings. Levels are from Tuesday's close (Dec 15). CDW (Pullback to support) closed 170.33 over 170.12 on about 1.07x volume, a trigger by the rule, but the gate blocks it. Get ready: FA 20.81 (Shakeout reclaim, about 2.4M shares), JNJ 256.70 (Shakeout reclaim, about 8.1M), HDB 28.99 (Base breakout, 14,066,000), INDA 53.47 (Base breakout, 10,339,000), WRB 73.19 (Shakeout reclaim, about 1.7M). INSM stays off the alerts: it is pinned to Sanofi's buyout price. TradingView alerts are set on the five. Yesterday's EPC, AZTA, VTRS and VLTO left the list; their alerts were removed. What turns the gate: QQQ up 1.2% or more on higher volume while it holds 608.45, or a new SPY rally attempt that reaches day 4.",
+    "options": "No new puts while the gate is red. Strikes to have ready for the day it allows: LLY 1340, MA 635, V 410. Friday Dec 18 is quarterly expiration.",
+    "long_term": "LLY, MA and V are at their buy points, but all three fell Tuesday on a distribution day and traded under or at their buy points before the open. Let today's close confirm: a close over the buy point allows a small first piece. AIN guided 2027 profit lower and fell under 62.91: it left the list. SO is under its 200 day (92.89) and left the list. GEHC is still under 76.97."
+  },
+  "sources": [
+    {
+      "title": "Massive: SPY and QQQ daily bars, Dec 8 to Dec 15, 2026",
+      "url": "https://massive.com/"
+    },
+    {
+      "title": "AP via La Nacion: How major US stock indexes fared Tuesday 12/15/2026",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-tuesday-12152026-nid15122026/"
+    },
+    {
+      "title": "TradingView daily bars (1D, 60 bars) and quotes, read about 8:54am ET Dec 16, 2026",
+      "url": "https://www.tradingview.com/"
+    },
+    {
+      "title": "TradingView economic calendar (Census, S&P Global, Fed), Dec 16 to 18, 2026",
+      "url": "https://www.tradingview.com/economic-calendar/"
+    },
+    {
+      "title": "Reuters via TradingView: Asian stocks struggle as worries over AI, US rates sap sentiment (Dec 16, 2026)",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47R04M:0-asian-stocks-struggle-as-worries-over-ai-us-rates-sap-sentiment/"
+    },
+    {
+      "title": "SEC EDGAR: Albany International 8-K, Dec 15, 2026 (investor day outlook)",
+      "url": "https://www.sec.gov/Archives/edgar/data/819793/000162828026079083/ain-20261215.htm"
+    },
+    {
+      "title": "Dow Jones via TradingView: Albany International sees prelim 2027 adj EPS $2.75 to $3.25 (Dec 14, 2026)",
+      "url": "https://www.tradingview.com/news/DJN_DN20261214006857_20261214007057:0-albany-international-sees-prelim-2027-adj-eps-2-75-adj-eps-3-25-ain/"
+    },
+    {
+      "title": "Quartr via TradingView: AIN 2030 ambition, $1.8B revenue, $350M adjusted EBITDA and new growth platforms (Dec 15, 2026)",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5503492:0-ain-2030-ambition-1-8b-revenue-350m-adjusted-ebitda-and-new-growth-platforms/"
+    },
+    {
+      "title": "SEC EDGAR: Jabil 8-K, Dec 16, 2026 (Q1 fiscal 2027 results)",
+      "url": "https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/jbl-20261216.htm"
+    },
+    {
+      "title": "TradingView: Jabil posts $12.5 billion revenue and $4.96 core EPS, raises FY2027 outlook (Dec 16, 2026)",
+      "url": "https://www.tradingview.com/news/tradingview:7657606a2cd89:0-jabil-posts-12-5-billion-revenue-and-4-96-core-eps-raises-fy2027-outlook/"
+    },
+    {
+      "title": "Stocktwits via TradingView: NVDA, AVGO, MU, AMD jump overnight; China says Trump open to more chip exports (Dec 16, 2026)",
+      "url": "https://www.tradingview.com/news/stocktwits:367f02cc9094b:0-nvda-avgo-mu-amd-jump-overnight-china-reportedly-says-trump-is-open-to-more-chip-exports-nvidia-misses-bofa-s-top-5-for-2027/"
+    },
+    {
+      "title": "Dow Jones via TradingView: Oil rebounds after Tuesday's losses amid Gulf shipping threats (Dec 16, 2026)",
+      "url": "https://www.tradingview.com/news/DJN_DN20261216003196:0-oil-rebounds-after-tuesday-s-losses-amid-gulf-shipping-threats-update/"
+    },
+    {
+      "title": "TradingView: HEICO posts record sales, sees fiscal 2027 growth (Dec 16, 2026)",
+      "url": "https://www.tradingview.com/news/tradingview:3d2d7c41e377a:0-key-facts-heico-posts-record-sales-sees-fiscal-2027-growth-completes-seven-deals/"
+    },
+    {
+      "title": "Reuters via TradingView: HEICO Q4 sales $1,459.1 million vs IBES estimate $1,432 million (Dec 15, 2026)",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-15:newsml_PLX5JR7XS:0-brief-heico-q4-sales-usd-1-459-1-million-vs-ibes-estimate-usd-1-432-million/"
+    },
+    {
+      "title": "TradingView: Nordson Q4 sales rose 12.8%, EPS beat, FY27 outlook issued, backlog rose 36% (Dec 16, 2026)",
+      "url": "https://www.tradingview.com/news/tradingview:cba20bd531933:0-key-facts-nordson-q4-sales-rose-12-8-eps-beat-fy27-outlook-issued-backlog-rose-36/"
+    },
+    {
+      "title": "TradingView: Piper Sandler initiates Anthropic at Overweight, $170 target (Dec 16, 2026)",
+      "url": "https://www.tradingview.com/news/tradingview:ea814bdc4cb44:0-piper-sandler-initiates-coverage-of-anthropic-at-overweight-sets-price-target-at-170/"
+    },
+    {
+      "title": "Reuters via TradingView: Four US states sue American, Chinese AI giants, demand independent safety oversight (Dec 16, 2026)",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47R0SQ:0-four-us-states-sue-american-chinese-ai-giants-demand-independent-safety-oversight/"
+    },
+    {
+      "title": "SEC EDGAR Form 4: GE Vernova (GEV), Stephen F. Angel, filed Dec 15, 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1996810/000162828026079346/0001628280-26-079346-index.htm"
+    },
+    {
+      "title": "Senate eFD periodic transaction report: A. Mitchell McConnell, Jr., filed Dec 15, 2026",
+      "url": "https://efdsearch.senate.gov/search/view/ptr/8025fb1f-7af2-4781-8bfc-4e6baa319996/"
+    }
+  ],
+  "alerts_fired": [
+    {
+      "ticker": "EPC",
+      "level": 26.55,
+      "what": "Crossed its trigger Tuesday morning, then closed 25.86, down 2.5%. Does not count."
+    },
+    {
+      "ticker": "AZTA",
+      "level": 46.26,
+      "what": "Crossed its trigger (high 47.32), then closed 45.93. Does not count."
+    },
+    {
+      "ticker": "AMX",
+      "level": 24.19,
+      "what": "Range break down alert. Closed 24.07, under the level, but on about 2.2M shares, short of the 3.8M needed. A warning, not a confirmed break."
+    }
+  ]
+}
