@@ -150,6 +150,11 @@ def index_gate(df: pd.DataFrame, name: str, vix: float | None = None) -> dict:
              f"Correction low to hold: {ft['low']} ({ft['low_date']})" if ft["correction"] else None,
              f"Last swing high to clear for a higher high: {st['high_last']}" if st.get("high_last") else None]
     reasons = red or yellow
+    if red and fresh_ftd:
+        # A fresh follow through day is the biggest change in a correction. Say so even while other reasons keep
+        # the index red, so the dashboard does not hide it.
+        reasons = red + [f"a follow through day came on {ft['ftd']['date']} (rally day {ft['ftd']['day']}, "
+                         f"up {ft['ftd']['gain_pct']}%), not enough alone to lift it"]
     why = (f"{name}: " + "; ".join(reasons) + "." if reasons else
            f"{name}: over its 21 and 50 day, 50 day rising, {len(dist)} distribution days.")
     return {"index": name, "color": color, "why": why, "price": round(price, 2),

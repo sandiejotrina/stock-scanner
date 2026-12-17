@@ -1,109 +1,7 @@
 [
   {
-    "ticker": "OKTA",
-    "level": 228.72,
-    "kind": "turning",
-    "set": "2026-12-07"
-  },
-  {
-    "ticker": "PWR",
-    "level": 657.14,
-    "kind": "turning",
-    "set": "2026-12-07"
-  },
-  {
-    "ticker": "SYK",
-    "level": 317.4,
-    "kind": "turning",
-    "set": "2026-12-07"
-  },
-  {
-    "ticker": "LIVN",
-    "level": 97.61,
-    "kind": "floor",
-    "set": "2026-12-07"
-  },
-  {
-    "ticker": "DGX",
-    "level": 268.37,
-    "kind": "floor",
-    "set": "2026-12-07"
-  },
-  {
-    "ticker": "LH",
-    "level": 378.88,
-    "kind": "floor",
-    "set": "2026-12-07"
-  },
-  {
-    "ticker": "IBN",
-    "level": 37.56,
-    "kind": "range_up",
-    "set": "2026-12-07"
-  },
-  {
-    "ticker": "O",
-    "level": 60.52,
-    "kind": "range_up",
-    "set": "2026-12-07"
-  },
-  {
-    "ticker": "YUMC",
-    "level": 52.94,
-    "kind": "range_up",
-    "set": "2026-12-07"
-  },
-  {
     "ticker": "BRZE",
-    "level": 46.81,
-    "kind": "range_up",
-    "set": "2026-12-07"
-  },
-  {
-    "ticker": "BWIN",
-    "level": 32.4,
-    "kind": "range_up",
-    "set": "2026-12-07"
-  },
-  {
-    "ticker": "DUK",
-    "level": 132.88,
-    "kind": "range_up",
-    "set": "2026-12-07"
-  },
-  {
-    "ticker": "MCD",
-    "level": 286.42,
-    "kind": "range_up",
-    "set": "2026-12-07"
-  },
-  {
-    "ticker": "OPCH",
-    "level": 31.74,
-    "kind": "range_up",
-    "set": "2026-12-07"
-  },
-  {
-    "ticker": "TTC",
-    "level": 109.08,
-    "kind": "range_up",
-    "set": "2026-12-07"
-  },
-  {
-    "ticker": "OPCH",
-    "level": 31.5,
-    "kind": "range_down",
-    "set": "2026-12-07"
-  },
-  {
-    "ticker": "SONY",
-    "level": 26.25,
-    "kind": "range_down",
-    "set": "2026-12-07"
-  },
-  {
-    "ticker": "SCHW",
-    "level": 89.34,
+    "level": 45.74,
     "kind": "range_down",
     "set": "2026-12-07"
   },
@@ -114,81 +12,111 @@
     "set": "2026-12-07"
   },
   {
-    "ticker": "BAC",
-    "level": 46.4,
-    "kind": "range_down",
+    "ticker": "TTC",
+    "level": 109.08,
+    "kind": "range_up",
     "set": "2026-12-07"
   },
   {
-    "ticker": "AMX",
-    "level": 24.19,
-    "kind": "range_down",
+    "ticker": "OPCH",
+    "level": 31.74,
+    "kind": "range_up",
+    "set": "2026-12-07"
+  },
+  {
+    "ticker": "DUK",
+    "level": 132.88,
+    "kind": "range_up",
+    "set": "2026-12-07"
+  },
+  {
+    "ticker": "BWIN",
+    "level": 32.4,
+    "kind": "range_up",
     "set": "2026-12-07"
   },
   {
     "ticker": "BRZE",
-    "level": 45.74,
-    "kind": "range_down",
+    "level": 46.81,
+    "kind": "range_up",
     "set": "2026-12-07"
   },
   {
-    "ticker": "FA",
-    "level": 20.81,
+    "ticker": "O",
+    "level": 60.52,
+    "kind": "range_up",
+    "set": "2026-12-07"
+  },
+  {
+    "ticker": "SYK",
+    "level": 317.4,
+    "kind": "turning",
+    "set": "2026-12-07"
+  },
+  {
+    "ticker": "PWR",
+    "level": 657.14,
+    "kind": "turning",
+    "set": "2026-12-07"
+  },
+  {
+    "ticker": "ACHC",
+    "level": 34.39,
     "kind": "trigger",
-    "set": "2026-12-16"
+    "set": "2026-12-17"
   },
   {
-    "ticker": "FA",
-    "level": 19.16,
+    "ticker": "ACHC",
+    "level": 30.92,
     "kind": "void",
-    "set": "2026-12-16"
+    "set": "2026-12-17"
   },
   {
-    "ticker": "JNJ",
-    "level": 256.7,
+    "ticker": "BALL",
+    "level": 62.78,
     "kind": "trigger",
-    "set": "2026-12-16"
+    "set": "2026-12-17"
   },
   {
-    "ticker": "JNJ",
-    "level": 244.64,
+    "ticker": "BALL",
+    "level": 59.9,
     "kind": "void",
-    "set": "2026-12-16"
+    "set": "2026-12-17"
   },
   {
-    "ticker": "HDB",
-    "level": 28.99,
+    "ticker": "BLK",
+    "level": 1083.17,
     "kind": "trigger",
-    "set": "2026-12-16"
+    "set": "2026-12-17"
   },
   {
-    "ticker": "HDB",
-    "level": 27.7,
+    "ticker": "BLK",
+    "level": 1029.21,
     "kind": "void",
-    "set": "2026-12-16"
+    "set": "2026-12-17"
   },
   {
-    "ticker": "INDA",
-    "level": 53.47,
+    "ticker": "FLYW",
+    "level": 22.45,
     "kind": "trigger",
-    "set": "2026-12-16"
+    "set": "2026-12-17"
   },
   {
-    "ticker": "INDA",
-    "level": 52.41,
+    "ticker": "FLYW",
+    "level": 20.82,
     "kind": "void",
-    "set": "2026-12-16"
+    "set": "2026-12-17"
   },
   {
-    "ticker": "WRB",
-    "level": 73.19,
+    "ticker": "FTDR",
+    "level": 87.66,
     "kind": "trigger",
-    "set": "2026-12-16"
+    "set": "2026-12-17"
   },
   {
-    "ticker": "WRB",
-    "level": 70.34,
+    "ticker": "FTDR",
+    "level": 82.25,
     "kind": "void",
-    "set": "2026-12-16"
+    "set": "2026-12-17"
   }
 ]

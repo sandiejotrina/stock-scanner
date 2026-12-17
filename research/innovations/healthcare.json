@@ -1,7 +1,7 @@
 {
   "id": "healthcare",
   "industry": "Healthcare",
-  "updated": "2026-12-04",
+  "updated": "2026-12-17",
   "summary": "Most of the new money in healthcare is still going to obesity drugs: Lilly raised its 2026 revenue guide to $91 to $92 billion on Oct 29 after Q3 revenue rose 39%, as GLP-1 volume rises while prices fall. Big pharma is also buying one-time genetic medicines (Lilly bought Verve, AbbVie bought Capstan) and the first in vivo CRISPR drug now has an FDA decision date (March 10, 2027), and surgical robots now have US rivals to Intuitive just as its US procedure growth slowed to 10% and it plans to cut instrument revenue per case 3% to 5%. AI diagnostics and brain implants draw heavy venture money, but reimbursement codes, not technology, are what hold them back.",
   "innovations": [
     {
@@ -310,8 +310,8 @@
       "stage_why": "Lilly's Q2 2026 volume rose 60% and two oral pills launched in 2026. Medicare now covers them with a $50 copay via the GLP-1 Bridge from July 2026, so this is a mass market where price per patient is falling.",
       "evidence": {
         "cost": "Lilly realized prices fell 13% in Q2 2026. Foundayo launched at $149 a month self pay for the starting dose. Medicare negotiated semaglutide price is $274 a month from January 2027 versus $959 list.",
-        "approvals": "Wegovy pill launched in the US January 5, 2026; FDA approved Lilly's orforglipron (Foundayo) April 1, 2026. CagriSema filed December 2025; in February 2026 REDEFINE 4 failed to show it was non-inferior to tirzepatide 15 mg on weight loss at 84 weeks.",
-        "money": "Lilly is building US API sites in Virginia ($5 billion), Houston ($6.5 billion) and Huntsville ($6 billion). Pfizer paid about $10 billion for Metsera (closed November 2025).",
+        "approvals": "Wegovy pill launched in the US January 5, 2026; FDA approved Lilly's orforglipron (Foundayo) April 1, 2026. CagriSema filed December 2025; in February 2026 REDEFINE 4 failed to show it was non-inferior to tirzepatide 15 mg on weight loss at 84 weeks. The European Commission approved Lilly's Foundayo (orforglipron) for obesity and type 2 diabetes on Dec 16, 2026, the first small molecule GLP-1 approved in the EU for both; launches start before end 2026, country by country as prices are set (Zacks via TradingView).",
+        "money": "Lilly is building US API sites in Virginia ($5 billion), Houston ($6.5 billion) and Huntsville ($6 billion). Pfizer paid about $10 billion for Metsera (closed November 2025). Pfizer started 13 phase III studies of its once monthly shot berobenatide (from Metsera) and Blackstone will co-fund up to $1.5 billion through 2028; Pfizer targets approval and launch in 2028 (Pfizer 2027 outlook, Dec 15, via Zacks).",
         "revenue": "Lilly Q2 2026 revenue $23.0 billion, up 48%; Mounjaro $9.9 billion (+91%) and Zepbound $4.9 billion (+46%). Weekly prescriptions about 181,000 for Wegovy pill and about 44,000 for Foundayo (September 2026 tracker)."
       },
       "spreads_to": [
@@ -455,6 +455,14 @@
         {
           "title": "Pharmacy Times: FDA approves higher 25 mg dose of oral semaglutide for type 2 diabetes (Dec 2026)",
           "url": "https://www.pharmacytimes.com/view/fda-approves-higher-25-mg-dose-of-oral-semaglutide-for-type-2-diabetes"
+        },
+        {
+          "title": "LLY secures EU approval for Foundayo in obesity and type 2 diabetes (Zacks via TradingView, Dec 17, 2026)",
+          "url": "https://www.tradingview.com/news/zacks:ed08df531094b:0-lly-secures-eu-approval-for-foundayo-in-obesity-and-type-2-diabetes/"
+        },
+        {
+          "title": "PFE down 5% on soft 2027 outlook (Zacks via TradingView, Dec 16, 2026)",
+          "url": "https://www.tradingview.com/news/zacks:3973d1ec5094b:0-pfe-down-5-on-soft-2027-outlook-expects-5b-hit-from-patent-losses/"
         }
       ]
     },
@@ -839,6 +847,24 @@
       ],
       "bearish": [],
       "for_you": "No action. It helps Novo hold diabetes patients against Lilly's pill, but it is not an obesity approval. Watch Lilly's Innovation Day on Dec 7 for the competing pipeline."
+    },
+    {
+      "date": "2026-12-17",
+      "what": "The European Commission approved Lilly's Foundayo (orforglipron) pill for obesity and type 2 diabetes on Dec 16, opening up to 30 countries; launches start before end 2026, each country after price talks (Zacks). Separately, Pfizer said on Dec 15 it is running 13 phase III studies of its once monthly shot berobenatide, with Blackstone co-funding up to $1.5 billion, aiming for a 2028 launch (Zacks). No stage move: oral GLP-1s were already approved in the US.",
+      "innovation": "glp1-next-gen-metabolic",
+      "tickers": [
+        "LLY",
+        "PFE",
+        "NVO",
+        "BX"
+      ],
+      "bullish": [
+        "LLY"
+      ],
+      "bearish": [
+        "NVO"
+      ],
+      "for_you": "LLY is a long term buy point name; it closed 1,331.11 on Dec 16, under its 1,340.80 point and its 50 day line, so wait for a close back over 1,340.80. PFE is left out of the bullish list: a 2028 launch does not offset its 2027 guide cut. BX is left out of both: $1.5 billion is small for it."
     }
   ]
 }

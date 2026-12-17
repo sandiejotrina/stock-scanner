@@ -1,7 +1,7 @@
 {
  "id": "glp1-obesity",
  "name": "GLP-1 and obesity",
- "updated": "2026-12-04",
+ "updated": "2026-12-17",
  "thesis": "Obesity drugs are moving from a supply constrained, high price injectable market to a mass market of cheaper pills and government covered access, so volume is exploding while price per patient falls. Lilly has pulled ahead of Novo on efficacy, supply and the oral launch, and its tirzepatide franchise is now the largest drug franchise in the world by quarterly sales. The 2026 policy turn (TrumpRx pricing, $50 Medicare copay via the GLP-1 Bridge starting July 2026, and the $274 negotiated Medicare semaglutide price in 2027) trades margin for volume. Picks and shovels shift as the mix moves to pills: peptide and small molecule API capacity, CDMOs and devices still grow, but the next leg of volume growth favors API and tablet capacity over pens. Second order effects on food, medtech, diagnostics and insurers are real but slower than headlines suggest.",
  "anchor": {
   "ticker": "LLY",
@@ -693,6 +693,14 @@
   {
    "title": "Pharmacy Times: FDA approves higher 25 mg dose of oral semaglutide (Dec 2026)",
    "url": "https://www.pharmacytimes.com/view/fda-approves-higher-25-mg-dose-of-oral-semaglutide-for-type-2-diabetes"
+  },
+  {
+   "title": "LLY secures EU approval for Foundayo in obesity and type 2 diabetes (Zacks via TradingView, Dec 17, 2026)",
+   "url": "https://www.tradingview.com/news/zacks:ed08df531094b:0-lly-secures-eu-approval-for-foundayo-in-obesity-and-type-2-diabetes/"
+  },
+  {
+   "title": "PFE down 5% on soft 2027 outlook, expects $5B hit from patent losses (Zacks via TradingView, Dec 16, 2026)",
+   "url": "https://www.tradingview.com/news/zacks:3973d1ec5094b:0-pfe-down-5-on-soft-2027-outlook-expects-5b-hit-from-patent-losses/"
   }
  ],
  "changes": [
@@ -869,6 +877,22 @@
    ],
    "bearish": [],
    "for_you": "No action. A higher dose pill helps Novo defend diabetes share, but it is not an obesity label. LLY is left out: the dip is pre event de-risking. Avoid new LLY swing entries into the Dec 7 event."
+  },
+  {
+   "date": "2026-12-17",
+   "what": "Europe approved Lilly's Foundayo pill for obesity and type 2 diabetes on Dec 16; Lilly expects launches before year end, country by country (Zacks). LLY still fell 1.21% to 1,331.11 that day (TradingView). Pfizer's 2027 guide on Dec 15 ($58 to $61 billion revenue, $2.70 to $2.90 adjusted EPS, both under consensus) leaned on its obesity shot berobenatide: 13 phase III studies, up to $1.5 billion of Blackstone co-funding, launch aimed at 2028 (Zacks). PFE fell 5% on Dec 15 and 4.10% more to 25.50 on Dec 16 (TradingView).",
+   "tickers": [
+    "LLY",
+    "PFE",
+    "NVO"
+   ],
+   "bullish": [
+    "LLY"
+   ],
+   "bearish": [
+    "PFE"
+   ],
+   "for_you": "LLY: the approval widens the pill's market, but the stock closed under its 1,340.80 long term buy point and its 50 day line, so no buy until it closes back over 1,340.80. PFE broke down on heavy volume: no new puts or buys. NVO is left out: Europe already has its pill, and the news does not change its numbers."
   }
  ]
 }

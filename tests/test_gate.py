@@ -103,3 +103,15 @@ def test_breadth_counts_stocks_over_the_50_day_and_new_highs():
     up, down = idx(steady_up(300)), idx([100 * 0.998 ** k for k in range(300)])
     b = breadth({"UP": up, "DOWN": down})
     assert b["pct_above_50"] == 50.0 and b["new_highs"] == 1 and b["new_lows"] == 1
+
+
+def test_fresh_follow_through_is_named_even_when_distribution_keeps_it_red():
+    df = correction(0.02)
+    vols = df["Volume"].copy()
+    for k in range(len(df) - 24, len(df) - 5, 3):  # distribution days inside the last 25 sessions
+        vols.iloc[k] = 300.0
+    df["Volume"] = vols
+    g = market_gate(df)
+    ix = g["indexes"][0]
+    assert ix["color"] == "red" and ix["rally"]["ftd"]
+    assert "follow through day came on" in ix["why"]
