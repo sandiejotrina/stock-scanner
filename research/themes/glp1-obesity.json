@@ -1,7 +1,7 @@
 {
  "id": "glp1-obesity",
  "name": "GLP-1 and obesity",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "thesis": "Obesity drugs are moving from a supply constrained, high price injectable market to a mass market of cheaper pills and government covered access, so volume is exploding while price per patient falls. Lilly has pulled ahead of Novo on efficacy, supply and the oral launch, and its tirzepatide franchise is now the largest drug franchise in the world by quarterly sales. The 2026 policy turn (TrumpRx pricing, $50 Medicare copay via the GLP-1 Bridge starting July 2026, and the $274 negotiated Medicare semaglutide price in 2027) trades margin for volume. Picks and shovels shift as the mix moves to pills: peptide and small molecule API capacity, CDMOs and devices still grow, but the next leg of volume growth favors API and tablet capacity over pens. Second order effects on food, medtech, diagnostics and insurers are real but slower than headlines suggest.",
  "anchor": {
   "ticker": "LLY",
@@ -893,6 +893,20 @@
     "PFE"
    ],
    "for_you": "LLY: the approval widens the pill's market, but the stock closed under its 1,340.80 long term buy point and its 50 day line, so no buy until it closes back over 1,340.80. PFE broke down on heavy volume: no new puts or buys. NVO is left out: Europe already has its pill, and the news does not change its numbers."
+  },
+  {
+   "date": "2026-12-18",
+   "what": "Morgan Stanley raised its LLY target to $1,795 from $1,596 and kept Overweight, and Lilly expanded its PeptiDream peptide deal with $65 million upfront (TradingView; Business Wire, Dec 17). Lilly is set to launch its obesity pill before Novo in some EU markets (Seeking Alpha, Dec 18). Pfizer set Feb 2, 2027 for its Q4 report, Argus cut its PFE target to $34 from $40, and Pfizer threatened to cut German investment over planned drug price discounts (Business Wire; TradingView; Reuters). LLY closed 1,325.00 (-0.46%) and PFE 26.01 (+2.00%) on Dec 17 (TradingView).",
+   "tickers": [
+    "LLY",
+    "PFE",
+    "NVO"
+   ],
+   "bullish": [
+    "LLY"
+   ],
+   "bearish": [],
+   "for_you": "LLY is still under its 1,340.80 long term buy point, so no buy yet: wait for a close over it. PFE bounced 2% on 1.25x volume after its guide drop; one up day is not a base. No puts on either while the gate is red."
   }
  ]
 }

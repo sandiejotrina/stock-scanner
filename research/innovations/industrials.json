@@ -1,8 +1,8 @@
 {
  "id": "industrials",
  "industry": "Industrials",
- "updated": "2026-11-13",
- "summary": "The real money in industrials is going to automation that already pays back: warehouse robots (Symbotic backlog $22.5 billion, now buying cellumation for sortation) and industrial software (Schneider agreed to buy PTC for $205 a share; Siemens bought Altair). But the biggest buyer is moving slower than hoped: the WSJ says Walmart's in store automation will not have a workable model until 2028. Humanoid robots are still pilots: Tesla has started early Optimus production on a Fremont line built for about 1 million a year, but plans outside sales only around the end of 2027, and XPeng promises mass production by the end of 2026. Defense is the main buyer pulling industrial 3D printing into real production.",
+ "updated": "2026-12-18",
+ "summary": "The real money in industrials is going to automation that already pays back: warehouse robots (Symbotic backlog $22.3 billion with about $7 billion more coming from Walmart, and a director buying stock) and industrial software (Schneider's $205 a share PTC deal is at the vote stage; Siemens bought Altair). Humanoids now have a listed US pure play in Agility (AGLT), but volumes are still pilots. 3D printing for production parts stays narrow to defense.",
  "innovations": [
   {
    "id": "humanoid-robots",
@@ -13,7 +13,7 @@
    "evidence": {
     "cost": "Unitree sells its G1 for about $13,500 and the R1 for about $5,900, while Agility Digit costs about $250,000; Tesla's stated Optimus cost target is about $20,000 (2026 reports).",
     "approvals": "No humanoid specific safety standard is final; robots work in fenced or supervised zones under existing industrial robot rules.",
-    "money": "Figure AI raised over $1 billion at a $39 billion valuation (Sept 2025). Tesla converted Fremont Model S and X lines to Optimus in May 2026 and on Oct 21 cut its 2026 capex view to about $20 billion from more than $25 billion. Hyundai plans capacity for 30,000 Atlas robots a year by 2028. XPeng said on Oct 12, 2026 it will start IRON mass production by the end of 2026.",
+    "money": "Figure AI raised over $1 billion at a $39 billion valuation (Sept 2025). Tesla converted Fremont Model S and X lines to Optimus in May 2026 and on Oct 21 cut its 2026 capex view to about $20 billion from more than $25 billion. Hyundai plans capacity for 30,000 Atlas robots a year by 2028. XPeng said on Oct 12, 2026 it will start IRON mass production by the end of 2026. Agility Robotics listed on Nasdaq as AGLT on Nov 5, 2026 through a SPAC merger with Churchill Capital Corp XI, raising about $465 million, with over $300 million of committed multi year Digit 5 orders subject to milestones (Robotics Business News; Servospace). J.P. Morgan sees US humanoid production of up to 400,000 units a year by 2030 (Reuters, Nov 12, 2026).",
     "revenue": "Unitree sold about 5,500 humanoids and AgiBot about 5,168 in 2025. BMW deployed Figure 03 at Plant Spartanburg from June 2026. Tesla said on Oct 21 that early Optimus production has started on a Fremont line built for about 1 million robots a year, that reaching about 20,000 a week will take at least a year, and that sales to outside companies start around the end of 2027; output so far is for internal use."
    },
    "spreads_to": [
@@ -43,6 +43,13 @@
      "role": "pure play",
      "why": "Hong Kong listed Walker S humanoid maker; heavily loss making and expensive on sales.",
      "us_tradable": false
+    },
+    {
+     "ticker": "AGLT",
+     "name": "Agility Robotics",
+     "role": "pure play",
+     "why": "First listed US humanoid maker with paying customers (Digit in warehouses); over $300 million of Digit 5 orders but tiny revenue so far, and a new SPAC listing that swung between $8.40 and $12.15 on day one.",
+     "us_tradable": true
     },
     {
      "ticker": "",
@@ -167,12 +174,12 @@
    "name": "Warehouse and factory automation",
    "what": "Robot storage systems, mobile robots and automated lines that move, sort and pick goods with few workers. Reshoring of US factories leans on this to offset high labor costs.",
    "stage": "early adoption",
-   "stage_why": "Large retailers are rolling it out across whole networks and paying for it, but most warehouses are still manual. Symbotic had 77 systems in deployment in its fiscal Q3 2026 and Walmart is adding store level systems.",
+   "stage_why": "Large retailers are rolling it out across whole networks and paying for it, but most warehouses are still manual. Symbotic had 84 systems in deployment at the end of fiscal 2026 and Walmart expanded its contract again.",
    "evidence": {
     "cost": "",
     "approvals": "No special approvals needed; standard workplace safety rules. A US Section 232 probe into imported robots and machinery opened in September 2025 and could add tariffs.",
-    "money": "Symbotic backlog is $22.5 billion, mostly Walmart, and excludes a possible 400 back of store systems for Walmart. Amazon has deployed over 1 million robots (July 2025). Symbotic announced on Oct 13, 2026 that it is buying cellumation, a German sortation company (terms not found).",
-    "revenue": "Symbotic fiscal Q3 2026 revenue was $721 million, up 22%, with $55 million GAAP net income; Q4 guide $760 to $780 million. Rockwell cites double digit order growth from warehouse automation, data centers and semis in fiscal 2026."
+    "money": "Symbotic ended fiscal 2026 with a $22.3 billion backlog and expects to add about $7 billion in fiscal Q1 2027 from an expanded Walmart deal covering more US regional centers and international sites; Walmart is about 47% of the backlog and the Exol joint venture $11.5 billion (Zacks, Dec 17, 2026). A possible 400 store SymMicro rollout worth over $5 billion is not in backlog. Director Stephen Pagliuca bought about $3.2 million of SYM near $32 on Dec 11, 2026 (SEC Form 4). Amazon has deployed over 1 million robots (July 2025).",
+    "revenue": "Symbotic fiscal Q4 2026 revenue was $777.6 million, up 26%, with $0.17 adjusted EPS; fiscal 2026 revenue was $2.8 billion, and 84 systems were in deployment after 10 starts in the quarter. About 16% of backlog, near $3.6 billion, should turn into revenue in fiscal 2027 (TradingView recap of company results, Nov 23, 2026; Zacks). Rockwell cites double digit order growth from warehouse automation, data centers and semis in fiscal 2026."
    },
    "spreads_to": [
     {
@@ -190,8 +197,8 @@
    ],
    "bottleneck": "Systems integration know how and installation crews, plus vision sensors and motion controls from a few suppliers (Cognex, Zebra, Rockwell, Siemens). Customer concentration is high: Walmart drives most of Symbotic's backlog.",
    "next_milestone": {
-    "event": "Symbotic fiscal Q4 results (guided to $760 to $780 million revenue) and backlog; Walmart store pickup systems (Symbotic does not expect a workable in store model until 2028, per the WSJ)",
-    "timing": "Nov 23, 2026 after the close, webcast 5pm ET (company, announced Oct 29); store systems 2028"
+    "event": "Symbotic fiscal Q1 2027 results, the first to book the roughly $7 billion Walmart expansion in backlog; any SymMicro store order",
+    "timing": "Early February 2027 (date not yet announced); store systems 2028"
    },
    "thesis_broken_if": "Symbotic backlog starts shrinking without new non Walmart customers, or Rockwell orders turn negative.",
    "stocks": [
@@ -455,7 +462,7 @@
    "evidence": {
     "cost": "",
     "approvals": "",
-    "money": "Siemens bought Altair for about $10 billion enterprise value (announced March 2025), adding about EUR 600 million of digital revenue. Nvidia launched new physical AI models and frameworks at GTC 2026.",
+    "money": "Siemens bought Altair for about $10 billion enterprise value (announced March 2025), adding about EUR 600 million of digital revenue. Nvidia launched new physical AI models and frameworks at GTC 2026. PTC's proxy supplement put Evercore's fair value range at $160 to $210 a share against the $205 offer (TradingView recap, Dec 12, 2026).",
     "revenue": "PTC constant currency ARR (excluding Kepware and ThingWorx) was $2.448 billion in fiscal Q3 2026, up 9.1%; fiscal 2026 ARR growth guided at about 9% to 9.5%."
    },
    "spreads_to": [
@@ -478,8 +485,8 @@
    ],
    "bottleneck": "Physics simulation code and installed engineering data. A few vendors (Siemens, Dassault, PTC, Synopsys with Ansys, Autodesk) own the design files, and Nvidia controls the GPU and simulation stack.",
    "next_milestone": {
-    "event": "PTC special shareholder meeting on Schneider's $205 a share cash deal (date not yet announced) and CFIUS review; Siemens fiscal year results showing Altair contribution",
-    "timing": "PTC special meeting date still not announced as of Nov 13 (the preliminary proxy leaves it blank); Siemens fiscal results in November 2026; Schneider PTC close by Q3 2027"
+    "event": "Result of PTC's Dec 17 shareholder vote on Schneider's $205 a share cash deal (not found at this check), then CFIUS and closing; a $700 million termination fee applies in some cases and shareholders have sued over disclosure",
+    "timing": "Vote Dec 17, 2026; closing date not announced"
    },
    "thesis_broken_if": "PTC and Siemens digital ARR growth drops below mid single digits, showing AI is not adding spend.",
    "stocks": [
@@ -655,6 +662,22 @@
     "SSYS"
    ],
    "for_you": "No action. None is a setup or on a buy list. Symbotic's Nov 23 report is the next real test of warehouse robot demand."
+  },
+  {
+   "date": "2026-12-18",
+   "what": "Rechecked on the daily rotation. Symbotic's fiscal Q4 revenue rose 26% to $777.6 million and its backlog ended at $22.3 billion, with about $7 billion more coming from an expanded Walmart deal in fiscal Q1 2027; a director bought about $3.2 million of stock near $32 on Dec 11 while SYM is down 47% this year (TradingView; Zacks; SEC Form 4). Agility Robotics is now public as AGLT with over $300 million of Digit 5 orders (Robotics Business News). PTC's vote on Schneider's $205 offer was set for Dec 17; the result was not found. No stage changes: no new cost data or fleet orders.",
+   "innovation": "warehouse-factory-automation",
+   "tickers": [
+    "SYM",
+    "AGLT",
+    "PTC",
+    "WMT"
+   ],
+   "bullish": [
+    "SYM"
+   ],
+   "bearish": [],
+   "for_you": "Watch only. A director buying $3.2 million after a 47% fall is a real signal, but SYM has no buy point and the gate is red. AGLT is a brand new SPAC listing: no puts on it, the swings are too wild."
   }
  ]
 }
