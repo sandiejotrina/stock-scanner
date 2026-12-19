@@ -60,63 +60,63 @@
     "set": "2026-12-07"
   },
   {
-    "ticker": "ETSY",
-    "level": 73.29,
+    "ticker": "OMC",
+    "level": 86.38,
     "kind": "trigger",
-    "set": "2026-12-18"
+    "set": "2026-12-19"
   },
   {
-    "ticker": "ETSY",
-    "level": 65.85,
+    "ticker": "OMC",
+    "level": 81.4,
     "kind": "void",
-    "set": "2026-12-18"
+    "set": "2026-12-19"
   },
   {
     "ticker": "PSA",
-    "level": 323.54,
+    "level": 324.48,
     "kind": "trigger",
-    "set": "2026-12-18"
+    "set": "2026-12-19"
   },
   {
     "ticker": "PSA",
     "level": 309.97,
     "kind": "void",
-    "set": "2026-12-18"
+    "set": "2026-12-19"
   },
   {
-    "ticker": "SYRE",
-    "level": 110.64,
+    "ticker": "STE",
+    "level": 249.05,
     "kind": "trigger",
-    "set": "2026-12-18"
+    "set": "2026-12-19"
   },
   {
-    "ticker": "SYRE",
-    "level": 101.13,
+    "ticker": "STE",
+    "level": 238.12,
     "kind": "void",
-    "set": "2026-12-18"
+    "set": "2026-12-19"
   },
   {
-    "ticker": "WEC",
-    "level": 114.26,
+    "ticker": "AHR",
+    "level": 63.4,
     "kind": "trigger",
-    "set": "2026-12-18"
+    "set": "2026-12-19"
   },
   {
-    "ticker": "WEC",
-    "level": 110.66,
+    "ticker": "AHR",
+    "level": 60.62,
     "kind": "void",
-    "set": "2026-12-18"
+    "set": "2026-12-19"
   },
   {
-    "ticker": "EXR",
-    "level": 155.52,
+    "ticker": "BDX",
+    "level": 208.44,
     "kind": "trigger",
-    "set": "2026-12-18"
+    "set": "2026-12-19"
   },
   {
-    "ticker": "EXR",
-    "level": 148.83,
+    "ticker": "BDX",
+    "level": 198.4,
     "kind": "void",
-    "set": "2026-12-18"
+    "set": "2026-12-19"
   }
 ]

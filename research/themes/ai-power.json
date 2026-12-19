@@ -1,7 +1,7 @@
 {
  "id": "ai-power",
  "name": "AI power and the grid",
- "updated": "2026-12-14",
+ "updated": "2026-12-19",
  "thesis": "AI data centers have turned flat US power demand into a growth market, and the binding constraint is now physical equipment, not chips: gas turbines are sold out for years, large transformers take three to four years, and PJM capacity auctions are clearing at the price cap. The best risk/reward sits with suppliers of scarce long lead hardware (turbines, transformers, switchgear, HV cable, grain oriented steel) and with owners of existing firm generation (nuclear and gas) that can sign long term contracts with hyperscalers. Speed to power is creating a parallel behind the meter market (fuel cells, aeroderivative and reciprocating engines, batteries) that bypasses slow grid interconnection. Nuclear is a slower, policy backed second wave (Westinghouse AP1000 program, SMRs, HALEU enrichment) where fuel supply is the chokepoint. The main risk is an AI capex pause that strands orders placed at peak lead times.",
  "anchor": {
   "ticker": "GEV",
@@ -1286,6 +1286,22 @@
    "bullish": [],
    "bearish": [],
    "for_you": "Grid requests overstate real demand: many are projects with no tenant. Power names with signed contracts from the largest buyers are safer than those counting on the queue. No new trades while the gate is red."
+  },
+  {
+   "date": "2026-12-19",
+   "what": "Constellation signed about 4,560 MW of power deals with three customers, including 1,165 MW of uprates and a 20 year 270 MW deal starting 2028; Jefferies started it at Hold with a $238 target (TradingView key facts, Dec 18; machine written summary, not yet checked against the company release). CEG rose 15.44% this week to 273.67 (TradingView). TLN closed 409.15, up 5.02% on 2.38 times its 50 day volume, over its 394.96 bull flag trigger (dashboard). Zacks says a faster AWS ramp of 1,920 MW could add about $2 a share of free cash flow. Rep. Kean disclosed a TLN buy of $1,001 to $15,000 made Nov 10 (House filing Dec 17).",
+   "tickers": [
+    "CEG",
+    "TLN",
+    "VST",
+    "CLF"
+   ],
+   "bullish": [
+    "CEG",
+    "TLN"
+   ],
+   "bearish": [],
+   "for_you": "Signed contracts with named buyers are what the Dec 14 note asked for, and CEG and TLN have them. TLN triggered but the red gate blocks new swings. CEG is still under a falling 200 day on the long term list; it needs a close back over it first."
   }
  ]
 }

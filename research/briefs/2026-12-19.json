@@ -1,0 +1,672 @@
+{
+  "date": "2026-12-19",
+  "headline": "Act today: long term first pieces at buy points in MA (643.27), BLK (1089.56) and APH (78.03). Five swings triggered (SGRY, CHTR, PCOR, PAR, TLN) but the red gate blocks them, and SGRY is a $25 cash buyout target, not a real setup. SPY can make its first follow through day Monday.",
+  "gate": {
+    "color": "red",
+    "text": "Correction. No new swings and no new puts. Long term buys only in small pieces at buy points.",
+    "agree": "yes, red. It was the best week in months, but the rules have not turned. Friday SPY rose to 727.39 on 106.8M shares against 76.3M; that is rally day 3, too early for a follow through day, and the dashboard reads the gain as 1.15%, under the 1.2% test. Monday Dec 21 is day 4, the first day that can count, and it has to beat Friday's heavy quad witching volume. SPY is still under its 50 day (742.00) and its 200 day sits at 733.66; it has 7 distribution days. QQQ's Dec 16 follow through day holds: Friday it closed 677.90, a hair under its 50 day (678.13). Breadth improved a lot: 50.3% of stocks over their 50 day, 38 new highs against 4 new lows, 3 confirmed breakouts against 2 breakdowns. Friday volume was swollen by quad witching and the index rebalance, so it says little about real demand."
+  },
+  "trade_cards": [
+    {
+      "ticker": "MA",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Take it",
+      "why": "Mastercard runs a global card payment network and passes all 5 quality checks. It closed 654.80, up 1.4%, 1.8% over its 643.27 buy point and under the 662.57 zone top. The red gate allows only a small first piece. It was on Thursday's and Friday's lists too: do not chase it, and add more only near the zone bottom (539.58). Stop 512.60. Earnings Jan 28, so no put.",
+      "chart_read": "Friday Dec 18: 648.92 open, 661.00 high, 648.01 low, 654.80 close, on 7.88M shares, 2.54x normal (quad witching and rebalance day). Source: Massive and TradingView daily bars.",
+      "earnings": "2027-01-28",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "BLK",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "BlackRock is the largest asset manager. It closed 1106.31, up 1.2%, over its 1089.56 buy point, but still under its 50 day (about 1143), which now acts as a ceiling, and earnings come Jan 14. Wait for a close back over the 50 day, or a dip toward the zone bottom (1031.75), before a first piece. Stop 980.16.",
+      "chart_read": "Friday Dec 18: 1095.73 open, 1119.63 high, 1091.75 low, 1106.31 close, on 1.96M shares, 2.79x normal (quad witching and rebalance day). Source: Massive and TradingView daily bars.",
+      "earnings": "2027-01-14",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "APH",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Take it",
+      "why": "Amphenol makes connectors and cables for data centers, cars and defense. It closed 78.62, up 1.6%, 0.8% over its 78.03 buy point, which is its 50 day, and over its 200 day (about 76.09). The red gate allows a small first piece. Add more only near the zone bottom (73.68). Stop 70.00. Earnings Jan 27, so no put.",
+      "chart_read": "Friday Dec 18: 76.45 open, 79.10 high, 76.45 low, 78.62 close, on 29.09M shares, 1.95x normal (quad witching and rebalance day). Source: Massive and TradingView daily bars.",
+      "earnings": "2027-01-27",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "OMC",
+      "setup": "Pullback to support",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 86.38, stop 81.4. Close 86.29, 0.1% under. It counts only on a close that meets the setup's volume rule, once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "PSA",
+      "setup": "Pullback to support",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 324.48, stop 309.97. Close 324.05, 0.1% under. It counts only on a close that meets the setup's volume rule, once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "STE",
+      "setup": "Pullback to support",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 249.05, stop 238.12. Close 248.74, 0.1% under. It counts only on a close that meets the setup's volume rule, once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "AHR",
+      "setup": "Base breakout",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 63.4, stop 60.62. Close 63.25, 0.2% under. Needs 4,655,000+ shares. It counts only on a close that meets the setup's volume rule, once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "BDX",
+      "setup": "Pullback to support",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 208.44, stop 198.4. Close 207.93, 0.2% under. It counts only on a close that meets the setup's volume rule, once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    }
+  ],
+  "summary": "Act today: the dashboard lists three long term buys at their buy points: MA (654.80 vs 643.27), BLK (1,106.31 vs 1,089.56) and APH (78.62 vs 78.03). The red gate allows a first small piece only, and no puts: all three report earnings before a 25 to 50 day expiry (dashboard). Five swing setups triggered Friday (SGRY, CHTR, PCOR, PAR, TLN), but the gate blocks new swings. SGRY is not a real setup: it agreed to a $25 a share cash buyout and trades at 27.09 only because UnitedHealth may bid more (Seeking Alpha). The week: SPY rose 3.13% to 727.39 and QQQ 5.83% to 677.90 (Massive). The S&P 500 closed 7,301.33 and the Nasdaq 24,888.18 (TradingView). Tech led, XLK +7.84%, while health care and materials fell (Seeking Alpha). Friday was quad witching plus the S&P quarterly rebalance, so Friday volume is inflated. The gate is still red: SPY is under its 50 day (742.0) with 7 distribution days and is on rally day 3. Monday Dec 21 is day 4, the first day it can make a follow through day: up 1.2% or more on higher volume than Friday's 106.8 million shares, a high bar after Friday's flows. QQQ's Dec 16 follow through day holds, but it closed 0.03% under its 50 day. Scorecard: blocked swing cards that finished went 1 win and 9 losses, so the gate kept her out of losers, but 10 trades prove nothing yet. The long term buy list grew to 13 names in the buy zone. Next week is short: PCE on Wednesday, an early 1pm ET close Thursday, closed Friday.",
+  "regime": {
+    "stance": "risk off",
+    "why": "The gate is red (dashboard, Dec 18 close). SPY closed 727.39, under its 50 day (742.0) and its 200 day (733.92), with 7 distribution days and rally day 3, so no follow through day yet. QQQ has a Dec 16 follow through day and closed 677.90, far over its 608.45 fail line, but 0.03% under its 50 day (678.13) and under its 200 day (686.35). Breadth improved: 50.3% of stocks over their 50 day and 38 new highs against 4 lows (dashboard). Rates keep climbing: the 10 year closed near 4.99% after the Fed's Dec 9 hike and the BoJ's Dec 18 hike (TradingView; Reuters). Friday's volume was inflated by quad witching and the index rebalance.",
+    "levels": [
+      {
+        "name": "S&P 500",
+        "value": "7,301.33",
+        "change_1w": "+1.46% Friday; +3.78% on the week per TradingView, +3.33% per Seeking Alpha (sources differ)",
+        "as_of": "2026-12-18 close"
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "24,888.18",
+        "change_1w": "+1.92% Friday; +6.55% on the week per TradingView, about +5.5% per Binance News (sources differ)",
+        "as_of": "2026-12-18 close"
+      },
+      {
+        "name": "Dow",
+        "value": "49,574.63",
+        "change_1w": "+1.23% Friday; +1.24% on the week (TradingView)",
+        "as_of": "2026-12-18 close"
+      },
+      {
+        "name": "Russell 2000",
+        "value": "2,687.17",
+        "change_1w": "+0.72% Friday; +1.37% on the week (TradingView)",
+        "as_of": "2026-12-18 close"
+      },
+      {
+        "name": "S&P 500 ETF (SPY) $",
+        "value": "727.39",
+        "change_1w": "+3.13% from 705.29 on Dec 11; Friday +1.15% on 106.8M vs 76.3M (Massive); rally day 3",
+        "as_of": "2026-12-18 close"
+      },
+      {
+        "name": "Nasdaq 100 ETF (QQQ) $",
+        "value": "677.90",
+        "change_1w": "+5.83% from 640.57 on Dec 11; Friday +1.57% on 64.4M vs 60.2M (Massive)",
+        "as_of": "2026-12-18 close"
+      },
+      {
+        "name": "VIX",
+        "value": "17.39",
+        "change_1w": "-14.7% Friday, -36.5% on the week (TradingView)",
+        "as_of": "2026-12-18 close"
+      },
+      {
+        "name": "10 year Treasury yield %",
+        "value": "4.985",
+        "change_1w": "near the highs of the month (TradingView)",
+        "as_of": "2026-12-18 close"
+      },
+      {
+        "name": "2 year Treasury yield %",
+        "value": "4.822",
+        "change_1w": "(TradingView)",
+        "as_of": "2026-12-18 close"
+      },
+      {
+        "name": "US dollar index",
+        "value": "106.44",
+        "change_1w": "(TradingView)",
+        "as_of": "2026-12-18 close"
+      },
+      {
+        "name": "WTI crude $",
+        "value": "80.69",
+        "change_1w": "front month (TradingView); January contract settled 81.25 and Brent 90.02 (Binance News)",
+        "as_of": "2026-12-18 close"
+      },
+      {
+        "name": "Gold futures $",
+        "value": "3,677.9",
+        "change_1w": "(TradingView)",
+        "as_of": "2026-12-18 close"
+      }
+    ]
+  },
+  "signals": [
+    {
+      "title": "Best week in months, but SPY is still under its 50 day and the gate stays red",
+      "is_new": false,
+      "since_yesterday": "Friday added a third up day. SPY is on rally day 3, so Monday is the first day a follow through day can count.",
+      "category": "Markets",
+      "what_happened": "SPY rose 3.13% on the week to 727.39 and QQQ 5.83% to 677.90 (Massive). On Friday SPY gained 1.15% on 106.8M shares against 76.3M, and QQQ 1.57% on 64.4M against 60.2M (Massive). The S&P 500 index gained 1.46% Friday, more than SPY; SPY's quarterly dividend likely went ex on Friday, which would explain the gap (not verified). Tech led the week, XLK +7.84%, while XLV fell 0.77% and XLB 1.78% (Seeking Alpha). Earlier in the week, on Dec 15, Nvidia hit a year low and the Dow and Nasdaq erased their 2026 gains (Binance News). Reuters says the S&P is still more than 6% under its Oct 6 record and on pace for a 4th straight monthly loss.",
+      "so_what": "A strong week inside a correction is not a new uptrend. SPY needs a follow through day: day 4 or later, up 1.2% or more on higher volume than the day before. Monday's test is hard because Friday's 106.8M shares were inflated by quad witching and the S&P rebalance (Cheniere and Roivant join, Alexandria leaves, effective before Monday's open, S&P Dow Jones Indices). Day 5 or later can still count. SPY also has to get back over its 200 day (733.92) and 50 day (742.0). QQQ's follow through day holds while it stays over 608.45.",
+      "for_you": "No new swings and no new puts. Long term first pieces at buy points only. Watch SPY Monday to Wednesday for a follow through day, and it must hold the 688.57 Dec 15 low.",
+      "beneficiaries": [],
+      "hurt": [],
+      "timeframe": "days",
+      "confidence": "high",
+      "sources": [
+        {
+          "title": "Massive: SPY, QQQ, MA, BLK and APH daily bars, Dec 11 to Dec 18, 2026",
+          "url": "https://massive.com/"
+        },
+        {
+          "title": "TradingView: daily bars and closes, Fri Dec 18, 2026",
+          "url": "https://www.tradingview.com/"
+        },
+        {
+          "title": "Seeking Alpha: S&P 500 logs strong weekly advance as AI stocks fuel rally (Dec 18, 2026)",
+          "url": "https://www.tradingview.com/news/seekingalpha:3f55f7bb8094b:0-s-p-500-logs-strong-weekly-advance-as-ai-stocks-fuel-rally/"
+        },
+        {
+          "title": "Binance News via Sina: US market close, major indexes rise over 1% (Dec 18, 2026)",
+          "url": "https://www.tradingview.com/news/binance_news:017ee993f094b:0-us-market-close-major-indexes-rise-over-1-as-anthropic-jumps-over-12-for-sixth-straight-gain-set-to-join-nasdaq-100/"
+        },
+        {
+          "title": "Reuters: Inflation data headlines holiday shortened week as investors hope for Santa rally",
+          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47T14E:0-inflation-data-headlines-holiday-shortened-week-as-investors-hope-for-santa-rally/"
+        },
+        {
+          "title": "S&P Dow Jones Indices: Cheniere Energy and Roivant Sciences set to join S&P 500 (Dec 4, 2026)",
+          "url": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+        },
+        {
+          "title": "Money Trail dashboard: site/data/actions.json, longterm.json and scorecard.json refreshed to the Dec 18 close",
+          "url": "https://github.com/sandiejotrina/stock-scanner"
+        }
+      ]
+    },
+    {
+      "title": "Scorecard: how the calls did",
+      "is_new": false,
+      "since_yesterday": "Weekly review of every call since Oct 6, graded at the Dec 18 close.",
+      "category": "Scorecard",
+      "what_happened": "Scanner swings: 79 calls, 53 never triggered, 3 finished: 2 wins (ABBV +0.25R, BDX +0.86R) and 1 stop (EOG -1R), average +0.04R, 2 still open. Puts: 36 ideas, 12 finished, 4 kept the full premium, average -12.46%, 24 still open; BHP was assigned and is down 16%. Long term buys: 140 calls, on average 2.24% behind the S&P 500 after 5 days and 2.9% behind after 20 days; they beat it 61 of 138 times at 5 days and 55 of 126 at 20 days. Signals: 339 calls, 0.33% behind the S&P after 5 days but 1.52% ahead after 20 days; right 162 of 318 and 139 of 261 times. Setup cards, all blocked by the red gate: 10 finished, 1 win (CHEOY +0.72R) and 9 stops, about -0.83R on average. By setup: Base breakout 0 of 3, Pullback 0 of 4, Shakeout reclaim 1 of 2, Drop base 0 of 1; Bull flag, Gap hold and Range breakout have no finished trades yet (dashboard scorecard).",
+      "so_what": "Compare with the 5 year backtest: red gate trades there still paid, profit factor 1.27 over 1,426 trades; Base breakout 1.27, Pullback 1.18, Shakeout 1.42 (setup_backtests.json). Live, blocked cards went 1 and 9. That supports keeping the gate, but 10 trades is far too few to prove anything; under 20 finished calls is noise. What works so far: signals at 20 days, and staying out of swings in a red market. What does not: long term buys lag the S&P in a falling market, and puts sold before the correction lost money. One rule change: skip setups on stocks under a signed cash buyout. SGRY (Bull flag, $25 deal) and INSM (Get ready Bull flag, pinned at Sanofi's $175 deal) are deal prices, not charts.",
+      "for_you": "Keep the gate rule as is. Treat long term buys in a red market as small first pieces, as the rules say. Do not judge any one setup until it has 20 finished trades.",
+      "beneficiaries": [],
+      "hurt": [],
+      "timeframe": "weeks",
+      "confidence": "medium",
+      "sources": [
+        {
+          "title": "Money Trail dashboard: site/data/actions.json, longterm.json and scorecard.json refreshed to the Dec 18 close",
+          "url": "https://github.com/sandiejotrina/stock-scanner"
+        },
+        {
+          "title": "Money Trail: research/setup_backtests.json (5 year backtest, as of Dec 5, 2026)",
+          "url": "https://github.com/sandiejotrina/stock-scanner"
+        }
+      ]
+    },
+    {
+      "title": "Long term buy list grew to 13 names; MA, BLK and APH are at buy points",
+      "is_new": true,
+      "since_yesterday": "V, MA and CME were the Act today names Friday morning. After the Dec 18 refresh the Act list is MA, BLK and APH.",
+      "category": "Long term",
+      "what_happened": "13 names are now in the long term buy zone with a ready chart, up from last Saturday: GD, CME, APH, XYZ, BLK, ABBV, DAL, SO, ADI, LMT, V, MA and UPS (longterm.json vs Dec 12). Four dropped out because their charts broke into lower highs and lower lows: AIN, D, GEHC and PYPL. MA closed 654.80 on 2.54 times its 50 day volume, BLK 1,106.31 on 2.79 times and APH 78.62 on 1.95 times (Massive; dashboard), but Friday's volume was inflated by the rebalance.",
+      "so_what": "Big, steady companies are pulling back to their zones while the market corrects. That is when long term first pieces make sense. BLK is still under its 50 day, which acts as a ceiling (dashboard). MA traded at 661.00 Friday, near its 662.57 zone top, so it is close to stretched.",
+      "for_you": "Act today: first small pieces only, in MA, BLK and APH at their buy points. No puts: all three report before the expiry window (BLK Jan 14, APH Jan 27, MA Jan 28).",
+      "beneficiaries": [
+        "MA",
+        "BLK",
+        "APH"
+      ],
+      "hurt": [],
+      "timeframe": "months",
+      "confidence": "medium",
+      "sources": [
+        {
+          "title": "Money Trail dashboard: site/data/actions.json, longterm.json and scorecard.json refreshed to the Dec 18 close",
+          "url": "https://github.com/sandiejotrina/stock-scanner"
+        },
+        {
+          "title": "Massive: SPY, QQQ, MA, BLK and APH daily bars, Dec 11 to Dec 18, 2026",
+          "url": "https://massive.com/"
+        }
+      ]
+    },
+    {
+      "title": "Five swings triggered and all are blocked; SGRY is a deal stock, not a setup",
+      "is_new": true,
+      "since_yesterday": "Thursday's blocked triggers were PCOR, CBRL, EPAM, EXLS and VLTO. Friday's are SGRY, CHTR, PCOR, PAR and TLN.",
+      "category": "Swing",
+      "what_happened": "Triggered Friday (dashboard): SGRY Bull flag over 26.22, closed 27.09 on 1.54x volume; CHTR Bull flag over 181.74, closed 183.91, +6.22%, on 1.62x; PCOR Pullback over 74.01, closed 74.85 on 1.06x; PAR Pullback over 21.00, closed 21.06 on 1.08x; TLN Bull flag over 394.96, closed 409.15, +5.02%, on 2.38x (TradingView). SGRY accepted HealthSpan's $25 cash deal and turned down a $28 bid it judged too risky for regulators; a filing shows UnitedHealth may raise its offer, and the antitrust wait now ends Jan 6 (Seeking Alpha).",
+      "so_what": "The red gate blocks all five. SGRY's price depends on whether a higher bid comes, not on its chart; if none comes, the floor is the $25 deal, about 7.7% under Friday's close. PCOR and PAR barely cleared their triggers on light volume. CHTR's stop is 10.2% away. TLN has the best story: contracted nuclear power for AWS (Zacks).",
+      "for_you": "No swings while the gate is red. Drop SGRY from the swing list. If the gate turns green, TLN is the first one to check.",
+      "beneficiaries": [],
+      "hurt": [],
+      "timeframe": "days",
+      "confidence": "high",
+      "sources": [
+        {
+          "title": "Money Trail dashboard: site/data/actions.json, longterm.json and scorecard.json refreshed to the Dec 18 close",
+          "url": "https://github.com/sandiejotrina/stock-scanner"
+        },
+        {
+          "title": "TradingView: daily bars and closes, Fri Dec 18, 2026",
+          "url": "https://www.tradingview.com/"
+        },
+        {
+          "title": "Seeking Alpha: UnitedHealth prepared to increase offer for Surgery Partners, filing (Dec 18, 2026)",
+          "url": "https://www.tradingview.com/news/seekingalpha:55fa0deaf094b:0-unitedhealth-prepared-to-increase-offer-for-surgery-partners-filing/"
+        },
+        {
+          "title": "Zacks: Will faster nuclear power sales to AWS boost Talen Energy's FCF? (Dec 18, 2026)",
+          "url": "https://www.tradingview.com/news/zacks:5be10ba25094b:0-will-faster-nuclear-power-sales-to-aws-boost-talen-energy-s-fcf/"
+        }
+      ]
+    },
+    {
+      "title": "Money moved into power and cyber security, out of memory chips",
+      "is_new": true,
+      "since_yesterday": "Micron gave back its post earnings jump on Friday.",
+      "category": "Sectors",
+      "what_happened": "CEG rose 15.44% on the week to 273.67 after reports of about 4,560 MW of new power deals with three customers (TradingView; the deal summary is machine written and not yet checked). TLN rose 5.02% Friday. Cyber led Friday: CRWD +5.82% to 255.14, ZS +5.78%, PANW +4.61%; Wells Fargo named cyber a 2027 winner (GuruFocus). MU fell 6.22% Friday to 806.37, after trading as low as 764.38, and SNDK fell 4.38% (TradingView). Anthropic joins the Nasdaq 100 after Friday's close (Binance News).",
+      "so_what": "Buyers pay up for signed contracts: power with named customers and software with recurring revenue. Memory makers beat and still sold off, which says that good news was priced in.",
+      "for_you": "No trades from this while the gate is red. CEG is on the long term list but under a falling 200 day; it needs a close back over it first.",
+      "beneficiaries": [
+        "CEG",
+        "TLN",
+        "CRWD",
+        "ZS",
+        "PANW"
+      ],
+      "hurt": [
+        "MU",
+        "SNDK"
+      ],
+      "timeframe": "weeks",
+      "confidence": "medium",
+      "sources": [
+        {
+          "title": "TradingView key facts: CEG signs 4,560 MW deals, Jefferies Hold $238 (Dec 18, 2026)",
+          "url": "https://www.tradingview.com/news/tradingview:56793056e8183:0-key-facts-ceg-signs-4-560-mw-deals-jefferies-sets-hold-238-target-launches-ai-project/"
+        },
+        {
+          "title": "Zacks: Will faster nuclear power sales to AWS boost Talen Energy's FCF? (Dec 18, 2026)",
+          "url": "https://www.tradingview.com/news/zacks:5be10ba25094b:0-will-faster-nuclear-power-sales-to-aws-boost-talen-energy-s-fcf/"
+        },
+        {
+          "title": "GuruFocus: CrowdStrike jumps as Wells Fargo names cyber security a 2027 winner (Dec 18, 2026)",
+          "url": "https://www.tradingview.com/news/gurufocus:e197d3e95094b:0-crowdstrike-stocks-jump-8-67-as-wells-fargo-names-cybersecurity-a-2027-winner/"
+        },
+        {
+          "title": "Binance News via Sina: US market close, major indexes rise over 1% (Dec 18, 2026)",
+          "url": "https://www.tradingview.com/news/binance_news:017ee993f094b:0-us-market-close-major-indexes-rise-over-1-as-anthropic-jumps-over-12-for-sixth-straight-gain-set-to-join-nasdaq-100/"
+        },
+        {
+          "title": "TradingView: daily bars and closes, Fri Dec 18, 2026",
+          "url": "https://www.tradingview.com/"
+        }
+      ]
+    },
+    {
+      "title": "Central banks are still hiking, and PCE comes Wednesday",
+      "is_new": false,
+      "since_yesterday": "No new rate decision since the BoJ's Dec 18 hike.",
+      "category": "Macro",
+      "what_happened": "The Fed hiked this month, its second hike of 2026, and markets price about two more in 2027 (Reuters, LSEG data). The BoJ hiked to 1.5% on Dec 18. The 10 year yield closed near 4.99% and the 2 year near 4.82% (TradingView). The Fed's Williams said AI spending likely needs higher rates for longer (Seeking Alpha). November PCE comes Wednesday Dec 23; core is expected at 3.3% from a year earlier (Reuters).",
+      "so_what": "A hiking Fed caps how far a rally can run, so a hot PCE could undo this week's gains. The Santa rally window starts Thursday and runs to Jan 5; since 1950 the S&P has gained 1.2% in it on average (Stock Trader's Almanac via Reuters). That is an average, not a promise.",
+      "for_you": "Expect a big move Wednesday morning. Do not front run the data while the gate is red.",
+      "beneficiaries": [],
+      "hurt": [],
+      "timeframe": "days",
+      "confidence": "medium",
+      "sources": [
+        {
+          "title": "Reuters: Inflation data headlines holiday shortened week as investors hope for Santa rally",
+          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47T14E:0-inflation-data-headlines-holiday-shortened-week-as-investors-hope-for-santa-rally/"
+        },
+        {
+          "title": "Seeking Alpha: S&P 500 logs strong weekly advance as AI stocks fuel rally (Dec 18, 2026)",
+          "url": "https://www.tradingview.com/news/seekingalpha:3f55f7bb8094b:0-s-p-500-logs-strong-weekly-advance-as-ai-stocks-fuel-rally/"
+        },
+        {
+          "title": "TradingView: daily bars and closes, Fri Dec 18, 2026",
+          "url": "https://www.tradingview.com/"
+        }
+      ]
+    }
+  ],
+  "smart_money": [
+    {
+      "who": "Meyer Malka, Robinhood director (Ribbit Capital)",
+      "what": "Bought 222,000 HOOD shares at a $67.31 average, about $14.9M, held through Bullfrog Capital; he now holds 4,386,927 shares that way. He also bought about $15.0M on Nov 25 at $62.36.",
+      "when": "Traded Dec 11, filed Dec 15, 2026",
+      "why_it_matters": "About $30M of open market buying in three weeks by a director with a venture fund. HOOD rose 7.93% this week to 73.14 (TradingView). The risk is the 24 state lawsuit against the CFTC over prediction markets (Zacks). No buy point yet.",
+      "source": {
+        "title": "SEC Form 4: Robinhood director Meyer Malka, filed Dec 15, 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/1783879/000110465926137350/0001104659-26-137350-index.htm"
+      }
+    },
+    {
+      "who": "Stephen Angel, GE Vernova director",
+      "what": "Bought about $1.04M of GEV on the open market.",
+      "when": "Dec 11, 2026",
+      "why_it_matters": "A director buying the main gas turbine maker. GEV is on the long term wait list, under a falling 200 day (943.81); it needs a close back over it.",
+      "source": {
+        "title": "SEC Form 4: GE Vernova, Stephen Angel",
+        "url": "https://www.sec.gov/Archives/edgar/data/1996810/000162828026079346/0001628280-26-079346-index.htm"
+      }
+    },
+    {
+      "who": "Cleveland-Cliffs CEO Lourenco Goncalves, CFO Celso Goncalves and EVP Koci",
+      "what": "Cluster buy: CEO about $1.11M on Dec 10; CFO about $1.10M on Dec 10 and $511K on Dec 15; EVP about $100K (dashboard insider feed).",
+      "when": "Dec 10 to Dec 15, 2026",
+      "why_it_matters": "Three officers buying in one week is the strongest kind of insider signal. CLF jumped 8.87% Friday to 11.91 (TradingView). No buy point yet.",
+      "source": {
+        "title": "SEC EDGAR: Cleveland-Cliffs Form 4 filings",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000764065&type=4"
+      }
+    },
+    {
+      "who": "USA Rare Earth director Blitzer",
+      "what": "Bought 600,000 USAR shares at $4.66, about $2.80M.",
+      "when": "Dec 16, 2026",
+      "why_it_matters": "Big buy, but USAR still lost 22.29% on the week to 5.09 (TradingView). No buy point.",
+      "source": {
+        "title": "SEC Form 4: USA Rare Earth",
+        "url": "https://www.sec.gov/Archives/edgar/data/1970622/000145842326000014/0001458423-26-000014-index.htm"
+      }
+    },
+    {
+      "who": "TMC the metals company director Hess",
+      "what": "Bought 1,000,000 shares at about $1.89.",
+      "when": "Dec 16, 2026",
+      "why_it_matters": "TMC jumped 19.78% Friday to 2.18 (TradingView). A tiny, volatile deep sea mining stock; not a fit for the rules.",
+      "source": {
+        "title": "SEC Form 4: TMC the metals company",
+        "url": "https://www.sec.gov/Archives/edgar/data/1798562/000162828026079828/0001628280-26-079828-index.htm"
+      }
+    },
+    {
+      "who": "Symbotic director Pagliuca",
+      "what": "Bought about $3.20M of SYM.",
+      "when": "Dec 11, 2026",
+      "why_it_matters": "SYM is on the dashboard Holding list; a director adding is a vote of confidence.",
+      "source": {
+        "title": "SEC Form 4: Symbotic",
+        "url": "https://www.sec.gov/Archives/edgar/data/1837240/000162828026079062/"
+      }
+    },
+    {
+      "who": "Sen. Mitch McConnell",
+      "what": "Bought Wells Fargo (WFC), $15,001 to $50,000.",
+      "when": "Traded Dec 1, filed Dec 15, 2026",
+      "why_it_matters": "Small size and a big bank; context only.",
+      "source": {
+        "title": "Senate eFD periodic transaction report",
+        "url": "https://efdsearch.senate.gov/search/view/ptr/8025fb1f-7af2-4781-8bfc-4e6baa319996/"
+      }
+    },
+    {
+      "who": "Rep. Tom Kean Jr.",
+      "what": "Bought Talen Energy (TLN), $1,001 to $15,000.",
+      "when": "Traded Nov 10, filed Dec 17, 2026",
+      "why_it_matters": "Small, but TLN triggered a bull flag Friday; this is the Congress buyer the dashboard counts.",
+      "source": {
+        "title": "House Clerk periodic transaction report",
+        "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf"
+      }
+    },
+    {
+      "who": "Rep. Gil Cisneros",
+      "what": "Bought KMX, COHR and MOS, each $1,001 to $15,000.",
+      "when": "Filed Dec 15, 2026",
+      "why_it_matters": "Small trades across unrelated names; no pattern.",
+      "source": {
+        "title": "House Clerk periodic transaction report",
+        "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
+      }
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-21",
+      "event": "S&P quarterly rebalance takes effect before the open: Cheniere (LNG) and Roivant (ROIV) join the S&P 500, Alexandria (ARE) leaves (S&P Dow Jones Indices). Anthropic joins the Nasdaq 100 (Binance News). Chicago Fed index 8:30am ET (TradingView).",
+      "why_it_matters": "SPY rally day 4: the first day a follow through day can count. It needs +1.2% or more on volume over Friday's 106.8M, which was inflated by quad witching."
+    },
+    {
+      "date": "2026-12-22",
+      "event": "Paychex fiscal Q2 earnings before the open (scheduled, FMP). Conference Board consumer confidence 10am ET, forecast 101.9 vs 103.3. 20 year bond and 5 year TIPS auctions 1pm ET (TradingView).",
+      "why_it_matters": "Weak auction demand would push long yields higher, which hurts the rally."
+    },
+    {
+      "date": "2026-12-23",
+      "event": "8:30am ET: November PCE (headline forecast +0.1% m/m, 3.7% y/y; core +0.2% m/m, about 3.3% y/y per Reuters), personal income and spending, Q3 GDP final (forecast 4.3%), durable goods, jobless claims moved up for the holiday (forecast 190K). 10am: new home sales. 10:30am: EIA crude stocks (TradingView).",
+      "why_it_matters": "The key data of the week. Hot core PCE backs more Fed hikes in 2027."
+    },
+    {
+      "date": "2026-12-24",
+      "event": "US stocks close early at 1pm ET (NYSE). Santa rally window opens and runs to Jan 5 (Reuters).",
+      "why_it_matters": "Thin trading. Moves on light volume do not count as distribution or follow through."
+    },
+    {
+      "date": "2026-12-25",
+      "event": "US markets closed for Christmas (NYSE; Reuters).",
+      "why_it_matters": "Four trading days this week."
+    },
+    {
+      "date": "2027-01-06",
+      "event": "SGRY antitrust waiting period expires (Seeking Alpha).",
+      "why_it_matters": "Deadline for any higher bid to matter."
+    },
+    {
+      "date": "2027-01-14",
+      "event": "BLK earnings (dashboard).",
+      "why_it_matters": "First long term buy name to report; no puts on BLK before then."
+    }
+  ],
+  "inbox": {
+    "scanned": 21,
+    "kept": 3,
+    "items": [
+      {
+        "priority": "watch",
+        "source": "IBD Market Prep (Dec 18)",
+        "tickers": [],
+        "impact": "bullish",
+        "what": "IBD said the market shifted gears with three strong days and ended the week firmly higher. It flagged PCE inflation data in the Christmas week and named Palantir, Cisco and Rubrik as stocks at or near buy points.",
+        "action": "Do: nothing yet. IBD reads the market better than our gate does right now. Wait for SPY's follow through day test on Monday."
+      },
+      {
+        "priority": "watch",
+        "source": "Traders & Quants Saturday recap (Dec 19)",
+        "tickers": [],
+        "impact": "neutral",
+        "what": "Chip stocks had their best two days since 2002, and bond yields rose with them. Builders, lenders and bitcoin funds paid for the higher rates.",
+        "action": "Do: nothing. A rally on rising yields is narrow. Watch whether it spreads beyond chips."
+      },
+      {
+        "priority": "watch",
+        "source": "Markets Digest weekly (Dec 19)",
+        "tickers": [],
+        "impact": "neutral",
+        "what": "Chips rallied on a claim Washington never confirmed. Japan and Europe raised rates. Optimum's lenders are set to take over the company.",
+        "action": "Do: nothing. The weekly theme matches our gate: money is moving, but on headlines and with rates still rising."
+      }
+    ],
+    "skipped": "Skipped a Seeking Alpha portfolio digest, a Simply Wall St monitoring email, IBD and TrendSpider sales offers, stock promotions and opinion pieces. Leftover TrendSpider scan emails were not counted."
+  },
+  "cycle": {
+    "quadrant": "Inflation high, growth slowing",
+    "quadrant_why": "Inflation is still high: November CPI was 3.7% and core PCE is expected near 3.3% Wednesday (Benzinga; Reuters). The 10 year closed near 4.99% (TradingView). Growth is slowing but not falling: claims are low and Q3 GDP is expected at 4.3% in its final reading (TradingView calendar).",
+    "short_term_debt_cycle": "Late and tightening. The Fed hiked on Dec 9 to 4% to 4.25%, its second hike of 2026, the ECB hiked Dec 17 and the BoJ hiked to 1.5% on Dec 18 (Reuters; Benzinga). Markets price about two more Fed hikes in 2027 (Reuters, LSEG).",
+    "long_term_debt_cycle": "Late. Long rates keep climbing while central banks hike; the 30 year is near 5.37% (TradingView).",
+    "big_cycle": "Technology: AI spending keeps pulling capital toward power and chips, and the Fed's Williams says it likely needs higher rates for longer (Seeking Alpha). External order: Washington eased its tone on China chip sales this month, while export rules stay in place.",
+    "tailwinds": [
+      "QQQ follow through day holding far over its 608.45 fail line (dashboard)",
+      "VIX down 36.5% on the week to 17.39 (TradingView)",
+      "Breadth better: 38 new highs vs 4 lows (dashboard)",
+      "Santa rally window opens Thursday (Reuters)"
+    ],
+    "headwinds": [
+      "Three central banks hiked this month (Reuters)",
+      "10 year near 4.99% (TradingView)",
+      "SPY under its 50 and 200 day with 7 distribution days (dashboard)",
+      "S&P on pace for a 4th straight monthly loss (Reuters)",
+      "Memory stocks sold off after a beat (TradingView)"
+    ],
+    "history": [
+      {
+        "when": "Summer 2022",
+        "what": "With the Fed hiking fast, the Nasdaq 100 rallied almost 23% from mid June to mid August. The rally ended on Aug 26 when Powell said the Fed would keep raising rates, and stocks made new lows that fall.",
+        "lesson": "Big up days and a follow through day can come and go inside a bear market while the Fed hikes. Small size and firm stops paid.",
+        "source": {
+          "title": "Money.com: The summer stock market rally is over (Aug 2022)",
+          "url": "https://money.com/summer-stock-market-rally-over/?xid=yahoo"
+        }
+      },
+      {
+        "when": "1981 to 1982",
+        "what": "The Volcker Fed held rates near 20% to break inflation. Stocks had several sharp rallies in 1981 and early 1982 that failed, and the lasting bottom came in August 1982 once the Fed began to ease.",
+        "lesson": "Rallies against a hiking central bank tend to fail. Let the market prove it.",
+        "source": {
+          "title": "Federal Reserve History: Recession of 1981 to 82",
+          "url": "https://www.federalreservehistory.org/essays/recession-of-1981-82"
+        }
+      }
+    ],
+    "differences": "This week's rally had a mechanical part, quad witching and index rebalancing, that 2022's summer rally did not. Rates are far below 1981's, but three major central banks hiking at once is rare.",
+    "for_you": "Swings: cash while the gate is red; SPY's first follow through chance is Monday. Puts: none now; the first strikes to have ready are CME, ABBV, ADI, SO and XYZ for a late January expiry. Long term: small first pieces in MA and APH; BLK waits for its 50 day.",
+    "principle": {
+      "text": "Don't confuse a bounce with a change in trend. Let the market prove it.",
+      "applied": "A good week on rally days 1 to 3 is not proof. Wait for a follow through day from day 4 on, and do not count holiday volume."
+    }
+  },
+  "actions": {
+    "swing": "Gate red: no new swings. Five names triggered on Friday's close and the gate blocks all of them: CHTR (Bull flag, 181.74, 1.62x volume), TLN (Bull flag, 394.96, 2.38x), PCOR and PAR (Pullback to support, 74.01 and 21.00, light volume) and SGRY. SGRY is a $25 cash buyout target trading on the deal, not a chart setup. WEC closed 114.63 over its 114.26 reclaim level on 1.25x volume, a real trigger by its rule, but also blocked. Get ready for next week: OMC 86.38, PSA 324.48, STE 249.05 and BDX 208.44 (Pullback to support) and AHR 63.40 (Base breakout). TradingView alerts are set on those five; last week's ETSY, SYRE, WEC and EXR alerts were removed. INSM stays off: it is pinned to Sanofi's $175 buyout price.",
+    "options": "No new puts while the gate is red. When it opens, an expiry around Jan 22 to 29 clears earnings for CME (272 strike), ABBV (239), ADI (365), SO (89) and XYZ (72). MA, V, BLK, APH, GD, DAL, LMT and UPS report before that, so no puts on them until after earnings.",
+    "long_term": "The long term buy list is much bigger than last Saturday. 13 names are in the buy zone with a ready chart (longterm.json, Dec 18 vs Dec 12): ABBV, CME, DAL and GD moved up from watch; APH, BLK and XYZ from wait; ADI, LMT, MA, UPS and V are new to the list. Four fell out into wait because their charts broke into lower highs and lower lows: AIN, D, GEHC and PYPL; APD left the list. Puts once the gate allows (none now, the gate is red): an expiry around Jan 22 to 29, 2027 clears earnings for CME (put strike 272, earnings Feb 3), ABBV (239, Feb 3), ADI (365, Feb 17; price 367.15 is right at the zone bottom), SO (89, Feb 25) and XYZ (72, Mar 1). GD, APH, BLK, DAL, LMT, V, MA and UPS all report in late January, before that expiry, so no puts on them until after earnings. Check premium against the 10 year yield (near 4.99%) and liquidity before selling any. Long term scan names with no buy point and what would change it: up and down volume under 1.0 (LLY, PWR, ALAB, HPQ, ZBRA, SNAP, BFLY, MSFT) needs more up day volume than down; lower highs and lower lows (CEG, BNY, GEHC, PYPL, STM, AIN, D, TEL, AFRM, PL) need a higher low; under a falling 200 day (GEV 943.81, KLAC 180.97, EME 765.13, ON 82.70, VST 147.47, SCHW 95.80, POWL 210.98, TMUS 178.23, BKSY 26.51, plus T, BN, HII, CHRW and FIGR) need a close back over it; sliding 8% or more in a month (BLCO, BSY, ETSY, PFE) need the slide to stop and a base to form. ANET, AVGO, COHR and MPWR are stretched and need a pullback to their zones."
+  },
+  "sources": [
+    {
+      "title": "Money Trail dashboard: site/data/actions.json, longterm.json and scorecard.json refreshed to the Dec 18 close",
+      "url": "https://github.com/sandiejotrina/stock-scanner"
+    },
+    {
+      "title": "Massive: SPY, QQQ, MA, BLK and APH daily bars, Dec 11 to Dec 18, 2026",
+      "url": "https://massive.com/"
+    },
+    {
+      "title": "TradingView: daily bars and closes, Fri Dec 18, 2026",
+      "url": "https://www.tradingview.com/"
+    },
+    {
+      "title": "Binance News via Sina: US market close, major indexes rise over 1% (Dec 18, 2026)",
+      "url": "https://www.tradingview.com/news/binance_news:017ee993f094b:0-us-market-close-major-indexes-rise-over-1-as-anthropic-jumps-over-12-for-sixth-straight-gain-set-to-join-nasdaq-100/"
+    },
+    {
+      "title": "Seeking Alpha: S&P 500 logs strong weekly advance as AI stocks fuel rally (Dec 18, 2026)",
+      "url": "https://www.tradingview.com/news/seekingalpha:3f55f7bb8094b:0-s-p-500-logs-strong-weekly-advance-as-ai-stocks-fuel-rally/"
+    },
+    {
+      "title": "Reuters: Inflation data headlines holiday shortened week as investors hope for Santa rally",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47T14E:0-inflation-data-headlines-holiday-shortened-week-as-investors-hope-for-santa-rally/"
+    },
+    {
+      "title": "S&P Dow Jones Indices: Cheniere Energy and Roivant Sciences set to join S&P 500 (Dec 4, 2026)",
+      "url": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+    },
+    {
+      "title": "Seeking Alpha: UnitedHealth prepared to increase offer for Surgery Partners, filing (Dec 18, 2026)",
+      "url": "https://www.tradingview.com/news/seekingalpha:55fa0deaf094b:0-unitedhealth-prepared-to-increase-offer-for-surgery-partners-filing/"
+    },
+    {
+      "title": "Zacks: Will faster nuclear power sales to AWS boost Talen Energy's FCF? (Dec 18, 2026)",
+      "url": "https://www.tradingview.com/news/zacks:5be10ba25094b:0-will-faster-nuclear-power-sales-to-aws-boost-talen-energy-s-fcf/"
+    },
+    {
+      "title": "GuruFocus: CrowdStrike jumps as Wells Fargo names cyber security a 2027 winner (Dec 18, 2026)",
+      "url": "https://www.tradingview.com/news/gurufocus:e197d3e95094b:0-crowdstrike-stocks-jump-8-67-as-wells-fargo-names-cybersecurity-a-2027-winner/"
+    },
+    {
+      "title": "TradingView key facts: CEG signs 4,560 MW deals, Jefferies Hold $238 (Dec 18, 2026)",
+      "url": "https://www.tradingview.com/news/tradingview:56793056e8183:0-key-facts-ceg-signs-4-560-mw-deals-jefferies-sets-hold-238-target-launches-ai-project/"
+    },
+    {
+      "title": "Zacks: CFTC sued by 24 states over prediction markets, is Robinhood at risk?",
+      "url": "https://www.tradingview.com/news/zacks:085200709094b:0-cftc-sued-by-24-states-over-prediction-markets-is-robinhood-at-risk/"
+    },
+    {
+      "title": "SEC Form 4: Robinhood director Meyer Malka, filed Dec 15, 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1783879/000110465926137350/0001104659-26-137350-index.htm"
+    },
+    {
+      "title": "Goodwin: OCC accepting GENIUS Act applications and waiver requests (Dec 2026)",
+      "url": "https://www.goodwinlaw.com/en/insights/blogs/2026/12/occ-accepting-genius-act-applications-and-waiver-requests"
+    },
+    {
+      "title": "Money Trail: research/setup_backtests.json (5 year backtest, as of Dec 5, 2026)",
+      "url": "https://github.com/sandiejotrina/stock-scanner"
+    },
+    {
+      "title": "NYSE: holidays and trading hours",
+      "url": "https://www.nyse.com/markets/hours-calendars"
+    },
+    {
+      "title": "Financial Modeling Prep: Paychex set to announce fiscal Q2 earnings",
+      "url": "https://site.financialmodelingprep.com/market-news/paychex-set-to-announce-fiscal-second-quarter-earnings"
+    },
+    {
+      "title": "TradingView economic calendar, week of Dec 21, 2026",
+      "url": "https://www.tradingview.com/economic-calendar/"
+    }
+  ],
+  "alerts_fired": [
+    {
+      "ticker": "WEC",
+      "level": 114.26,
+      "what": "Crossed its trigger Friday morning and closed 114.63 on 1.25x volume, a real reclaim by its rule. Blocked by the red gate. It has left the top five, so the alert was removed."
+    },
+    {
+      "ticker": "PWR",
+      "level": 657.14,
+      "what": "The turning alert fired Friday; it closed 658.01 but on 1.09x volume, under the 1.5x it needs. Does not count yet."
+    }
+  ]
+}

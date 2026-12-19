@@ -1,7 +1,7 @@
 {
  "id": "financials",
  "industry": "Financials",
- "updated": "2026-11-14",
+ "updated": "2026-12-19",
  "summary": "Financial innovation money is going into new rails for moving dollars: stablecoins (about $290B on Nov 8, 2026, down from a spring peak near $320B; the OCC finalized its GENIUS Act rule Oct 21 and big banks are funding their own issuer), tokenized assets (the DTCC Tokenization Service went live Oct 28, 2026), and instant bank payments (FedNow volume up 154% from a year earlier in Q3). The incumbents are buying their way in (Visa, Mastercard, Stripe, BlackRock, DTCC, now a bank consortium), so the clearest winners so far are the networks and asset managers, not the crypto pure plays. AI lending keeps growing (Pagaya Q3 network volume up 29%), but its stocks fell this month as rates rose.",
  "innovations": [
   {
@@ -9,7 +9,7 @@
    "name": "Regulated dollar stablecoins",
    "what": "Digital tokens worth exactly one dollar, backed by cash and short Treasury bills, that move on blockchains 24/7. They are becoming a settlement and cross-border payment tool, not just a crypto trading chip.",
    "stage": "early adoption",
-   "stage_why": "Supply is large but shrinking: about $290.2B on Nov 8, 2026, down 4.6% in 30 days and below the $318.6B to $322.4B spring peak (DefiLlama via a Nov 8 tracker post). Visa settles card programs in stablecoins, but most use is still crypto trading and offshore dollars. The rulebook is arriving: Treasury's first rule came Sep 30 and the OCC finalized its GENIUS Act rule Oct 21, ahead of the Jan 18, 2027 start. Banks are now building their own: Goldman, Citi and others committed about $270M to the Project Faro issuer for a 2027 launch (Bloomberg, Nov 10).",
+   "stage_why": "Supply is large but shrinking: about $290.2B on Nov 8, 2026, down 4.6% in 30 days and below the $318.6B to $322.4B spring peak (DefiLlama via a Nov 8 tracker post). Visa settles card programs in stablecoins, but most use is still crypto trading and offshore dollars. The rulebook is arriving: Treasury's first rule came Sep 30 and the OCC finalized its GENIUS Act rule Oct 21, ahead of the Jan 18, 2027 start. Banks are now building their own: Goldman, Citi and others committed about $270M to the Project Faro issuer for a 2027 launch (Bloomberg, Nov 10). Update Dec 19, 2026: the OCC opened its GENIUS Act application and waiver window on Dec 14 and said only applications substantially complete by Jan 18, 2027 can qualify for waivers (OCC bulletin; Goodwin). Supply kept falling to about $280.3B on Nov 25 (DefiLlama).",
    "evidence": {
     "cost": "",
     "approvals": "GENIUS Act signed July 2025; effective January 18, 2027, or 120 days after final rules if sooner. Treasury issued its first implementing rule, an interim final rule reported Sep 30, 2026: issuers above $10 billion must move to the federal framework within 360 days unless waived, which closes the state route for Tether and Circle. The OCC proposed its rule Feb 25, 2026 and its head says the final rule is targeted for November 2026, with applications processed from the new year. Update Oct 21, 2026: the OCC finalized its rule under 12 CFR Part 15, covering licensing, reserves, redemptions, risk controls, audits and custody; existing issuers with a substantially complete application by Jan 18, 2027 can seek waivers of up to 12 months. Applications open only after OMB approves the forms; anti money laundering rules are a separate proposal from June 2026.",
@@ -32,8 +32,8 @@
    ],
    "bottleneck": "Distribution (wallets, exchanges, card networks) and a US license. Tether and Circle hold about 83% of supply; Coinbase is Circle's main distributor.",
    "next_milestone": {
-    "event": "OCC application window opens (after OMB sign off), then the GENIUS Act takes effect Jan 18, 2027; watch whether supply stops falling before then",
-    "timing": "Late 2026 to January 2027"
+    "event": "GENIUS Act takes effect Jan 18, 2027: watch which issuers file substantially complete applications in time, and whether supply stops falling from about $280B",
+    "timing": "January 2027"
    },
    "thesis_broken_if": "Total stablecoin supply keeps falling from its May 2026 peak after the GENIUS Act takes effect, showing no new mainstream demand.",
    "stocks": [
@@ -166,6 +166,14 @@
     {
      "title": "TickerTape 206: weekly stablecoin update, week of Nov 8, 2026 (cites Bloomberg on Project Faro and BPI on reserves)",
      "url": "https://chavanette.com/news/tickertape-206/"
+    },
+    {
+     "title": "OCC accepting GENIUS Act applications and waiver requests (Goodwin, Dec 2026)",
+     "url": "https://www.goodwinlaw.com/en/insights/blogs/2026/12/occ-accepting-genius-act-applications-and-waiver-requests"
+    },
+    {
+     "title": "OCC opens stablecoin license window ahead of GENIUS Act (The Block, Dec 14, 2026)",
+     "url": "https://theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353"
     }
    ]
   },
@@ -197,8 +205,8 @@
    ],
    "bottleneck": "Legal clarity and trusted custody. DTCC, the big custodian banks and approved transfer agents control who can issue and hold tokenized securities.",
    "next_milestone": {
-    "event": "First volume and asset figures from the live DTCC Tokenization Service, and the Solana connection DTCC announced Nov 12",
-    "timing": "December 2026 to Q1 2027"
+    "event": "First volume and asset figures from the DTCC Tokenization Service (DTCC is not reporting transactions yet) and more networks promised for 2027",
+    "timing": "Q1 2027"
    },
    "thesis_broken_if": "After the DTCC launch, tokenized assets stay stuck near $30B through 2027 because institutions keep using normal settlement.",
    "stocks": [
@@ -331,6 +339,10 @@
     {
      "title": "DTCC: Tokenization Service to connect with Solana (Nov 12, 2026)",
      "url": "https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-to-connect-with-solana"
+    },
+    {
+     "title": "DTCC launches tokenization service (Crypto Briefing)",
+     "url": "https://cryptobriefing.com/dtcc-tokenization-service-30-trillion-securities/"
     }
    ]
   },
@@ -657,7 +669,7 @@
    "name": "Agentic payments (AI agents that buy for you)",
    "what": "AI assistants that search, choose and pay for things on a person's behalf, using special payment tokens so the bank knows the agent is authorized. Added because it moved from idea to live transactions in 2026.",
    "stage": "pilot",
-   "stage_why": "The first fully authenticated agent transaction on Mastercard's network happened February 17, 2026, and Visa and OpenAI announced agent-led payments in June 2026 with no launch date. No company reports agent payment volume yet, and no new launch was found as of Oct 12.",
+   "stage_why": "The first fully authenticated agent transaction on Mastercard's network happened February 17, 2026, and Visa and OpenAI announced agent-led payments in June 2026 with no launch date. No company reports agent payment volume yet, and no new launch was found as of Oct 12. Update Dec 19, 2026: the holiday season this file was waiting on is nearly over and no company has reported agent payment volume. Visa's forecast of millions of agent shoppers by the 2026 holidays is still only a forecast. Stage stays pilot.",
    "evidence": {
     "cost": "",
     "approvals": "Card network rules: Visa Intelligent Commerce and Mastercard Agent Pay (both April 2025) define agent tokens and authentication.",
@@ -680,8 +692,8 @@
    ],
    "bottleneck": "Trust and identity: tokenized credentials and fraud liability rules. Visa and Mastercard set those rules, so they keep the toll booth.",
    "next_milestone": {
-    "event": "First holiday season with agent checkout in ChatGPT and other assistants",
-    "timing": "November to December 2026"
+    "event": "Visa and Mastercard quarterly results: first agent payment volume figures, if any",
+    "timing": "Late January 2027"
    },
    "thesis_broken_if": "Holiday 2026 agent purchases are negligible and networks stop mentioning agent volume on earnings calls.",
    "stocks": [
@@ -880,6 +892,28 @@
     "COIN"
    ],
    "for_you": "No action. None of these names is a swing setup or on the buy list. Falling stablecoin supply hurts CRCL and COIN, whose income tracks float times short rates; the DTCC launch helps the plumbing owners first. PYPL, on the buy list, is not moved by this."
+  },
+  {
+   "date": "2026-12-19",
+   "what": "Rotation deep dive. Stablecoins: the OCC opened its GENIUS Act license and waiver window Dec 14; only applications substantially complete by Jan 18, 2027 can get waivers (OCC bulletin; Goodwin; The Block). Supply slid again to about $280.3B on Nov 25, from about $290.2B on Nov 8 (DefiLlama). Tokenization: no DTCC volume figures yet; DTCC says it is not reporting transactions (Crypto Briefing). Agentic payments: the holiday milestone came due with no reported agent volume, so the stage stays pilot and the next check moves to the late January card network results. Robinhood director Malka bought about $14.9M of HOOD on Dec 11 (SEC Form 4). Week to Dec 18 (TradingView): HOOD +7.93% to 73.14, UPST +8.51%, PYPL +1.37%, V +0.57%, MA -0.60%, CRCL -0.32% to 45.58, COIN -5.75% to 93.67. No stage changes.",
+   "innovation": "stablecoins",
+   "tickers": [
+    "CRCL",
+    "COIN",
+    "HOOD",
+    "V",
+    "MA",
+    "PYPL",
+    "UPST"
+   ],
+   "bullish": [
+    "HOOD"
+   ],
+   "bearish": [
+    "CRCL",
+    "COIN"
+   ],
+   "for_you": "No action from the radar. MA and V are on the long term buy list for their core business, not for agents or stablecoins. CRCL is down about 27% since Nov 13 as supply shrinks; the Jan 18 license deadline is the next test. The Stripe entry with no ticker is correct: it is private."
   }
  ],
  "sources": [
