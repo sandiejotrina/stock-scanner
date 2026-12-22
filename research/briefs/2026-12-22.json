@@ -1,0 +1,511 @@
+{
+  "date": "2026-12-22",
+  "headline": "No follow through day Monday, and the chip export bill has Nasdaq futures down 1.4%. The gate stays red: long term buy points only, in small pieces.",
+  "gate": {
+    "color": "red",
+    "text": "Correction. No new swings and no new puts. Long term buys only in small pieces at buy points.",
+    "agree": "yes, red. SPY rose 0.56% Monday to 731.48 on rally day 4, on half of Friday's volume, so no follow through day. It is still under its 50 day (738.74) with 6 distribution days. Today is day 5: SPY needs a close up 1.2% or more on volume over Monday's 50.0M shares. Nasdaq 100 futures were down 1.4% before the open on the chip export bill, so that is unlikely today. QQQ closed 677.99, only 2.48 over its 50 day; a drop that size today would put it back under and test its Dec 16 follow through day. Breadth: 50.9% of stocks over their 50 day, 33 new highs against 3 new lows."
+  },
+  "trade_cards": [
+    {
+      "ticker": "SPOT",
+      "setup": "Pullback to support",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "Closed 611.14 Monday, over its 599.81 trigger, but the red gate blocks new swings. The trigger came on only 0.53 times its 50 day volume, a weak one. Reuters reports Italy widened a VAT claim to Spotify. Stop 561.49. Earnings Feb 9.",
+      "chart_read": "Up 2.06% to 611.14 and over its 599.81 trigger, but on only 0.53x its 50 day volume, a weak trigger; no company news found for Monday. Tuesday Reuters reports Italy widened a VAT claim to Spotify, a new negative.",
+      "earnings": "2027-02-09",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "RHHBY",
+      "setup": "Pullback to support",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "Closed 58.26 Monday, over its 57.83 trigger, on 2.05 times its 50 day volume after the EU approved Gazyva for lupus. The best trigger on the list, but the red gate blocks new swings. Stop 54.76. Earnings Jan 28.",
+      "chart_read": "Up 1.37% to 58.26 on 2.05x volume after the EU approved Gazyva for lupus and Roche said it will resume investing in Germany (Reuters; TradingView).",
+      "earnings": "2027-01-28",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "BN",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Take it",
+      "why": "Brookfield closed 41.78, at its 41.75 buy point. The red gate allows only a small first piece; add more only near the zone bottom (38.86). A swing low at 42.73 is a ceiling just overhead. Stop 36.92. Earnings Feb 11.",
+      "chart_read": "Up 1.04% to 41.78, at its 41.75 buy point, on 0.61x volume; no company news found.",
+      "earnings": "2027-02-11",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "NDSN",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Take it",
+      "why": "Nordson closed 328.12, 1.3% over its 324.01 buy point (its 50 day). A small first piece only; add more only near the zone bottom (291.40). Stop 276.83. Earnings Feb 17.",
+      "chart_read": "Up 1.09% to 328.12, 1.3% over its 324.01 buy point, on 1.08x volume; no company news found.",
+      "earnings": "2027-02-17",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "APH",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Take it",
+      "why": "Amphenol closed 79.21, 1.7% over its 77.87 buy point (its 50 day). It goes ex dividend today, so the price opens a little lower by the dividend. A small first piece only; add more only near the zone bottom (73.75). Stop 70.06. Earnings Jan 27.",
+      "chart_read": "Up 0.75% to 79.21, 1.7% over its 77.87 buy point, on 0.88x volume; goes ex dividend Tuesday.",
+      "earnings": "2027-01-27",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "BIP",
+      "setup": "Bull flag",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 47.89, stop 44.96. It counts only on a close that meets the setup's volume rule, once the gate opens. Monday: Up 0.86% to 47.83 on 1.07x volume; high 47.87, just under its 47.89 trigger.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "OMC",
+      "setup": "Pullback to support",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 87.57, stop 81.66. It counts only on a close that meets the setup's volume rule, once the gate opens. Monday: Up 1.40% to 87.50 on 0.92x volume; traded to 88.09 but closed under its 87.57 trigger.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "TAK",
+      "setup": "Pullback to support",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 21.25, stop 20.36. It counts only on a close that meets the setup's volume rule, once the gate opens. Monday: Up 1.48% to 21.23 on 0.84x volume; high 21.27, closed just under its 21.25 trigger.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "BILL",
+      "setup": "Bull flag",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 61.91, stop 61.33. It counts only on a close that meets the setup's volume rule, once the gate opens. Monday: Up 0.37% to 61.78 on 0.79x volume in a tight 61.57 to 61.80 range, under its 61.91 trigger.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "DAL",
+      "setup": "Pullback to support",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 82.35, stop 76.75. It counts only on a close that meets the setup's volume rule, once the gate opens. Monday: Up 0.69% to 82.21 on 0.85x volume, under its 82.35 trigger, even as oil rose about 1% Monday (Barchart).",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    }
+  ],
+  "summary": [
+    "SPY rose 0.56% Monday to 731.48 on 50.0 million shares, half of Friday's 101.8 million, so rally day 4 was not a follow through day; QQQ was flat at 677.99 and IWM rose 0.29% to 267.59 (Massive). The S&P 500 closed at 7,349.16, up 0.66%, its fourth straight gain (Reuters).",
+    "The House passed the chip export package 331 to 0 Monday and sent it to President Trump (Reuters). At 8:33am ET Nasdaq 100 futures were down 1.4%, S&P 500 futures 0.5% and Nvidia 5.2% (Bloomberg).",
+    "Asia fell on chips: Kospi and Taiex down 2.2% each, Nikkei down 0.7%; Brent was $88.26 and WTI $81.38, both down 0.4% early Tuesday (AP). The 10 year yield closed Monday at 5.014%, up 3.9 basis points (Barchart).",
+    "Paychex beat on adjusted EPS ($1.30 against $1.28 expected) but cut its Management Solutions growth outlook to 4% to 4.5% from 5% to 6% (Paychex; Yahoo Finance). Consumer confidence comes at 10am ET, a $13 billion 20 year auction at 1pm, and November PCE Wednesday at 8:30am ET (Barchart; TBillDesk).",
+    "MA and BLK left the Act list because Monday's gains lifted them more than 2% over their buy points: MA closed 658.99, 2.4% over 643.27, and BLK 1117.80, 2.6% over 1089.56 (Massive; dashboard rule)."
+  ],
+  "regime": {
+    "stance": "risk off",
+    "why": "The gate is red: SPY 731.48 is under its 50 day 738.74 with 6 distribution days and no follow through day on rally day 4 (dashboard). Monday's gain came on half of Friday's volume (Massive), and the chip law has Nasdaq 100 futures down 1.4% before the open (Bloomberg). With the 10 year near 5% and markets pricing an 83% chance of a January hike, Wednesday's PCE is the next real test (Barchart).",
+    "levels": [
+      {
+        "name": "S&P 500 ETF (SPY) $",
+        "value": 731.48,
+        "change_1w": "+4.9% from 697.43 on Dec 14; +0.56% Monday on 50.0M shares vs 101.8M Friday (Massive)",
+        "as_of": "2026-12-21 close"
+      },
+      {
+        "name": "Nasdaq 100 ETF (QQQ) $",
+        "value": 677.99,
+        "change_1w": "+7.3% from 631.80 on Dec 14; +0.01% Monday on 43.6M shares vs 64.4M Friday (Massive)",
+        "as_of": "2026-12-21 close"
+      },
+      {
+        "name": "Russell 2000 ETF (IWM) $",
+        "value": 267.59,
+        "change_1w": "+2.6% from 260.92 on Dec 14; +0.29% Monday on 23.7M shares vs 36.9M Friday (Massive)",
+        "as_of": "2026-12-21 close"
+      },
+      {
+        "name": "S&P 500",
+        "value": 7349.16,
+        "change_1w": "+0.66% Monday, fourth straight gain (Reuters)",
+        "as_of": "2026-12-21 close"
+      },
+      {
+        "name": "Nasdaq 100 futures change %",
+        "value": -1.4,
+        "change_1w": "After the House passed the chip export bill (Bloomberg, 8:33am ET)",
+        "as_of": "2026-12-22 premarket"
+      },
+      {
+        "name": "S&P 500 futures change %",
+        "value": -0.5,
+        "change_1w": "Nvidia -5.2%, Micron -5.5% premarket (Bloomberg, 8:33am ET)",
+        "as_of": "2026-12-22 premarket"
+      },
+      {
+        "name": "10 year Treasury yield %",
+        "value": 5.014,
+        "change_1w": "+3.9 basis points Monday; 2 week high of 5.030% intraday (Barchart)",
+        "as_of": "2026-12-21 close"
+      },
+      {
+        "name": "Brent crude $",
+        "value": 88.26,
+        "change_1w": "-0.4% early Tuesday (AP)",
+        "as_of": "2026-12-22 Asia session"
+      },
+      {
+        "name": "WTI crude $",
+        "value": 81.38,
+        "change_1w": "-0.4% early Tuesday after nearly +1% Monday to a 1 week high (AP; Barchart)",
+        "as_of": "2026-12-22 Asia session"
+      },
+      {
+        "name": "Kospi change %",
+        "value": -2.2,
+        "change_1w": "SK hynix -5.2%, Samsung -3.6% (AP)",
+        "as_of": "2026-12-22 close"
+      },
+      {
+        "name": "Taiex change %",
+        "value": -2.2,
+        "change_1w": "Chip export bill (AP)",
+        "as_of": "2026-12-22 close"
+      },
+      {
+        "name": "Nikkei 225 change %",
+        "value": -0.7,
+        "change_1w": "Tokyo Electron and Advantest down more than 3% (AP)",
+        "as_of": "2026-12-22 close"
+      }
+    ]
+  },
+  "signals": [
+    {
+      "title": "Chip export bill clears the House 331 to 0; Nasdaq futures fall 1.4%",
+      "is_new": false,
+      "since_yesterday": "New fact: the House passed it Monday and sent it to the President, and chip stocks are now pricing it in: Nvidia down 5.2% premarket.",
+      "category": "Policy",
+      "what_happened": "The House passed the Export Controls Modernization Act 331 to 0 on Monday, a day after the Senate, and sent it to President Trump (Reuters; BBC). It folds in the AI OVERWATCH, Chip Security and MATCH Acts: licenses for advanced AI chips to China, chip tracking, and pressure on allies such as the Netherlands and Japan to match US tool limits or face US rules (Reuters; Yahoo Finance). On Monday KLAC fell more than 5% and AMAT and LRCX more than 4% (Barchart). At 8:33am ET Tuesday Nasdaq 100 futures were down 1.4%, Nvidia 5.2% and Micron 5.5% (Bloomberg). Kospi and Taiex fell 2.2% each (AP).",
+      "so_what": "Sunday's Senate vote looked like a threat; a 331 to 0 House vote makes it close to law and veto proof. The toolmakers lose China service and older machine sales, and Nvidia loses hope of new China sales. Second order: QQQ closed only 2.48 points over its 50 day of 675.51, so a 1.4% drop would put it back under, testing its Dec 16 follow through day. What would make this wrong: a quick signature with long phase in times, or a broad rally in non chip names that holds SPY up.",
+      "for_you": "No chip swings or puts while the gate is red. The gate is likely to stay red today: a follow through day needs a strong up close on higher volume, and futures point the other way. Watch QQQ against 675.51 at the close.",
+      "beneficiaries": [],
+      "hurt": [
+        "NVDA",
+        "ASML",
+        "KLAC",
+        "AMAT",
+        "LRCX",
+        "MU"
+      ],
+      "timeframe": "weeks",
+      "confidence": "high",
+      "sources": [
+        {
+          "title": "Reuters: US House approves broad chips export control legislation, sends bill to Trump (Dec 21, 2026)",
+          "url": "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/"
+        },
+        {
+          "title": "BBC: US Congress passes AI chip export restrictions in wake of Nvidia scandal (Dec 22, 2026)",
+          "url": "https://www.bbc.com/news/articles/ckq66r34m9z0o"
+        },
+        {
+          "title": "Yahoo Finance: House unanimously passes export control legislation, bill heads to Trump's desk (Dec 22, 2026)",
+          "url": "https://finance.yahoo.com/markets/article/house-unanimously-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214905125.html"
+        },
+        {
+          "title": "Bloomberg: US stocks set to snap four day advance on stricter chip rules (Dec 22, 2026, 8:33am ET)",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules"
+        },
+        {
+          "title": "Barchart via TradingView: Stocks settle higher as AI optimism boosts market sentiment (Dec 21, 2026)",
+          "url": "https://www.tradingview.com/news/barchart:79945c952094b:0-stocks-settle-higher-as-ai-optimism-boosts-market-sentiment/"
+        },
+        {
+          "title": "AP via South Coast Register: Asian shares mostly fall as US approves chip controls (Dec 22, 2026)",
+          "url": "https://www.southcoastregister.com.au/story/9413394/asian-shares-mostly-fall-as-us-approves-chip-controls/"
+        }
+      ]
+    },
+    {
+      "title": "Roche: EU lupus approval and a return to German investment; RHHBY triggers on 2x volume",
+      "is_new": true,
+      "category": "Health",
+      "what_happened": "The EU approved Roche's Gazyva for active lupus, and Roche said Monday it will resume investing in Germany with about 200 million euros at its Penzberg site, ending a pause over a planned drug rebate policy (Reuters; TradingView key facts, a machine written summary). RHHBY rose 1.37% to 58.26 on 3.22 million shares, 2.05 times its 50 day average, and closed over its 57.83 Pullback to support trigger (Massive; dashboard).",
+      "so_what": "This is the only trigger on the list with real volume behind it. A second big market for Gazyva widens a drug Roche already sells, and the German move lowers policy risk at a major production site. It is still under its 50 day of about 58.98 by my count from Massive closes, so the bounce has overhead to clear.",
+      "for_you": "Swings in RHHBY: the card triggered with 2x volume, but the red gate blocks it. Pass today. If the gate turns green before RHHBY falls back under 57.83, it is the first card to check. Earnings Jan 28 (dashboard). If you sell puts: none while the gate is red.",
+      "beneficiaries": [
+        "RHHBY"
+      ],
+      "hurt": [],
+      "timeframe": "weeks",
+      "confidence": "medium",
+      "sources": [
+        {
+          "title": "Reuters: Roche ends investment freeze in Germany (Dec 21, 2026)",
+          "url": "https://www.reuters.com/legal/litigation/roche-ends-investment-freeze-germany-reports-say-2026-12-21/"
+        },
+        {
+          "title": "TradingView key facts: Roche wins EU Gazyva approval for lupus; plans 200 million euro Penzberg investment (Dec 21, 2026)",
+          "url": "https://www.tradingview.com/news/tradingview:e6f390560262d:0-key-facts-roche-wins-eu-gazyva-approval-for-lupus-plans-200-million-penzberg-investment/"
+        },
+        {
+          "title": "Massive: daily aggregates for SPY, QQQ, IWM and the card names, Oct 1 to Dec 21, 2026",
+          "url": "https://massive.com/"
+        }
+      ]
+    },
+    {
+      "title": "Amazon pays for nuclear design work at Vistra's Beaver Valley",
+      "is_new": true,
+      "category": "AI",
+      "what_happened": "Vistra signed a joint development agreement with Amazon backed X-energy to study up to 960 MW of Xe-100 small reactors at its Beaver Valley plant in Pennsylvania. Amazon funds the site design and feasibility work and plans to buy the power under a long term contract if it goes ahead, part of a plan for over 5 GW of new nuclear by 2039 (Reuters). VST closed up 6.5% and XE up 9.2% (Reuters).",
+      "so_what": "Hyperscalers are now paying for the early engineering, not just signing power deals. The scarce asset is licensed nuclear land with grid hookups, and Vistra owns some. It is a study, not a build order, and the first power would be years away.",
+      "for_you": "No action: VST has no Act today or Get ready card, and the gate is red. Logged on the AI power map.",
+      "beneficiaries": [
+        "VST",
+        "XE"
+      ],
+      "hurt": [],
+      "timeframe": "years",
+      "confidence": "medium",
+      "sources": [
+        {
+          "title": "Reuters: Vistra, Amazon backed X-energy sign agreement on proposed US nuclear project (Dec 21, 2026)",
+          "url": "https://www.reuters.com/legal/litigation/vistra-amazon-backed-x-energy-sign-agreement-proposed-us-nuclear-project-2026-12-21/"
+        },
+        {
+          "title": "Reuters: Wall St closes higher for fourth straight day as Alphabet, Meta climb (Dec 21, 2026)",
+          "url": "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/"
+        }
+      ]
+    }
+  ],
+  "smart_money": [
+    {
+      "who": "Congress (House)",
+      "what": "No House or Senate trade disclosures filed Dec 21 or Dec 22 appear in Quiver's latest list. The newest are Rep. Dan Newhouse's, filed Dec 18 for trades made Dec 11, each $1,001 to $15,000: buys of NVDA, AMD, AMAT, AVGO, VRT, GEV, ETN and CEG among others, sales of AAPL, PANW and NKE.",
+      "when": "Traded Dec 11, filed Dec 18, 2026 (11 days old)",
+      "why_it_matters": "Small amounts from a member who is not a party leader, so no edge. It touches theme names (VRT, GEV, ETN, CEG) but changes no card.",
+      "source": {
+        "title": "Quiver Quantitative: recent congressional trade disclosures",
+        "url": "https://www.quiverquant.com/congresstrading/"
+      }
+    },
+    {
+      "who": "Insiders (Form 4)",
+      "what": "No open market insider buys filed Dec 21 or early Dec 22 touch an Act today, Get ready or theme chokepoint name. The largest were funds: Gates Capital bought about $1.0 million of XBP and Saba Capital bought closed end funds (DSM, LEO).",
+      "when": "Filed Dec 21 to 22, 2026",
+      "why_it_matters": "An empty day. Berkshire's Delta buy from last week is still the biggest open market buy near the list.",
+      "source": {
+        "title": "Quiver Quantitative: latest insider transactions (Form 4)",
+        "url": "https://www.quiverquant.com/insiders/"
+      }
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-22",
+      "event": "Paychex call 9:30am ET; consumer confidence 10am ET (expected 101.8, down 1.5); $13 billion 20 year bond reopening auction 1pm ET; KB Home results after the close. APH goes ex dividend today. Chip export bill waits for the President's signature (Barchart; TBillDesk; FinanceFeeds; Reuters).",
+      "why_it_matters": "SPY rally day 5. A weak 20 year auction with the 10 year near 5% would add pressure on stocks."
+    },
+    {
+      "date": "2026-12-23",
+      "event": "8:30am ET: November PCE prices (core expected +3.7% a year), personal income and spending (each +0.3% expected), Q3 GDP final (4.3% expected), jobless claims (188,000 expected), core capital goods orders (+0.8% expected). 10am ET: new home sales (650,000 expected) (Barchart).",
+      "why_it_matters": "Markets price an 83% chance of a quarter point hike Jan 27 (Barchart). A hot core PCE would back it; a soft one could be the spark for a follow through day."
+    },
+    {
+      "date": "2026-12-24",
+      "event": "Stocks close at 1pm ET (FinanceFeeds).",
+      "why_it_matters": "Half day volume should not count as a follow through day or a breakout."
+    },
+    {
+      "date": "2026-12-25",
+      "event": "US markets closed for Christmas (FinanceFeeds).",
+      "why_it_matters": "If no follow through day comes by Wednesday, the next real chance is Monday Dec 28."
+    }
+  ],
+  "inbox": {
+    "scanned": 33,
+    "kept": 4,
+    "items": [
+      {
+        "priority": "act",
+        "source": "IBD Market Prep (Dec 22)",
+        "tickers": [],
+        "impact": "bearish",
+        "what": "IBD's morning note leads with tech futures sliding on new AI chip export controls.",
+        "action": "Do: nothing before the open. A gap down today would undo Monday's progress; it is one more reason to let the gate decide."
+      },
+      {
+        "priority": "watch",
+        "source": "Traders & Quants (Dec 22)",
+        "tickers": [],
+        "impact": "bearish",
+        "what": "Chip stocks slid overnight with the 10 year Treasury yield above 5%.",
+        "action": "Do: nothing. A 10 year over 5% weighs on growth stocks and on the long term buys. Watch the 20 year auction at 1pm ET."
+      },
+      {
+        "priority": "watch",
+        "source": "IBD The Big Picture (Dec 21)",
+        "tickers": [],
+        "impact": "bullish",
+        "what": "IBD said the market rallied broadly on Monday and argued Anthropic's sharp drop on its Nasdaq 100 debut was not bearish.",
+        "action": "Do: nothing. Monday's gain was too small for a follow through day; our gate stays red."
+      },
+      {
+        "priority": "watch",
+        "source": "Markets Digest (Dec 21)",
+        "tickers": [
+          "MO"
+        ],
+        "impact": "neutral",
+        "what": "Congress sent chip export limits to the president. Imperial Brands rejected Altria a fourth time.",
+        "action": "Do: nothing. The export bill is the same story moving chip futures this morning."
+      }
+    ],
+    "skipped": "Skipped Seeking Alpha portfolio digests, Simply Wall St account and monitoring emails, IBD and Simply Wall St sales offers, stock promotions and opinion pieces. Leftover TrendSpider scan emails were not counted."
+  },
+  "cycle": {
+    "quadrant": "Inflation high, growth slowing",
+    "quadrant_why": "The 10 year closed at 5.014% Monday (Barchart). Core PCE is expected at 3.7% a year Wednesday (Barchart). Growth is slowing at the edges: the Chicago Fed activity index fell to -0.15 in November, a 1 year low (Barchart), and Paychex cut its Management Solutions growth outlook to 4% to 4.5% (Paychex).",
+    "short_term_debt_cycle": "Late and tightening. Markets price an 83% chance of a quarter point hike at the Jan 26 to 27 meeting (Barchart).",
+    "long_term_debt_cycle": "Late. Long rates above 5% raise the cost of the debt that funds government and the AI build out (Barchart; Reuters).",
+    "big_cycle": "Technology and external order: Congress has written chip export limits into law, with rules that reach allied toolmakers, and the EU objects to that reach (Reuters). Chip stocks in Korea, Taiwan and Japan fell the next morning (AP).",
+    "tailwinds": [
+      "Four straight up days for the S&P 500, its longest run since early October (AP)",
+      "Q3 S&P 500 earnings up 31% from a year earlier, 84% beating estimates (Barchart, citing Bloomberg Intelligence)",
+      "Hyperscalers still funding power: Amazon pays for nuclear design work at Vistra (Reuters)"
+    ],
+    "headwinds": [
+      "Chip export law hits Nvidia and toolmakers: Nasdaq 100 futures -1.4% (Bloomberg)",
+      "10 year yield at 5.014% (Barchart)",
+      "83% odds of a January hike (Barchart)",
+      "Monday's gain came on half of Friday's SPY volume (Massive)"
+    ],
+    "history": [
+      {
+        "when": "October 2022",
+        "what": "After sweeping US rules on chip and tool sales to China, Applied Materials cut its fiscal Q4 sales outlook below the $6.65 billion it had guided, and KLAC, LRCX and ASML flagged hits too (Zacks).",
+        "lesson": "Export rules show up in toolmakers' guidance within days. The stocks took months to find a floor, so do not rush to buy the first drop.",
+        "source": {
+          "title": "Zacks via Yahoo Finance: US sweeping rules to take a toll on AMAT, KLAC, LRCX and ASML (Oct 2022)",
+          "url": "https://finance.yahoo.com/news/u-sweeping-rules-toll-amat-125112982.html"
+        }
+      }
+    ],
+    "differences": "In 2022 the rules came from the Commerce Department and could be changed. Today it is a law passed 331 to 0, so it is harder to undo, and it reaches allies' toolmakers too.",
+    "for_you": "Swings: cash while the gate is red; SPOT and RHHBY triggered but are blocked. Puts: none now. Long term: BN, NDSN and APH sit at buy points as small first pieces only; MA and BLK moved more than 2% above theirs and are a wait.",
+    "principle": {
+      "text": "Don't confuse what you wish were true with what is true.",
+      "applied": "SPY's four day rally feels like a turn, but it came on falling volume and has no follow through day. Let the gate say when it is real."
+    }
+  },
+  "actions": {
+    "swing": "Gate red: no new swings. SPOT and RHHBY (Pullback to support) closed over their triggers Monday and are blocked by the gate. RHHBY's trigger came on 2.05 times its 50 day volume after the EU lupus approval; SPOT's came on only 0.53 times, a weak trigger. Get ready: BIP 47.89 and BILL 61.91 (Bull flag), OMC 87.57, TAK 21.25 and DAL 82.35 (Pullback to support). All five closed just under their triggers. SGRY stays off: it is a cash buyout target, not a setup.",
+    "options": "No new puts while the gate is red. BN, NDSN and APH buy points are also the natural put strikes once it opens.",
+    "long_term": "Small first pieces only, near the buy point: BN 41.75, NDSN 324.01, APH 77.87. MA (658.99) and BLK (1117.80) rose more than 2% over their buy points Monday, so they left the Act list; they are still inside their zones. No chasing; wait for a pullback toward 643.27 and 1089.56. BLK is still under its 50 day near 1143."
+  },
+  "sources": [
+    {
+      "title": "Reuters: Wall St closes higher for fourth straight day as Alphabet, Meta climb (Dec 21, 2026)",
+      "url": "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/"
+    },
+    {
+      "title": "Barchart via TradingView: Stocks settle higher as AI optimism boosts market sentiment (Dec 21, 2026)",
+      "url": "https://www.tradingview.com/news/barchart:79945c952094b:0-stocks-settle-higher-as-ai-optimism-boosts-market-sentiment/"
+    },
+    {
+      "title": "Bloomberg: US stocks set to snap four day advance on stricter chip rules (Dec 22, 2026, 8:33am ET)",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules"
+    },
+    {
+      "title": "Reuters: US House approves broad chips export control legislation, sends bill to Trump (Dec 21, 2026)",
+      "url": "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/"
+    },
+    {
+      "title": "BBC: US Congress passes AI chip export restrictions in wake of Nvidia scandal (Dec 22, 2026)",
+      "url": "https://www.bbc.com/news/articles/ckq66r34m9z0o"
+    },
+    {
+      "title": "Yahoo Finance: House unanimously passes export control legislation, bill heads to Trump's desk (Dec 22, 2026)",
+      "url": "https://finance.yahoo.com/markets/article/house-unanimously-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214905125.html"
+    },
+    {
+      "title": "FinanceFeeds: Dow futures hold up as chip bill hits Nasdaq before PCE (Dec 22, 2026, 8:45am ET)",
+      "url": "https://financefeeds.com/dow-jones-49800-tuesday-futures-hold-up-as-chip-bill-hits-nasdaq-before-pce-bull-50735-bear-47714/"
+    },
+    {
+      "title": "AP via South Coast Register: Asian shares mostly fall as US approves chip controls (Dec 22, 2026)",
+      "url": "https://www.southcoastregister.com.au/story/9413394/asian-shares-mostly-fall-as-us-approves-chip-controls/"
+    },
+    {
+      "title": "Paychex: Second quarter fiscal 2027 results (GlobeNewswire via Quantisnow, Dec 22, 2026, 8:30am ET)",
+      "url": "https://www.quantisnow.com/insight/paychex-reports-second-quarter-fiscal-2027-results-6838187"
+    },
+    {
+      "title": "Yahoo Finance: Paychex guidance in focus ahead of Dec 22 report",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/weekly-earnings-preview-paychex-guidance-212008725.html"
+    },
+    {
+      "title": "Reuters: Roche ends investment freeze in Germany (Dec 21, 2026)",
+      "url": "https://www.reuters.com/legal/litigation/roche-ends-investment-freeze-germany-reports-say-2026-12-21/"
+    },
+    {
+      "title": "TradingView key facts: Roche wins EU Gazyva approval for lupus; plans 200 million euro Penzberg investment (Dec 21, 2026)",
+      "url": "https://www.tradingview.com/news/tradingview:e6f390560262d:0-key-facts-roche-wins-eu-gazyva-approval-for-lupus-plans-200-million-penzberg-investment/"
+    },
+    {
+      "title": "Reuters: Vistra, Amazon backed X-energy sign agreement on proposed US nuclear project (Dec 21, 2026)",
+      "url": "https://www.reuters.com/legal/litigation/vistra-amazon-backed-x-energy-sign-agreement-proposed-us-nuclear-project-2026-12-21/"
+    },
+    {
+      "title": "Reuters: Italy widens VAT crackdown to Spotify, TikTok and Google (Dec 22, 2026)",
+      "url": "https://www.reuters.com/legal/transactional/italy-widens-vat-crackdown-spotify-tiktok-google-2026-12-22/"
+    },
+    {
+      "title": "TBillDesk: 20 year bond (reopening) auction, Tue Dec 22, 2026, $13 billion",
+      "url": "https://tbilldesk.com/auctions/2026-12-22-20-year-bond-912810uz9/"
+    },
+    {
+      "title": "Massive: daily aggregates for SPY, QQQ, IWM and the card names, Oct 1 to Dec 21, 2026",
+      "url": "https://massive.com/"
+    },
+    {
+      "title": "Quiver Quantitative: recent congressional trade disclosures",
+      "url": "https://www.quiverquant.com/congresstrading/"
+    },
+    {
+      "title": "Quiver Quantitative: latest insider transactions (Form 4)",
+      "url": "https://www.quiverquant.com/insiders/"
+    },
+    {
+      "title": "Zacks via Yahoo Finance: US sweeping rules to take a toll on AMAT, KLAC, LRCX and ASML (Oct 2022)",
+      "url": "https://finance.yahoo.com/news/u-sweeping-rules-toll-amat-125112982.html"
+    }
+  ],
+  "alerts_fired": []
+}

@@ -1,7 +1,7 @@
 {
  "id": "ai-compute",
  "name": "AI compute: NVIDIA's supply chain",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "thesis": "NVIDIA is still growing faster than its suppliers can add capacity: Q2 FY27 revenue was $96.2B (+106% y/y) with a $108B Q3 guide, and the Big 4 hyperscalers plan roughly $725B+ of 2026 capex with 2027 modeled above $1T. The money that flows through NVIDIA is now being captured by whoever owns the scarcest input, which in late 2026 is HBM and DRAM, CoWoS and substrates (ABF film, T-glass), lasers and fiber, and above all electric power (gas turbines, transformers, switchgear). The best risk/reward picks and shovels are chokepoint suppliers with pricing power and multiyear contracts (SK hynix, Micron, TSMC, ASML, Advantest, Amphenol, Credo, Lumentum, Corning, GE Vernova, Vertiv) rather than thin-margin assemblers. The Rubin transition (100% liquid cooled, HBM4, M9 boards, 1.6T optics) and Kyber (600 kW racks on 800V DC) raise content per rack for cooling, power, optics and boards, but Rubin's mainstream ramp may slip into 2027 on HBM. The main threats are a capex pause, custom ASICs (TPU, Trainium) taking share, and Taiwan concentration.",
  "anchor": {
   "ticker": "NVDA",
@@ -2841,6 +2841,27 @@
    ],
    "bearish": [],
    "for_you": "Big buyers are still paying up for cooling capacity: the heat has to leave the building, and few firms make the gear at scale. Not a trade today. The price paid is a yardstick for Vertiv and Modine."
+  },
+  {
+   "date": "2026-12-22",
+   "what": "The House passed the Export Controls Modernization Act 331 to 0 on Monday Dec 21, a day after the Senate, and sent it to President Trump; no signature was confirmed by Tuesday morning (Reuters; FinanceFeeds). It folds in the AI OVERWATCH, Chip Security and MATCH Acts and presses allies such as the Netherlands and Japan to match US limits on chipmaking tools or face US rules; the EU objects to its reach outside the US (Reuters; BBC). On Monday KLAC fell more than 5% and AMAT and LRCX more than 4% (Barchart). Before Tuesday's open Nvidia was down 5.2%, Micron 5.5% and Nasdaq 100 futures 1.4% (Bloomberg, 8:33am ET).",
+   "tickers": [
+    "NVDA",
+    "ASML",
+    "KLAC",
+    "AMAT",
+    "LRCX",
+    "MU"
+   ],
+   "bullish": [],
+   "bearish": [
+    "NVDA",
+    "ASML",
+    "KLAC",
+    "AMAT",
+    "LRCX"
+   ],
+   "for_you": "The bill is now one signature from law, and the market is pricing it into chip and tool makers. No chip swings or puts while the gate is red. Watch whether the selling stays in chips or spreads to the rest of the AI build out."
   }
  ]
 }

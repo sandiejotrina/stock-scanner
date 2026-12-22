@@ -1,7 +1,7 @@
 {
  "id": "ai-power",
  "name": "AI power and the grid",
- "updated": "2026-12-19",
+ "updated": "2026-12-22",
  "thesis": "AI data centers have turned flat US power demand into a growth market, and the binding constraint is now physical equipment, not chips: gas turbines are sold out for years, large transformers take three to four years, and PJM capacity auctions are clearing at the price cap. The best risk/reward sits with suppliers of scarce long lead hardware (turbines, transformers, switchgear, HV cable, grain oriented steel) and with owners of existing firm generation (nuclear and gas) that can sign long term contracts with hyperscalers. Speed to power is creating a parallel behind the meter market (fuel cells, aeroderivative and reciprocating engines, batteries) that bypasses slow grid interconnection. Nuclear is a slower, policy backed second wave (Westinghouse AP1000 program, SMRs, HALEU enrichment) where fuel supply is the chokepoint. The main risk is an AI capex pause that strands orders placed at peak lead times.",
  "anchor": {
   "ticker": "GEV",
@@ -1302,6 +1302,21 @@
    ],
    "bearish": [],
    "for_you": "Signed contracts with named buyers are what the Dec 14 note asked for, and CEG and TLN have them. TLN triggered but the red gate blocks new swings. CEG is still under a falling 200 day on the long term list; it needs a close back over it first."
+  },
+  {
+   "date": "2026-12-22",
+   "what": "Vistra signed a joint development agreement with Amazon backed X-energy on Monday Dec 21 to study up to 960 MW of Xe-100 small reactors at its Beaver Valley nuclear plant in Pennsylvania. Amazon funds the site design and feasibility work and plans to buy the power under a long term contract if the project goes ahead; it is part of X-energy and Amazon's plan for over 5 GW of new nuclear by 2039 (Reuters). VST closed up 6.5% and XE 9.2% (Reuters).",
+   "tickers": [
+    "VST",
+    "XE",
+    "AMZN"
+   ],
+   "bullish": [
+    "VST",
+    "XE"
+   ],
+   "bearish": [],
+   "for_you": "A hyperscaler paying for design work at an existing nuclear site is the money trail in action: owners of licensed nuclear land hold the scarce asset. It is a feasibility study, not a build order, so no new trade; the red gate blocks new swings anyway."
   }
  ]
 }
