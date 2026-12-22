@@ -1,0 +1,509 @@
+{
+  "date": "2026-12-20",
+  "headline": "Act today: nothing new over the weekend, so Friday's list stands (MA and APH first pieces at buy points, BLK waits for its 50 day near 1143), and Monday is SPY's first chance at a follow through day; the weekend news is a $308 million Berkshire buy of Delta, a tighter Nvidia export crackdown and oil up 6% on the week.",
+  "gate": {
+    "color": "red",
+    "text": "Correction. No new swings and no new puts. Long term buys only in small pieces at buy points.",
+    "agree": "yes, red. No trading since Friday Dec 18. SPY closed 727.39 on rally day 3, still under its 50 day (742.00), with 7 distribution days. Friday's 1.15% gain was smaller than the S&P 500's 1.46% because SPY went ex dividend that day ($2.34 a share); with the dividend added back SPY gained 1.47%. Monday Dec 21 is day 4, the first day that can count: SPY needs a close up 1.2% or more on volume over Friday's 106.8M shares, which quad witching inflated. QQQ's Dec 16 follow through day holds at 677.90. Breadth: 50.3% of stocks over their 50 day, 38 new highs against 4 new lows."
+  },
+  "trade_cards": [
+    {
+      "ticker": "MA",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Take it",
+      "why": "Mastercard passes all 5 quality checks. Friday it closed 654.80, 1.8% over its 643.27 buy point. The red gate allows only a small first piece; add more only near the zone bottom (539.58). Stop 512.60. Earnings Jan 28, so no put.",
+      "chart_read": "Levels from Friday Dec 18; no trading since.",
+      "earnings": "2027-01-28",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "BLK",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "BlackRock closed 1106.31 Friday, over its 1089.56 buy point but under its 50 day near 1143, which acts as a ceiling. Wait for a close over the 50 day. Stop 980.16. Earnings Jan 14.",
+      "chart_read": "Levels from Friday Dec 18; no trading since.",
+      "earnings": "2027-01-14",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "APH",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Take it",
+      "why": "Amphenol closed 78.62 Friday, 0.8% over its 78.03 buy point (its 50 day). The red gate allows a small first piece; add more only near the zone bottom (73.68). Stop 70.00. Earnings Jan 27, so no put.",
+      "chart_read": "Levels from Friday Dec 18; no trading since.",
+      "earnings": "2027-01-27",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "PSA",
+      "setup": "Pullback to support",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 324.48, stop 309.97. It counts only on a close that meets the setup's volume rule, once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "STE",
+      "setup": "Pullback to support",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 249.05, stop 238.11. It counts only on a close that meets the setup's volume rule, once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "AHR",
+      "setup": "Base breakout",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 63.4, stop 60.62. It counts only on a close that meets the setup's volume rule, once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "BDX",
+      "setup": "Pullback to support",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 208.44, stop 198.39. It counts only on a close that meets the setup's volume rule, once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "MSCI",
+      "setup": "Pullback to support",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Trigger 636.76, stop 608.5. It counts only on a close that meets the setup's volume rule, once the gate opens.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    }
+  ],
+  "summary": "No trading since Friday's close, so prices are as of Dec 18 and the gate is still red. Monday Dec 21 is SPY rally day 4: it needs a close up 1.2% or more on volume over Friday's 106.8 million shares, which quad witching inflated. SPY did go ex dividend Friday ($2.34 a share), which explains why its 1.15% gain lagged the S&P 500's 1.46%; with the dividend added back SPY gained 1.47% (Massive; Alpha Vantage). Over the weekend Berkshire disclosed a $308 million Delta buy, Nvidia tightened checks on cloud buyers that may delay some chip shipments, and Gulf attacks pushed Brent to $90.02, up 6.2% on the week. This is a four day week: PCE Wednesday at 8:30am ET, a 1pm ET close Thursday, closed Friday.",
+  "regime": {
+    "stance": "risk off",
+    "why": "The gate is red at the Dec 18 close: SPY 727.39 is under its 50 day (742.0) with 7 distribution days and no follow through day yet (dashboard). QQQ's Dec 16 follow through day holds. Weekend news adds pressure from oil (Brent up 6.2% on the week, Seeking Alpha) and chip export rules, and Trump again said Fed governor Lisa Cook should not be in her job (Stocktwits), which keeps Fed independence in the news while the Fed is hiking.",
+    "levels": [
+      {
+        "name": "S&P 500",
+        "value": 7301.33,
+        "change_1w": "+1.46% Friday; +3.78% on the week (TradingView)",
+        "as_of": "2026-12-18 close"
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": 24888.18,
+        "change_1w": "+1.92% Friday; +6.55% on the week (TradingView)",
+        "as_of": "2026-12-18 close"
+      },
+      {
+        "name": "S&P 500 ETF (SPY) $",
+        "value": 727.39,
+        "change_1w": "+1.15% Friday price only, +1.47% with the $2.34 dividend that went ex Friday; +3.13% on the week (Massive)",
+        "as_of": "2026-12-18 close"
+      },
+      {
+        "name": "Nasdaq 100 ETF (QQQ) $",
+        "value": 677.9,
+        "change_1w": "+5.83% on the week (Massive)",
+        "as_of": "2026-12-18 close"
+      },
+      {
+        "name": "VIX",
+        "value": 17.39,
+        "change_1w": "-36.5% on the week (TradingView)",
+        "as_of": "2026-12-18 close"
+      },
+      {
+        "name": "10 year Treasury yield %",
+        "value": 4.985,
+        "change_1w": "near the month's highs (TradingView)",
+        "as_of": "2026-12-18 close"
+      },
+      {
+        "name": "Brent crude $",
+        "value": 90.02,
+        "change_1w": "+6.2% on the week, +0.4% Friday (Seeking Alpha)",
+        "as_of": "2026-12-18 settle"
+      },
+      {
+        "name": "WTI crude $",
+        "value": 81.25,
+        "change_1w": "+5.2% on the week, -0.3% Friday (Seeking Alpha)",
+        "as_of": "2026-12-18 settle"
+      }
+    ]
+  },
+  "signals": [
+    {
+      "title": "Berkshire buys $308 million of Delta, filed Friday night",
+      "is_new": true,
+      "since_yesterday": "New: the Form 4 was filed at 8:54pm ET Friday, after Saturday's brief data.",
+      "category": "Smart money",
+      "what_happened": "Berkshire Hathaway, already a 10% owner, bought 3,815,762 Delta shares on Dec 16 to 18 through National Indemnity: 740,290 at $79.40, 665,654 at $79.73 and 2,409,818 at $81.57, about $308.4 million in all. It now holds 69,607,000 shares that way (SEC Form 4; TradingView). DAL closed 81.65 Friday, up 1.9%, on 13.4 million shares, about twice its prior days (Massive).",
+      "so_what": "This is the largest open market buy of the week by far, from the most patient buyer there is. DAL sits inside its long term buy zone of 76.66 to 84.86, but it passes only 3 of 5 quality checks (weak margins and earnings growth), so it is not on the Act today list (dashboard). Higher oil is the risk: Brent rose 6.2% last week on Gulf attacks (Seeking Alpha). Earnings Jan 13 (dashboard).",
+      "for_you": "Long term: DAL is a watch name, not a buy. Berkshire's money does not fix the two failed quality checks. If you sell puts: none, the gate is red and earnings come Jan 13.",
+      "beneficiaries": [
+        "DAL"
+      ],
+      "hurt": [],
+      "timeframe": "months",
+      "confidence": "high",
+      "sources": [
+        {
+          "title": "SEC Form 4: Berkshire Hathaway in Delta Air Lines, filed Dec 18, 2026 8:54pm ET",
+          "url": "https://www.sec.gov/Archives/edgar/data/27904/000119312526503585/"
+        },
+        {
+          "title": "TradingView: Delta Air Lines 10% owner purchased shares worth over $308M (Dec 18, 2026)",
+          "url": "https://www.tradingview.com/news/tradingview:1b667a47bb529:0-delta-air-lines-10-owner-purchased-shares-worth-over-308m/"
+        },
+        {
+          "title": "Reuters: Berkshire Hathaway buys about 3.82 million Delta shares Dec 16 to 18 (Dec 19, 2026)",
+          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47U05L:0-berkshire-hathaway-buys-about-3-82-million-delta-air-lines-shares-between-dec-16-18-at-prices-ranging-79-4-81-97-share-sec-filing/"
+        },
+        {
+          "title": "Massive: SPY, DAL, IESC and TEAM daily bars and SPY dividend record, Dec 2026",
+          "url": "https://massive.com/"
+        },
+        {
+          "title": "Money Trail dashboard: site/data/actions.json and longterm.json, Dec 18 close",
+          "url": "https://github.com/sandiejotrina/stock-scanner"
+        }
+      ]
+    },
+    {
+      "title": "Chip export crackdown widens: Nvidia vets cloud buyers, US blacklists 47 more entities",
+      "is_new": true,
+      "since_yesterday": "New over the weekend: the CNBC report and Taiwan's response came Friday night and Saturday.",
+      "category": "AI capex",
+      "what_happened": "Nvidia now requires AI cloud providers (neoclouds) to check the end users of their computing power, keep monitoring them and report suspected export breaches. Two people told CNBC this will delay some chip shipments; one source said buying a small set of server racks now takes up to 12 months, from about 8 (CNBC via Binance News). Commerce added 47 entities to its entity list Friday, including 10 Taiwanese firms and three Chinese firms; Taiwan said Saturday it will investigate its firms (Reuters). Trump said Friday that Lutnick and Bessent settled their fight over Nvidia China exports (Benzinga). Bank of America left Nvidia off its top 5 chip picks for 2027 (TradingView key facts).",
+      "so_what": "Slower GPU deliveries push out neocloud revenue, and more paperwork slows the chain that feeds the AI build. It is the second warning in a week after Micron's 2027 caution. None of the blacklisted Taiwanese firms is well known, so TSMC's own sales are not directly hit.",
+      "for_you": "No AI chip trades while the gate is red. Swings in NVDA or CRWV: none until the gate turns and a setup forms. APH, a first piece candidate, sells connectors into the same data centers; a confirmed delivery delay would be a reason to keep that piece small.",
+      "beneficiaries": [],
+      "hurt": [
+        "NVDA",
+        "CRWV"
+      ],
+      "timeframe": "weeks",
+      "confidence": "medium",
+      "sources": [
+        {
+          "title": "Binance News: Nvidia tightens cloud vetting, some chip shipments face delays, citing CNBC (Dec 19, 2026)",
+          "url": "https://www.tradingview.com/news/binance_news:d79e25cca094b:0-nvidia-reports-tightening-cloud-vetting-some-chip-shipments-face-delays/"
+        },
+        {
+          "title": "Reuters: Taiwan to investigate companies named in new US tech blacklist (Dec 19, 2026)",
+          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47U00G:0-taiwan-to-investigate-companies-named-in-new-us-tech-blacklist/"
+        },
+        {
+          "title": "Benzinga: Trump says top officials settle dispute over Nvidia China chip exports (Dec 19, 2026)",
+          "url": "https://www.tradingview.com/news/benzinga:c6d2ff638094b:0-trump-says-top-officials-settle-dispute-over-nvidia-china-chip-exports-after-public-blame-game/"
+        },
+        {
+          "title": "TradingView key facts: Nvidia payment extensions, BofA leaves it off 2027 top picks (Dec 20, 2026)",
+          "url": "https://www.tradingview.com/news/tradingview:8a9b2412d5a1d:0-key-facts-nvidia-sales-up-103-huang-cites-40-billion-lost-lutnick-bessent-rift-ends/"
+        }
+      ]
+    },
+    {
+      "title": "Oil premium returns: Brent $90 after Iran tanker strikes and Houthi claims on Saudi refineries",
+      "is_new": true,
+      "since_yesterday": "Saturday's brief did not cover the Gulf attacks; a Sunday report adds that at least 14 ships were hit in a week.",
+      "category": "Geopolitics",
+      "what_happened": "Iran reportedly hit at least eight tankers on Dec 17, the most in one day since the war began in February, and on Dec 18 the Houthis claimed attacks on two Saudi refineries, two power stations and a gas plant (Seeking Alpha). Brent settled at $90.02 Friday, up 6.2% on the week; WTI at $81.25, up 5.2%; XLE rose 2.1% on the week (Seeking Alpha). Invezz reports at least 14 ships hit in a week and insurance near $6 to $10 million per transit, from about $54,000 before the war; not independently confirmed.",
+      "so_what": "Higher oil feeds inflation the week PCE comes out, with the Fed already hiking. Saudi damage is only claimed so far; a confirmed hit on Saudi export plants would add to the premium. Airlines are hurt first.",
+      "for_you": "No energy swings: there are no energy setups on the dashboard. If you sell puts: none on airlines or energy while oil moves on headlines, and the gate is red anyway.",
+      "beneficiaries": [
+        "XLE"
+      ],
+      "hurt": [
+        "DAL"
+      ],
+      "timeframe": "days",
+      "confidence": "medium",
+      "sources": [
+        {
+          "title": "Seeking Alpha: Oil prices mixed Friday after ending week higher on Middle East attacks (Dec 18, 2026)",
+          "url": "https://www.tradingview.com/news/seekingalpha:f23e0e6a3094b:0-oil-prices-mixed-friday-after-ending-week-higher-on-middle-east-attacks/"
+        },
+        {
+          "title": "Invezz: Brent crude climbs as Iran escalates ship attacks (Dec 20, 2026)",
+          "url": "https://www.tradingview.com/news/invezz:e519112ee094b:0-brent-crude-climbs-as-iran-escalates-ship-attacks-but-a-crash-is-still-possible/"
+        }
+      ]
+    }
+  ],
+  "smart_money": [
+    {
+      "who": "Berkshire Hathaway (10% owner) in Delta Air Lines",
+      "what": "Bought 3,815,762 DAL shares for about $308.4M at $79.40 to $81.57 weighted averages; now holds 69,607,000 shares through National Indemnity.",
+      "when": "Traded Dec 16 to 18, filed Dec 18, 2026 at 8:54pm ET",
+      "why_it_matters": "The biggest buy of the week. DAL closed 81.65, inside its 76.66 to 84.86 buy zone, but fails 2 of 5 quality checks, so watch only (Massive; dashboard).",
+      "source": {
+        "title": "SEC Form 4: Berkshire Hathaway in Delta Air Lines, filed Dec 18, 2026 8:54pm ET",
+        "url": "https://www.sec.gov/Archives/edgar/data/27904/000119312526503585/"
+      }
+    },
+    {
+      "who": "Atlassian CEO and co-founder Michael Cannon-Brookes",
+      "what": "Bought about $1.67M of TEAM at $124.96.",
+      "when": "Traded Dec 17, filed Dec 18, 2026 at 4:37pm ET",
+      "why_it_matters": "A CEO buying his own stock with cash. TEAM closed 127.69 Friday (Massive). Not on the dashboard lists; no buy point.",
+      "source": {
+        "title": "SEC Form 4: Atlassian CEO Michael Cannon-Brookes, filed Dec 18, 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000058/"
+      }
+    },
+    {
+      "who": "IES Holdings director John Fouts",
+      "what": "Bought about $445K of IESC at $177.98.",
+      "when": "Traded Dec 16, filed Dec 18, 2026 at 5:25pm ET",
+      "why_it_matters": "IES does electrical work for data centers, a power chokepoint. IESC closed 184.00 Friday (Massive). Small size; context only.",
+      "source": {
+        "title": "SEC Form 4: IES Holdings director John Fouts, filed Dec 18, 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/1048268/000203945426000009/"
+      }
+    },
+    {
+      "who": "Congress",
+      "what": "No new House periodic transaction reports were filed on Dec 18 (House Clerk index). The Senate site was not checked.",
+      "when": "Dec 18 to 20, 2026",
+      "why_it_matters": "No new Congress buys to add over the weekend.",
+      "source": {
+        "title": "House Clerk: 2026 financial disclosure index (no periodic transaction reports filed Dec 18)",
+        "url": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+      }
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-21",
+      "event": "S&P rebalance in effect at the open. Chicago Fed national activity index 8:30am ET (prior -0.06). 3 and 6 month bill auctions 11:30am ET (TradingView).",
+      "why_it_matters": "SPY rally day 4, the first day a follow through day can count: a close up 1.2% or more on volume over Friday's 106.8M shares."
+    },
+    {
+      "date": "2026-12-22",
+      "event": "Paychex fiscal Q2 earnings before the open (FMP). Conference Board consumer confidence 10am ET, forecast 101.9 vs 103.3. 20 year bond and 5 year TIPS auctions 1pm ET. API crude stocks 4:30pm ET (TradingView).",
+      "why_it_matters": "Weak demand at the 20 year auction would push long yields up, with the 10 year already near 4.99%."
+    },
+    {
+      "date": "2026-12-23",
+      "event": "8:30am ET: November PCE prices (forecast +0.1% m/m, 3.7% y/y vs 3.8%; core +0.2% m/m vs +0.3%), personal income (+0.3% vs +0.7%) and spending (+0.3%), Q3 GDP final (4.3%), durable goods (-0.5% vs +0.2%), jobless claims (190K vs 181K). 10am new home sales (650K vs 701K). 10:30am EIA crude stocks. 2pm Baker Hughes rig count (TradingView).",
+      "why_it_matters": "The data of the week. Core PCE at +0.3% or more would back more Fed hikes; higher oil makes a hot number more likely."
+    },
+    {
+      "date": "2026-12-24",
+      "event": "US stocks close early at 1pm ET, eligible options at 1:15pm ET (NYSE). 4 week bill auction 11:30am ET (TradingView).",
+      "why_it_matters": "Thin half day. Light volume moves say little about demand."
+    },
+    {
+      "date": "2026-12-25",
+      "event": "US markets closed for Christmas (NYSE).",
+      "why_it_matters": "Four trading days this week."
+    }
+  ],
+  "inbox": {
+    "scanned": 23,
+    "kept": 3,
+    "items": [
+      {
+        "priority": "watch",
+        "source": "Wall Street Week Ahead (Dec 20)",
+        "tickers": [
+          "HLT"
+        ],
+        "impact": "neutral",
+        "what": "A four day week. Core PCE for November is due Wednesday, with economists looking for 3.2% over a year. The Nasdaq 100 changes Monday: Hilton, GM, Kimberly-Clark, Medline and Anthropic join; CoreWeave, DexCom and Microchip are among those leaving. Markets close early Thursday and are shut Friday.",
+        "action": "Do: nothing new. HLT is on the Get ready list; index buying can lift it Monday, but it counts only on a close over 351.55 with the volume rule, once the gate opens."
+      },
+      {
+        "priority": "watch",
+        "source": "Traders & Quants Sunday look ahead (Dec 20)",
+        "tickers": [],
+        "impact": "bearish",
+        "what": "Markets price a January Fed hike at about 84% going into Wednesday's PCE report. Builders, payrolls and the Nasdaq 100 reshuffle fill the short week.",
+        "action": "Do: nothing. A hot PCE number would make that hike more certain. That is a reason to wait for the follow through day, not to front run it."
+      },
+      {
+        "priority": "watch",
+        "source": "Markets Digest week ahead (Dec 20)",
+        "tickers": [
+          "MO"
+        ],
+        "impact": "neutral",
+        "what": "The note says Altria faces a Christmas Eve deadline on Imperial and lenders are haggling over a $17 billion AI chip loan.",
+        "action": "Do: nothing. Not verified here; watch for the headlines."
+      }
+    ],
+    "skipped": "Skipped a Seeking Alpha portfolio digest, IBD and Trade Ideas sales offers, stock promotions and opinion pieces. The IBD Market Prep note repeated Saturday's message about the market's best three days since April 2025."
+  },
+  "cycle": {
+    "quadrant": "Inflation high, growth slowing",
+    "quadrant_why": "November PCE is expected at 3.7% a year and core at +0.2% a month (TradingView calendar), and oil rose about 6% last week (Seeking Alpha). Growth is slowing but not falling: Q3 GDP final is expected at 4.3% and claims near 190K (TradingView).",
+    "short_term_debt_cycle": "Late and tightening. The Fed hiked to 4% to 4.25% on Dec 9 (Benzinga), and the White House again pushed to remove Fed governor Lisa Cook (Stocktwits).",
+    "long_term_debt_cycle": "Late. The 10 year sits near 4.99% (TradingView).",
+    "big_cycle": "Technology and external order meet in chip exports: Nvidia is policing its own buyers and the US blacklisted 47 more entities, 10 of them in Taiwan (CNBC via Binance News; Reuters).",
+    "tailwinds": [
+      "QQQ follow through day still holding (dashboard)",
+      "Crypto bounced over the weekend, Bitcoin near $47,000 (Binance News)",
+      "Berkshire putting $308M to work in Delta (SEC)"
+    ],
+    "headwinds": [
+      "Brent up 6.2% on the week to $90.02 (Seeking Alpha)",
+      "Chip export checks may delay GPU shipments (CNBC via Binance News)",
+      "Bitcoin ETFs lost about $902M last week (TradingView)",
+      "SPY still under its 50 day with 7 distribution days (dashboard)"
+    ],
+    "history": [
+      {
+        "when": "1973 to 1974",
+        "what": "The Arab oil embargo quadrupled oil prices while inflation was already high. The Fed kept policy tight, the economy fell into recession and stocks fell hard.",
+        "lesson": "An oil shock on top of sticky inflation keeps central banks from rescuing stocks.",
+        "source": {
+          "title": "Federal Reserve History: Oil Shock of 1973 to 74",
+          "url": "https://www.federalreservehistory.org/essays/oil-shock-of-1973-74"
+        }
+      }
+    ],
+    "differences": "Oil today is near $90, not quadrupling, and the US now exports oil. The shock is smaller, but it lands while the Fed is already hiking.",
+    "for_you": "Swings: cash while the gate is red; Monday is the first follow through chance. Puts: none now. Long term: MA and APH first pieces stand; BLK waits for a close over its 50 day near 1143; DAL is watch only.",
+    "principle": {
+      "text": "Follow the money, but let your rules decide.",
+      "applied": "Berkshire's $308M Delta buy is a strong vote, but DAL fails two quality checks, so it goes on the watch list, not the buy list."
+    }
+  },
+  "actions": {
+    "swing": "Gate red: no new swings. No trading since Friday, so the levels are the same as Saturday. CHTR, TLN, PCOR and PAR triggered Friday and are blocked by the gate; SGRY is a $25 cash buyout target, not a setup. Get ready for Monday: PSA 324.48, STE 249.05 and BDX 208.44 (Pullback to support), AHR 63.40 (Base breakout) and MSCI 636.76 (Pullback to support). OMC dropped off the list after Friday's refresh. INSM stays off: it is pinned to Sanofi's $175 buyout price.",
+    "options": "No new puts while the gate is red. When it opens, an expiry around Jan 22 to 29 clears earnings for CME (272 strike), ABBV (239), ADI (365), SO (89) and XYZ (72).",
+    "long_term": "Saturday's brief reviewed the full long term list. Nothing has traded since. MA and APH hold their buy points; BLK waits for a close over its 50 day near 1143. Berkshire's Delta buy puts DAL in focus, but it passes only 3 of 5 quality checks, so it is not a buy here on that news alone."
+  },
+  "sources": [
+    {
+      "title": "Massive: SPY, DAL, IESC and TEAM daily bars and SPY dividend record, Dec 2026",
+      "url": "https://massive.com/"
+    },
+    {
+      "title": "Alpha Vantage: SPY dividend history (ex date 2026-12-18, $2.336525)",
+      "url": "https://www.alphavantage.co/"
+    },
+    {
+      "title": "SEC Form 4: Berkshire Hathaway in Delta Air Lines, filed Dec 18, 2026 8:54pm ET",
+      "url": "https://www.sec.gov/Archives/edgar/data/27904/000119312526503585/"
+    },
+    {
+      "title": "TradingView: Delta Air Lines 10% owner purchased shares worth over $308M (Dec 18, 2026)",
+      "url": "https://www.tradingview.com/news/tradingview:1b667a47bb529:0-delta-air-lines-10-owner-purchased-shares-worth-over-308m/"
+    },
+    {
+      "title": "Reuters: Berkshire Hathaway buys about 3.82 million Delta shares Dec 16 to 18 (Dec 19, 2026)",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47U05L:0-berkshire-hathaway-buys-about-3-82-million-delta-air-lines-shares-between-dec-16-18-at-prices-ranging-79-4-81-97-share-sec-filing/"
+    },
+    {
+      "title": "SEC Form 4: Atlassian CEO Michael Cannon-Brookes, filed Dec 18, 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000058/"
+    },
+    {
+      "title": "SEC Form 4: IES Holdings director John Fouts, filed Dec 18, 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048268/000203945426000009/"
+    },
+    {
+      "title": "OpenInsider: insider purchases filed Dec 18, 2026",
+      "url": "http://openinsider.com/latest-insider-purchases"
+    },
+    {
+      "title": "House Clerk: 2026 financial disclosure index (no periodic transaction reports filed Dec 18)",
+      "url": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+    },
+    {
+      "title": "Binance News: Nvidia tightens cloud vetting, some chip shipments face delays, citing CNBC (Dec 19, 2026)",
+      "url": "https://www.tradingview.com/news/binance_news:d79e25cca094b:0-nvidia-reports-tightening-cloud-vetting-some-chip-shipments-face-delays/"
+    },
+    {
+      "title": "Reuters: Taiwan to investigate companies named in new US tech blacklist (Dec 19, 2026)",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47U00G:0-taiwan-to-investigate-companies-named-in-new-us-tech-blacklist/"
+    },
+    {
+      "title": "Benzinga: Trump says top officials settle dispute over Nvidia China chip exports (Dec 19, 2026)",
+      "url": "https://www.tradingview.com/news/benzinga:c6d2ff638094b:0-trump-says-top-officials-settle-dispute-over-nvidia-china-chip-exports-after-public-blame-game/"
+    },
+    {
+      "title": "TradingView key facts: Nvidia payment extensions, BofA leaves it off 2027 top picks (Dec 20, 2026)",
+      "url": "https://www.tradingview.com/news/tradingview:8a9b2412d5a1d:0-key-facts-nvidia-sales-up-103-huang-cites-40-billion-lost-lutnick-bessent-rift-ends/"
+    },
+    {
+      "title": "Seeking Alpha: Oil prices mixed Friday after ending week higher on Middle East attacks (Dec 18, 2026)",
+      "url": "https://www.tradingview.com/news/seekingalpha:f23e0e6a3094b:0-oil-prices-mixed-friday-after-ending-week-higher-on-middle-east-attacks/"
+    },
+    {
+      "title": "Invezz: Brent crude climbs as Iran escalates ship attacks (Dec 20, 2026)",
+      "url": "https://www.tradingview.com/news/invezz:e519112ee094b:0-brent-crude-climbs-as-iran-escalates-ship-attacks-but-a-crash-is-still-possible/"
+    },
+    {
+      "title": "Binance News: Altcoins lead a short squeeze rebound as Bitcoin consolidates near $47,000 (Dec 19, 2026)",
+      "url": "https://www.tradingview.com/news/binance_news:2a91fb890094b:0-altcoins-lead-a-short-squeeze-rebound-as-bitcoin-consolidates-near-47-000/"
+    },
+    {
+      "title": "TradingView key facts: Bitcoin ETFs drew $12.6M; weekly outflows hit $902M (Dec 20, 2026)",
+      "url": "https://www.tradingview.com/news/tradingview:2c97f9d88bae1:0-key-facts-bitcoin-etfs-drew-12-6m-weekly-outflows-hit-902m-morgan-stanley-added-57-btc/"
+    },
+    {
+      "title": "Stocktwits: Trump says Fed's Lisa Cook shouldn't be in that position as White House renews bid to fire her (Dec 19, 2026)",
+      "url": "https://www.tradingview.com/news/stocktwits:c8e189e2f094b:0-trump-says-fed-s-lisa-cook-shouldn-t-be-in-that-position-as-white-house-renews-bid-to-fire-her-report/"
+    },
+    {
+      "title": "NYSE: Holidays and trading hours (early 1pm close Dec 24, 2026; closed Dec 25)",
+      "url": "https://www.nyse.com/markets/hours-calendars"
+    },
+    {
+      "title": "TradingView economic calendar, week of Dec 21, 2026",
+      "url": "https://www.tradingview.com/economic-calendar/"
+    },
+    {
+      "title": "FMP: Paychex set to announce fiscal second quarter earnings",
+      "url": "https://site.financialmodelingprep.com/market-news/paychex-set-to-announce-fiscal-second-quarter-earnings"
+    },
+    {
+      "title": "Reuters: Inflation data headlines holiday shortened week as investors hope for Santa rally",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47T14E:0-inflation-data-headlines-holiday-shortened-week-as-investors-hope-for-santa-rally/"
+    },
+    {
+      "title": "TradingView: index closes Fri Dec 18, 2026",
+      "url": "https://www.tradingview.com/"
+    },
+    {
+      "title": "Federal Reserve History: Oil Shock of 1973 to 74",
+      "url": "https://www.federalreservehistory.org/essays/oil-shock-of-1973-74"
+    },
+    {
+      "title": "Money Trail dashboard: site/data/actions.json and longterm.json, Dec 18 close",
+      "url": "https://github.com/sandiejotrina/stock-scanner"
+    },
+    {
+      "title": "Massive: SPY, DAL, IESC and TEAM daily bars and SPY dividend record, Dec 2026",
+      "url": "https://massive.com/"
+    },
+    {
+      "title": "Alpha Vantage: SPY dividend history (ex date 2026-12-18, $2.336525)",
+      "url": "https://www.alphavantage.co/"
+    }
+  ],
+  "alerts_fired": []
+}

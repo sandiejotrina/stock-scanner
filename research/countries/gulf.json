@@ -1,16 +1,16 @@
 {
  "id": "gulf",
  "country": "Gulf (Saudi Arabia, UAE, Qatar, Iran risk)",
- "updated": "2026-12-16",
- "summary": "The US war on Iran is in its eighth month. On Nov 12 the Houthis claimed drone strikes on an Aramco site in Riyadh, the Yanbu refinery and an East West pipeline pumping station; the Saudi led coalition said it downed two drones and no damage was confirmed (House of Saud; The New Arab). Iran's military said four tankers caught fire in the Strait of Hormuz the same day, and Trump said the US does not need a deal with Iran. Brent settled up 3.3% at $95.82 (Reuters). On Nov 13 it held just under $96 after the IEA said supply now exceeds demand for the first time since the war began (Invezz). Earlier in the week Brent briefly traded under $90 on deal hopes. New on Nov 26 and 27: Kuwait's army said two Italian nationals were killed in alleged Iranian attacks, which Tehran denied, and Israel said it was ready to strike Iran again even without the US. Brent touched about $98 Friday, then settled 1.2% lower at $95.44, still up about 3% on the week (Reuters). Three sources told Reuters that OPEC+ has agreed in principle to keep first quarter 2027 output targets unchanged at its Sunday Nov 29 meeting, and Iraq says it is asking for a higher quota. New on Dec 10 and 11: Israel's parliament approved Gadi Eisenkot's minority government, ending Netanyahu's tenure, and the US House voted 213 to 208 for a resolution to stop the Iran war unless Congress authorizes it. Brent fell 5.97% to $84.80 and WTI 5.79% to $77.17 on Dec 11, the first Brent price under $85 since August. Hormuz clearances averaged 8.96 million barrels a day in the week to Dec 9, about 52% of prewar levels (The National, citing Kpler).",
+ "updated": "2026-12-21",
+ "summary": "The US war on Iran is in its eighth month. On Nov 12 the Houthis claimed drone strikes on an Aramco site in Riyadh, the Yanbu refinery and an East West pipeline pumping station; the Saudi led coalition said it downed two drones and no damage was confirmed (House of Saud; The New Arab). Iran's military said four tankers caught fire in the Strait of Hormuz the same day, and Trump said the US does not need a deal with Iran. Brent settled up 3.3% at $95.82 (Reuters). On Nov 13 it held just under $96 after the IEA said supply now exceeds demand for the first time since the war began (Invezz). Earlier in the week Brent briefly traded under $90 on deal hopes. New on Nov 26 and 27: Kuwait's army said two Italian nationals were killed in alleged Iranian attacks, which Tehran denied, and Israel said it was ready to strike Iran again even without the US. Brent touched about $98 Friday, then settled 1.2% lower at $95.44, still up about 3% on the week (Reuters). Three sources told Reuters that OPEC+ has agreed in principle to keep first quarter 2027 output targets unchanged at its Sunday Nov 29 meeting, and Iraq says it is asking for a higher quota. New on Dec 10 and 11: Israel's parliament approved Gadi Eisenkot's minority government, ending Netanyahu's tenure, and the US House voted 213 to 208 for a resolution to stop the Iran war unless Congress authorizes it. Brent fell 5.97% to $84.80 and WTI 5.79% to $77.17 on Dec 11, the first Brent price under $85 since August. Hormuz clearances averaged 8.96 million barrels a day in the week to Dec 9, about 52% of prewar levels (The National, citing Kpler). New on Dec 17 and 18: Iran reportedly hit at least eight tankers on Dec 17, the most strikes in one day since the war began in February, and on Dec 18 the Houthis claimed attacks on two Saudi oil refineries, two power stations and a gas plant (Seeking Alpha). Brent settled at $90.02 Friday and rose 6.2% on the week; WTI settled at $81.25, up 5.2% (Seeking Alpha). Invezz reports at least 14 ships hit in a week and transit insurance near $6 to $10 million a ship, from about $54,000 before the war; these are not independently confirmed.",
  "for_you": "No oil swings: there are no energy setups on the dashboard. No puts on energy or airlines while Brent moves $4 a day on headlines. A failed Iran deal brings the oil premium back fast and hurts DAL first; a signed one could push Brent lower again.",
  "proxy": "KSA",
  "watch": [
   {
    "name": "Brent crude",
-   "value": "$83.17",
-   "as_of": "2026-12-15 settle (TradingView prior close)",
-   "why": "Fell under $84 on Dec 15, then traded at $85.51, up 2.8%, at about 8:54am ET Dec 16 on Gulf attacks and an API stock draw (TradingView, 10 minute delay; Dow Jones). Down about 10% for the month (Dow Jones)."
+   "value": "$90.02",
+   "as_of": "2026-12-18 settle",
+   "why": "Up 0.4% Friday and 6.2% on the week after Iran hit tankers and the Houthis claimed strikes on Saudi refineries (Seeking Alpha). Low this month $82.57 (Invezz)."
   },
   {
    "name": "Hormuz ship transits",
@@ -826,6 +826,40 @@
    "bullish": [],
    "bearish": [],
    "for_you": "No action. Oil still trades near a four month low, so the market sees risk, not an outage. A confirmed hit on Saudi or UAE export routes would change that. No new trades while the gate is red."
+  },
+  {
+   "date": "2026-12-18",
+   "what": "Iran reportedly hit at least eight oil tankers on Dec 17, the most strikes in a single day since the war began in February, and on Dec 18 Yemen's Houthis claimed attacks on two Saudi oil refineries, two power stations and a natural gas plant (Seeking Alpha). No damage figures were given. Brent for February settled up 0.4% at $90.02 Friday and 6.2% higher on the week; WTI for January fell 0.3% to $81.25, up 5.2% on the week; XLE rose 2.1% on the week (Seeking Alpha). A Sunday Invezz report says at least 14 ships were hit in the past week, attacks are aimed at the Fujairah transfer area, and transit insurance rose to $6 to $10 million a ship from about $54,000 before the war (not independently confirmed).",
+   "tickers": [
+    "XLE",
+    "DAL",
+    "FRO",
+    "STNG"
+   ],
+   "bullish": [
+    "XLE"
+   ],
+   "bearish": [
+    "DAL"
+   ],
+   "for_you": "The oil premium is back: Brent is about $7.45 over this month's $82.57 low (Invezz). Hits on Saudi refineries are only claimed so far; Saudi confirmation of damage is what would matter. Airlines pay for it first. No new trades while the gate is red."
+  },
+  {
+   "date": "2026-12-21",
+   "what": "Over the weekend Iran's Revolutionary Guards said two more tankers hit naval mines and caught fire in the eastern Strait of Hormuz on Saturday; ISNA put the tankers hit since Saturday morning at four, none named. The Houthis said Jeddah and all Saudi Red Sea ports are now targets, after a Saudi led coalition strike on Yemen's Ras Isa port, and told shippers to leave those ports; they also claimed strikes on three targets in Saudi Arabia's Jazan region, including a power station (Investing.com via Hellenic Shipping News). The National reported a Filipino worker killed at Jazan port. Early Monday WTI rose 0.5% to $81.12 and Brent held near $90 (Bloomberg via Swissinfo).",
+   "tickers": [
+    "XLE",
+    "FRO",
+    "STNG",
+    "DAL"
+   ],
+   "bullish": [
+    "XLE"
+   ],
+   "bearish": [
+    "DAL"
+   ],
+   "for_you": "The new risk is to the Red Sea: Saudi Arabia ships crude from Yanbu on the Red Sea to avoid Hormuz, so a threat to its Red Sea ports is a threat to the bypass. So far it is a threat, not damage. No new trades while the gate is red."
   }
  ],
  "sources": [
@@ -1124,6 +1158,26 @@
   {
    "title": "Al Jazeera: Iran war live, vessels hit in Hormuz; Houthi missile downed near Riyadh (Dec 15, 2026)",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks"
+  },
+  {
+   "title": "Seeking Alpha: Oil prices mixed Friday after ending week higher on Middle East attacks (Dec 18, 2026)",
+   "url": "https://www.tradingview.com/news/seekingalpha:f23e0e6a3094b:0-oil-prices-mixed-friday-after-ending-week-higher-on-middle-east-attacks/"
+  },
+  {
+   "title": "Invezz: Brent crude climbs as Iran escalates ship attacks (Dec 20, 2026)",
+   "url": "https://www.tradingview.com/news/invezz:e519112ee094b:0-brent-crude-climbs-as-iran-escalates-ship-attacks-but-a-crash-is-still-possible/"
+  },
+  {
+   "title": "Hellenic Shipping News (Investing.com): Iran says two more tankers hit Hormuz mines; Houthis threaten Saudi Red Sea ports (Dec 21, 2026)",
+   "url": "https://www.hellenicshippingnews.com/iran-says-two-more-tankers-hit-hormuz-mines-houthis-threaten-saudi-red-sea-ports/"
+  },
+  {
+   "title": "The National: Filipino worker killed and two others injured in Houthi attack on Saudi port of Jazan (Dec 21, 2026)",
+   "url": "https://www.thenationalnews.com/news/mena/2026/12/21/filipino-worker-killed-and-two-others-injured-in-houthi-attack-on-saudi-port-of-jazan/"
+  },
+  {
+   "title": "Bloomberg via Swissinfo: Asian stocks gain after US rally, oil advances (Dec 21, 2026)",
+   "url": "https://www.swissinfo.ch/eng/asian-stocks-gain-after-us-rally,-oil-advances:-markets-wrap/92575480"
   }
  ]
 }

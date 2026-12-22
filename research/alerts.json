@@ -60,18 +60,6 @@
     "set": "2026-12-07"
   },
   {
-    "ticker": "OMC",
-    "level": 86.38,
-    "kind": "trigger",
-    "set": "2026-12-19"
-  },
-  {
-    "ticker": "OMC",
-    "level": 81.4,
-    "kind": "void",
-    "set": "2026-12-19"
-  },
-  {
     "ticker": "PSA",
     "level": 324.48,
     "kind": "trigger",

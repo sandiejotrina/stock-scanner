@@ -1,7 +1,7 @@
 {
  "id": "ai-compute",
  "name": "AI compute: NVIDIA's supply chain",
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "thesis": "NVIDIA is still growing faster than its suppliers can add capacity: Q2 FY27 revenue was $96.2B (+106% y/y) with a $108B Q3 guide, and the Big 4 hyperscalers plan roughly $725B+ of 2026 capex with 2027 modeled above $1T. The money that flows through NVIDIA is now being captured by whoever owns the scarcest input, which in late 2026 is HBM and DRAM, CoWoS and substrates (ABF film, T-glass), lasers and fiber, and above all electric power (gas turbines, transformers, switchgear). The best risk/reward picks and shovels are chokepoint suppliers with pricing power and multiyear contracts (SK hynix, Micron, TSMC, ASML, Advantest, Amphenol, Credo, Lumentum, Corning, GE Vernova, Vertiv) rather than thin-margin assemblers. The Rubin transition (100% liquid cooled, HBM4, M9 boards, 1.6T optics) and Kyber (600 kW racks on 800V DC) raise content per rack for cooling, power, optics and boards, but Rubin's mainstream ramp may slip into 2027 on HBM. The main threats are a capex pause, custom ASICs (TPU, Trainium) taking share, and Taiwan concentration.",
  "anchor": {
   "ticker": "NVDA",
@@ -692,6 +692,15 @@
      "chokepoint": false,
      "us_tradable": true,
      "note": ""
+    },
+    {
+     "ticker": "TT",
+     "name": "Trane Technologies",
+     "role": "Chillers, controls and liquid cooling (LiquidStack, bought March 2026); agreed Dec 21, 2026 to buy Baltimore Aircoil, a maker of heat rejection gear that serves hyperscalers and data center operators",
+     "exposure": "partial",
+     "chokepoint": false,
+     "us_tradable": true,
+     "note": "$6.75 billion deal, $6.23 billion net of tax benefits, 16.3x BAC's fiscal 2027 estimated adjusted EBITDA; close expected late Q2 2027 (Trane 8-K)."
     }
    ]
   },
@@ -1653,6 +1662,34 @@
   {
    "title": "Wells Fargo downgrades Micron to Equal-Weight, target $860 (TradingView, Dec 17, 2026)",
    "url": "https://www.tradingview.com/news/tradingview:484f26e415abe:0-wells-fargo-downgrades-micron-technology-to-equal-weight-from-overweight-lowers-price-target-to-860/"
+  },
+  {
+   "title": "Binance News: Nvidia tightens cloud vetting, some chip shipments face delays, citing CNBC (Dec 19, 2026)",
+   "url": "https://www.tradingview.com/news/binance_news:d79e25cca094b:0-nvidia-reports-tightening-cloud-vetting-some-chip-shipments-face-delays/"
+  },
+  {
+   "title": "Reuters: Taiwan to investigate companies named in new US tech blacklist (Dec 19, 2026)",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47U00G:0-taiwan-to-investigate-companies-named-in-new-us-tech-blacklist/"
+  },
+  {
+   "title": "Benzinga: Trump says top officials settle dispute over Nvidia China chip exports (Dec 19, 2026)",
+   "url": "https://www.tradingview.com/news/benzinga:c6d2ff638094b:0-trump-says-top-officials-settle-dispute-over-nvidia-china-chip-exports-after-public-blame-game/"
+  },
+  {
+   "title": "CNBC: Senate approves AI chip export control bills amid Nvidia scandal, sends to House (Dec 20, 2026)",
+   "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+  },
+  {
+   "title": "Stock Analysis: House lines up fast track votes on five chip export control bills (Dec 20, 2026)",
+   "url": "https://stockanalysis.com/news/house-votes-five-chip-export-bills/"
+  },
+  {
+   "title": "MarketScreener: ASML shares dip as US Match Act moves closer to passage (Dec 21, 2026)",
+   "url": "https://www.marketscreener.com/news/asml-shares-dip-as-us-match-act-moves-closer-to-passage-ce7850d2d08cf221"
+  },
+  {
+   "title": "Trane Technologies 8-K: Trane to acquire Baltimore Aircoil Company (Dec 21, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001466258/000162828026080525/tttoacquirebacpressrelease.htm"
   }
  ],
  "changes": [
@@ -2756,6 +2793,54 @@
     "SNDK"
    ],
    "for_you": "Two days of selling after a big beat says memory good news is priced in for now. No chip trade under a red gate. A new Nasdaq 100 member means index funds must buy it and trim the others a little; Friday's volume was distorted by that and by quad witching."
+  },
+  {
+   "date": "2026-12-19",
+   "what": "Nvidia now requires AI cloud providers (neoclouds) to vet the end users of their computing capacity, keep monitoring them and report suspected export control breaches. Two people told CNBC this will delay some chip shipments, and one source said buying a small cluster of server racks now takes up to 12 months instead of about 8 (CNBC via Binance News). The Commerce Department added 47 entities to its entity list in a Federal Register notice on Friday Dec 18, including 10 Taiwanese companies and three Chinese firms, over diversion concerns; Taiwan's economy ministry said Saturday it will investigate the Taiwanese firms (Reuters). Trump said Friday that Lutnick and Bessent had settled their dispute over Nvidia China chip exports (Benzinga).",
+   "tickers": [
+    "NVDA",
+    "CRWV",
+    "TSM"
+   ],
+   "bullish": [],
+   "bearish": [
+    "NVDA",
+    "CRWV"
+   ],
+   "for_you": "No AI chip trade while the gate is red. Slower GPU deliveries hurt the neoclouds first, because their revenue starts only when racks go live. This is the second warning in a week after Micron's 2027 caution; watch for any company that confirms a delivery delay."
+  },
+  {
+   "date": "2026-12-21",
+   "what": "The Senate passed a chip export package by unanimous consent early Sunday Dec 20: the AI OVERWATCH Act (licenses for advanced AI chips to China and other countries of concern, the most powerful denied), the Chip Security Act (exported data center chips must carry a location check within a year) and the MATCH Act (allies must match US limits on key chipmaking tools, including DUV immersion lithography, or US rules apply to tools made there) (CNBC; Stock Analysis). The House plans fast track votes on five chip bills Monday, which need a two thirds majority (Semafor via Stock Analysis). ASML was about 0.3% lower in Amsterdam Monday morning (MarketScreener). Separately, CoreWeave leaves the Nasdaq 100 at today's open (Nasdaq).",
+   "tickers": [
+    "NVDA",
+    "ASML",
+    "AMAT",
+    "LRCX",
+    "KLAC",
+    "CRWV"
+   ],
+   "bullish": [],
+   "bearish": [
+    "ASML",
+    "NVDA"
+   ],
+   "for_you": "This turns last week's rules into law if the House agrees. MATCH hits ASML and Tokyo Electron most, since US toolmakers already live under these limits. Nvidia's China hopes shrink, not its current guide. No chip trades while the gate is red."
+  },
+  {
+   "date": "2026-12-21",
+   "what": "Trane Technologies agreed Monday to buy Baltimore Aircoil from Amsted Industries for $6.75 billion ($6.23 billion net of tax benefits), about 16.3 times BAC's fiscal 2027 estimated adjusted EBITDA, paid with cash and debt. BAC makes heat rejection gear (cooling towers and related systems) for hyperscalers, data centers and industry. Close is expected late in Q2 2027 (Trane 8-K).",
+   "tickers": [
+    "TT",
+    "VRT",
+    "MOD",
+    "NVT"
+   ],
+   "bullish": [
+    "TT"
+   ],
+   "bearish": [],
+   "for_you": "Big buyers are still paying up for cooling capacity: the heat has to leave the building, and few firms make the gear at scale. Not a trade today. The price paid is a yardstick for Vertiv and Modine."
   }
  ]
 }
