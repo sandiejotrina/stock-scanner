@@ -1,0 +1,567 @@
+{
+  "date": "2026-12-23",
+  "headline": "Inflation stayed sticky in November and the chip fight is turning into a rare earth fight, so the gate stays red and SPY still has no follow through day.",
+  "gate": {
+    "color": "red",
+    "text": "Correction. No new swings and no new puts. Long term buys only in small pieces at buy points.",
+    "agree": "yes, red. SPY fell 0.38% Tuesday to 728.70 on 42.7M shares, less than Monday's 50.0M, so rally day 5 was no follow through day, and not a distribution day either. It is still under its 50 day (738.74). QQQ fell 1.30% to 669.19 and closed back under its 50 day; its Dec 16 follow through day still holds while it stays above the Nov 20 low (607.39). This morning core PCE rose 0.2% in November, as expected, but its yearly rate rose to 3.4% from 3.3%. Odds of a January hike are 85% and the 10 year is about 5.02%. Today is rally day 6: a follow through day needs SPY up 1.2% or more on more than 42.7M shares. Thursday is a half day."
+  },
+  "trade_cards": [
+    {
+      "ticker": "SPOT",
+      "setup": "Pullback to support",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "Closed 618.72 Tuesday, over Monday's high of 613.72, on 0.61 times its 50 day volume. Light volume again, a weak trigger. The red gate blocks new swings. Stop 561.49. The dashboard still shows Monday's closes: Yahoo sent an empty close for Tuesday and the backfill is off. Levels here use Tuesday's closes from Massive.",
+      "chart_read": "Act today, Pullback to support. Closed 618.72, over Monday's high 613.72 and the 599.81 trigger, still inside the buy range up to 629.80. Volume light at 0.61x. Far above the 561.49 stop. Blocked by the red gate.",
+      "earnings": "2027-02-09",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "RHHBY",
+      "setup": "Pullback to support",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "Closed 58.74 Tuesday, over Monday's high of 58.47, on 0.91 times its 50 day volume. Still just under its 50 day (about 59.07). The red gate blocks new swings. Stop 54.76. The dashboard still shows Monday's closes: Yahoo sent an empty close for Tuesday and the backfill is off. Levels here use Tuesday's closes from Massive.",
+      "chart_read": "Act today, Pullback to support. Closed 58.74, over Monday's high 58.47 and the 57.83 trigger, on 0.91x volume. Still under its 50 day, about 59.07 by Massive closes. Stop 54.76 safe. Blocked by the red gate.",
+      "earnings": "2027-01-28",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "OMC",
+      "setup": "Pullback to support",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "Closed 89.06 Tuesday, over Monday's high of 88.09, on 0.81 times its 50 day volume. New on the list: the pullback rule is met on quiet volume. The red gate blocks new swings. Stop 81.66. The dashboard still shows Monday's closes: Yahoo sent an empty close for Tuesday and the backfill is off. Levels here use Tuesday's closes from Massive.",
+      "chart_read": "Get ready, Pullback to support. Closed 89.06, over the 87.57 trigger and over Monday's high of 88.09, on lighter volume (0.81x). The pullback rule is met. Blocked by the red gate.",
+      "earnings": "",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "TAK",
+      "setup": "Pullback to support",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "Closed 21.56 Tuesday, over Monday's high of 21.27, on 0.7 times its 50 day volume. New on the list: the pullback rule is met on quiet volume. The red gate blocks new swings. Stop 20.36. The dashboard still shows Monday's closes: Yahoo sent an empty close for Tuesday and the backfill is off. Levels here use Tuesday's closes from Massive.",
+      "chart_read": "Get ready, Pullback to support. Closed 21.56, over the 21.25 trigger and Monday's high of 21.27, on 0.70x volume. The pullback rule is met. Blocked by the red gate.",
+      "earnings": "",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "BN",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Take it",
+      "why": "Brookfield closed 41.69 Tuesday. That is 0.06 under its 41.75 buy point, inside the zone, on 1.46 times normal volume. Western Australia is buying back its freight railway from Brookfield. A small first piece only while the gate is red; add more only near the zone bottom (38.86). Stop 36.92. The dashboard still shows Monday's closes: Yahoo sent an empty close for Tuesday and the backfill is off. Levels here use Tuesday's closes from Massive.",
+      "chart_read": "Long term buy point. Closed 41.69, 0.06 under the 41.75 buy point and inside the 38.86 to 42.86 zone. Volume 1.46x on a 0.22% dip, heavier than usual. Stop 36.92 far away.",
+      "earnings": "2027-02-11",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "NDSN",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Take it",
+      "why": "Nordson closed 326.315 Tuesday. That is 0.7% over its 324.01 buy point, on light volume. A small first piece only while the gate is red; add more only near the zone bottom (291.4). Stop 276.83. The dashboard still shows Monday's closes: Yahoo sent an empty close for Tuesday and the backfill is off. Levels here use Tuesday's closes from Massive.",
+      "chart_read": "Long term buy point. Closed 326.32, over the 324.01 buy point and inside the 291.40 to 333.73 zone, on light volume (0.67x). Stop 276.83 far away.",
+      "earnings": "2027-02-17",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "APH",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Take it",
+      "why": "Amphenol closed 77.5 Tuesday. It fell 2.16% on its ex dividend day, part of it the dividend coming out, and is now under its 77.87 buy point but inside its zone. A small first piece only while the gate is red; add more only near the zone bottom (73.75). Stop 70.06. The dashboard still shows Monday's closes: Yahoo sent an empty close for Tuesday and the backfill is off. Levels here use Tuesday's closes from Massive.",
+      "chart_read": "Long term buy point. Fell 2.16% to 77.50 on its ex dividend day, now under the 77.87 buy point but inside the 73.75 to 80.21 zone. Part of the drop is the dividend coming out of the price. Volume 0.69x. Stop 70.06 safe.",
+      "earnings": "2027-01-27",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "BIP",
+      "setup": "Bull flag",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Closed 48.61 Tuesday, over its 47.89 trigger, but on 2.55M shares (1.06 times normal), short of the 3.55M a flag needs. Not confirmed. Stop 44.96. The dashboard still shows Monday's closes: Yahoo sent an empty close for Tuesday and the backfill is off. Levels here use Tuesday's closes from Massive.",
+      "chart_read": "Get ready, Bull flag. Closed 48.61, over the 47.89 trigger, but on 2.55M shares (1.06x), well short of the 3,554,000 needed. Not confirmed: weak, wait. Stop 44.96 safe.",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "DAL",
+      "setup": "Pullback to support",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Closed 82.29 Tuesday, under Monday's high of 82.95, so no trigger. The next trigger is a close over Tuesday's high of 82.59, once the gate opens. Stop 76.75. Earnings Jan 12. The dashboard still shows Monday's closes: Yahoo sent an empty close for Tuesday and the backfill is off. Levels here use Tuesday's closes from Massive.",
+      "chart_read": "Get ready, Pullback to support. Closed 82.29, under the 82.35 trigger and under Monday's high of 82.95. No trigger. Stop 76.75 safe. Earnings Jan 12 (dashboard).",
+      "earnings": "2027-01-12",
+      "option": "",
+      "sources": []
+    }
+  ],
+  "summary": "SPY fell 0.38% Tuesday on lighter volume, so rally day 5 was no follow through day. Core PCE rose 0.2% in November, as expected, but its yearly rate rose to 3.4% from 3.3%; new home sales then missed badly at 562,000. Futures still price an 85% chance of a January hike. Trump has not signed the chip export bill and says it could start a trade war, while Reuters reports China is weighing a rare earth export ban in reply. SPOT, RHHBY, OMC and TAK closed over their triggers, but the red gate blocks new swings, and BILL's card is a $63.25 cash buyout, not a setup.",
+  "regime": {
+    "stance": "risk off",
+    "why": "The gate is red: SPY 728.70 is under its 50 day and Tuesday was a down day, not a follow through day (Massive; dashboard). Core PCE at 3.4% a year and 85% odds of a January hike keep rates high, with the 10 year at 5.022% after the data (BEA; CME FedWatch; CNBC). The chip bill and China's rare earth threat add a policy risk that hits the AI trade first (Reuters).",
+    "levels": [
+      {
+        "name": "S&P 500 ETF (SPY) $",
+        "value": 728.7,
+        "change_1w": "+5.8% from 688.57 on Dec 15; -0.38% Tuesday on 42.7M shares vs 50.0M Monday (Massive)",
+        "as_of": "2026-12-22 close"
+      },
+      {
+        "name": "Nasdaq 100 ETF (QQQ) $",
+        "value": 669.19,
+        "change_1w": "+6.8% from 626.53 on Dec 15; -1.30% Tuesday on 38.0M shares vs 43.6M Monday (Massive)",
+        "as_of": "2026-12-22 close"
+      },
+      {
+        "name": "Russell 2000 ETF (IWM) $",
+        "value": 265.58,
+        "change_1w": "+3.5% from 256.57 on Dec 15; -0.75% Tuesday on 15.8M shares vs 23.7M Monday (Massive)",
+        "as_of": "2026-12-22 close"
+      },
+      {
+        "name": "S&P 500",
+        "value": 7318.07,
+        "change_1w": "-0.42% Tuesday (Barchart)",
+        "as_of": "2026-12-22 close"
+      },
+      {
+        "name": "Semiconductor ETF (SOXX) $",
+        "value": 140.61,
+        "change_1w": "-4.68% Tuesday (Massive)",
+        "as_of": "2026-12-22 close"
+      },
+      {
+        "name": "Core PCE prices, % from a year ago",
+        "value": 3.4,
+        "change_1w": "Up from 3.3% in October; +0.2% on the month, as expected (BEA; Barchart)",
+        "as_of": "2026-11 (released 2026-12-23)"
+      },
+      {
+        "name": "10 year Treasury yield %",
+        "value": 5.022,
+        "change_1w": "+1.1 basis points from Tuesday's 5.011% close, after the data (CNBC)",
+        "as_of": "2026-12-23 8:55am ET"
+      },
+      {
+        "name": "Odds of a January hike %",
+        "value": 85,
+        "change_1w": "82.7% a day earlier, 80.4% a week earlier (CME FedWatch)",
+        "as_of": "2026-12-23 8:40am ET"
+      },
+      {
+        "name": "S&P 500 futures change %",
+        "value": 0.03,
+        "change_1w": "March contract 7,385.50 (CNBC, delayed)",
+        "as_of": "2026-12-23 8:45am ET"
+      },
+      {
+        "name": "Nasdaq 100 futures change %",
+        "value": -0.22,
+        "change_1w": "March contract 27,753.50 (CNBC, delayed)",
+        "as_of": "2026-12-23 8:45am ET"
+      },
+      {
+        "name": "WTI crude $",
+        "value": 82.06,
+        "change_1w": "-2.7% Wednesday after Trump said there is no immediate plan to attack Iran; up more than 3% Tuesday (CNBC; Barchart)",
+        "as_of": "2026-12-23 8:45am ET"
+      }
+    ]
+  },
+  "signals": [
+    {
+      "title": "Chip bill still unsigned; China weighs a rare earth ban in reply",
+      "is_new": false,
+      "since_yesterday": "New facts: Trump has not signed and said the bill would likely cause a large scale trade war, and Reuters reports China is weighing broad rare earth export curbs, including an outright ban.",
+      "category": "Geopolitics",
+      "what_happened": "Chips sold off Tuesday: SOXX fell 4.68%, KLAC 5.88%, LRCX 5.78%, AMAT 5.60% and ASML 4.16% (Massive). Trump said \"We'll see\" about signing, then told the Wall Street Journal early Wednesday the US should only shield Nvidia's Blackwell and future elite chips and sell China the rest (Reuters). Reuters reported Wednesday that China is weighing broad rare earth export curbs, possibly an outright ban, and may extend controls to foreign chipmaking tools that contain Chinese rare earths. China's pause on its October 2025 rules ends Jan 10 (Reuters). MP rose 13.95% Tuesday on 4.7 times Monday's volume and USAR 7.31% (Massive).",
+      "so_what": "The fight is moving from chips to the materials inside the machines. China made 94% of high performance magnets in 2024 (IEA via Reuters), so a ban would squeeze toolmakers and defense supply chains outside China. Toolmakers are hit from both sides: US limits on China sales and a possible magnet squeeze. US rare earth producers are the obvious winners, but the stocks moved on a threat, not a rule. NVDA and AMD are left out of both lists: a veto would help them, a signed law would hurt. What would make this wrong: a veto, or a truce extension past Jan 10 that suspends the curbs again, as happened in 2025.",
+      "for_you": "No chip swings or puts while the gate is red. Do not chase MP or USAR: a news gap is not a buy point, and neither has a card. Watch for a signature or veto, a MOFCOM notice, and Jan 10.",
+      "beneficiaries": [
+        "MP",
+        "USAR",
+        "UUUU"
+      ],
+      "hurt": [
+        "AMAT",
+        "KLAC",
+        "LRCX",
+        "ASML"
+      ],
+      "timeframe": "weeks",
+      "confidence": "medium",
+      "sources": [
+        {
+          "title": "Reuters: China weighs broader rare earth export curbs in showdown over US chip bill, sources say (Dec 23, 2026)",
+          "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/"
+        },
+        {
+          "title": "Reuters: Trump says 'We'll see' when asked if he will sign AI chips export control bill (Dec 22, 2026, updated Dec 23)",
+          "url": "https://www.reuters.com/world/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-2026-12-22/"
+        },
+        {
+          "title": "Investing.com: Rare earth stocks rally on US chip curbs as China retaliation fears grow (Dec 23, 2026)",
+          "url": "https://www.investing.com/news/stock-market-news/asia-rare-earth-stocks-jump-as-china-retaliation-fears-grow-over-us-chip-curbs-5101952"
+        },
+        {
+          "title": "Massive: daily aggregates, Oct 1 to Dec 22, 2026 (grouped daily bars for Dec 21 and Dec 22)",
+          "url": "https://massive.com/"
+        },
+        {
+          "title": "Barchart: S&P 500 futures gain as oil falls; PCE inflation data in focus (Dec 23, 2026, 6:29am ET)",
+          "url": "https://www.barchart.com/story/news/9409310/u-s-futures-steady-with-pce-inflation-data-in-focus"
+        }
+      ]
+    },
+    {
+      "title": "Core PCE ticks up to 3.4%; hike odds hold at 85% and SPY misses its follow through day",
+      "is_new": true,
+      "category": "Macro",
+      "what_happened": "November PCE prices rose 0.1% on the month and 3.8% on the year; core rose 0.2% and 3.4%, up from 3.3% (BEA). Core matched the 0.2% monthly forecast but beat the 3.3% yearly forecast (Barchart); FinanceFeeds put the forecast range at 3.2% to 3.4%. Q3 GDP stayed at 4.3% (BEA). Jobless claims were 181,000 versus 190,000 expected (Labor Department; Barchart). Durable goods orders fell 1.6% versus -0.7% expected, and fell 0.2% without transportation versus +0.4% expected (Census; Barchart). After the data, futures for a January hike stayed at 85% (CME FedWatch) and the 10 year was 5.022% (CNBC). On Tuesday SPY fell 0.38% on lower volume, so rally day 5 was not a follow through day (Massive).",
+      "so_what": "Inflation is not falling and jobs are firm, so the Fed has no reason to back off a January hike. Factory orders and housing are the soft spots: new home sales fell to a 562,000 annual rate at 10am, far under the 655,000 expected and down from 701,000 (Investing.com). For the market, the bar for a follow through day is now a strong up close on higher volume on Wednesday or Monday; Thursday's half day should not count. QQQ closed back under its 50 day, so the Nasdaq leadership that carried the rally is gone for now.",
+      "for_you": "No new swings or puts: the gate stays red. Triggers that fired Tuesday are logged but blocked. If SPY closes up 1.2% or more on more than 42.7M shares Wednesday, that is a follow through day; check the gate before acting.",
+      "beneficiaries": [],
+      "hurt": [],
+      "timeframe": "weeks",
+      "confidence": "high",
+      "sources": [
+        {
+          "title": "BEA: Personal Income and Outlays, November 2026 (Dec 23, 2026, 8:30am ET)",
+          "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+        },
+        {
+          "title": "BEA: GDP (third estimate), industries, corporate profits, Q3 2026 (Dec 23, 2026, 8:30am ET)",
+          "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
+        },
+        {
+          "title": "US Labor Department: Unemployment insurance weekly claims (Dec 23, 2026, 8:30am ET)",
+          "url": "https://www.dol.gov/ui/data.pdf"
+        },
+        {
+          "title": "Census Bureau: Advance report on durable goods, November 2026 (Dec 23, 2026, 8:30am ET)",
+          "url": "https://www.census.gov/manufacturing/m3/adv/current/index.html"
+        },
+        {
+          "title": "Barchart: S&P 500 futures gain as oil falls; PCE inflation data in focus (Dec 23, 2026, 6:29am ET)",
+          "url": "https://www.barchart.com/story/news/9409310/u-s-futures-steady-with-pce-inflation-data-in-focus"
+        },
+        {
+          "title": "FinanceFeeds: Dow Jones today, core PCE rises to 3.4% before Christmas (Dec 23, 2026)",
+          "url": "https://financefeeds.com/dow-jones-today-gdp-pce-before-christmas/"
+        },
+        {
+          "title": "CME FedWatch: Jan 27, 2027 meeting probabilities (data as of Dec 23, 2026, 8:40am ET)",
+          "url": "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html"
+        },
+        {
+          "title": "CNBC quotes: S&P 500 and Nasdaq 100 March futures (8:45am ET), US 10 year yield (8:55am ET), WTI February (8:45am ET), Dec 23, 2026",
+          "url": "https://www.cnbc.com/quotes/US10Y"
+        },
+        {
+          "title": "Investing.com: New home sales fall short, signaling potential market slowdown (Dec 23, 2026, 10:00am ET)",
+          "url": "https://www.investing.com/news/economic-indicators/new-home-sales-fall-short-signaling-potential-market-slowdown-93CH-5102543"
+        },
+        {
+          "title": "Massive: daily aggregates, Oct 1 to Dec 22, 2026 (grouped daily bars for Dec 21 and Dec 22)",
+          "url": "https://massive.com/"
+        }
+      ]
+    },
+    {
+      "title": "FDA approves Gilead's CAR-T for late line multiple myeloma",
+      "is_new": true,
+      "category": "Health",
+      "what_happened": "The FDA granted accelerated approval to Gilead and Kite's Zenddmya (anito-cel), a one time BCMA CAR-T infusion for multiple myeloma after at least three prior lines (BioPharma Dive; Fierce Pharma). Analysts put peak sales at $4.6 billion (BioSpace), and TD Cowen expects it to take nearly all of the fourth line market from J&J and Legend's Carvykti (Fierce Pharma). GILD rose 3.76% Tuesday to 161.51 on about 1.7 times Monday's volume (Massive).",
+      "so_what": "A third cell therapy gives Gilead a second growth leg outside HIV. The loser is Legend Biotech, which depends on Carvykti. JNJ is left out of both lists because Carvykti is a small slice of its sales. The approval is accelerated, so the second line iMMagine-3 study has to confirm it. Bottleneck to watch: treatment center capacity and cell manufacturing slots.",
+      "for_you": "No action: GILD has no Act today or Get ready card, and the gate is red. Logged on the healthcare innovation radar.",
+      "beneficiaries": [
+        "GILD"
+      ],
+      "hurt": [
+        "LEGN"
+      ],
+      "timeframe": "months",
+      "confidence": "medium",
+      "sources": [
+        {
+          "title": "BioPharma Dive: Gilead's multiple myeloma cell therapy approved by FDA (Dec 2026)",
+          "url": "https://www.biopharmadive.com/news/fda-approves-gilead-multiple-myeloma-zenddmya-anito-cel/886551/"
+        },
+        {
+          "title": "Fierce Pharma: Gilead's myeloma CAR-T Zenddmya wins FDA nod to rival J&J, Legend's Carvykti (Dec 2026)",
+          "url": "https://www.fiercepharma.com/pharma/gilead-myeloma-car-t-zenddmya-anito-cel-wins-fda-nod-rival-jj-legends-carvykti"
+        },
+        {
+          "title": "BioSpace: Gilead scores CAR T approval for Zenddmya in multiple myeloma (Dec 2026)",
+          "url": "https://www.biospace.com/fda/gilead-scores-unprecedented-car-t-approval-for-zenddmya-in-multiple-myeloma"
+        },
+        {
+          "title": "Massive: daily aggregates, Oct 1 to Dec 22, 2026 (grouped daily bars for Dec 21 and Dec 22)",
+          "url": "https://massive.com/"
+        }
+      ]
+    }
+  ],
+  "smart_money": [
+    {
+      "who": "Atlassian CEO Mike Cannon-Brookes (Form 4)",
+      "what": "Bought about $1.73 million of TEAM on Dec 21 in three lots at $127.53 to $129.78 (13,400 shares). TEAM fell 1.64% Tuesday to 127.43, under his price (Massive).",
+      "when": "Traded Dec 21, filed Dec 22, 2026 (2 days old)",
+      "why_it_matters": "A CEO open market buy is the strongest single insider signal. TEAM is not on any card or theme map, so it changes nothing today; watch it.",
+      "source": {
+        "title": "Quiver Quantitative: latest insider transactions (Form 4), read Dec 23, 2026",
+        "url": "https://www.quiverquant.com/insiders/"
+      }
+    },
+    {
+      "who": "Baker Bros. Advisors (Form 4)",
+      "what": "Bought 1.3 million KOD shares, about $163.8 million, in Kodiak Sciences' $504 million public offering at $126.00 a share. KOD fell 6.04% Tuesday to 110.21, below the offering price (Massive).",
+      "when": "Bought Dec 18, filed Dec 22, 2026",
+      "why_it_matters": "A big biotech fund took about a third of the deal, but this was an offering purchase, not an open market buy, and the stock already trades under it. Retina biotech, not on the list.",
+      "source": {
+        "title": "Kodiak Sciences: closing of $504 million public offering at $126.00 a share (PR Newswire, Dec 2026)",
+        "url": "https://www.prnewswire.com/news-releases/kodiak-sciences-announces-closing-of-504-million-public-offering-of-common-stock-and-full-exercise-of-underwriters-option-to-purchase-additional-shares-302972036.html"
+      }
+    },
+    {
+      "who": "Insiders, other Form 4s",
+      "what": "Tor Olav Troim bought 500,000 BORR at $5.00, about $2.5 million (Dec 21). Two TSMC vice presidents made small buys of TSM on Dec 21 and 22. None touch an Act today, Get ready or chokepoint card.",
+      "when": "Filed Dec 22 to 23, 2026",
+      "why_it_matters": "Small or off list. No cluster buy in a list name.",
+      "source": {
+        "title": "Quiver Quantitative: latest insider transactions (Form 4), read Dec 23, 2026",
+        "url": "https://www.quiverquant.com/insiders/"
+      }
+    },
+    {
+      "who": "Congress (House and Senate)",
+      "what": "No new trade disclosures filed Dec 22 or Dec 23 appear in Quiver's latest list. The newest are Rep. Jared Moskowitz's, filed Dec 21 for trades Nov 6 to 27, mostly $1,001 to $15,000: sales of AMAT, AVGO, AMZN and UNH, buys of PANW, GOOG, KO and others.",
+      "when": "Filed Dec 21, 2026 (trades 26 to 47 days old)",
+      "why_it_matters": "Not a party leader, small amounts, old trades: no edge.",
+      "source": {
+        "title": "Quiver Quantitative: recent congressional trade disclosures, read Dec 23, 2026",
+        "url": "https://www.quiverquant.com/congresstrading/"
+      }
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-23",
+      "event": "10am ET: November new home sales came in at a 562,000 annual rate, far under the 655,000 expected and down from 701,000 in October (Investing.com). EIA weekly oil inventories today (crude expected -0.9 million barrels) (Barchart). SPY rally day 6.",
+      "why_it_matters": "A follow through day needs SPY up 1.2% or more on more than Tuesday's 42.7M shares."
+    },
+    {
+      "date": "2026-12-24",
+      "event": "US stocks close at 1pm ET (FinanceFeeds).",
+      "why_it_matters": "Half day volume should not count as a follow through day or a breakout."
+    },
+    {
+      "date": "2026-12-25",
+      "event": "US markets closed for Christmas (FinanceFeeds).",
+      "why_it_matters": "No trading."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "First full session after Christmas. No major US report found for the day.",
+      "why_it_matters": "The next real chance for a SPY follow through day if Wednesday fails. Watch for a decision on the chip bill and any MOFCOM notice over the holiday."
+    }
+  ],
+  "inbox": {
+    "scanned": 22,
+    "kept": 4,
+    "items": [
+      {
+        "priority": "act",
+        "source": "Wall Street Breakfast (Dec 23)",
+        "tickers": [],
+        "impact": "bearish",
+        "what": "Trump warned that the China chip export bill could spark a trade war. Futures at 7am ET: S&P 500 up 0.2%, Nasdaq flat, crude down 2.8% to $81.92, 10 year yield 5.03%. Rare earth stocks rose on expected Chinese retaliation.",
+        "action": "Do: nothing before PCE. A trade war threat keeps the chip names out of reach while the gate is red."
+      },
+      {
+        "priority": "watch",
+        "source": "Markets Digest (Dec 23)",
+        "tickers": [
+          "BN",
+          "BIP"
+        ],
+        "impact": "neutral",
+        "what": "The note says Western Australia is buying back its freight railway from Brookfield. It gave no price.",
+        "action": "Do: nothing yet. BN is at its buy point and BIP is on Get ready. An asset sale at a good price would support both; check the price when it is reported."
+      },
+      {
+        "priority": "watch",
+        "source": "IBD The Big Picture (Dec 22)",
+        "tickers": [],
+        "impact": "bearish",
+        "what": "Tech stocks slid Tuesday as Washington moved to tighten its grip on chip exports.",
+        "action": "Do: nothing. Traders & Quants added that the average stock barely moved, so the damage was mostly in chips."
+      },
+      {
+        "priority": "watch",
+        "source": "Real Estate Innovator (Dec 22)",
+        "tickers": [
+          "HUT"
+        ],
+        "impact": "bullish",
+        "what": "Hut 8 signed a $7.2 billion AI data center lease with an 18 year term. The note says it shows what land with power already in place is worth.",
+        "action": "Do: nothing. It fits the AI power chokepoint: sites with grid hookups are the scarce input. Watch only."
+      }
+    ],
+    "skipped": "Skipped Seeking Alpha portfolio digests, Simply Wall St watchlist emails, IBD and options book sales offers, stock promotions and opinion pieces. Leftover TrendSpider scan emails were not counted."
+  },
+  "cycle": {
+    "quadrant": "Inflation high, growth steady",
+    "quadrant_why": "Core PCE rose to 3.4% a year in November and headline held at 3.8% (BEA). Growth is holding: Q3 GDP stayed at 4.3% and real spending rose 0.3% in November (BEA), with jobless claims at 181,000 (Labor Department). The soft spots are factory orders, down 1.6% (Census), confidence, down 10.2 points (Barchart), and new home sales, down to a 562,000 rate (Investing.com).",
+    "short_term_debt_cycle": "Late and tightening. Futures price an 85% chance of a quarter point hike on Jan 27 (CME FedWatch), and the 10 year sits near 5.02% (CNBC).",
+    "long_term_debt_cycle": "Late. Rates above 5% raise the cost of rolling the government's debt, though Tuesday's 20 year auction drew strong demand at a 2.80 bid to cover (Barchart).",
+    "big_cycle": "External order and technology: the US is writing chip limits into law and pressing allies, and China is weighing its rare earth lever, which it holds with 91% of refined magnet rare earths (IEA via Reuters).",
+    "tailwinds": [
+      "Q3 GDP held at 4.3% (BEA)",
+      "Jobless claims low at 181,000 (Labor Department)",
+      "Strong demand at the 20 year auction, bid to cover 2.80 (Barchart)",
+      "Oil fell 2.7% Wednesday morning (CNBC)"
+    ],
+    "headwinds": [
+      "Core PCE up to 3.4% a year (BEA)",
+      "85% odds of a January hike (CME FedWatch)",
+      "Chip bill and rare earth threat (Reuters)",
+      "Consumer confidence fell to 92.2 (Barchart)",
+      "Durable goods orders -1.6% (Census)",
+      "New home sales 562,000 vs 655,000 expected (Investing.com)"
+    ],
+    "history": [
+      {
+        "when": "April to October 2025",
+        "what": "China put licences on seven rare earths in April 2025, and exports of yttrium, dysprosium and terbium fell about 50%. In October 2025 it announced much wider rules, then suspended them in a truce with Washington (Reuters).",
+        "lesson": "China uses rare earths as a bargaining chip and has paused curbs once a deal is struck. Producer stocks that spike on a threat can give it back when a truce follows.",
+        "source": {
+          "title": "Reuters: China weighs broader rare earth export curbs in showdown over US chip bill, sources say (Dec 23, 2026)",
+          "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/"
+        }
+      }
+    ],
+    "differences": "In 2025 the trigger was tariffs, which a president can change in a day. This time it is a law Congress passed unanimously, so a quick deal is harder, and China is talking about chip tools, not just magnets.",
+    "for_you": "Swings: cash while the gate is red; SPOT, RHHBY, OMC and TAK met their price rules but are blocked. Puts: none now. Long term: BN, NDSN and APH are still in their zones; small first pieces only, and no adding while the gate is red.",
+    "principle": {
+      "text": "Pain plus reflection equals progress.",
+      "applied": "Four triggers fired and none can be taken. That is the gate doing its job on a day when inflation rose and the index fell. Note which cards hold their levels into a follow through day; those are the ones to act on first."
+    }
+  },
+  "actions": {
+    "swing": "Gate red: no new swings. SPOT and RHHBY stayed over their triggers Tuesday, and OMC and TAK met the pullback rule (a close over Monday's high inside the zone). All four are blocked by the gate. If the gate opens, these are first in line. BIP closed over 47.89 but on 1.06 times normal volume, short of the 1.5 times a flag needs: weak, wait. BILL is dropped: it is a $63.25 cash buyout, so its flag is a deal spread, not a setup.",
+    "options": "No new puts while the gate is red. BN, NDSN and APH buy points are also the natural put strikes once it opens.",
+    "long_term": "Small first pieces only, near the buy point: BN 41.75 (closed 41.69), NDSN 324.01 (closed 326.32), APH 77.87 (closed 77.50 on its ex dividend day, inside its zone). No chasing MA or BLK; wait for a pullback to the buy point."
+  },
+  "sources": [
+    {
+      "title": "Massive: daily aggregates, Oct 1 to Dec 22, 2026 (grouped daily bars for Dec 21 and Dec 22)",
+      "url": "https://massive.com/"
+    },
+    {
+      "title": "Barchart via Nasdaq: Stocks retreat as chipmakers fall on US chip export restrictions (Dec 23, 2026, 8:00am ET)",
+      "url": "https://www.nasdaq.com/articles/stocks-retreat-chipmakers-fall-us-chip-export-restrictions"
+    },
+    {
+      "title": "Barchart: S&P 500 futures gain as oil falls; PCE inflation data in focus (Dec 23, 2026, 6:29am ET)",
+      "url": "https://www.barchart.com/story/news/9409310/u-s-futures-steady-with-pce-inflation-data-in-focus"
+    },
+    {
+      "title": "BEA: Personal Income and Outlays, November 2026 (Dec 23, 2026, 8:30am ET)",
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+    },
+    {
+      "title": "BEA: GDP (third estimate), industries, corporate profits, Q3 2026 (Dec 23, 2026, 8:30am ET)",
+      "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
+    },
+    {
+      "title": "US Labor Department: Unemployment insurance weekly claims (Dec 23, 2026, 8:30am ET)",
+      "url": "https://www.dol.gov/ui/data.pdf"
+    },
+    {
+      "title": "Census Bureau: Advance report on durable goods, November 2026 (Dec 23, 2026, 8:30am ET)",
+      "url": "https://www.census.gov/manufacturing/m3/adv/current/index.html"
+    },
+    {
+      "title": "FinanceFeeds: Dow Jones today, core PCE rises to 3.4% before Christmas (Dec 23, 2026)",
+      "url": "https://financefeeds.com/dow-jones-today-gdp-pce-before-christmas/"
+    },
+    {
+      "title": "FXEmpire: US PCE inflation rises 3.8% as consumer spending picks up in November (Dec 23, 2026)",
+      "url": "https://www.fxempire.com/forecasts/article/us-pce-inflation-rises-3-8-as-consumer-spending-picks-up-in-november-1654685"
+    },
+    {
+      "title": "CME FedWatch: Jan 27, 2027 meeting probabilities (data as of Dec 23, 2026, 8:40am ET)",
+      "url": "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html"
+    },
+    {
+      "title": "CNBC quotes: S&P 500 and Nasdaq 100 March futures (8:45am ET), US 10 year yield (8:55am ET), WTI February (8:45am ET), Dec 23, 2026",
+      "url": "https://www.cnbc.com/quotes/US10Y"
+    },
+    {
+      "title": "Reuters: China weighs broader rare earth export curbs in showdown over US chip bill, sources say (Dec 23, 2026)",
+      "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/"
+    },
+    {
+      "title": "Reuters: Trump says 'We'll see' when asked if he will sign AI chips export control bill (Dec 22, 2026, updated Dec 23)",
+      "url": "https://www.reuters.com/world/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-2026-12-22/"
+    },
+    {
+      "title": "Investing.com: Rare earth stocks rally on US chip curbs as China retaliation fears grow (Dec 23, 2026)",
+      "url": "https://www.investing.com/news/stock-market-news/asia-rare-earth-stocks-jump-as-china-retaliation-fears-grow-over-us-chip-curbs-5101952"
+    },
+    {
+      "title": "BioPharma Dive: Gilead's multiple myeloma cell therapy approved by FDA (Dec 2026)",
+      "url": "https://www.biopharmadive.com/news/fda-approves-gilead-multiple-myeloma-zenddmya-anito-cel/886551/"
+    },
+    {
+      "title": "Fierce Pharma: Gilead's myeloma CAR-T Zenddmya wins FDA nod to rival J&J, Legend's Carvykti (Dec 2026)",
+      "url": "https://www.fiercepharma.com/pharma/gilead-myeloma-car-t-zenddmya-anito-cel-wins-fda-nod-rival-jj-legends-carvykti"
+    },
+    {
+      "title": "BioSpace: Gilead scores CAR T approval for Zenddmya in multiple myeloma (Dec 2026)",
+      "url": "https://www.biospace.com/fda/gilead-scores-unprecedented-car-t-approval-for-zenddmya-in-multiple-myeloma"
+    },
+    {
+      "title": "Quiver Quantitative: latest insider transactions (Form 4), read Dec 23, 2026",
+      "url": "https://www.quiverquant.com/insiders/"
+    },
+    {
+      "title": "Quiver Quantitative: recent congressional trade disclosures, read Dec 23, 2026",
+      "url": "https://www.quiverquant.com/congresstrading/"
+    },
+    {
+      "title": "Kodiak Sciences: closing of $504 million public offering at $126.00 a share (PR Newswire, Dec 2026)",
+      "url": "https://www.prnewswire.com/news-releases/kodiak-sciences-announces-closing-of-504-million-public-offering-of-common-stock-and-full-exercise-of-underwriters-option-to-purchase-additional-shares-302972036.html"
+    },
+    {
+      "title": "TradingView: Weekly recap, BILL agrees to $6 billion buyout at $63.25 a share (Nov 2026)",
+      "url": "https://www.tradingview.com/news/tradingview:0ba588ac51457:0-weekly-recap-bill-agrees-to-6-billion-buyout-and-posts-profit-growth/"
+    },
+    {
+      "title": "KB Home: 2026 fourth quarter and full year results (Dec 22, 2026)",
+      "url": "https://investor.kbhome.com/company-news/news-releases/press-release-details/2026/KB-HOME-REPORTS-2026-FOURTH-QUARTER-AND-FULL-YEAR-RESULTS/default.aspx"
+    },
+    {
+      "title": "Yahoo Finance: KB Home Q4 revenue down 10%, margin falls (Dec 22, 2026)",
+      "url": "https://finance.yahoo.com/real-estate/articles/kb-home-kbh-q4-revenue-002019519.html"
+    },
+    {
+      "title": "Investing.com: New home sales fall short, signaling potential market slowdown (Dec 23, 2026, 10:00am ET)",
+      "url": "https://www.investing.com/news/economic-indicators/new-home-sales-fall-short-signaling-potential-market-slowdown-93CH-5102543"
+    }
+  ],
+  "alerts_fired": []
+}

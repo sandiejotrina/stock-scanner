@@ -199,6 +199,10 @@ def test_stale_prices_are_flagged_with_the_close_date():
     note = site_data.stale_prices_note(date(2026, 10, 16), tue_early)
     assert note and "2026-10-16" in note and "2026-10-19" in note
     assert site_data.stale_prices_note(date(2026, 10, 19), tue_early) is None
+    assert "backfill" not in note  # offline, the backfill state is unknown, so say nothing about it
+    off = site_data.stale_prices_note(date(2026, 10, 16), tue_early, backfill_on=False)
+    assert off.startswith("Stale prices") and "MASSIVE_API_KEY" in off  # the rerun rule still reads "Stale prices"
+    assert "MASSIVE_API_KEY" not in site_data.stale_prices_note(date(2026, 10, 16), tue_early, backfill_on=True)
     # Saturday morning only expects Friday; Monday before the close still expects Friday.
     assert site_data.expected_session(datetime(2026, 10, 17, 12, 15, tzinfo=timezone.utc)) == date(2026, 10, 16)
     assert site_data.expected_session(datetime(2026, 10, 19, 13, 0, tzinfo=timezone.utc)) == date(2026, 10, 16)

@@ -36,6 +36,22 @@ def test_uptrend_pullback_into_the_zone():
     assert p["volume_drying"] and p["stop"] < p["zone_low"]
 
 
+def test_pullback_trigger_waiting_in_the_zone_is_the_last_days_high():
+    # A card that has not turned yet needs the NEXT close over the LAST day's high, not the day before's.
+    base = uptrend()
+    for n in range(1, 15):
+        closes = base + [base[-1] - 0.8 * k for k in range(1, n + 1)]
+        df = frame(closes)
+        df.iloc[-1, df.columns.get_loc("High")] += 0.7  # the last day's high differs from the day before's
+        p = pullback_point(df)
+        if p and p["zone_low"] <= closes[-1] <= p["zone_high"]:
+            break
+    else:
+        raise AssertionError("no in-zone case")
+    assert not p["ready"] and p["trigger"] == round(float(df["High"].iloc[-1]), 2)
+    assert f"close over {p['trigger']}" in p["status"]
+
+
 def test_no_pullback_point_when_not_in_an_uptrend():
     assert pullback_point(frame([100.0] * 260)) is None
 

@@ -1,7 +1,7 @@
 {
   "id": "healthcare",
   "industry": "Healthcare",
-  "updated": "2026-12-17",
+  "updated": "2026-12-23",
   "summary": "Most of the new money in healthcare is still going to obesity drugs: Lilly raised its 2026 revenue guide to $91 to $92 billion on Oct 29 after Q3 revenue rose 39%, as GLP-1 volume rises while prices fall. Big pharma is also buying one-time genetic medicines (Lilly bought Verve, AbbVie bought Capstan) and the first in vivo CRISPR drug now has an FDA decision date (March 10, 2027), and surgical robots now have US rivals to Intuitive just as its US procedure growth slowed to 10% and it plans to cut instrument revenue per case 3% to 5%. AI diagnostics and brain implants draw heavy venture money, but reimbursement codes, not technology, are what hold them back.",
   "innovations": [
     {
@@ -172,6 +172,14 @@
         {
           "title": "Intellia announces FDA acceptance of lonvo-z BLA with priority review (Sep 8, 2026)",
           "url": "https://www.globenewswire.com/news-release/2026/09/08/3357599/0/en/intellia-therapeutics-announces-fda-acceptance-of-biologics-license-application-with-priority-review-for-lonvoguran-ziclumeran-lonvo-z-for-hereditary-angioedema-hae.html"
+        },
+        {
+          "title": "Fierce Pharma: Gilead's myeloma CAR-T Zenddmya wins FDA nod to rival J&J, Legend's Carvykti (Dec 2026)",
+          "url": "https://www.fiercepharma.com/pharma/gilead-myeloma-car-t-zenddmya-anito-cel-wins-fda-nod-rival-jj-legends-carvykti"
+        },
+        {
+          "title": "BioSpace: Gilead scores CAR T approval for Zenddmya in multiple myeloma (Dec 2026)",
+          "url": "https://www.biospace.com/fda/gilead-scores-unprecedented-car-t-approval-for-zenddmya-in-multiple-myeloma"
         }
       ]
     },
@@ -865,6 +873,23 @@
         "NVO"
       ],
       "for_you": "LLY is a long term buy point name; it closed 1,331.11 on Dec 16, under its 1,340.80 point and its 50 day line, so wait for a close back over 1,340.80. PFE is left out of the bullish list: a 2028 launch does not offset its 2027 guide cut. BX is left out of both: $1.5 billion is small for it."
+    },
+    {
+      "date": "2026-12-23",
+      "what": "The FDA granted accelerated approval to Gilead and Kite's Zenddmya (anito-cel), a one time BCMA CAR-T infusion for multiple myeloma after at least three prior lines of therapy (BioPharma Dive; Fierce Pharma). Analysts put peak sales at $4.6 billion (BioSpace), and TD Cowen expects it to take nearly all of the fourth line market from J&J and Legend's Carvykti (Fierce Pharma). GILD rose 3.76% Tuesday to 161.51 on 9.8 million shares, about 1.7 times Monday's volume (Massive). No stage move: this is an approved ex vivo CAR-T, not in vivo editing.",
+      "innovation": "in-vivo-gene-editing-cell-therapy",
+      "tickers": [
+        "GILD",
+        "JNJ",
+        "LEGN"
+      ],
+      "bullish": [
+        "GILD"
+      ],
+      "bearish": [
+        "LEGN"
+      ],
+      "for_you": "No action: GILD has no Act today or Get ready card and the gate is red. JNJ is left out of both lists because Carvykti is a small part of its sales. The confirmatory iMMagine-3 study in second line is the next thing to watch."
     }
   ]
 }

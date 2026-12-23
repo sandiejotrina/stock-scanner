@@ -452,13 +452,17 @@ def expected_session(now: datetime) -> date:
     return day
 
 
-def stale_prices_note(bar_day: date, now: datetime) -> str | None:
-    """A plain warning when the newest price bar is older than the last finished session."""
+def stale_prices_note(bar_day: date, now: datetime, backfill_on: bool | None = None) -> str | None:
+    """A plain warning when the newest price bar is older than the last finished session. backfill_on=False says
+    the Massive backfill could not run, which is why nothing filled the gap Yahoo left."""
     want = expected_session(now)
     if bar_day >= want:
         return None
-    return (f"Stale prices: the newest close is {bar_day.isoformat()}, but the {want.isoformat()} session should be in "
+    note = (f"Stale prices: the newest close is {bar_day.isoformat()}, but the {want.isoformat()} session should be in "
             f"(unless it was a market holiday). Levels, verdicts and setups use the {bar_day.isoformat()} close.")
+    if backfill_on is False:
+        note += " The Massive backfill is off (no MASSIVE_API_KEY secret), so nothing filled the close Yahoo missed."
+    return note
 
 
 def lagging_prices_note(prices: dict, bar_day: date, us=None, show: int = 8) -> str | None:
@@ -643,6 +647,7 @@ def build(offline: bool = False, quote_ideas: bool = False) -> dict:
     ideas = load_put_ideas(today)
     idea_rows = None  # None means keep the last quotes
     filled_by_massive = []
+    backfill_on = None  # unknown offline
     prices: dict = {}
     spy_df = qqq_df = None
     fundamentals = _read(OUT / "fundamentals.json", {})
@@ -663,7 +668,8 @@ def build(offline: bool = False, quote_ideas: bool = False) -> dict:
         try:
             raw = yahoo.load_prices(sorted(set(sym.values())))
             from . import massive
-            if key := massive.api_key():
+            backfill_on = bool(key := massive.api_key())
+            if key:
                 try:  # Yahoo often misses the newest close; Massive fills it (one call per missing session)
                     raw, filled_by_massive = massive.fill_latest(raw, expected_session(_now()), key)
                 except Exception as e:
@@ -685,7 +691,7 @@ def build(offline: bool = False, quote_ideas: bool = False) -> dict:
             # "as_of" is the date of the newest close, not the run date, so a refresh that got no new bar
             # never looks fresh.
             bar_day = spy.index[-1].date() if hasattr(spy.index[-1], "date") else today
-            if note := stale_prices_note(bar_day, _now()):
+            if note := stale_prices_note(bar_day, _now(), backfill_on):
                 errors.append(note)
             if note := lagging_prices_note(prices, bar_day, us):
                 errors.append(note)

@@ -1,7 +1,7 @@
 {
   "id": "critical-materials",
   "name": "Critical materials and geopolitics",
-  "updated": "2026-12-19",
+  "updated": "2026-12-23",
   "thesis": "China's export controls on rare earths, gallium, germanium, antimony and graphite turned critical materials from a commodity trade into a national security trade, and the US government responded by becoming an equity owner, offtaker and price floor provider (MP Materials, Lithium Americas, Trilogy Metals, Vulcan Elements, Korea Zinc, Intel). Policy now underwrites the downside for selected Western producers, which changes the risk profile for long term holders and makes these names more attractive for put selling than their volatile history suggests. The near term swing factor is the expiry of China's suspensions. The October 2025 rare earth rules were due back on November 10, 2026, but the US China truce was extended to January 10, 2027 (Bessent on Sep 23, China's commerce ministry on Sep 28). The gallium, germanium and antimony ban suspension is dated November 27, 2026, and no source yet confirms it moved too. Copper is the large cap anchor: grid and data center demand plus the Grasberg disruption pushed prices to records in 2026.",
   "anchor": {
     "ticker": "MP",
@@ -749,6 +749,14 @@
     {
       "title": "Euronews: France to build strategic rare earths and critical metal reserves (Nov 28, 2026)",
       "url": "https://euronews.com/2026/11/28/france-to-build-strategic-rare-earths-and-critical-metal-reserves-to-boost-resilience"
+    },
+    {
+      "title": "Reuters: China weighs broader rare earth export curbs in showdown over US chip bill, sources say (Dec 23, 2026)",
+      "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/"
+    },
+    {
+      "title": "Investing.com: Rare earth stocks rally on US chip curbs as China retaliation fears grow (Dec 23, 2026)",
+      "url": "https://www.investing.com/news/stock-market-news/asia-rare-earth-stocks-jump-as-china-retaliation-fears-grow-over-us-chip-curbs-5101952"
     }
   ],
   "changes": [
@@ -979,6 +987,24 @@
         "USAR"
       ],
       "for_you": "Insiders bought, but USAR is still falling hard and has no buy point. TMC is a very small, very volatile stock. Neither is a trade under a red gate. Watch USAR for a higher low over the $4.66 insider price."
+    },
+    {
+      "date": "2026-12-23",
+      "what": "Reuters reported Wednesday Dec 23 that China is weighing broad new rare earth export curbs, including a possible outright ban, in answer to the US chip export bill, and may extend controls to foreign made chipmaking tools that contain Chinese rare earths. China's pause on its October 2025 rules ends Jan 10 and talks to extend the truce are under way (Reuters). US rare earth stocks ran ahead of the report on Tuesday: MP rose 13.95% to 40.83 on 34.4 million shares, about 4.7 times Monday's volume, USAR rose 7.31% to 5.58 and UUUU 4.64% to 6.09 (Massive). Lynas rose 5.7% in Sydney and MP was up 5.8% more before Wednesday's open (Investing.com, 4:37am ET).",
+      "tickers": [
+        "MP",
+        "USAR",
+        "UUUU",
+        "LYC.AX"
+      ],
+      "bullish": [
+        "MP",
+        "USAR",
+        "UUUU",
+        "LYC.AX"
+      ],
+      "bearish": [],
+      "for_you": "No chase. MP gapped up on a threat, not a new contract, and the gate is red, so a news spike is not a buy point. If you sell puts: none while the gate is red; MP premium will look rich because the stock can give the move back fast if China only talks. Watch Jan 10, when China's truce pause ends."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
  "id": "ai-compute",
  "name": "AI compute: NVIDIA's supply chain",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "thesis": "NVIDIA is still growing faster than its suppliers can add capacity: Q2 FY27 revenue was $96.2B (+106% y/y) with a $108B Q3 guide, and the Big 4 hyperscalers plan roughly $725B+ of 2026 capex with 2027 modeled above $1T. The money that flows through NVIDIA is now being captured by whoever owns the scarcest input, which in late 2026 is HBM and DRAM, CoWoS and substrates (ABF film, T-glass), lasers and fiber, and above all electric power (gas turbines, transformers, switchgear). The best risk/reward picks and shovels are chokepoint suppliers with pricing power and multiyear contracts (SK hynix, Micron, TSMC, ASML, Advantest, Amphenol, Credo, Lumentum, Corning, GE Vernova, Vertiv) rather than thin-margin assemblers. The Rubin transition (100% liquid cooled, HBM4, M9 boards, 1.6T optics) and Kyber (600 kW racks on 800V DC) raise content per rack for cooling, power, optics and boards, but Rubin's mainstream ramp may slip into 2027 on HBM. The main threats are a capex pause, custom ASICs (TPU, Trainium) taking share, and Taiwan concentration.",
  "anchor": {
   "ticker": "NVDA",
@@ -1690,6 +1690,14 @@
   {
    "title": "Trane Technologies 8-K: Trane to acquire Baltimore Aircoil Company (Dec 21, 2026)",
    "url": "https://www.sec.gov/Archives/edgar/data/0001466258/000162828026080525/tttoacquirebacpressrelease.htm"
+  },
+  {
+   "title": "Reuters: Trump says 'We'll see' when asked if he will sign AI chips export control bill (Dec 22, 2026, updated Dec 23)",
+   "url": "https://www.reuters.com/world/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-2026-12-22/"
+  },
+  {
+   "title": "Barchart via Nasdaq: Stocks retreat as chipmakers fall on US chip export restrictions (Dec 23, 2026)",
+   "url": "https://www.nasdaq.com/articles/stocks-retreat-chipmakers-fall-us-chip-export-restrictions"
   }
  ],
  "changes": [
@@ -2862,6 +2870,29 @@
     "LRCX"
    ],
    "for_you": "The bill is now one signature from law, and the market is pricing it into chip and tool makers. No chip swings or puts while the gate is red. Watch whether the selling stays in chips or spreads to the rest of the AI build out."
+  },
+  {
+   "date": "2026-12-23",
+   "what": "Chips sold off Tuesday Dec 22 after the House vote: SOXX fell 4.68% to 140.61, NVDA 4.60%, AMD 5.80%, MRVL 7.64%, COHR 12.62%, LITE 8.12%, KLAC 5.88%, LRCX 5.78%, AMAT 5.60% and ASML 4.16% (Massive). The bill is still unsigned. Trump said \"We'll see\" on Tuesday, then told the Wall Street Journal early Wednesday the US should only shield Nvidia's Blackwell and future elite chips and sell China everything else, and that the bill would likely cause a large scale trade war (Reuters). Its unanimous votes suggest Congress could override a veto (Barchart). China is weighing rare earth curbs in reply, possibly on foreign chip tools that contain Chinese rare earths (Reuters).",
+   "tickers": [
+    "NVDA",
+    "AMD",
+    "MRVL",
+    "COHR",
+    "LITE",
+    "KLAC",
+    "LRCX",
+    "AMAT",
+    "ASML"
+   ],
+   "bullish": [],
+   "bearish": [
+    "KLAC",
+    "LRCX",
+    "AMAT",
+    "ASML"
+   ],
+   "for_you": "The toolmakers are hit from both sides: US limits on China sales and a possible Chinese squeeze on the magnets inside their machines. NVDA and AMD are left out of both lists: a veto would help them, a signed law would hurt. No chip swings or puts while the gate is red."
   }
  ]
 }

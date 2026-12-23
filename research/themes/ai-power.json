@@ -1,7 +1,7 @@
 {
  "id": "ai-power",
  "name": "AI power and the grid",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "thesis": "AI data centers have turned flat US power demand into a growth market, and the binding constraint is now physical equipment, not chips: gas turbines are sold out for years, large transformers take three to four years, and PJM capacity auctions are clearing at the price cap. The best risk/reward sits with suppliers of scarce long lead hardware (turbines, transformers, switchgear, HV cable, grain oriented steel) and with owners of existing firm generation (nuclear and gas) that can sign long term contracts with hyperscalers. Speed to power is creating a parallel behind the meter market (fuel cells, aeroderivative and reciprocating engines, batteries) that bypasses slow grid interconnection. Nuclear is a slower, policy backed second wave (Westinghouse AP1000 program, SMRs, HALEU enrichment) where fuel supply is the chokepoint. The main risk is an AI capex pause that strands orders placed at peak lead times.",
  "anchor": {
   "ticker": "GEV",
@@ -944,6 +944,10 @@
   {
    "title": "Reuters: With markets reeling and investors in limbo over Nvidia, uncertainty shrouds AI buildout (Dec 14, 2026)",
    "url": "https://www.reuters.com/business/with-markets-reeling-investors-limbo-over-nvidia-uncertainty-shrouds-ai-buildout-2026-12-14/"
+  },
+  {
+   "title": "Barchart via Nasdaq: Stocks retreat as chipmakers fall on US chip export restrictions (Dec 23, 2026)",
+   "url": "https://www.nasdaq.com/articles/stocks-retreat-chipmakers-fall-us-chip-export-restrictions"
   }
  ],
  "changes": [
@@ -1317,6 +1321,23 @@
    ],
    "bearish": [],
    "for_you": "A hyperscaler paying for design work at an existing nuclear site is the money trail in action: owners of licensed nuclear land hold the scarce asset. It is a feasibility study, not a build order, so no new trade; the red gate blocks new swings anyway."
+  },
+  {
+   "date": "2026-12-23",
+   "what": "The chip selloff spread to AI power gear on Tuesday Dec 22: VRT fell 6.85% to 181.71 on about 1.55 times Monday's volume, GEV 2.79% to 799.20 and ETN 2.25% to 329.44 (Massive). GEV also fell after Huatai Research cut it two notches to sell with a $498 target (Barchart). The utilities held: VST fell 0.46% and CEG 0.33% (Massive).",
+   "tickers": [
+    "VRT",
+    "GEV",
+    "ETN",
+    "VST",
+    "CEG"
+   ],
+   "bullish": [],
+   "bearish": [
+    "VRT",
+    "GEV"
+   ],
+   "for_you": "Selling is spreading from chips to the gear that cools and powers data centers, and VRT fell on above normal volume, which is a warning. None of these has a card. No puts on them while the gate is red. The power sellers (VST, CEG) held up, so the market is splitting equipment risk from contracted power."
   }
  ]
 }

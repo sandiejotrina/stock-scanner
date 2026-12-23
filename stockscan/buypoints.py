@@ -117,19 +117,24 @@ def pullback_point(df: pd.DataFrame) -> dict | None:
     hi, lo = max(e21, float(s50.iloc[-1])), min(e21, float(s50.iloc[-1]))
     stop = _r(min(float(s50.iloc[-1]), float(df["Low"].tail(10).min())) * 0.99)
     drying = float(vol.tail(5).mean()) < float(vol.tail(50).mean())
-    prev_high = float(df["High"].iloc[-2])
+    # The rule judges the last close against the day before's high. A card that has not turned yet waits for the
+    # NEXT session to close over the last day's high, so that is its trigger, not the older bar's.
+    prev_high, last_high = float(df["High"].iloc[-2]), float(df["High"].iloc[-1])
+    trigger = last_high
     # Tags use the close against the zone itself, no slack: a close under the zone is not "in the zone".
     if price > hi:
         status, ready = f"Waiting for a pullback: {_pct(price, hi)}% over the top of the zone.", False
     elif price >= lo:
         turned = price > prev_high
+        if turned:
+            trigger = prev_high  # the level the last close cleared
         if turned and drying:
             status, ready = "In the zone and closed over the prior day's high on quiet selling. This is the setup.", True
         elif turned:
             status, ready = "In the zone and turned up, but the pullback came on heavy volume. Smaller size or wait.", False
         else:
             status, ready = ("In the zone. " + ("Volume is drying up, good. " if drying else "Selling volume is heavy. ")
-                             + f"Buy on a close over {_r(prev_high)}."), False
+                             + f"Buy on a close over {_r(last_high)}."), False
     else:
         status, ready = f"Under the 50 day: the pullback failed. Wait for a close back over {_r(lo)}.", False
     risk = round(100 * (hi - stop) / hi, 1)
@@ -138,7 +143,7 @@ def pullback_point(df: pd.DataFrame) -> dict | None:
     return {"kind": "Pullback", "level": _r(hi), "zone_low": _r(lo), "zone_high": _r(hi), "stop": stop,
             "risk_pct": round(100 * (hi - stop) / hi, 1), "status": status, "ready": ready,
             "distance_pct": max(_pct(price, hi), 0.0) if price >= lo else None,
-            "why": "Uptrend pullback: the 21 day average down to the 50 day.", "trigger": _r(prev_high),
+            "why": "Uptrend pullback: the 21 day average down to the 50 day.", "trigger": _r(trigger),
             "confirm": "A day that closes over the prior day's high inside the zone, with lighter volume on the way down.",
             "volume_drying": drying}
 

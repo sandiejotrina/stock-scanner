@@ -1,7 +1,7 @@
 {
  "id": "gulf",
  "country": "Gulf (Saudi Arabia, UAE, Qatar, Iran risk)",
- "updated": "2026-12-21",
+ "updated": "2026-12-23",
  "summary": "The US war on Iran is in its eighth month. On Nov 12 the Houthis claimed drone strikes on an Aramco site in Riyadh, the Yanbu refinery and an East West pipeline pumping station; the Saudi led coalition said it downed two drones and no damage was confirmed (House of Saud; The New Arab). Iran's military said four tankers caught fire in the Strait of Hormuz the same day, and Trump said the US does not need a deal with Iran. Brent settled up 3.3% at $95.82 (Reuters). On Nov 13 it held just under $96 after the IEA said supply now exceeds demand for the first time since the war began (Invezz). Earlier in the week Brent briefly traded under $90 on deal hopes. New on Nov 26 and 27: Kuwait's army said two Italian nationals were killed in alleged Iranian attacks, which Tehran denied, and Israel said it was ready to strike Iran again even without the US. Brent touched about $98 Friday, then settled 1.2% lower at $95.44, still up about 3% on the week (Reuters). Three sources told Reuters that OPEC+ has agreed in principle to keep first quarter 2027 output targets unchanged at its Sunday Nov 29 meeting, and Iraq says it is asking for a higher quota. New on Dec 10 and 11: Israel's parliament approved Gadi Eisenkot's minority government, ending Netanyahu's tenure, and the US House voted 213 to 208 for a resolution to stop the Iran war unless Congress authorizes it. Brent fell 5.97% to $84.80 and WTI 5.79% to $77.17 on Dec 11, the first Brent price under $85 since August. Hormuz clearances averaged 8.96 million barrels a day in the week to Dec 9, about 52% of prewar levels (The National, citing Kpler). New on Dec 17 and 18: Iran reportedly hit at least eight tankers on Dec 17, the most strikes in one day since the war began in February, and on Dec 18 the Houthis claimed attacks on two Saudi oil refineries, two power stations and a gas plant (Seeking Alpha). Brent settled at $90.02 Friday and rose 6.2% on the week; WTI settled at $81.25, up 5.2% (Seeking Alpha). Invezz reports at least 14 ships hit in a week and transit insurance near $6 to $10 million a ship, from about $54,000 before the war; these are not independently confirmed.",
  "for_you": "No oil swings: there are no energy setups on the dashboard. No puts on energy or airlines while Brent moves $4 a day on headlines. A failed Iran deal brings the oil premium back fast and hurts DAL first; a signed one could push Brent lower again.",
  "proxy": "KSA",
@@ -860,6 +860,18 @@
     "DAL"
    ],
    "for_you": "The new risk is to the Red Sea: Saudi Arabia ships crude from Yanbu on the Red Sea to avoid Hormuz, so a threat to its Red Sea ports is a threat to the bypass. So far it is a threat, not damage. No new trades while the gate is red."
+  },
+  {
+   "date": "2026-12-23",
+   "what": "Oil round tripped. WTI for February closed up more than 3% Tuesday to a 2.5 week high as attacks on ships spread to waters near Iraq, off the Omani and Emirati coasts outside Hormuz, and in the Red Sea (Barchart). It fell more than 3% early Wednesday after Trump, following talks with Israel's new prime minister Gadi Eisenkot, said there was no immediate plan to attack Iran (Barchart); WTI was 82.06, down 2.7%, at 8:45am ET (CNBC). XOM rose 1.78%, CVX 1.96% and OXY 2.73% on Tuesday (Massive).",
+   "tickers": [
+    "XOM",
+    "CVX",
+    "OXY"
+   ],
+   "bullish": [],
+   "bearish": [],
+   "for_you": "No action. The oil names are left out of both lists because Tuesday's gain is being given back Wednesday. None is on Act today or Get ready. Higher oil feeds inflation worries, which matters for the Fed and the gate more than for any one stock."
   }
  ],
  "sources": [
@@ -1178,6 +1190,14 @@
   {
    "title": "Bloomberg via Swissinfo: Asian stocks gain after US rally, oil advances (Dec 21, 2026)",
    "url": "https://www.swissinfo.ch/eng/asian-stocks-gain-after-us-rally,-oil-advances:-markets-wrap/92575480"
+  },
+  {
+   "title": "Barchart via Nasdaq: Stocks retreat as chipmakers fall on US chip export restrictions (Dec 23, 2026)",
+   "url": "https://www.nasdaq.com/articles/stocks-retreat-chipmakers-fall-us-chip-export-restrictions"
+  },
+  {
+   "title": "Barchart: S&P 500 futures gain as oil falls; PCE inflation data in focus (Dec 23, 2026)",
+   "url": "https://www.barchart.com/story/news/9409310/u-s-futures-steady-with-pce-inflation-data-in-focus"
   }
  ]
 }
