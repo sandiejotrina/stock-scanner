@@ -1,7 +1,7 @@
 {
  "id": "space",
  "industry": "Space",
- "updated": "2026-11-14",
+ "updated": "2026-12-24",
  "summary": "SpaceX's June 2026 IPO (SPCX, $75 billion raised, about $2 trillion value) made the space trade public, and nearly every other space business depends on its launch prices. The fastest real money is Starlink broadband and defense: Golden Dome and spy agencies are the main buyers of satellites, sensors and space data. Lunar landers and in space factories have real contracts and venture money but remain small, government led and slower than promised.",
  "innovations": [
   {
@@ -9,7 +9,7 @@
    "name": "Reusable heavy launch",
    "what": "Rockets whose boosters, and later upper stages, land and fly again. Fully reusable giants like Starship aim to cut the cost per kilogram to orbit by ten times or more, which makes everything else in space cheaper.",
    "stage": "early adoption",
-   "stage_why": "Partly reusable Falcon 9 is already the workhorse of the industry. Fully reusable heavy lift is past first revenue but not yet routine: Starship Flight 14 (Sep 28) reached orbit and carried 26 Starlink V3 satellites, which SpaceX's Q3 report calls its first revenue generating Starship mission, but a vacuum Raptor failed on ascent, and SpaceX has not yet caught a ship or moved fuel between ships in orbit. Challengers are slipping: Rocket Lab pushed Neutron's first launch to 2027 on Oct 14 because of carbon composite tank defects.",
+   "stage_why": "Partly reusable Falcon 9 is already the workhorse of the industry. Fully reusable heavy lift is past first revenue and has now been shown end to end, but not yet repeated: Starship Flight 15 (Nov 13) made the first ship catch, and Flight 16 caught the V3 booster on Dec 21 and Ship 43 on Dec 22, the first full recovery of an orbital rocket, while deploying 24 Starlink satellites (Space.com). No caught stage has flown again yet, and SpaceX has not moved fuel between ships in orbit. Challengers are slipping: Rocket Lab pushed Neutron's first launch to 2027 on Oct 14 because of carbon composite tank defects.",
    "evidence": {
     "cost": "Rocket Lab plans about $50 million per Neutron launch for 13 to 15 tonnes to low orbit. SpaceX has not published a Starship price; the goal of much lower cost per kg is unproven.",
     "approvals": "FAA launch licenses gate each Starship flight; after the V3 debut SpaceX needs FAA clearance for the next flight. Space Force national security launch certification decides who wins defense missions.",
@@ -36,8 +36,8 @@
    ],
    "bottleneck": "Launch capacity itself, controlled by SpaceX, which flies the large majority of US launches. Below that: rocket engines, carbon composite and aluminum lithium structures, and launch pad and range slots at Cape Canaveral and Vandenberg.",
    "next_milestone": {
-    "event": "Starship Flight 15, the first try to catch both the booster and the ship with the tower (Ship 42, Booster 22); Neutron first launch",
-    "timing": "Flight 15 window Friday Nov 13, 2026, 5:45pm ET for 75 minutes, pending an FAA license change not yet published as of Nov 12 (NASASpaceflight). Neutron in 2027, backed by a $150 million Pentagon conditional loan commitment (Nov 9)."
+    "event": "First reflight of a caught Starship booster or ship (Musk says both Flight 16 stages will fly again); then ship to ship propellant transfer; Neutron first launch",
+    "timing": "No Flight 17 date found as of Dec 24, 2026. SpaceX had said it would stand down for the holidays and resume on Jan 4, 2027 if Flight 16 slipped (Teslarati, Dec 17). Neutron in 2027."
    },
    "thesis_broken_if": "Thesis breaks if Starship cannot show orbital refueling by the end of 2027, or if launch prices stop falling because SpaceX faces no real competitor.",
    "stocks": [
@@ -384,8 +384,8 @@
    ],
    "bottleneck": "Government budgets and security clearances. A few agencies (NRO, NGA, Space Force) are the big buyers, and classified work limits who can compete. Launch slots and ground station access come second.",
    "next_milestone": {
-    "event": "Golden Dome architecture contract awards and Planet fiscal Q3 2027 results",
-    "timing": "Awards through 2026 to 2028; Planet results early December 2026"
+    "event": "Golden Dome architecture contract awards and Planet fiscal Q4 2027 results",
+    "timing": "Planet reported fiscal Q3 on Dec 10, 2026: revenue $107.1 million, up 32%, backlog about $778.1 million, plus a 450 million euro European defense deal after the quarter; Q4 guide $113 to $118 million (Planet filing via Quiver). Fiscal Q4 results due about March 2027."
    },
    "thesis_broken_if": "Thesis breaks if Golden Dome or NRO commercial imagery budgets are cut in the FY2027 appropriations, since government is most of the revenue.",
    "stocks": [
@@ -662,8 +662,8 @@
    ],
    "bottleneck": "NASA funding and a working heavy lander. Starship HLS (SpaceX) and Blue Moon (Blue Origin) are the only crew landers, and both depend on orbital refueling that is unproven.",
    "next_milestone": {
-    "event": "NASA Lunar Terrain Vehicle award and Firefly Blue Ghost Mission 2 to the far side",
-    "timing": "LTV award pending; Blue Ghost 2 date unverified"
+    "event": "Lunar Terrain Vehicle phase two and Firefly Blue Ghost Mission 2 to the far side",
+    "timing": "NASA picked Astrolab ($219 million) and Lunar Outpost ($220 million) for the first LTV phase on May 26, 2026, not Intuitive Machines (Yahoo Finance/Barchart, May 27). No phase two date found. Blue Ghost 2 date unverified."
    },
    "thesis_broken_if": "Thesis breaks if NASA's budget cuts CLPS and Artemis further, or if orbital refueling slips crewed landings past 2029.",
    "stocks": [
@@ -856,6 +856,36 @@
    "bullish": [],
    "bearish": [],
    "for_you": "No action. Neither name is a setup. Move this innovation only after a full catch and reflight of the same hardware."
+  },
+  {
+   "date": "2026-12-24",
+   "what": "Starship Flight 16 caught both stages at the Starbase tower: the V3 Super Heavy booster on Dec 21, about 6.5 minutes after liftoff, and Ship 43 on Dec 22 after 22.5 hours in orbit. It is the first full recovery of an orbital rocket, and Musk said both stages are in good shape and will be reflown. Flight 15 on Nov 13 made the first ship catch but lost its booster catch (Space.com; Teslarati). SPCX rose 3.03% on Dec 23 to 154.91 on 112.8 million shares (Massive). Stage stays early adoption: no caught stage has flown again and orbital refueling is unproven.",
+   "innovation": "reusable-heavy-launch",
+   "tickers": [
+    "SPCX",
+    "RKLB"
+   ],
+   "bullish": [
+    "SPCX"
+   ],
+   "bearish": [
+    "RKLB"
+   ],
+   "for_you": "No action. SPCX has no buy card and the gate is red. Move this innovation up only after a caught stage flies again; that is the cost proof."
+  },
+  {
+   "date": "2026-12-24",
+   "what": "Checked the radar's dates. Planet reported fiscal Q3 on Dec 10: revenue $107.1 million, up 32%, backlog about $778.1 million, and a 450 million euro European defense expansion after the quarter, but its Q4 guide of $113 to $118 million disappointed (Planet via Quiver; StockStory). The Lunar Terrain Vehicle award already went to Astrolab and Lunar Outpost on May 26, not Intuitive Machines (Yahoo Finance). PL closed Dec 23 at 12.82 and LUNR at 10.11 (Massive).",
+   "innovation": "earth-observation-space-data",
+   "tickers": [
+    "PL",
+    "LUNR"
+   ],
+   "bullish": [],
+   "bearish": [
+    "LUNR"
+   ],
+   "for_you": "No action. Neither has a buy card. Planet's backlog is real government money, but the stock fell on guidance; wait for a base. LUNR lost its biggest NASA contract bid."
   }
  ]
 }

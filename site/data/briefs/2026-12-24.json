@@ -1,0 +1,546 @@
+{
+  "date": "2026-12-24",
+  "headline": "The US and China extended their truce six months and chips bounced, but SPY's day 6 rise of 0.79% came on lighter volume, so there is still no follow through day and the gate stays red.",
+  "gate": {
+    "color": "red",
+    "text": "Correction. No new swings and no new puts. Long term buys only in small pieces at buy points.",
+    "agree": "yes, red. SPY rose 0.79% Wednesday to 734.44 on 34.2M shares, less than Tuesday's 42.7M, so rally day 6 was no follow through day. It closed back over its 200 day (732.17) but is still under its 50 day (about 739). QQQ rose 1.21% to 677.26 and closed back over its 50 day; its Dec 16 follow through day holds. The US and China extended their trade truce six months. Today stocks close at 1pm ET on thin holiday volume, so the next real chance for a follow through day is Monday Dec 28 (day 8): SPY up 1.2% or more on more volume than the day before."
+  },
+  "trade_cards": [
+    {
+      "ticker": "HII",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Take it",
+      "why": "Huntington Ingalls closed 317.3 Wednesday, near its 311.35 buy point and inside its zone. A small first piece only while the gate is red. The dashboard still shows Tuesday's closes because the price backfill is off; these levels use Wednesday's closes from Massive.",
+      "chart_read": "Long term buy point. Closed 317.30, 1.9% over the 311.35 buy point, inside the 286.63 to 320.69 zone. Volume light (0.46x). Stop 272.30 far away. Verdict Buy zone now: a small first piece is allowed; no put (earnings Feb 4 lands before a 30 to 45 day expiry, per the card).",
+      "earnings": "2027-02-04",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "SO",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Take it",
+      "why": "Southern Co closed 93.43 Wednesday, near its 92.64 buy point and inside its zone. A small first piece only while the gate is red. The dashboard still shows Tuesday's closes because the price backfill is off; these levels use Wednesday's closes from Massive.",
+      "chart_read": "Long term buy point. Closed 93.43, 0.9% over the 92.64 buy point, inside the 88.69 to 95.42 zone, on very light volume (0.39x). Stop 84.26 far away. Verdict Buy zone now: small first piece allowed.",
+      "earnings": "",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "NDSN",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Take it",
+      "why": "Nordson closed 324.53 Wednesday, near its 323.94 buy point and inside its zone. A small first piece only while the gate is red. The dashboard still shows Tuesday's closes because the price backfill is off; these levels use Wednesday's closes from Massive.",
+      "chart_read": "Long term buy point. Closed 324.53, 0.2% over the 323.94 buy point after dipping to 321.83 intraday, inside the 291.68 to 333.66 zone. Volume 0.85x on a 0.55% drop. Stop 277.10 far away. Verdict Buy zone now: small first piece allowed.",
+      "earnings": "2027-02-17",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "WEC",
+      "setup": "Pullback to support",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "Act today, Pullback to support. Closed 116.63, over Tuesday's high of 116.46 and inside the buy range up to 120.94, on light volume (0.58x). Triggered again. Stop 111.38 safe. Blocked by the red gate. Note: the card's 115.18 trigger is Monday's high, not Tuesday's. The dashboard still shows Tuesday's closes because the price backfill is off; these levels use Wednesday's closes from Massive.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "RHHBY",
+      "setup": "Pullback to support",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "Act today, Pullback to support. Closed 59.20, over Tuesday's high of 58.80 (the card trigger) and inside the buy range up to 61.74, on 0.66x volume. Triggered. Sitting right at its 50 day (about 59.18 by Massive closes). Stop 55.88 safe. Blocked by the red gate. The dashboard still shows Tuesday's closes because the price backfill is off; these levels use Wednesday's closes from Massive.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "TAK",
+      "setup": "Pullback to support",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "Act today, Pullback to support. Fell 0.32% to 21.49, under Tuesday's high of 21.67: no new trigger. Still over the 21.27 card trigger and well above the 20.38 stop. Volume 0.59x. Blocked by the red gate. The dashboard still shows Tuesday's closes because the price backfill is off; these levels use Wednesday's closes from Massive.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "RHP",
+      "setup": "Shakeout reclaim",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "Act today, Shakeout reclaim. Down 0.08% to 129.34 on 0.90x volume, a down close, so no new confirm. Still over the 126.29 reclaim level, under its 50 day (about 133.99 by Massive closes). Stop 118.27 safe. Blocked by the red gate. The dashboard still shows Tuesday's closes because the price backfill is off; these levels use Wednesday's closes from Massive.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "CCEP",
+      "setup": "Pullback to support",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Get ready, Pullback to support. Closed 115.82, over Tuesday's high and the 115.33 trigger, on 0.58x volume. Triggered. Stop 110.62 safe. Blocked by the red gate. The dashboard still shows Tuesday's closes because the price backfill is off; these levels use Wednesday's closes from Massive.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "SBUX",
+      "setup": "Pullback to support",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Get ready, Pullback to support. Closed 105.40, over the 104.96 trigger (Tuesday's high), on 0.43x volume. Triggered. Stop 99.11 safe. Blocked by the red gate. Earnings Jan 27 (dashboard), outside a 1 to 3 week hold. The dashboard still shows Tuesday's closes because the price backfill is off; these levels use Wednesday's closes from Massive.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "YUM",
+      "setup": "Pullback to support",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Get ready, Pullback to support. Closed 165.73, over the 164.55 trigger, on 0.63x volume. Triggered. Stop 158.07 safe. Blocked by the red gate. The dashboard still shows Tuesday's closes because the price backfill is off; these levels use Wednesday's closes from Massive.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "BLK",
+      "setup": "Pullback to support",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Get ready, Pullback to support. Closed 1129.72, over the 1123.57 trigger, up 1.00% on very light volume (0.45x). Triggered. Under its 50 day (about 1145.83 by Massive closes). Stop 1046.88 safe. Blocked by the red gate; earnings Jan 14 fall near the end of a 3 week hold. The dashboard still shows Tuesday's closes because the price backfill is off; these levels use Wednesday's closes from Massive.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "DAL",
+      "setup": "Pullback to support",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Get ready, Pullback to support. Closed 83.60, over the 82.59 trigger, up 1.59% on 0.75x volume. Triggered. Stop 76.89 safe. Pass anyway: earnings Jan 12 land inside the hold, and the gate is red. The dashboard still shows Tuesday's closes because the price backfill is off; these levels use Wednesday's closes from Massive.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    }
+  ],
+  "summary": "Dashboard prices stop at Tuesday Dec 22; every close below is Wednesday Dec 23 from Massive. Late Wednesday the US and China extended their trade truce to July 10, 2027, and China holds off on new rare earth curbs (AP via NPR). SPY rose 0.79% on 34.2M shares, less than Tuesday's 42.7M, so rally day 6 was not a follow through day; QQQ rose 1.21% and closed back over its 50 day, and its Dec 16 follow through day holds. WEC and RHHBY closed over Tuesday's high again, and CCEP, SBUX, YUM, BLK and DAL met the pullback rule, but the red gate blocks every new swing. HII, SO and NDSN sit at Long term buy points in their zones, the only buys the gate allows, in small pieces. BILL ($63.25) and INSM ($175) are pending cash buyouts, not setups; today is a 1pm half day, so its volume should not count.",
+  "regime": {
+    "stance": "risk off",
+    "why": "The gate stays red: SPY 734.44 closed back over its 200 day (732.17, dashboard Dec 22) but is still under its 50 day, about 739.20 by Massive closes, and day 6 had no follow through (Massive). The truce extension removes the Jan 10 rare earth cliff, but core PCE at 3.4% and about 85% odds of a January hike keep rates high, with the 10 year near 5.03% (BEA; CME FedWatch Dec 23; CNBC). The chip bill decision, due by Jan 1, is the open risk (StockAnalysis).",
+    "levels": [
+      {
+        "name": "S&P 500 ETF (SPY) $",
+        "value": 734.44,
+        "change_1w": "+6.7% from 688.57 on Dec 15; +0.79% Wednesday on 34.2M shares vs 42.7M Tuesday (Massive)",
+        "as_of": "2026-12-23 close"
+      },
+      {
+        "name": "Nasdaq 100 ETF (QQQ) $",
+        "value": 677.26,
+        "change_1w": "+8.1% from 626.53 on Dec 15; +1.21% Wednesday on 30.7M shares vs 38.0M Tuesday (Massive)",
+        "as_of": "2026-12-23 close"
+      },
+      {
+        "name": "Russell 2000 ETF (IWM) $",
+        "value": 266.77,
+        "change_1w": "+4.0% from 256.57 on Dec 15; +0.45% Wednesday on 15.8M shares, about the same as Tuesday (Massive)",
+        "as_of": "2026-12-23 close"
+      },
+      {
+        "name": "S&P 500",
+        "value": 7378.44,
+        "change_1w": "+0.82% Wednesday, highest close since Dec 3; 5.63% under the Oct 6 record (Premarket Daily)",
+        "as_of": "2026-12-23 close"
+      },
+      {
+        "name": "Semiconductor ETF (SOXX) $",
+        "value": 143.13,
+        "change_1w": "+1.79% Wednesday on 20.2M shares, less than half of Tuesday's 49.5M (Massive)",
+        "as_of": "2026-12-23 close"
+      },
+      {
+        "name": "10 year Treasury yield %",
+        "value": 5.028,
+        "change_1w": "Unchanged Thursday morning; 2 year 4.862% (CNBC)",
+        "as_of": "2026-12-24 early morning ET"
+      },
+      {
+        "name": "Odds of a January hike %",
+        "value": 85,
+        "change_1w": "Not refreshed today; last read 85% Dec 23 (CME FedWatch)",
+        "as_of": "2026-12-23 8:40am ET"
+      },
+      {
+        "name": "S&P 500 futures change %",
+        "value": 0.3,
+        "change_1w": "Nasdaq 100 futures also +0.3%, Dow futures +147 points (CNBC)",
+        "as_of": "2026-12-24 premarket"
+      },
+      {
+        "name": "WTI crude $",
+        "value": 80.79,
+        "change_1w": "-0.62% early Thursday after falling more than 3% Wednesday; Trump said there is no immediate plan for new action against Iran (Premarket Daily; CNBC)",
+        "as_of": "2026-12-24 5:02am ET"
+      },
+      {
+        "name": "Gold futures $",
+        "value": 3670.25,
+        "change_1w": "+1.43% overnight (Premarket Daily)",
+        "as_of": "2026-12-24 5:02am ET"
+      }
+    ]
+  },
+  "signals": [
+    {
+      "title": "US and China extend the truce six months; the rare earth threat trade fades, the chip bill stays",
+      "is_new": false,
+      "since_yesterday": "New fact: late Wednesday the US and China extended the trade truce to July 10, 2027, and China holds off on further rare earth export controls. China confirmed it Thursday.",
+      "category": "Geopolitics",
+      "what_happened": "Treasury Secretary Bessent and Trade Representative Greer announced a six month truce extension late Wednesday; China's commerce ministry confirmed it Thursday. The truce now runs to July 10, 2027 instead of Jan 10. China pauses rare earth export controls and buys more US farm goods; the US keeps higher tariffs suspended and its loosened chip export rules (AP via NPR; CNBC; Investing.com). China's foreign ministry said the chip export bill, if enacted, would \"severely disrupt\" trade (AP via NPR). Trump has not said if he will sign; the bill becomes law if he does nothing by Jan 1, and Senate holiday sessions block a pocket veto (StockAnalysis; IBTimes). Chips rose Wednesday: NVDA +4.36%, AVGO +2.75%, SOXX +1.79%, but SOXX traded less than half of Tuesday's volume. MP closed down 1.84% at 40.08 after touching 45.39, then fell 5.36% and USAR 8.93% early Thursday (Massive; CNBC).",
+      "so_what": "The Jan 10 cliff is gone, so the main reason for China to cut off magnets is on hold. That takes the air out of the rare earth spike, as happened after the 2025 truces. The chip fight is not over: the bill is a law in waiting, and China says it breaks the leaders' deal. A chip bounce on half the selling volume is a repair, not a new uptrend. What would make this wrong: Trump signs the bill and China answers with a rare earth rule before July.",
+      "for_you": "No new chip swings or puts while the gate is red. Do not buy MP or USAR on the dip: the reversal from 45.39 on heavy volume is a warning, and neither has a card. Watch for a signature or veto by Jan 1.",
+      "beneficiaries": [
+        "NVDA"
+      ],
+      "hurt": [
+        "MP",
+        "USAR"
+      ],
+      "timeframe": "weeks",
+      "confidence": "high",
+      "sources": [
+        {
+          "title": "AP via NPR: U.S. and China agree to extend their trade truce for 6 months (Dec 24, 2026, 4:33am ET)",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
+        },
+        {
+          "title": "CNBC: Stock futures gain as investors bet on Santa rally in shortened session, live updates (Dec 24, 2026, read about 9am ET)",
+          "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+        },
+        {
+          "title": "Investing.com: Asia rare earth stocks fall as U.S.-China trade truce extension eases supply fears (Dec 24, 2026, 2:26am ET)",
+          "url": "https://www.investing.com/news/stock-market-news/rare-earth-stocks-fall-as-uschina-trade-truce-extension-eases-supply-fears-5103679"
+        },
+        {
+          "title": "StockAnalysis: Trump calls unanimous chip export bill a trade war risk, with veto decision due by January 1 (Dec 2026)",
+          "url": "https://stockanalysis.com/news/trump-chip-export-bill-trade-war-veto/"
+        },
+        {
+          "title": "IBTimes: Trump has until Jan. 1 to act on China chip bill, otherwise it becomes law (Dec 2026)",
+          "url": "https://mx.ibtimes.com/trump-china-chip-bill-deadline-8746"
+        },
+        {
+          "title": "Massive: daily aggregates Oct 1 to Dec 23, 2026, and grouped daily bars for Dec 22 and Dec 23",
+          "url": "https://massive.com/"
+        }
+      ]
+    },
+    {
+      "title": "SPY rally day 6: up 0.79% on lighter volume, so no follow through day; QQQ takes back its 50 day",
+      "is_new": false,
+      "since_yesterday": "New fact: Wednesday was day 6. SPY rose 0.79% on 34.2M shares, less than Tuesday's 42.7M, so it was not a follow through day.",
+      "category": "Macro",
+      "what_happened": "SPY closed 734.44, up 0.79% on 34.2M shares, 0.62 times its 50 day average and less than Tuesday's 42.7M (Massive). A follow through day needed a 1.2% gain on more volume than Tuesday. It was an up day, so not a distribution day. SPY closed back over its 200 day (732.17, dashboard) but under its 50 day (about 739.20 by Massive closes). QQQ rose 1.21% to 677.26 on 30.7M shares, less than Tuesday's 38.0M, and closed over its 50 day (about 673.80 by Massive closes) but under its 200 day (685.88, dashboard). The S&P 500 closed at its highest since Dec 3 and the Dow topped 50,000 (Premarket Daily; CNBC).",
+      "so_what": "Price is healing but big money is not pushing in yet: every up day this week came on lighter volume. Thursday is a 1pm half day, so a big gain on thin volume should not count. The next real chance is Monday Dec 28, day 8. The rally fails only if SPY closes under the Dec 15 low of 686.33 (dashboard). QQQ's Dec 16 follow through day still holds, which is why it reads yellow, not red.",
+      "for_you": "Gate stays red: no new swings and no new puts. Long term buys only in small pieces at buy points. For Monday, a follow through day is a SPY close up 1.2% or more on more shares than the prior full session.",
+      "beneficiaries": [],
+      "hurt": [],
+      "timeframe": "days",
+      "confidence": "high",
+      "sources": [
+        {
+          "title": "Massive: daily aggregates Oct 1 to Dec 23, 2026, and grouped daily bars for Dec 22 and Dec 23",
+          "url": "https://massive.com/"
+        },
+        {
+          "title": "Premarket Daily: Stock futures climb on China trade truce while crude oil extends its slide (Dec 24, 2026, 5:02am ET)",
+          "url": "https://premarketdaily.com/2026/12/24/stock-futures-climb-on-china-trade-truce-while-crude-oil-extends-its-slide/"
+        },
+        {
+          "title": "CNBC: Stock futures gain as investors bet on Santa rally in shortened session, live updates (Dec 24, 2026, read about 9am ET)",
+          "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "title": "Starship Flight 16 catches both stages: the first full recovery of an orbital rocket",
+      "is_new": true,
+      "category": "Space",
+      "what_happened": "SpaceX caught the V3 Super Heavy booster with the tower arms on Dec 21, about 6.5 minutes after liftoff, and the Ship 43 upper stage on Dec 22 after 22.5 hours in orbit. The ship also deployed 24 Starlink satellites. Musk said both stages are in good shape and will fly again (Space.com). Flight 15 on Nov 13 caught the ship but lost its booster catch (Teslarati). SPCX rose 3.03% Wednesday to 154.91 on 112.8M shares, more than Tuesday's 87.0M (Massive).",
+      "so_what": "If the same stages fly again quickly, the cost of a launch falls toward fuel and refurbishment, which widens SpaceX's lead and cheapens every satellite business that buys its launches. Rocket Lab's Neutron, still due in 2027, competes against a lower price than it planned for. The proof still missing: a reflight of a caught stage and ship to ship fuel transfer, which crewed Moon landings need. The radar keeps the stage at early adoption until a reflight.",
+      "for_you": "No action. SPCX has no buy card and the gate is red. Logged on the space innovation radar and the space theme.",
+      "beneficiaries": [
+        "SPCX"
+      ],
+      "hurt": [
+        "RKLB"
+      ],
+      "timeframe": "years",
+      "confidence": "medium",
+      "sources": [
+        {
+          "title": "Space.com: SpaceX achieves 'holy grail of rocketry' with back to back Starship landings (Dec 22, 2026)",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-landing-holy-grail-of-rocketry-success"
+        },
+        {
+          "title": "Space.com: SpaceX launches Starship Flight 16, catches booster (Dec 21, 2026)",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites"
+        },
+        {
+          "title": "Teslarati: SpaceX confirms Starship Flight 16 launch date and double catch attempt (Dec 17, 2026)",
+          "url": "https://www.teslarati.com/spacex-confirms-starship-flight-16-launch-date-double-catch-attempt/"
+        },
+        {
+          "title": "Massive: daily aggregates Oct 1 to Dec 23, 2026, and grouped daily bars for Dec 22 and Dec 23",
+          "url": "https://massive.com/"
+        }
+      ]
+    }
+  ],
+  "smart_money": [
+    {
+      "who": "Atlassian CEO Mike Cannon-Brookes (Form 4)",
+      "what": "Bought again on Dec 22: 6,406 TEAM shares at $127.65 and 6,194 at $128.48, about $1.61 million, after about $1.73 million on Dec 21.",
+      "when": "Traded Dec 22, filed Dec 23, 2026 (2 days old)",
+      "why_it_matters": "A CEO adding two days in a row is the strongest single insider signal. TEAM still has no card and no theme tile, so it is a watch item only.",
+      "source": {
+        "title": "Quiver Quantitative: latest insider transactions (Form 4), read Dec 24, 2026",
+        "url": "https://www.quiverquant.com/insiders/"
+      }
+    },
+    {
+      "who": "Insiders, other Form 4s",
+      "what": "OrbiMed and director David Bonita bought 2.0 million Prelude Therapeutics (PRLD) shares at $4.00 on Dec 21, about $8 million; the round price suggests a financing, not an open market buy (not confirmed). Nordic American Tankers' vice chairman bought about $3.49 million (Quiver, Dec 22). None touch a card or chokepoint name.",
+      "when": "Filed Dec 22 to 23, 2026",
+      "why_it_matters": "No cluster buy in a list name.",
+      "source": {
+        "title": "Quiver Quantitative: Nordic American Tankers vice chairman buys $3.49 million in stock (Dec 22, 2026)",
+        "url": "https://www.quiverquant.com/news/Nordic+American+Tankers+Vice+Chairman+Buys+%243.49+Million+in+Stock+as+Shares+Rally+115%25+This+Year"
+      }
+    },
+    {
+      "who": "Congress (House)",
+      "what": "Rep. Lucy McBath filed Dec 22 a long list of small AAPL buys and sales and an Agilent (A) trade. No party leader filed.",
+      "when": "Filed Dec 22, 2026",
+      "why_it_matters": "Not a leader, mixed buys and sales: no edge.",
+      "source": {
+        "title": "Quiver Quantitative: recent congressional trade disclosures, read Dec 24, 2026",
+        "url": "https://www.quiverquant.com/congresstrading/"
+      }
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-24",
+      "event": "US stocks close at 1pm ET, bonds at 2pm ET (CNBC). No 8:30am data: jobless claims came out a day early on Wednesday at 181,000 (Premarket Daily; dashboard brief). SPY rally day 7.",
+      "why_it_matters": "Half day volume should not count as a follow through day or a breakout."
+    },
+    {
+      "date": "2026-12-25",
+      "event": "US markets closed for Christmas.",
+      "why_it_matters": "No trading."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "First full session after Christmas, SPY rally day 8. Singapore is due to charge Megaspeed, the cloud firm tied to the Nvidia chip case (CNBC).",
+      "why_it_matters": "The next real chance for a follow through day: SPY up 1.2% or more on more shares than the prior full session."
+    },
+    {
+      "date": "2027-01-01",
+      "event": "Deadline for Trump to sign or veto the chip export bill; it becomes law if he does nothing (StockAnalysis; IBTimes). US markets closed for New Year's Day.",
+      "why_it_matters": "A signature hurts chip toolmakers (AMAT, KLAC, LRCX, ASML) and risks a China reply; a veto helps NVDA."
+    },
+    {
+      "date": "2027-01-12",
+      "event": "DAL reports (dashboard).",
+      "why_it_matters": "Inside a 1 to 3 week swing from today, so the DAL trigger is a pass on earnings alone."
+    },
+    {
+      "date": "2027-01-14",
+      "event": "BLK reports (dashboard).",
+      "why_it_matters": "About 3 weeks out, at the end of a pullback swing's hold."
+    }
+  ],
+  "inbox": {
+    "scanned": 11,
+    "kept": 3,
+    "items": [
+      {
+        "priority": "act",
+        "source": "Wall Street Breakfast (Dec 24)",
+        "tickers": [],
+        "impact": "Market wide",
+        "what": "The US and China agreed to extend their trade truce by six more months. Futures at 7am ET: S&P 500 up 0.2%, Nasdaq up 0.3%, crude down 0.7% to $80.71, gold up 1% to $3,654, 10 year yield 5.03%. Stocks close at 1pm ET today and are shut Friday.",
+        "action": "Half day on thin volume. A follow through day today would count, but treat it with care on light holiday trading."
+      },
+      {
+        "priority": "watch",
+        "source": "IBD Market Prep (Dec 23)",
+        "tickers": [
+          "NVDA"
+        ],
+        "impact": "AI compute",
+        "what": "Stocks rebounded Wednesday after Tuesday's losses on the truce extension. The Nasdaq rose 1.1%, led by Nvidia.",
+        "action": "Check whether the gate changed on Wednesday's close."
+      },
+      {
+        "priority": "watch",
+        "source": "IBD Market Prep (Dec 23)",
+        "tickers": [
+          "V",
+          "MA"
+        ],
+        "impact": "Payments",
+        "what": "IBD says large value stocks lead a market rotation away from AI, with Visa and two other giants near buy points.",
+        "action": "MA is already on the long term list. Wait for its buy point; no chasing."
+      }
+    ],
+    "skipped": "Skipped Seeking Alpha portfolio digests, Simply Wall St watchlist emails, IBD and TrendSpider sales offers, and opinion pieces. Leftover TrendSpider scan emails were not counted."
+  },
+  "cycle": {
+    "quadrant": "Inflation high, growth steady",
+    "quadrant_why": "Core PCE rose to 3.4% a year in November (BEA). Growth holds: Q3 GDP 4.3% (BEA) and jobless claims 181,000 (Labor Department). Oil fell for a second day to about $80.79 (Premarket Daily), which eases one inflation source.",
+    "short_term_debt_cycle": "Late and tightening. About 85% odds of a quarter point hike on Jan 27 (CME FedWatch, Dec 23) and a 10 year near 5.03% (CNBC).",
+    "long_term_debt_cycle": "Late. Rates above 5% raise the cost of rolling the government's debt; the 30 year sits at 5.428% (CNBC).",
+    "big_cycle": "External order and technology: the truce extension lowers the odds of a rare earth cutoff before July, but Congress is writing chip limits into law and China calls that a breach of the leaders' deal (AP via NPR).",
+    "tailwinds": [
+      "Truce extended to July 10, 2027 (AP via NPR)",
+      "Oil down two days to about $80.79 (Premarket Daily)",
+      "Jobless claims low at 181,000 (Labor Department)",
+      "SPY back over its 200 day (Massive; dashboard)"
+    ],
+    "headwinds": [
+      "Core PCE 3.4% a year (BEA)",
+      "About 85% odds of a January hike (CME FedWatch)",
+      "10 year near 5.03% (CNBC)",
+      "Chip bill decision due by Jan 1 (StockAnalysis)",
+      "Rally days on falling volume (Massive)"
+    ],
+    "history": [
+      {
+        "when": "October to November 2025",
+        "what": "China announced sweeping rare earth rules in October 2025, then suspended them in a truce with Washington within weeks (Reuters). Rare earth stocks that spiked on the threat gave much of it back.",
+        "lesson": "It played out the same way this week: MP touched 45.39 Wednesday and closed 40.08, then fell about 5% more early Thursday on the truce news (Massive; CNBC). A threat that ends in a deal is a trade to fade, not a base to buy.",
+        "source": {
+          "title": "Reuters: China weighs broader rare earth export curbs in showdown over US chip bill, sources say (Dec 23, 2026)",
+          "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/"
+        }
+      }
+    ],
+    "differences": "In 2025 the truce settled the issue for a year. This time the chip bill is still on Trump's desk, passed unanimously, so the truce can break if he signs and China answers.",
+    "for_you": "Swings: cash while the gate is red; seven pullback cards met their price rule and all are blocked. Puts: none now. Long term: HII, SO and NDSN are at their buy points in their zones; small first pieces only.",
+    "principle": {
+      "text": "Don't confuse what you wish were true with what is true.",
+      "applied": "Stocks look better and the news is calmer, but the follow through day rule asks for volume, and volume fell on every up day. Wait for the market to prove it, most likely Monday or later."
+    }
+  },
+  "actions": {
+    "swing": "Gate red: no new swings. On Wednesday's close WEC and RHHBY triggered again, and CCEP, SBUX, YUM, BLK and DAL met the pullback rule (a close over Tuesday's high inside the zone). All are blocked by the gate; DAL is a pass anyway with earnings Jan 12 inside the hold. GRDN and BSY poked over their triggers and then closed down about 3%; BSY did it on heavier volume, a warning. BILL ($63.25 from TPG with Corpay) and INSM ($175 from Sanofi) are pending cash buyouts, not setups.",
+    "options": "No new puts while the gate is red. HII has earnings Feb 4, before a 30 to 45 day expiry, so no put there even when the gate opens.",
+    "long_term": "Small first pieces only, near the buy point: HII 311.35 (closed 317.30), SO 92.64 (closed 93.43), NDSN 323.94 (closed 324.53). Today is a half day; there is no rush."
+  },
+  "sources": [
+    {
+      "title": "Massive: daily aggregates Oct 1 to Dec 23, 2026, and grouped daily bars for Dec 22 and Dec 23",
+      "url": "https://massive.com/"
+    },
+    {
+      "title": "AP via NPR: U.S. and China agree to extend their trade truce for 6 months (Dec 24, 2026, 4:33am ET)",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
+    },
+    {
+      "title": "CNBC: Stock futures gain as investors bet on Santa rally in shortened session, live updates (Dec 24, 2026, read about 9am ET)",
+      "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+    },
+    {
+      "title": "Premarket Daily: Stock futures climb on China trade truce while crude oil extends its slide (Dec 24, 2026, 5:02am ET)",
+      "url": "https://premarketdaily.com/2026/12/24/stock-futures-climb-on-china-trade-truce-while-crude-oil-extends-its-slide/"
+    },
+    {
+      "title": "Investing.com: Asia rare earth stocks fall as U.S.-China trade truce extension eases supply fears (Dec 24, 2026, 2:26am ET)",
+      "url": "https://www.investing.com/news/stock-market-news/rare-earth-stocks-fall-as-uschina-trade-truce-extension-eases-supply-fears-5103679"
+    },
+    {
+      "title": "StockAnalysis: Trump calls unanimous chip export bill a trade war risk, with veto decision due by January 1 (Dec 2026)",
+      "url": "https://stockanalysis.com/news/trump-chip-export-bill-trade-war-veto/"
+    },
+    {
+      "title": "IBTimes: Trump has until Jan. 1 to act on China chip bill, otherwise it becomes law (Dec 2026)",
+      "url": "https://mx.ibtimes.com/trump-china-chip-bill-deadline-8746"
+    },
+    {
+      "title": "Reuters: China weighs broader rare earth export curbs in showdown over US chip bill, sources say (Dec 23, 2026)",
+      "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/"
+    },
+    {
+      "title": "Space.com: SpaceX achieves 'holy grail of rocketry' with back to back Starship landings (Dec 22, 2026)",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-landing-holy-grail-of-rocketry-success"
+    },
+    {
+      "title": "Space.com: SpaceX launches Starship Flight 16, catches booster (Dec 21, 2026)",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites"
+    },
+    {
+      "title": "Teslarati: SpaceX confirms Starship Flight 16 launch date and double catch attempt (Dec 17, 2026)",
+      "url": "https://www.teslarati.com/spacex-confirms-starship-flight-16-launch-date-double-catch-attempt/"
+    },
+    {
+      "title": "Quiver Quantitative: Planet revenue rises 32% to $107.1 million in fiscal third quarter (Dec 10, 2026)",
+      "url": "https://www.quiverquant.com/news/Planet+Revenue+Rises+32%25+to+%24107.1+Million+in+Fiscal+Third+Quarter"
+    },
+    {
+      "title": "Yahoo Finance (Barchart): LUNR stock wavers as NASA selects rivals over Intuitive Machines (May 27, 2026)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/lunr-stock-wavers-nasa-selects-190429920.html"
+    },
+    {
+      "title": "Unusual Whales: Insmed jumps 14.2% as Sanofi agrees to buy it for $175 a share in cash (Nov 24, 2026)",
+      "url": "https://unusualwhales.com/news/insmed-stock-jumps-sanofi-acquisition-2026-11-24"
+    },
+    {
+      "title": "BioProcess International: Sanofi set to acquire Insmed in $41bn agreement (Nov 2026)",
+      "url": "https://www.bioprocessintl.com/deal-making/sanofi-set-to-acquire-insmed-in-41bn-agreement"
+    },
+    {
+      "title": "TradingView: Weekly recap, BILL agrees to $6 billion buyout at $63.25 a share (Nov 2026)",
+      "url": "https://www.tradingview.com/news/tradingview:0ba588ac51457:0-weekly-recap-bill-agrees-to-6-billion-buyout-and-posts-profit-growth/"
+    },
+    {
+      "title": "Quiver Quantitative: latest insider transactions (Form 4), read Dec 24, 2026",
+      "url": "https://www.quiverquant.com/insiders/"
+    },
+    {
+      "title": "Quiver Quantitative: recent congressional trade disclosures, read Dec 24, 2026",
+      "url": "https://www.quiverquant.com/congresstrading/"
+    },
+    {
+      "title": "Quiver Quantitative: Nordic American Tankers vice chairman buys $3.49 million in stock (Dec 22, 2026)",
+      "url": "https://www.quiverquant.com/news/Nordic+American+Tankers+Vice+Chairman+Buys+%243.49+Million+in+Stock+as+Shares+Rally+115%25+This+Year"
+    },
+    {
+      "title": "FinanceCalendar: US initial jobless claims (listing for Dec 24, 2026)",
+      "url": "https://www.financecalendar.com/event/us-initial-jobless-claims-december-24-2026/"
+    },
+    {
+      "title": "CME FedWatch: Jan 27, 2027 meeting probabilities (last read Dec 23, 2026, 8:40am ET; not refreshed Dec 24)",
+      "url": "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html"
+    }
+  ],
+  "alerts_fired": []
+}

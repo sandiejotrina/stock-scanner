@@ -1,7 +1,7 @@
 {
   "id": "critical-materials",
   "name": "Critical materials and geopolitics",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "thesis": "China's export controls on rare earths, gallium, germanium, antimony and graphite turned critical materials from a commodity trade into a national security trade, and the US government responded by becoming an equity owner, offtaker and price floor provider (MP Materials, Lithium Americas, Trilogy Metals, Vulcan Elements, Korea Zinc, Intel). Policy now underwrites the downside for selected Western producers, which changes the risk profile for long term holders and makes these names more attractive for put selling than their volatile history suggests. The near term swing factor is the expiry of China's suspensions. The October 2025 rare earth rules were due back on November 10, 2026, but the US China truce was extended to January 10, 2027 (Bessent on Sep 23, China's commerce ministry on Sep 28). The gallium, germanium and antimony ban suspension is dated November 27, 2026, and no source yet confirms it moved too. Copper is the large cap anchor: grid and data center demand plus the Grasberg disruption pushed prices to records in 2026.",
   "anchor": {
     "ticker": "MP",
@@ -1005,6 +1005,23 @@
       ],
       "bearish": [],
       "for_you": "No chase. MP gapped up on a threat, not a new contract, and the gate is red, so a news spike is not a buy point. If you sell puts: none while the gate is red; MP premium will look rich because the stock can give the move back fast if China only talks. Watch Jan 10, when China's truce pause ends."
+    },
+    {
+      "date": "2026-12-24",
+      "what": "The US and China extended their trade truce by six months to July 10, 2027. The Trump administration announced it late Wednesday Dec 23 and China's commerce ministry confirmed it Thursday. Beijing holds off on further rare earth export controls, the US keeps its higher tariffs suspended, and China buys more US farm goods (AP via NPR; Investing.com). Rare earth stocks gave back the threat trade: MP closed Wednesday down 1.84% at 40.08 after touching 45.39, on about 1.4 times Tuesday's volume (Massive), then fell 5.36% and USAR 8.93% in early Thursday trading (CNBC, 4:25am ET). Lynas fell 1.29% in Sydney (Investing.com).",
+      "tickers": [
+        "MP",
+        "USAR",
+        "UUUU",
+        "LYC.AX"
+      ],
+      "bullish": [],
+      "bearish": [
+        "MP",
+        "USAR",
+        "LYC.AX"
+      ],
+      "for_you": "No action. This is the 2025 pattern again: the threat spike fades when a truce lands. MP's reversal from 45.39 to 40.08 on heavy volume is a warning, not a pullback to buy. China's rare earth lever is paused, not gone: watch the chip bill decision, due by Jan 1."
     }
   ]
 }

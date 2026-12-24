@@ -1,7 +1,7 @@
 {
  "id": "ai-compute",
  "name": "AI compute: NVIDIA's supply chain",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "thesis": "NVIDIA is still growing faster than its suppliers can add capacity: Q2 FY27 revenue was $96.2B (+106% y/y) with a $108B Q3 guide, and the Big 4 hyperscalers plan roughly $725B+ of 2026 capex with 2027 modeled above $1T. The money that flows through NVIDIA is now being captured by whoever owns the scarcest input, which in late 2026 is HBM and DRAM, CoWoS and substrates (ABF film, T-glass), lasers and fiber, and above all electric power (gas turbines, transformers, switchgear). The best risk/reward picks and shovels are chokepoint suppliers with pricing power and multiyear contracts (SK hynix, Micron, TSMC, ASML, Advantest, Amphenol, Credo, Lumentum, Corning, GE Vernova, Vertiv) rather than thin-margin assemblers. The Rubin transition (100% liquid cooled, HBM4, M9 boards, 1.6T optics) and Kyber (600 kW racks on 800V DC) raise content per rack for cooling, power, optics and boards, but Rubin's mainstream ramp may slip into 2027 on HBM. The main threats are a capex pause, custom ASICs (TPU, Trainium) taking share, and Taiwan concentration.",
  "anchor": {
   "ticker": "NVDA",
@@ -2893,6 +2893,24 @@
     "ASML"
    ],
    "for_you": "The toolmakers are hit from both sides: US limits on China sales and a possible Chinese squeeze on the magnets inside their machines. NVDA and AMD are left out of both lists: a veto would help them, a signed law would hurt. No chip swings or puts while the gate is red."
+  },
+  {
+   "date": "2026-12-24",
+   "what": "Chips bounced Wednesday Dec 23 on the truce news, but on light volume: SOXX rose 1.79% to 143.13 on 20.2 million shares, less than half of Tuesday's 49.5 million on the drop. NVDA rose 4.36% to 140.81, AVGO 2.75% and AMD 2.52%; KLAC rose 1.57% and AMAT 0.73% on lower volume (Massive). The truce keeps the loosened US chip export rules in place (CNBC). The Export Controls Modernization Act is still unsigned; Trump said it could drive chip stocks down \"very substantially\" (WSJ via CNBC). If he does nothing it becomes law after the Jan 1 deadline, and the Senate's brief holiday sessions rule out a pocket veto (StockAnalysis; IBTimes). Singapore will charge Megaspeed, the cloud firm tied to the Nvidia chip case, on Monday (CNBC).",
+   "tickers": [
+    "NVDA",
+    "AVGO",
+    "AMD",
+    "KLAC",
+    "AMAT",
+    "LRCX",
+    "ASML"
+   ],
+   "bullish": [
+    "NVDA"
+   ],
+   "bearish": [],
+   "for_you": "No action. A bounce on half the selling volume is a repair, not a turn. No chip swings or puts while the gate is red. The next event is the bill: a veto helps NVDA, a law hurts the toolmakers most."
   }
  ]
 }
