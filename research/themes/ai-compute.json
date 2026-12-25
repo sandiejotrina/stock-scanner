@@ -1,7 +1,7 @@
 {
  "id": "ai-compute",
  "name": "AI compute: NVIDIA's supply chain",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "thesis": "NVIDIA is still growing faster than its suppliers can add capacity: Q2 FY27 revenue was $96.2B (+106% y/y) with a $108B Q3 guide, and the Big 4 hyperscalers plan roughly $725B+ of 2026 capex with 2027 modeled above $1T. The money that flows through NVIDIA is now being captured by whoever owns the scarcest input, which in late 2026 is HBM and DRAM, CoWoS and substrates (ABF film, T-glass), lasers and fiber, and above all electric power (gas turbines, transformers, switchgear). The best risk/reward picks and shovels are chokepoint suppliers with pricing power and multiyear contracts (SK hynix, Micron, TSMC, ASML, Advantest, Amphenol, Credo, Lumentum, Corning, GE Vernova, Vertiv) rather than thin-margin assemblers. The Rubin transition (100% liquid cooled, HBM4, M9 boards, 1.6T optics) and Kyber (600 kW racks on 800V DC) raise content per rack for cooling, power, optics and boards, but Rubin's mainstream ramp may slip into 2027 on HBM. The main threats are a capex pause, custom ASICs (TPU, Trainium) taking share, and Taiwan concentration.",
  "anchor": {
   "ticker": "NVDA",
@@ -1698,6 +1698,14 @@
   {
    "title": "Barchart via Nasdaq: Stocks retreat as chipmakers fall on US chip export restrictions (Dec 23, 2026)",
    "url": "https://www.nasdaq.com/articles/stocks-retreat-chipmakers-fall-us-chip-export-restrictions"
+  },
+  {
+   "title": "AP via PBS News: Trump says he'll sign chips export bill after announcing extension of trade truce with China (Dec 24, 2026, 2:51pm ET)",
+   "url": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china"
+  },
+  {
+   "title": "Reuters via Charlotte Observer: Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation (Dec 24, 2026, 9:32pm ET; updated Dec 25)",
+   "url": "https://www.charlotteobserver.com/news/nation-world/world/article318721069.html"
   }
  ],
  "changes": [
@@ -2911,6 +2919,27 @@
    ],
    "bearish": [],
    "for_you": "No action. A bounce on half the selling volume is a repair, not a turn. No chip swings or puts while the gate is red. The next event is the bill: a veto helps NVDA, a law hurts the toolmakers most."
+  },
+  {
+   "date": "2026-12-25",
+   "what": "Trump told NBC News on Thursday Dec 24 that he will sign the chip export bill: \"I'm not going to do a veto.\" He said many details are left to the president and that he wants to guard elite chips but keep selling others (AP; CNN). The news came within an hour of the 1pm close. Chip toolmakers fell: AMAT -1.52%, ASML -1.50%, KLAC -1.40%, LRCX -1.23%, AMD -1.34%, AVGO -0.32%, while NVDA held +0.72% (Massive, Dec 24 vs Dec 23 closes). SOXX fell 0.96% to 141.76 on 11.3 million shares, a half day. The bill tightens chip tracking and presses allies to curb tool sales to China; Reuters says it could hurt AMD, Broadcom and ASML sales. China's commerce ministry said Friday it will \"assuredly take resolute countermeasures\" if the bill becomes law (Reuters).",
+   "tickers": [
+    "NVDA",
+    "AMD",
+    "AVGO",
+    "AMAT",
+    "KLAC",
+    "LRCX",
+    "ASML"
+   ],
+   "bullish": [],
+   "bearish": [
+    "AMAT",
+    "KLAC",
+    "LRCX",
+    "ASML"
+   ],
+   "for_you": "No action. The veto hope is gone, so the toolmakers carry the risk now. Watch for the signature and for China's reply, most likely through rare earths. No chip swings or puts while the gate is red."
   }
  ]
 }

@@ -1,8 +1,8 @@
 {
  "id": "china",
  "country": "China",
- "updated": "2026-12-24",
- "summary": "The US and China extended their trade truce by six months to July 10, 2027: the White House announced it Dec 23 and China's commerce ministry confirmed it Dec 24. China holds off on new rare earth export controls and buys more US farm goods; the US keeps higher tariffs suspended and its loosened chip export rules (AP via NPR; CNBC). The risk is the US chip export bill: China's foreign ministry said Thursday it would \"severely disrupt\" trade if enacted, and Trump must act by Jan 1. Before that, on Nov 9 China's commerce ministry extended its pause on the October 2025 rare earth export rules to Jan 10, 2027, along with other trade countermeasures (Reuters). The White House said Nov 13 that Trump will meet Xi and Putin together on Nov 19 at the APEC summit in Shenzhen (Bloomberg; BBC). Tariffs are still high: about 36.5% on Chinese goods into the US, per a July 2026 Congressional Research Service report. A new irritant: Nvidia's board is probing reports that its CEO was the target of a Chinese intelligence effort, and House chairs want a briefing Nov 18 (CNBC). Mainland stocks stay weak and the October PMI was 49.3; the yuan is near a four year high. On Nov 12 Alibaba fell about 7% after Bloomberg reported it rents Nvidia chips through Singapore based Megaspeed while Commerce finishes rules to block Chinese access to US chips in data centers abroad; Nvidia's CEO resigned the same day and the Senate Banking chair asked him and the Commerce Secretary to testify in December. New on Nov 25: the USTR proposed up to 20% more on most Chinese goods (10% on an annex list, with exemptions), on top of existing duties, and said the rate accounts for last year's Kuala Lumpur truce (USTR). CNBC said it could rise to 40% if Beijing breaks the truce. These are proposals: written comments are due Jan 5, 2027 and hearings start Jan 25, 2027 (USTR), so nothing takes effect before late January. New on Nov 27: mainland stocks jumped after state media read out a government meeting saying policymakers would do more to stop the long slide. The CSI 300 rose more than 4% to 4,063.06, its best day in over two years, and the CSI Semiconductor index rose about 17%, its biggest one day gain on record (CNBC; Wind). October industrial profits rose 20.1% from a year ago, led by electronics and memory (NBS via CNBC). The metals ban pause now runs to Jan 27, 2027 (VOA; Global Times). New on Dec 10: Trump said the US will extend the truce past Jan 10 and that China will buy more soybeans; he meets Xi at the G20 in Doral, Florida on Dec 14 and 15, with no breakthroughs expected (SCMP). New on Dec 23: Congress passed a chip export bill that also presses allies to curb tool sales to China, and Trump has not said whether he will sign it. China's commerce ministry threatened unspecified countermeasures on Dec 22, and Reuters reports Beijing is weighing broad rare earth export curbs, up to an outright ban (Reuters). The Shanghai Composite fell 0.59% Tuesday and 0.68% Wednesday (Barchart).",
+ "updated": "2026-12-25",
+ "summary": "The US and China extended their trade truce by six months to July 10, 2027: the White House announced it Dec 23 and China's commerce ministry confirmed it Dec 24. China holds off on new rare earth export controls and buys more US farm goods; the US keeps higher tariffs suspended and its loosened chip export rules (AP via NPR; CNBC). The risk is the US chip export bill: Trump said Dec 24 he will sign it, and China's commerce ministry said Dec 25 it will \"assuredly take resolute countermeasures\" if it becomes law (AP; Reuters). Before that, on Nov 9 China's commerce ministry extended its pause on the October 2025 rare earth export rules to Jan 10, 2027, along with other trade countermeasures (Reuters). The White House said Nov 13 that Trump will meet Xi and Putin together on Nov 19 at the APEC summit in Shenzhen (Bloomberg; BBC). Tariffs are still high: about 36.5% on Chinese goods into the US, per a July 2026 Congressional Research Service report. A new irritant: Nvidia's board is probing reports that its CEO was the target of a Chinese intelligence effort, and House chairs want a briefing Nov 18 (CNBC). Mainland stocks stay weak and the October PMI was 49.3; the yuan is near a four year high. On Nov 12 Alibaba fell about 7% after Bloomberg reported it rents Nvidia chips through Singapore based Megaspeed while Commerce finishes rules to block Chinese access to US chips in data centers abroad; Nvidia's CEO resigned the same day and the Senate Banking chair asked him and the Commerce Secretary to testify in December. New on Nov 25: the USTR proposed up to 20% more on most Chinese goods (10% on an annex list, with exemptions), on top of existing duties, and said the rate accounts for last year's Kuala Lumpur truce (USTR). CNBC said it could rise to 40% if Beijing breaks the truce. These are proposals: written comments are due Jan 5, 2027 and hearings start Jan 25, 2027 (USTR), so nothing takes effect before late January. New on Nov 27: mainland stocks jumped after state media read out a government meeting saying policymakers would do more to stop the long slide. The CSI 300 rose more than 4% to 4,063.06, its best day in over two years, and the CSI Semiconductor index rose about 17%, its biggest one day gain on record (CNBC; Wind). October industrial profits rose 20.1% from a year ago, led by electronics and memory (NBS via CNBC). The metals ban pause now runs to Jan 27, 2027 (VOA; Global Times). New on Dec 10: Trump said the US will extend the truce past Jan 10 and that China will buy more soybeans; he meets Xi at the G20 in Doral, Florida on Dec 14 and 15, with no breakthroughs expected (SCMP). New on Dec 23: Congress passed a chip export bill that also presses allies to curb tool sales to China, and Trump has not said whether he will sign it. China's commerce ministry threatened unspecified countermeasures on Dec 22, and Reuters reports Beijing is weighing broad rare earth export curbs, up to an outright ban (Reuters). The Shanghai Composite fell 0.59% Tuesday and 0.68% Wednesday (Barchart).",
  "for_you": "China matters to you mostly through US names that sell there and through memory supply. A stronger yuan helps US exporters' China sales a little. No action; Chinese ADRs are not on the buy zone list.",
  "proxy": "MCHI",
  "watch": [
@@ -472,6 +472,24 @@
     "USAR"
    ],
    "for_you": "No action. The truce takes the Jan 10 cliff away, so the rare earth threat trade is fading. The chip bill is the one live risk: watch for a signature or veto by Jan 1, and a MOFCOM reply."
+  },
+  {
+   "date": "2026-12-25",
+   "what": "Trump told NBC News on Dec 24 he will sign the chip export bill, ending talk of a veto (AP). China's embassy in Washington warned of \"resolute countermeasures,\" and the commerce ministry said on Friday Dec 25 that China will \"assuredly\" take them if the bill becomes law and that the US must bear responsibility for supply chain shocks. A People's Daily editorial called the pressure a \"stepping stone\" for China's own chip progress (Reuters). A senior US official said the truce extension does not cover export controls.",
+   "tickers": [
+    "NVDA",
+    "AMD",
+    "AVGO",
+    "ASML",
+    "AMAT",
+    "MP"
+   ],
+   "bullish": [],
+   "bearish": [
+    "ASML",
+    "AMAT"
+   ],
+   "for_you": "No action. The truce holds to July 10, 2027 on tariffs, but the chip law is a separate fight. Watch MOFCOM for a rare earth or other export rule after the signing."
   }
  ],
  "sources": [
@@ -598,6 +616,10 @@
   {
    "title": "Barchart: S&P 500 futures gain as oil falls; PCE inflation data in focus (Dec 23, 2026)",
    "url": "https://www.barchart.com/story/news/9409310/u-s-futures-steady-with-pce-inflation-data-in-focus"
+  },
+  {
+   "title": "Reuters via Charlotte Observer: Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation (Dec 24, 2026, 9:32pm ET; updated Dec 25)",
+   "url": "https://www.charlotteobserver.com/news/nation-world/world/article318721069.html"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
   "id": "critical-materials",
   "name": "Critical materials and geopolitics",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "thesis": "China's export controls on rare earths, gallium, germanium, antimony and graphite turned critical materials from a commodity trade into a national security trade, and the US government responded by becoming an equity owner, offtaker and price floor provider (MP Materials, Lithium Americas, Trilogy Metals, Vulcan Elements, Korea Zinc, Intel). Policy now underwrites the downside for selected Western producers, which changes the risk profile for long term holders and makes these names more attractive for put selling than their volatile history suggests. The near term swing factor is the expiry of China's suspensions. The October 2025 rare earth rules were due back on November 10, 2026, but the US China truce was extended to January 10, 2027 (Bessent on Sep 23, China's commerce ministry on Sep 28). The gallium, germanium and antimony ban suspension is dated November 27, 2026, and no source yet confirms it moved too. Copper is the large cap anchor: grid and data center demand plus the Grasberg disruption pushed prices to records in 2026.",
   "anchor": {
     "ticker": "MP",
@@ -757,6 +757,10 @@
     {
       "title": "Investing.com: Rare earth stocks rally on US chip curbs as China retaliation fears grow (Dec 23, 2026)",
       "url": "https://www.investing.com/news/stock-market-news/asia-rare-earth-stocks-jump-as-china-retaliation-fears-grow-over-us-chip-curbs-5101952"
+    },
+    {
+      "title": "Reuters via Charlotte Observer: Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation (Dec 24, 2026, 9:32pm ET; updated Dec 25)",
+      "url": "https://www.charlotteobserver.com/news/nation-world/world/article318721069.html"
     }
   ],
   "changes": [
@@ -1022,6 +1026,22 @@
         "LYC.AX"
       ],
       "for_you": "No action. This is the 2025 pattern again: the threat spike fades when a truce lands. MP's reversal from 45.39 to 40.08 on heavy volume is a warning, not a pullback to buy. China's rare earth lever is paused, not gone: watch the chip bill decision, due by Jan 1."
+    },
+    {
+      "date": "2026-12-25",
+      "what": "Trump said Thursday Dec 24 he will sign the chip export bill (AP). China's commerce ministry said Friday Dec 25 it will \"assuredly take resolute countermeasures\" if the bill becomes law, and the Chinese embassy repeated the threat (Reuters). On Dec 23 Reuters reported Beijing is weighing broad rare earth export curbs, up to an outright ban, if the bill passes. A senior US official said the truce extension does not cover export controls (Reuters). Rare earth names bounced Thursday after the early drop: MP closed 41.56, up 3.69%, on 23.1 million shares; USAR closed 6.10, up 4.73% (Massive).",
+      "tickers": [
+        "MP",
+        "USAR",
+        "LYC.AX",
+        "UUUU"
+      ],
+      "bullish": [
+        "MP",
+        "USAR"
+      ],
+      "bearish": [],
+      "for_you": "No action yet. The truce paused the rare earth lever, but China now says it will answer the chip law. A real export rule from MOFCOM would restart the threat trade; a threat alone did not hold last week. Neither MP nor USAR has a card, and the gate is red."
     }
   ]
 }

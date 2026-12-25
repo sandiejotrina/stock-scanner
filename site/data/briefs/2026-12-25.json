@@ -1,0 +1,457 @@
+{
+  "date": "2026-12-25",
+  "headline": "Trump says he will sign the chip export bill and China vows countermeasures, while SPY closed over its 50 day on a half day that cannot count. Monday is rally day 8.",
+  "gate": {
+    "color": "red",
+    "text": "Correction. No new swings and no new puts. Long term buys only in small pieces at buy points.",
+    "agree": "yes, red. SPY rose 0.79% Thursday to 740.23, its first close over its 50 day in this rally, but the half day volume (28.0M shares, under Wednesday's 34.2M) cannot make a follow through day. QQQ closed over its 50 day and its Dec 16 follow through day holds. Monday Dec 28 is rally day 8: SPY needs a gain of 1.2% or more on more shares than the session before, and more than Wednesday's 34.2M to count with care."
+  },
+  "trade_cards": [
+    {
+      "ticker": "SO",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Take it",
+      "why": "Long term buy point. Closed 94.38, 1.7% over the 92.76 buy point, inside the 88.69 to 95.54 zone. Volume 0.23x. Stop 84.26 far away. Verdict Buy zone now: a small first piece is allowed Monday; earnings Feb 25. Markets are closed today. Levels use Thursday's half day closes from Massive; the dashboard still shows Wednesday's.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "NDSN",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Take it",
+      "why": "Long term buy point. Closed 326.45, 0.8% over the 323.84 buy point, inside the 291.95 to 333.56 zone. Volume 0.63x, the heaviest on the list. Stop 277.35 far away. Verdict Buy zone now: small first piece allowed. Markets are closed today. Levels use Thursday's half day closes from Massive; the dashboard still shows Wednesday's.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "DAL",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "Long term buy point. Closed 84.25, 2.1% over the 82.53 buy point and 0.9% under the 85.01 top of the 77.00 to 85.01 zone. Volume 0.25x. Stop 73.15 far away. Verdict Buy zone now: small first piece allowed, but it is near the top of the zone; earnings Jan 12. Markets are closed today. Levels use Thursday's half day closes from Massive; the dashboard still shows Wednesday's.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "GPN",
+      "setup": "Pullback to support",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "Act today card, Pullback to support. Closed 90.33, up 0.97%, over Wednesday's high of 89.60 and inside the buy range up to 93.59: price rule met again. Volume 0.23x, half day. Stop 83.05 safe. Blocked by the red gate. Markets are closed today. Levels use Thursday's half day closes from Massive; the dashboard still shows Wednesday's.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "TBBB",
+      "setup": "Pullback to support",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "Act today card, Pullback to support. Fell 1.23% to 64.33; the high of 65.47 stalled just under Wednesday's 65.50 high. No new trigger. Still over the 64.93 card trigger, inside the buy range up to 68.18. Stop 61.21 safe (4.8% away). Volume 0.14x. Blocked by the red gate. Markets are closed today. Levels use Thursday's half day closes from Massive; the dashboard still shows Wednesday's.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "RYAN",
+      "setup": "Pullback to support",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Get ready, Pullback to support. Closed 46.91, up 0.90%, over the 46.62 trigger (Wednesday's high): price rule met, and the card says volume dried up on the pullback. Volume 0.19x. Stop 43.37 safe. Blocked by the red gate. Markets are closed today. Levels use Thursday's half day closes from Massive; the dashboard still shows Wednesday's.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "AAPL",
+      "setup": "Pullback to support",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Get ready, Pullback to support. Closed 345.67, up 0.95%, over the 343.11 trigger (Wednesday's high): price rule met. Volume 0.28x. Card flags heavy selling on the pullback and the verdict is Wait. Earnings Jan 28. Stop 323.10 safe. Blocked by the red gate. Markets are closed today. Levels use Thursday's half day closes from Massive; the dashboard still shows Wednesday's.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "FTV",
+      "setup": "Pullback to support",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Get ready, Pullback to support. Closed 65.05, over Wednesday's high of 64.765: price rule met. Volume 0.20x. The card flags heavy selling volume on the pullback, so the volume half of the rule is not clean. Stop 60.90 safe. Blocked by the red gate. Markets are closed today. Levels use Thursday's half day closes from Massive; the dashboard still shows Wednesday's.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "COP",
+      "setup": "Pullback to support",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Get ready, Pullback to support. Closed 136.24, over Wednesday's high of 135.92: price rule met. Volume 0.31x. Card flags heavy selling on the pullback. Stop 126.06 safe. Blocked by the red gate. Markets are closed today. Levels use Thursday's half day closes from Massive; the dashboard still shows Wednesday's.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "V",
+      "setup": "Base breakout",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Get ready, Base breakout. Closed 447.41, up 1.51% and over the 441.49 trigger, on 2.0M shares against the 10.44M needed (0.29x). Not a trigger. Stop 426.84 safe. Earnings Jan 26. Markets are closed today. Levels use Thursday's half day closes from Massive; the dashboard still shows Wednesday's.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "RTX",
+      "setup": "Base breakout",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Get ready, Base breakout. Closed 211.38, over the 209.77 trigger, on 1.66M shares against the 7.44M needed (0.34x). Not a trigger. Stop 201.57 safe. Earnings Jan 26. Markets are closed today. Levels use Thursday's half day closes from Massive; the dashboard still shows Wednesday's.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    }
+  ],
+  "summary": "US markets are closed for Christmas. Dashboard prices still stop at Wednesday Dec 23; every close below is Thursday Dec 24 from Massive, a 1pm half day, so its volume does not count for any volume rule. The big news came within an hour of Thursday's close: Trump told NBC News he will sign the chip export bill, and China's commerce ministry said Friday it will \"assuredly take resolute countermeasures\" if it becomes law (AP; Reuters). Chip toolmakers fell 1.2% to 1.5% (Massive). SPY rose 0.79% to 740.23 and closed over its 50 day, but on 28.0M shares, less than Wednesday, so rally day 7 was not a follow through day and the gate stays red. QQQ's Dec 16 follow through day holds. Act today: none, markets are closed. For Monday, the only buys the red gate allows are small first pieces at Long term buy points: SO, NDSN and DAL sit inside their zones. GPN, FTV, AAPL, RYAN and COP met the pullback price rule Thursday, but the gate blocks every new swing. BILL and INSM are pending cash buyouts, not setups.",
+  "regime": {
+    "stance": "risk off",
+    "why": "The gate stays red: SPY closed 740.23 Thursday, over its 50 day (736.98 on the dashboard, Dec 23; about 738.61 by Massive closes) and its 200 day (732.17, dashboard Dec 22), but the rally still has no follow through day (Massive). Thursday's half day volume cannot supply one. Core PCE at 3.4% and a 10 year at 5.03% keep rates high (BEA; CNBC). The chip bill is now a law in waiting, and China says it will answer (AP; Reuters).",
+    "levels": [
+      {
+        "name": "S&P 500 ETF (SPY) $",
+        "value": 740.23,
+        "change_1w": "+1.77% from 727.39 on Dec 18; +0.79% Thursday on 28.0M shares vs 34.2M Wednesday, a half day (Massive)",
+        "as_of": "2026-12-24 close (1pm ET)"
+      },
+      {
+        "name": "Nasdaq 100 ETF (QQQ) $",
+        "value": 680.84,
+        "change_1w": "+0.43% from 677.90 on Dec 18; +0.53% Thursday on 18.4M shares vs 30.7M Wednesday (Massive)",
+        "as_of": "2026-12-24 close (1pm ET)"
+      },
+      {
+        "name": "Russell 2000 ETF (IWM) $",
+        "value": 268.07,
+        "change_1w": "+0.47% from 266.81 on Dec 18; +0.49% Thursday on 8.4M shares (Massive)",
+        "as_of": "2026-12-24 close (1pm ET)"
+      },
+      {
+        "name": "S&P 500",
+        "value": 7430.93,
+        "change_1w": "+0.71% Thursday; nearly 2% for the week; nearly 5% under its closing record (CNBC)",
+        "as_of": "2026-12-24 close"
+      },
+      {
+        "name": "Semiconductor ETF (SOXX) $",
+        "value": 141.76,
+        "change_1w": "-0.96% Thursday on 11.3M shares, after the signing news; AMAT -1.52%, ASML -1.50%, KLAC -1.40%, LRCX -1.23% (Massive)",
+        "as_of": "2026-12-24 close"
+      },
+      {
+        "name": "10 year Treasury yield %",
+        "value": 5.028,
+        "change_1w": "Unchanged at the 2pm ET bond close; 2 year about 4.86% (CNBC)",
+        "as_of": "2026-12-24 close"
+      },
+      {
+        "name": "Odds of a January hike %",
+        "value": 85,
+        "change_1w": "Not refreshed; last read 85% Dec 23 (CME FedWatch)",
+        "as_of": "2026-12-23 8:40am ET"
+      },
+      {
+        "name": "WTI crude $",
+        "value": 80.93,
+        "change_1w": "-0.44% Thursday, a second down day; Brent $90.80, +0.17%, after Trump played down new strikes on Iran (Nation Thailand)",
+        "as_of": "2026-12-24 settle"
+      }
+    ]
+  },
+  "signals": [
+    {
+      "title": "Trump will sign the chip export bill; China says it will answer",
+      "is_new": true,
+      "since_yesterday": "New fact: Thursday Trump said \"I'm not going to do a veto\" and will sign the bill. Friday China's commerce ministry said it will \"assuredly take resolute countermeasures\" if the bill becomes law.",
+      "category": "Geopolitics",
+      "what_happened": "Trump told NBC News on Thursday he will sign the Export Controls Modernization Act, then repeated it at Mar-a-Lago, saying he would read it Thursday evening (AP; CNN; Reuters). He said many details are left to the president: \"we want to guard our elite chips. But other chips we want to sell\" (CNN). The bill tightens chip tracking and presses allies to curb chipmaking tool sales to China (Reuters). China's embassy warned of \"resolute countermeasures,\" and on Friday the commerce ministry said China will \"assuredly\" take them and that the US must bear responsibility for supply chain shocks (Reuters). A senior US official said the truce extension does not cover export controls (Reuters). On Dec 23 Reuters reported Beijing is weighing broad rare earth curbs, up to a ban, if the bill becomes law. The news hit within an hour of the 1pm close: AMAT fell 1.52%, ASML 1.50%, KLAC 1.40%, AMD 1.34%, LRCX 1.23%, while NVDA held +0.72% and MP rose 3.69% (Massive).",
+      "so_what": "The veto hope is gone. The bill becomes law by signature, or after Jan 1 if Trump does nothing. The toolmakers carry the most risk because the law pushes Japan and the Netherlands to cut sales too. China's lever is rare earths, and the truce does not stop it from using export rules against a chip law. Thursday's move was small and on half day volume, so Monday is the first real read. What would make this wrong: China answers with words only, as after earlier US chip rules.",
+      "for_you": "No new chip swings or puts while the gate is red. Do not chase MP or USAR on the threat: a threat faded last week once the truce landed. Watch for the signing and any MOFCOM rule.",
+      "beneficiaries": [],
+      "hurt": [
+        "AMAT",
+        "KLAC",
+        "LRCX",
+        "ASML"
+      ],
+      "timeframe": "weeks",
+      "confidence": "high",
+      "sources": [
+        {
+          "title": "AP via PBS News: Trump says he'll sign chips export bill after announcing extension of trade truce with China (Dec 24, 2026, 2:51pm ET)",
+          "url": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china"
+        },
+        {
+          "title": "Reuters via Charlotte Observer: Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation (Dec 24, 2026, 9:32pm ET; updated Dec 25, 8am ET)",
+          "url": "https://www.charlotteobserver.com/news/nation-world/world/article318721069.html"
+        },
+        {
+          "title": "CNN: Trump says he'll sign bill restricting export of advanced chips (updated Dec 25, 2026, 2:47am ET)",
+          "url": "https://edition.cnn.com/2026/12/24/politics/trump-chip-bill"
+        },
+        {
+          "title": "CNBC: Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end (Dec 24, 2026)",
+          "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+        },
+        {
+          "title": "Reuters: China weighs broader rare earth export curbs in showdown over US chip bill, sources say (Dec 23, 2026)",
+          "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/"
+        },
+        {
+          "title": "Massive: grouped daily bars for Dec 23 and Dec 24, 2026, and daily aggregates Sep 15 to Dec 24, 2026",
+          "url": "https://massive.com/"
+        }
+      ]
+    },
+    {
+      "title": "Rally day 7: SPY closes over its 50 day, but a half day cannot be the follow through day",
+      "is_new": false,
+      "since_yesterday": "New fact: Thursday SPY rose 0.79% to 740.23, over its 50 day, on 28.0M shares, less than Wednesday's 34.2M. All 30 Dow stocks rose.",
+      "category": "Market",
+      "what_happened": "SPY rose 0.79% on rally day 7 and closed at the day's high area, over its 50 day (dashboard 736.98 on Dec 23) for the first close above it in this rally (Massive). Volume fell to 28.0M, 0.51 times normal, on a session that ended at 1pm. The S&P 500 gained 0.71% to 7,430.93 and about four of five S&P 500 stocks rose (CNBC). All 30 Dow stocks closed higher (Massive). QQQ rose 0.53% to 680.84 on 18.4M shares, over its 50 day (about 672.84 by Massive closes) and still under its 200 day (685.88, dashboard). The Santa Claus window runs from Thursday through Jan 5; it failed the last three years (CNBC).",
+      "so_what": "Price is repairing: SPY is over both its 50 day and 200 day. The rule still asks for a big up day on rising volume, and every up day this week came on less volume. Monday Dec 28 is day 8 and the first full session since Wednesday. A follow through day needs SPY up 1.2% or more on more shares than the prior session; since Thursday was a half day, also look for more than Wednesday's 34.2M. What would make this wrong: a down day on heavy volume, which would add a distribution day.",
+      "for_you": "Swings: cash until a follow through day. Long term: small first pieces only at buy points (SO, NDSN, DAL). Puts: none while the gate is red.",
+      "beneficiaries": [],
+      "hurt": [],
+      "timeframe": "days",
+      "confidence": "medium",
+      "sources": [
+        {
+          "title": "Massive: grouped daily bars for Dec 23 and Dec 24, 2026, and daily aggregates Sep 15 to Dec 24, 2026",
+          "url": "https://massive.com/"
+        },
+        {
+          "title": "CNBC: Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end (Dec 24, 2026)",
+          "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+        }
+      ]
+    }
+  ],
+  "smart_money": [
+    {
+      "who": "Insiders, Form 4",
+      "what": "No new Form 4 filings after Wednesday evening Dec 23 showed on the feed; the newest buys are those logged yesterday (Atlassian CEO, OrbiMed in Prelude). One more cluster from Dec 23: a director of BPRE bought about $2.48 million over Dec 21 to 23 at about $11.51 to $11.59.",
+      "when": "Filed Dec 23, 2026; feed read Dec 25",
+      "why_it_matters": "Holiday filings are thin. None touch a card or chokepoint name.",
+      "source": {
+        "title": "Quiver Quantitative: latest insider transactions (Form 4), read Dec 25, 2026",
+        "url": "https://www.quiverquant.com/insiders/"
+      }
+    },
+    {
+      "who": "Congress",
+      "what": "Not refreshed today; Congress is out for the holiday and filings are slow.",
+      "when": "n/a",
+      "why_it_matters": "No new edge.",
+      "source": {
+        "title": "Quiver Quantitative: recent congressional trade disclosures",
+        "url": "https://www.quiverquant.com/congresstrading/"
+      }
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-25",
+      "event": "US markets closed for Christmas.",
+      "why_it_matters": "No trading. Fed weekly data moves to Monday (Federal Reserve)."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "First full session since Wednesday. SPY rally day 8. Singapore is due to charge Megaspeed, the cloud firm tied to the Nvidia chip case (CNBC). Delayed Fed weekly releases come out (Federal Reserve).",
+      "why_it_matters": "The first real chance for a follow through day, and the first full day of trading on the chip bill news."
+    },
+    {
+      "date": "2026-12-30",
+      "event": "FOMC minutes of the Dec 8 to 9 meeting, 2pm ET (Federal Reserve).",
+      "why_it_matters": "Shows how many officials lean toward a January hike; odds were about 85% on Dec 23 (CME FedWatch)."
+    },
+    {
+      "date": "2026-12-31",
+      "event": "Last trading day of 2026. Weekly jobless claims are usually Thursday at 8:30am ET (not confirmed for this week).",
+      "why_it_matters": "Year end trading is thin; light volume still cannot confirm a breakout or follow through day."
+    },
+    {
+      "date": "2027-01-01",
+      "event": "US markets closed for New Year's Day. Deadline for Trump to act on the chip export bill: it becomes law if he does nothing; he says he will sign (AP; Reuters).",
+      "why_it_matters": "Signing likely lands this week. Watch China's commerce ministry for a rare earth or other export rule."
+    },
+    {
+      "date": "2027-01-05",
+      "event": "JOLTS job openings for November, 10am ET (BLS). Santa Claus window ends. USTR comments due on proposed new China tariffs (USTR, per the China radar).",
+      "why_it_matters": "First labor data of the new year."
+    },
+    {
+      "date": "2027-01-08",
+      "event": "December jobs report, 8:30am ET (BLS).",
+      "why_it_matters": "A strong report backs a January hike; the Fed meets Jan 26 to 27."
+    },
+    {
+      "date": "2027-01-12",
+      "event": "DAL reports (dashboard).",
+      "why_it_matters": "Inside any 1 to 3 week swing that starts now; the long term buy point is not a swing."
+    }
+  ],
+  "inbox": {
+    "scanned": 18,
+    "kept": 3,
+    "items": [
+      {
+        "priority": "act",
+        "source": "IBD Market Prep (Dec 24)",
+        "tickers": [
+          "NVDA",
+          "AMAT",
+          "LRCX",
+          "KLAC"
+        ],
+        "impact": "AI compute, chip tools",
+        "what": "IBD reports Trump dropped his threat to veto the chip export control bill; he told NBC he will sign it. China's commerce ministry said Friday it will take countermeasures if it becomes law.",
+        "action": "The bill is now likely to become law. Watch for the final rules and China's reply before adding to chip tool names."
+      },
+      {
+        "priority": "watch",
+        "source": "IBD Market Prep (Dec 24)",
+        "tickers": [
+          "MA",
+          "V",
+          "AMZN"
+        ],
+        "impact": "Market wide",
+        "what": "All 30 Dow stocks rose in Thursday's half day as a Santa Claus rally got going. IBD says Mastercard set up a new buy point, and Amazon and Visa are near buy points.",
+        "action": "Half day volume does not count for a follow through day. MA stays on the long term list; buy only near the buy point."
+      },
+      {
+        "priority": "watch",
+        "source": "IBD Market Prep (Dec 24)",
+        "tickers": [],
+        "impact": "AI power",
+        "what": "Data centers are looking at fuel cells and batteries instead of diesel backup generators after local pushback.",
+        "action": "Note for the AI power map; no trade today."
+      }
+    ],
+    "skipped": "Skipped Seeking Alpha portfolio digests, Simply Wall St watchlist emails, sponsor ads, stock promotions and opinion pieces. ARK had no 15% movers this week. Leftover TrendSpider emails were not counted."
+  },
+  "cycle": {
+    "quadrant": "Inflation high, growth steady",
+    "quadrant_why": "Core PCE 3.4% a year in November (BEA). Growth holds: Q3 GDP 4.3% (BEA) and jobless claims 181,000 (Labor Department). WTI fell a second day to $80.93 (Nation Thailand).",
+    "short_term_debt_cycle": "Late and tightening. About 85% odds of a quarter point hike on Jan 27 (CME FedWatch, Dec 23) and a 10 year at 5.03% (CNBC).",
+    "long_term_debt_cycle": "Late. Rates above 5% raise the cost of rolling the government's debt; the 30 year is about 5.43% (CNBC).",
+    "big_cycle": "External order and technology: the truce holds tariffs down to July 2027, but the US is about to write chip limits into law and China promises countermeasures (AP; Reuters).",
+    "tailwinds": [
+      "SPY over its 50 day and 200 day (Massive; dashboard)",
+      "Truce extended to July 10, 2027 (AP)",
+      "Oil down two days to $80.93 (Nation Thailand)",
+      "Broad gains: all 30 Dow stocks up Thursday (Massive)"
+    ],
+    "headwinds": [
+      "Chip bill to be signed; China vows countermeasures (Reuters)",
+      "Core PCE 3.4% a year (BEA)",
+      "About 85% odds of a January hike (CME FedWatch)",
+      "10 year at 5.03% (CNBC)",
+      "Up days on falling volume (Massive)"
+    ],
+    "history": [
+      {
+        "when": "October 2022 and October 2023",
+        "what": "The US issued sweeping chip export rules in October 2022 and widened them in 2023. China's answer came months later: in July 2023 it announced export limits on gallium and germanium, chip materials, from Aug 1. MP rose on the news (Reuters).",
+        "lesson": "China's replies to chip rules have come as export rules on materials, with a lag. A threat on day one is not the reply; a MOFCOM notice is.",
+        "source": {
+          "title": "Reuters: China metals export curbs lift shares in US producer MP Materials (Jul 5, 2023)",
+          "url": "https://www.reuters.com/markets/commodities/china-metals-export-curbs-lift-shares-us-producer-mp-materials-2023-07-05/"
+        }
+      }
+    ],
+    "differences": "This time the reply could hit rare earths, which China already paused under the truce. Using them would break the truce it just extended, so the cost to Beijing is higher than in 2023.",
+    "for_you": "Swings: cash while the gate is red. Puts: none now. Long term: SO, NDSN and DAL are in their zones; small first pieces only.",
+    "principle": {
+      "text": "Don't confuse what you wish were true with what is true.",
+      "applied": "SPY looks better, but the proof the rule asks for, a big up day on rising volume, has not come. A half day cannot give it. Monday can."
+    }
+  },
+  "actions": {
+    "swing": "Markets closed. Gate red: no new swings. GPN, FTV, AAPL, RYAN and COP closed over the prior day's high on Thursday, but on half day volume, and FTV, AAPL and COP pulled back on heavy selling. CON, RTX and V closed over their triggers on far too little volume: not triggers. BILL is a $63.25 cash buyout, not a setup.",
+    "options": "No new puts while the gate is red.",
+    "long_term": "For Monday, small first pieces only near the buy point: SO 92.76 (closed 94.38), NDSN 323.84 (closed 326.45). DAL (buy point 82.53, closed 84.25) sits near the top of its zone with earnings Jan 12; wait for a dip."
+  },
+  "sources": [
+    {
+      "title": "Massive: grouped daily bars for Dec 23 and Dec 24, 2026, and daily aggregates Sep 15 to Dec 24, 2026",
+      "url": "https://massive.com/"
+    },
+    {
+      "title": "AP via PBS News: Trump says he'll sign chips export bill after announcing extension of trade truce with China (Dec 24, 2026, 2:51pm ET)",
+      "url": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china"
+    },
+    {
+      "title": "Reuters via Charlotte Observer: Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation (Dec 24, 2026, 9:32pm ET; updated Dec 25, 8am ET)",
+      "url": "https://www.charlotteobserver.com/news/nation-world/world/article318721069.html"
+    },
+    {
+      "title": "CNN: Trump says he'll sign bill restricting export of advanced chips (updated Dec 25, 2026, 2:47am ET)",
+      "url": "https://edition.cnn.com/2026/12/24/politics/trump-chip-bill"
+    },
+    {
+      "title": "CNBC: Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end (Dec 24, 2026)",
+      "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+    },
+    {
+      "title": "Reuters: China weighs broader rare earth export curbs in showdown over US chip bill, sources say (Dec 23, 2026)",
+      "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/"
+    },
+    {
+      "title": "Nation Thailand: Brent steadies at US$90.80 a barrel on Christmas Eve (Dec 24, 2026)",
+      "url": "https://www.nationthailand.com/news/world/40075037"
+    },
+    {
+      "title": "Federal Reserve Board: calendar (FOMC minutes of the Dec 8 to 9 meeting due Dec 30; delayed releases Dec 28)",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
+    },
+    {
+      "title": "BLS: Schedule of selected releases, January 2027 (JOLTS Jan 5, Employment Situation Jan 8)",
+      "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
+    },
+    {
+      "title": "Quiver Quantitative: latest insider transactions (Form 4), read Dec 25, 2026",
+      "url": "https://www.quiverquant.com/insiders/"
+    },
+    {
+      "title": "BioProcess International: Sanofi set to acquire Insmed in $41bn agreement (Nov 2026)",
+      "url": "https://www.bioprocessintl.com/deal-making/sanofi-set-to-acquire-insmed-in-41bn-agreement"
+    },
+    {
+      "title": "TradingView: Weekly recap, BILL agrees to $6 billion buyout at $63.25 a share (Nov 2026)",
+      "url": "https://www.tradingview.com/news/tradingview:0ba588ac51457:0-weekly-recap-bill-agrees-to-6-billion-buyout-and-posts-profit-growth/"
+    },
+    {
+      "title": "Reuters: China metals export curbs lift shares in US producer MP Materials (Jul 5, 2023)",
+      "url": "https://www.reuters.com/markets/commodities/china-metals-export-curbs-lift-shares-us-producer-mp-materials-2023-07-05/"
+    }
+  ],
+  "alerts_fired": []
+}
