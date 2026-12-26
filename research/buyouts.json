@@ -1,7 +1,25 @@
 {
   "note": "Announced cash deals. Names here never become trade cards. Remove a name when its deal closes or breaks.",
   "deals": [
-    {"ticker": "BILL", "price": 63.25, "buyer": "TPG with Corpay", "announced": "2026-11-23", "expected_close": "first half of 2027"},
-    {"ticker": "INSM", "price": 175, "buyer": "Sanofi", "announced": "2026-11-24"}
+    {
+      "ticker": "BILL",
+      "price": 63.25,
+      "buyer": "TPG with Corpay",
+      "announced": "2026-11-23",
+      "expected_close": "first half of 2027"
+    },
+    {
+      "ticker": "INSM",
+      "price": 175,
+      "buyer": "Sanofi",
+      "announced": "2026-11-24"
+    },
+    {
+      "ticker": "SGRY",
+      "price": 25.0,
+      "buyer": "HealthSpan Partners (Bon Secours Mercy Health)",
+      "announced": "2026-10",
+      "note": "Raised to $25 in Nov. Rival $28 cash bid reported to be from UnitedHealth; vote Jan 25, 2027. Trades above the deal on bid hopes, still not a chart setup."
+    }
   ]
 }

@@ -189,7 +189,7 @@ def swing_card(t: str, p: dict, price: float, ctx: dict, a: float | None = None)
                    "put": (f"Sell the {_k(put_strike)} put (at support), 30 to 45 days, delta {ctx['gate']['put_delta']}, "
                            "credit 1% of the strike or more, no earnings before expiry." if ctx["gate"].get("puts") else
                            f"No new puts while the gate is {ctx['gate'].get('color', 'red')}. When it opens: the {_k(put_strike)} put, at support."),
-                   "cc": f"If you own it: sell the {_k(cc_strike)} call (the 2R target), 30 to 45 days, not across earnings."},
+                   "cc": f"Covered call: the {_k(cc_strike)} call (the 2R target), 30 to 45 days, not across earnings."},
         "fundamentals": fundamentals_check(t, ctx["fundamentals"].get(t), v, smart),
         "verdict": (v or {}).get("verdict"),
         "history": history_line(p["setup"], ctx),

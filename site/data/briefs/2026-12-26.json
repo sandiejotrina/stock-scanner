@@ -1,0 +1,534 @@
+{
+  "date": "2026-12-26",
+  "headline": "Week in review: SPY rose 1.8% and closed over its 50 day and 200 day, but seven rally days brought no follow through day, so the gate stays red. The chip bill waits for Trump's signature by Jan 1, and tanker attacks off Oman greet oil's Monday reopen.",
+  "gate": {
+    "color": "red",
+    "text": "Correction. No new swings and no new puts. Long term buys only in small pieces at buy points.",
+    "agree": "yes, red. SPY rose 1.8% this week to 740.23 and closed over its 50 day and 200 day, but volume fell every day and seven rally days brought no follow through day. QQQ's Dec 16 follow through day holds. Monday Dec 28 is day 8: SPY needs a gain of 1.2% or more on more than Wednesday's 34.2M shares. The 10 year held above 5% all week."
+  },
+  "trade_cards": [
+    {
+      "ticker": "SO",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Take it",
+      "why": "Long term buy point. Closed 94.38, 1.6% over the 92.88 buy point, inside the 88.69 to 95.67 zone. Verdict Buy zone now. Stop 84.26 far. Small first piece allowed Monday. Earnings Feb 25.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "NDSN",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Take it",
+      "why": "Long term buy point. Closed 326.45, 0.8% over the 323.82 buy point, inside the 292.22 to 333.53 zone. Verdict Buy zone now. Stop 277.61 far. Small first piece allowed. Earnings Feb 17.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "DAL",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "Long term buy point. Closed 84.25, 1.9% over the 82.68 buy point and 1.1% under the 85.16 top of its zone. Verdict Buy zone now. Stop 73.26 far. Small first piece allowed, but it is near the top of the zone, earnings are Jan 12 and oil risk is up.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "FLYW",
+      "setup": "Pullback to support",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "Act today card, Pullback to support. Closed 22.22 over the 22.07 trigger (Wednesday's high): price rule met, on quiet volume. Stop 20.65, low 22.00: safe. Blocked by the red gate.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "WWW",
+      "setup": "Pullback to support",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "Act today card, Pullback to support. Closed 23.27 over the 23.15 trigger: price rule met. Stop 21.05, risk 9.1%: safe. Blocked by the red gate.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "TAK",
+      "setup": "Pullback to support",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "Act today card, Pullback to support. Closed 21.67 over the 21.59 trigger: price rule met. Stop 20.64 safe. Verdict 'Not enough data'. Earnings Jan 28. Blocked by the red gate.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "CSX",
+      "setup": "Pullback to support",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "Act today card, Pullback to support. Closed 49.51 over the 49.12 trigger: price rule met. Stop 46.08 safe. Earnings Jan 28. Blocked by the red gate.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "No new puts while the gate is red.",
+      "sources": []
+    },
+    {
+      "ticker": "EQIX",
+      "setup": "Base breakout",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Get ready, Base breakout. Touched 1074.80 intraday over the 1073.75 trigger, closed 1072.96 under it. Not a trigger; needs 1,025,000 shares on the close.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "IDXX",
+      "setup": "Base breakout",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "New Get ready card in the Dec 26 refresh, Base breakout. Closed 732.14, 0.3% under the 734.13 trigger. Not a trigger; needs 896,000 shares on the close. Stop 706.09. Earnings Feb 1.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "GKOS",
+      "setup": "Range breakout",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Get ready, Range breakout. Touched 281.60 intraday, closed 279.22 under the 279.67 trigger. Not a trigger.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "BSY",
+      "setup": "Shakeout reclaim",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Get ready, Shakeout reclaim. Closed 37.01, just under the 37.06 trigger; low 36.94. Not a trigger. Stop 34.73 safe.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    },
+    {
+      "ticker": "INDA",
+      "setup": "Pullback to support",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Get ready, Pullback. Touched 51.98, the trigger, closed 51.94. Not a trigger. Stop 50.57 safe.",
+      "chart_read": "",
+      "earnings": "",
+      "option": "",
+      "sources": []
+    }
+  ],
+  "summary": "Markets were shut Friday for Christmas; every close below is Thursday Dec 24, a 1pm half day (Massive), and the dashboard now has that day. For the week SPY rose 1.77% to 740.23, QQQ 0.43% to 680.84 and IWM 0.47% to 268.07 (Massive). SPY closed over its 50 day and 200 day, but every up day came on less volume than the day before, so rally day 7 gave no follow through day and the gate stays red. QQQ's Dec 16 follow through day still holds. Act today for Monday: no swings, the gate is red. The red gate allows small first pieces at Long term buy points only: SO (94.38, buy point 92.88), NDSN (326.45, 323.82) and DAL (84.25, 82.68, near the 85.16 top of its zone, earnings Jan 12). FLYW, WWW, TAK and CSX met the pullback price rule Thursday; the gate blocks all four. No stop was hit. Scorecard: setup cards are now 4 wins and 9 stops, about minus 0.36R; puts kept the premium 13 of 25 times; all samples are under 20 finished calls. Since Thursday: Trump has not yet signed the chip bill (deadline Jan 1), China's reply is still words, and UKMTO reported a tanker hit at anchor off Oman with casualties. The 13:57 UTC refresh dropped BILL and INSM, the two listed cash buyouts. SGRY also has an agreed cash deal and is not listed.",
+  "regime": {
+    "stance": "risk off",
+    "why": "The gate stays red: SPY is 5% under its high with no follow through day after rally day 7 (dashboard gate, Dec 24). Price is better: SPY closed over its 50 day (736.45) and 200 day (732.85). Rates stay high, with a 10 year near 5.03% and about 85% odds of a January hike as of Dec 23 (CNBC; CME FedWatch). The chip bill is waiting for a signature and China promises countermeasures (AP; Reuters).",
+    "levels": [
+      {
+        "name": "S&P 500 ETF (SPY) $",
+        "value": 740.23,
+        "change_1w": "+1.77% from 727.39 on Dec 18. Daily: Mon 731.48 (+0.56%, 50.0M), Tue 728.70 (-0.38%, 42.7M), Wed 734.44 (+0.79%, 34.2M), Thu 740.23 (+0.79%, 28.0M, half day) (Massive)",
+        "as_of": "2026-12-24 close (1pm ET)"
+      },
+      {
+        "name": "Nasdaq 100 ETF (QQQ) $",
+        "value": 680.84,
+        "change_1w": "+0.43% from 677.90. Tue fell 1.30% on 38.0M shares, less than Monday, so no distribution day; Wed +1.21%, Thu +0.53% (Massive)",
+        "as_of": "2026-12-24 close (1pm ET)"
+      },
+      {
+        "name": "Russell 2000 ETF (IWM) $",
+        "value": 268.07,
+        "change_1w": "+0.47% from 266.81; still under its 50 day (Massive)",
+        "as_of": "2026-12-24 close (1pm ET)"
+      },
+      {
+        "name": "Semiconductor ETF (SOXX) $",
+        "value": 141.76,
+        "change_1w": "-0.96% Thursday after Trump said he will sign the chip bill (Massive)",
+        "as_of": "2026-12-24 close"
+      },
+      {
+        "name": "10 year Treasury yield %",
+        "value": 5.028,
+        "change_1w": "Unchanged Thursday; bond market shut Friday (CNBC)",
+        "as_of": "2026-12-24 close"
+      },
+      {
+        "name": "Odds of a January hike %",
+        "value": 85,
+        "change_1w": "Not refreshed; last read Dec 23 (CME FedWatch)",
+        "as_of": "2026-12-23"
+      },
+      {
+        "name": "WTI crude $",
+        "value": 80.93,
+        "change_1w": "-0.44% Thursday; Brent $90.80. Oil markets shut Friday (Reuters via IBTimes)",
+        "as_of": "2026-12-24 settle"
+      },
+      {
+        "name": "VIX",
+        "value": 14.82,
+        "change_1w": "Low; calm options pricing despite the red gate (dashboard)",
+        "as_of": "2026-12-24"
+      }
+    ]
+  },
+  "signals": [
+    {
+      "title": "Week in review: SPY reclaims its 50 day and 200 day, but no follow through day yet",
+      "is_new": false,
+      "since_yesterday": "Weekly wrap. No new trading since Thursday; Monday Dec 28 is rally day 8.",
+      "category": "Market",
+      "what_happened": "SPY rose 1.77% for the week to 740.23 and QQQ 0.43% to 680.84; IWM rose 0.47% to 268.07 (Massive). SPY rose three of four sessions, dipping only Tuesday (-0.38%), and closed over its 50 day (736.45) and 200 day (732.85) on Thursday (dashboard). Volume shrank every day: 50.0M, 42.7M, 34.2M, then 28.0M on the half day (Massive). The rally attempt from the Dec 15 low reached day 7 with no follow through day; the dashboard's best try was Dec 18, up 1.15% on 101.8M shares, just under the 1.2% bar. QQQ had its follow through day Dec 16 (+1.98%) and it still holds; QQQ is over its 50 day but under its 200 day (686.63). Breadth improved: 56.1% of stocks over their 50 day, 36 new highs against 3 new lows (dashboard). News of the week: the US and China extended their truce to July 10, 2027; Congress passed the chip export bill and Trump said Thursday he will sign it; China said it will answer (AP; Reuters). Oil swung on Iran headlines and ended near $81 WTI (Reuters).",
+      "so_what": "The market repaired its price but not its proof. Up days on shrinking volume are what a light holiday week looks like, so they neither confirm nor deny the rally. The gate turns only on a SPY day up 1.2% or more on more shares than the day before, and it should beat Wednesday's 34.2M since Thursday was a half day. What would make this wrong: a heavy volume drop back under the 50 day, which would add a distribution day and push the low at 686.33 back into play.",
+      "for_you": "Swings: cash until a follow through day; the four triggered pullback cards (FLYW, WWW, TAK, CSX) stay blocked. Long term: small first pieces only at SO, NDSN and DAL. Puts: none while the gate is red.",
+      "beneficiaries": [],
+      "hurt": [],
+      "timeframe": "days",
+      "confidence": "medium",
+      "sources": [
+        {
+          "title": "Massive: grouped daily bars for Dec 23 and Dec 24, 2026, and SPY and QQQ daily bars Dec 14 to Dec 24, 2026",
+          "url": "https://massive.com/"
+        },
+        {
+          "title": "Money Trail dashboard: site/data/actions.json, scorecard.json and buypoints.json (prices to the Dec 24 close; scorecard graded Dec 25)",
+          "url": "https://github.com/sandiejotrina/stock-scanner"
+        },
+        {
+          "title": "CNBC: Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end (Dec 24, 2026)",
+          "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+        },
+        {
+          "title": "AP via ABC News: Trump says he will sign a bill curbing China's access to advanced US computing chips (Dec 24, 2026)",
+          "url": "https://abcnews.com/Technology/wireStory/trump-sign-bill-curbing-chinas-access-advanced-us-139173770"
+        }
+      ]
+    },
+    {
+      "title": "Scorecard: how the calls did",
+      "is_new": false,
+      "since_yesterday": "Weekly review, graded Dec 25. Three blocked setup cards hit their targets this week: THC +2.03R, AHR +1.11R and SGRY +0.43R.",
+      "category": "Scorecard",
+      "what_happened": "Scanner swings: 80 calls, 56 never triggered, 3 finished: 2 wins and 1 stop, average +0.04R, 2 open (no change from last week). Setup cards, all blocked by the red gate: 13 finished, 4 wins (CHEOY +0.72R, THC +2.03R, AHR +1.11R, SGRY +0.43R) and 9 stops, about -0.36R on average, up from 1 win and 9 stops (-0.83R) last week. By setup: Base breakout 0 of 3, Pullback 1 of 5, Shakeout reclaim 1 of 2, Drop base 0 of 1, Bull flag 1 of 1, Range breakout 1 of 1, Gap hold none finished. Puts: 36 ideas, 25 finished, 13 kept the full premium, average -5.57%, 11 open. The Dec 18 expiry was good: 9 of 13 kept the premium and the 4 assigned (TTE, WFC, KKR, ORLY) were down 0.25% to 2.06%. The October puts still weigh on the average (MSTR -39%, HPE -25%, EWT -22%). Long term buys: 143 calls, 2.23% behind the S&P 500 after 5 days and 2.86% behind after 20 days; they beat it 61 of 140 and 56 of 129 times. Signals: 359 calls, 0.25% behind after 5 days and 1.2% ahead after 20 days; right 168 of 328 and 143 of 275 times (dashboard scorecard).",
+      "so_what": "Every group is under 20 finished calls except puts (25) and signals, so most of this is noise. What works: signals at 20 days, and puts sold in December at strikes near support. What does not: long term buys still lag the S&P in a falling market, and the October puts were sold just before the correction. The setup cards' 4 and 9 record sits next to a backtest where red gate trades still paid (setup_backtests.json), so it backs the gate but proves nothing yet. One honest catch: SGRY's +0.43R came from a bidding war on a company with an agreed cash deal, not from its chart. One rule change to consider: do not grade or show cards on names under an agreed cash deal. The buyout list now keeps BILL and INSM off the cards (refresh of Dec 26); SGRY should be added.",
+      "for_you": "Keep the gate rule. Keep long term buys in a red market to small first pieces. Do not drop any setup until it has 20 finished trades.",
+      "beneficiaries": [],
+      "hurt": [],
+      "timeframe": "weeks",
+      "confidence": "medium",
+      "sources": [
+        {
+          "title": "Money Trail dashboard: site/data/actions.json, scorecard.json and buypoints.json (prices to the Dec 24 close; scorecard graded Dec 25)",
+          "url": "https://github.com/sandiejotrina/stock-scanner"
+        },
+        {
+          "title": "Money Trail: research/setup_backtests.json (5 year backtest by setup)",
+          "url": "https://github.com/sandiejotrina/stock-scanner"
+        }
+      ]
+    },
+    {
+      "title": "Tankers hit off Oman over Christmas as oil reopens Monday; chip bill still unsigned",
+      "is_new": true,
+      "since_yesterday": "New: UKMTO reported a tanker hit by a projectile at anchor off Sohar, Oman, with multiple casualties, and two more alerts off Oman. Iran claims more tankers hit mines. On the chip bill, no signature yet as of Saturday morning.",
+      "category": "Geopolitics",
+      "what_happened": "On Dec 24 UKMTO said a tanker at anchor 22 nautical miles north of Sohar was hit by an unknown projectile, with multiple casualties; a report off Shinas was revised to a hit on an attached tug; a third alert off Khasab was classed as an attack (Reuters via gCaptain; Daily News Egypt). Iran's Revolutionary Guards said three tankers hit mines since Thursday and its army put ships on fire over two days at 11; these counts are not confirmed (Asharq Al-Awsat; IBTimes). Oil markets were shut Friday. Brent settled $90.80 and WTI $80.93 on Thursday, after Trump said there was no immediate plan to strike Iran (Reuters via IBTimes). Chip bill: reports Saturday say Trump has not signed it yet; the deadline is Jan 1 (FinanceFeeds; AP). China's commerce ministry repeated it will take countermeasures and its yearly WTO report accused the US of abusing export controls; the yuan weakened Friday (Al Jazeera). No rule has been published yet.",
+      "so_what": "Monday is the first trade on both stories. Attacks are spreading outside Hormuz to anchorages off Oman, where ship to ship transfers happen, which keeps a war premium in oil even when Trump rules out new strikes. Higher oil feeds inflation worries two days before the Fed minutes. On chips, a threat is not a reply: watch for a signing and a MOFCOM notice on rare earths. What would make this wrong: UKMTO confirms few hits and oil opens flat.",
+      "for_you": "No new oil or chip trades while the gate is red. DAL is a Long term buy point card near the top of its zone with earnings Jan 12: keep any first piece small, since fuel is its biggest risk. Watch AMAT, KLAC and LRCX for the signing.",
+      "beneficiaries": [
+        "FRO"
+      ],
+      "hurt": [
+        "DAL",
+        "AMAT",
+        "KLAC",
+        "LRCX"
+      ],
+      "timeframe": "days",
+      "confidence": "medium",
+      "sources": [
+        {
+          "title": "gCaptain (Reuters): Two tankers attacked off Oman, UKMTO says (Dec 24, 2026)",
+          "url": "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/"
+        },
+        {
+          "title": "Daily News Egypt: Hormuz tanker attack is third alert off Oman on 24 December (Dec 2026)",
+          "url": "https://africa.dailynewsegypt.com/hormuz-tanker-attack-khasab/"
+        },
+        {
+          "title": "Asharq Al-Awsat: Two tankers hit off Oman, UKMTO says (Dec 24, 2026)",
+          "url": "https://english.aawsat.com/world/5356387-two-tankers-hit-oman-ukmto-says"
+        },
+        {
+          "title": "IBTimes Australia: Iran claims tankers ablaze after mine strikes as oil holds near $90 (Dec 26, 2026)",
+          "url": "https://ibtimes.com.au/iran-attacks-shipping-strait-hormuz-1881866"
+        },
+        {
+          "title": "FinanceFeeds: Nvidia week ahead, chip bill deadline falls on Jan 1 (Dec 26, 2026; says not signed as of Saturday morning)",
+          "url": "https://financefeeds.com/nvidia-nvda-stock-141-saturday-week-ahead-chip-bill-deadline-january-1-bull-146-bear-134/"
+        },
+        {
+          "title": "AP via ABC News: Trump says he will sign a bill curbing China's access to advanced US computing chips (Dec 24, 2026)",
+          "url": "https://abcnews.com/Technology/wireStory/trump-sign-bill-curbing-chinas-access-advanced-us-139173770"
+        },
+        {
+          "title": "Al Jazeera: China accuses US of 'weaponising' trade as Trump to sign chip export bill (Dec 25, 2026)",
+          "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+        }
+      ]
+    }
+  ],
+  "smart_money": [
+    {
+      "who": "Insiders, Form 4: Golar LNG (GLNG)",
+      "what": "A cluster buy: chairman Tor Olav Troim bought about $4.52 million at about $45.22 and CEO Karl Fredrik Staubo about $675,000 at $45.00 (his stake up 47%), both on Dec 22. GLNG closed 46.08 Thursday (Massive).",
+      "when": "Traded Dec 22, filed Dec 23, 2026",
+      "why_it_matters": "Two top insiders buying a floating LNG name while gas tankers are being hit near Hormuz. It is not on any card or theme list, so it is a name to read about, not a trade.",
+      "source": {
+        "title": "Money Trail: site/data/insiders.json (SEC Form 4 feed, filed Dec 23, 2026)",
+        "url": "https://github.com/sandiejotrina/stock-scanner"
+      }
+    },
+    {
+      "who": "Congress",
+      "what": "No new filings read; Congress is out for the holidays.",
+      "when": "n/a",
+      "why_it_matters": "No new edge.",
+      "source": {
+        "title": "Quiver Quantitative: recent congressional trade disclosures",
+        "url": "https://www.quiverquant.com/congresstrading/"
+      }
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-28",
+      "event": "First full session since Wednesday; SPY rally day 8. 2 year and 5 year note auctions, 1pm ET; advance goods trade balance, 8:30am ET, forecast -$148 billion (TradingView). Singapore due to charge Megaspeed in the Nvidia chip case (CNBC).",
+      "why_it_matters": "The first real chance for a follow through day, and the first full trade on the chip bill and the Oman tanker attacks."
+    },
+    {
+      "date": "2026-12-29",
+      "event": "7 year note auction, 1pm ET; Case Shiller home prices, 9am ET (TradingView).",
+      "why_it_matters": "Weak auctions at a 5% 10 year would weigh on stocks."
+    },
+    {
+      "date": "2026-12-30",
+      "event": "FOMC minutes of the Dec 8 to 9 meeting, 2pm ET (Federal Reserve). Chicago PMI 9:45am ET, forecast 55.9; EIA oil stocks 10:30am ET (TradingView).",
+      "why_it_matters": "Shows how many officials lean toward a January hike; odds were about 85% on Dec 23."
+    },
+    {
+      "date": "2026-12-31",
+      "event": "Last trading day of 2026. Weekly jobless claims 8:30am ET, forecast 190,000, prior 181,000 (TradingView).",
+      "why_it_matters": "Thin year end volume cannot confirm a breakout or a follow through day."
+    },
+    {
+      "date": "2027-01-01",
+      "event": "US markets closed for New Year's Day. Deadline for Trump to act on the chip export bill: it becomes law if he does nothing; he says he will sign (AP; FinanceFeeds).",
+      "why_it_matters": "Watch China's commerce ministry for a rare earth or other export rule right after."
+    },
+    {
+      "date": "2027-01-05",
+      "event": "JOLTS job openings for November and ISM manufacturing, both 10am ET; JOLTS forecast 7.75 million, ISM 55.0 (TradingView; BLS). Santa Claus window ends (CNBC).",
+      "why_it_matters": "First labor data of the new year."
+    },
+    {
+      "date": "2027-01-07",
+      "event": "ISM services, 10am ET, forecast 55.3 (TradingView).",
+      "why_it_matters": "A hot services price reading backs a January hike."
+    },
+    {
+      "date": "2027-01-08",
+      "event": "December jobs report, 8:30am ET: payrolls forecast +70,000 after -6,000, unemployment 4.1% (BLS; TradingView).",
+      "why_it_matters": "A strong report backs a January hike; the Fed meets Jan 26 to 27."
+    }
+  ],
+  "inbox": {
+    "scanned": 13,
+    "kept": 2,
+    "items": [
+      {
+        "priority": "watch",
+        "source": "Traders & Quants Saturday Recap (Dec 26)",
+        "tickers": [],
+        "impact": "Rates, market wide",
+        "what": "Oil swung, consumer confidence fell and core inflation hit a three year high, but stocks still climbed this week. The 10 year yield held above 5% from Monday on.",
+        "action": "Rates above 5% are the main headwind for the rally attempt. Watch the 10 year next to Monday's day 8."
+      },
+      {
+        "priority": "watch",
+        "source": "Markets Digest (Dec 26)",
+        "tickers": [
+          "APO"
+        ],
+        "impact": "Private credit",
+        "what": "Apollo's credit fund will pay out 5% after holders asked to withdraw 13.3%.",
+        "action": "A sign of strain in private credit. No trade; watch for more funds limiting withdrawals."
+      }
+    ],
+    "skipped": "Skipped Seeking Alpha portfolio digests, Simply Wall St watchlist emails, free book offers, stock promotions and opinion pieces. Leftover TrendSpider emails were not counted."
+  },
+  "cycle": {
+    "quadrant": "Inflation high, growth steady",
+    "quadrant_why": "Core PCE 3.4% a year in November (BEA). Growth holds: Q3 GDP 4.3% (BEA), jobless claims 181,000 (Labor Department). Brent is up about 49% this year (Reuters via IBTimes).",
+    "short_term_debt_cycle": "Late and tightening. The Fed hiked in December and futures priced about 85% odds of another quarter point on Jan 27 (CME FedWatch, Dec 23). 10 year near 5.03% (CNBC).",
+    "long_term_debt_cycle": "Late. Congress again funded the government with a stopgap to Mar 19, 2027, and the defense policy bill failed in the Senate (CRFB; Defense News): budget fights keep rolling while rates stay above 5%.",
+    "big_cycle": "External order is the active force: a war with Iran that now hits ships off Oman, and a US chip law that China says it will answer, inside a truce that runs to July 10, 2027 (Reuters; AP).",
+    "tailwinds": [
+      "SPY over its 50 day and 200 day (dashboard)",
+      "Breadth: 56.1% of stocks over their 50 day, 36 new highs vs 3 new lows (dashboard)",
+      "Truce extended to July 10, 2027 (AP)",
+      "VIX 14.82 (dashboard)"
+    ],
+    "headwinds": [
+      "No follow through day after 7 rally days (dashboard)",
+      "Tanker attacks off Oman (UKMTO via Reuters)",
+      "Chip bill to be signed; China vows countermeasures (Reuters)",
+      "About 85% odds of a January hike (CME FedWatch)",
+      "10 year near 5.03% (CNBC)"
+    ],
+    "history": [
+      {
+        "when": "December 2018 to January 2019",
+        "what": "After a fall of nearly 20%, the S&P 500 bottomed Dec 24, 2018. The holiday rally that followed brought no follow through day until Jan 4, 2019, day 7 of the attempt, when the Dow rose more than 700 points after Powell said the Fed would be patient; IBD then called a confirmed uptrend.",
+        "lesson": "Holiday weeks can start a rally, but the proof came on full volume in early January, and it needed a change in the Fed's tone.",
+        "source": {
+          "title": "Motley Fool discussion board: IBD confirmed uptrend resumes (Jan 2019)",
+          "url": "https://discussion.fool.com/t/ot-ibd-confirmed-uptrend-resumes/38937"
+        }
+      }
+    ],
+    "differences": "In January 2019 the Fed signaled it would stop hiking. Now futures expect another hike on Jan 27, so a rally gets less help from rates, and the Fed minutes on Dec 30 matter more.",
+    "for_you": "Swings: cash while the gate is red. Puts: none now. Long term: SO, NDSN and DAL are at buy points; small first pieces only.",
+    "principle": {
+      "text": "Pain plus reflection equals progress.",
+      "applied": "The scorecard is the reflection: the setup cards lost while the gate was red, and the gate kept her out. Keep the rule and keep counting until each setup has 20 trades."
+    }
+  },
+  "actions": {
+    "swing": "Gate red: no new swings Monday. FLYW, WWW, TAK and CSX met the pullback rule on Thursday's close and are first in line if the gate opens. EQIX, GKOS and TMDX poked over their triggers and closed under. BILL, INSM and SGRY are cash buyouts and are off the lists.",
+    "options": "No new puts while the gate is red.",
+    "long_term": "Monday, small first pieces only near the buy point: SO 92.88 (closed 94.38), NDSN 323.82 (closed 326.45). DAL (82.68, closed 84.25) sits near the top of its zone with earnings Jan 12 and oil risk up; wait for a dip."
+  },
+  "sources": [
+    {
+      "title": "Massive: grouped daily bars for Dec 23 and Dec 24, 2026, and SPY and QQQ daily bars Dec 14 to Dec 24, 2026",
+      "url": "https://massive.com/"
+    },
+    {
+      "title": "Money Trail dashboard: site/data/actions.json, scorecard.json and buypoints.json (prices to the Dec 24 close; scorecard graded Dec 25)",
+      "url": "https://github.com/sandiejotrina/stock-scanner"
+    },
+    {
+      "title": "Money Trail: research/setup_backtests.json (5 year backtest by setup)",
+      "url": "https://github.com/sandiejotrina/stock-scanner"
+    },
+    {
+      "title": "CNBC: Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end (Dec 24, 2026)",
+      "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+    },
+    {
+      "title": "AP via ABC News: Trump says he will sign a bill curbing China's access to advanced US computing chips (Dec 24, 2026)",
+      "url": "https://abcnews.com/Technology/wireStory/trump-sign-bill-curbing-chinas-access-advanced-us-139173770"
+    },
+    {
+      "title": "Al Jazeera: China accuses US of 'weaponising' trade as Trump to sign chip export bill (Dec 25, 2026)",
+      "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+    },
+    {
+      "title": "FinanceFeeds: Nvidia week ahead, chip bill deadline falls on Jan 1 (Dec 26, 2026; says not signed as of Saturday morning)",
+      "url": "https://financefeeds.com/nvidia-nvda-stock-141-saturday-week-ahead-chip-bill-deadline-january-1-bull-146-bear-134/"
+    },
+    {
+      "title": "Reuters: China weighs broader rare earth export curbs in showdown over US chip bill, sources say (Dec 23, 2026)",
+      "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/"
+    },
+    {
+      "title": "gCaptain (Reuters): Two tankers attacked off Oman, UKMTO says (Dec 24, 2026)",
+      "url": "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/"
+    },
+    {
+      "title": "Daily News Egypt: Hormuz tanker attack is third alert off Oman on 24 December (Dec 2026)",
+      "url": "https://africa.dailynewsegypt.com/hormuz-tanker-attack-khasab/"
+    },
+    {
+      "title": "Asharq Al-Awsat: Two tankers hit off Oman, UKMTO says (Dec 24, 2026)",
+      "url": "https://english.aawsat.com/world/5356387-two-tankers-hit-oman-ukmto-says"
+    },
+    {
+      "title": "IBTimes Australia: Iran claims tankers ablaze after mine strikes as oil holds near $90 (Dec 26, 2026)",
+      "url": "https://ibtimes.com.au/iran-attacks-shipping-strait-hormuz-1881866"
+    },
+    {
+      "title": "Federal Reserve Board: calendar (FOMC minutes of the Dec 8 to 9 meeting due Dec 30, 2pm ET)",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
+    },
+    {
+      "title": "BLS: Schedule of selected releases, January 2027 (JOLTS Jan 5, Employment Situation Jan 8)",
+      "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
+    },
+    {
+      "title": "TradingView economic calendar via the Finviz connector, read Dec 26, 2026 (forecasts and priors for Dec 28 to Jan 8)",
+      "url": "https://www.tradingview.com/economic-calendar/"
+    },
+    {
+      "title": "Money Trail: site/data/insiders.json (SEC Form 4 feed, filed Dec 23, 2026)",
+      "url": "https://github.com/sandiejotrina/stock-scanner"
+    },
+    {
+      "title": "RTTNews: Surgery Partners secures improved merger terms with HealthSpan following rival bid (Nov 2026)",
+      "url": "https://www.rttnews.com/3711931/surgery-partners-secures-improved-merger-terms-with-healthspan-following-rival-bid-stock-up.aspx"
+    },
+    {
+      "title": "Becker's Hospital Review: UnitedHealth may raise $28 per share bid for Surgery Partners (Dec 2026)",
+      "url": "https://www.beckershospitalreview.com/asc-transactions-and-valuation-issues/unitedhealth-may-raise-28-per-share-bid-for-surgery-partners/"
+    },
+    {
+      "title": "GuruFocus: SGRY rises as UnitedHealth adds ticking fee to $28 bid (Dec 2026)",
+      "url": "https://gurufocus.com/news/9269376/sgry-rises-as-unitedhealth-adds-ticking-fee-to-28-bid"
+    },
+    {
+      "title": "BioProcess International: Sanofi set to acquire Insmed in $41bn agreement (Nov 2026)",
+      "url": "https://www.bioprocessintl.com/deal-making/sanofi-set-to-acquire-insmed-in-41bn-agreement"
+    },
+    {
+      "title": "TradingView: Weekly recap, BILL agrees to $6 billion buyout at $63.25 a share (Nov 2026)",
+      "url": "https://www.tradingview.com/news/tradingview:0ba588ac51457:0-weekly-recap-bill-agrees-to-6-billion-buyout-and-posts-profit-growth/"
+    },
+    {
+      "title": "Breaking Defense: Space Force will test space based interceptors on orbit next year: Meink (Dec 10, 2026)",
+      "url": "https://breakingdefense.com/2026/12/space-force-will-test-space-based-interceptors-on-orbit-next-year-meink/"
+    },
+    {
+      "title": "CRFB: What's in the House December continuing resolution? (Dec 10, 2026)",
+      "url": "https://www.crfb.org/blogs/whats-house-december-continuing-resolution"
+    },
+    {
+      "title": "Defense News: Defense bill stalls in Senate, leaving it for Democratic controlled Congress (Dec 21, 2026)",
+      "url": "https://www.defensenews.com/congress/budget/2026/12/21/defense-bill-stalls-in-senate-leaving-it-for-democratic-controlled-congress/"
+    }
+  ],
+  "alerts_fired": []
+}
