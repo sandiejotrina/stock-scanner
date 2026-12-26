@@ -202,6 +202,9 @@ news, and write the brief.
    the 50 day volume (the fill is that close), a win is a close at the target, a stop is hit intraday; R is from
    the fill. Older calls were graded again once under this rule. Be honest about small samples: under 20 finished calls in a group is not proof of anything. When a
    group keeps losing over 2 months, say so plainly and suggest dropping or changing that rule.
+9d2. **Buyouts.** When a card name has an announced cash deal, add it to `research/buyouts.json` (ticker, price,
+   buyer, announced date). Remove it when the deal closes or breaks. Listed names never become cards.
+
 9e. **Weekends.** Saturday's brief is the week in review plus the scorecard (9d) and the week ahead. Sunday's
    brief is short: only new weekend news, then what matters Monday and this week. Do not repeat Saturday. Fewer
    signals is fine; never pad. (2026-10-17)
