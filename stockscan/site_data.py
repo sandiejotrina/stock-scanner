@@ -212,6 +212,8 @@ def build_actions(bp, spy_df, qqq_df, vix, verdicts, market, fundamentals, insid
             if t in best:
                 market[t].update(best[t])
     prev = _read(OUT / "actions.json", {}) or {}
+    from .buyout import apply_known_deals
+    apply_known_deals(bp, _read(RESEARCH / "buyouts.json", {}).get("deals", []))
     alerts = _read(RESEARCH / "alerts.json", [])
     bt = _read(RESEARCH / "setup_backtests.json", {})
     args = (verdicts, market, fundamentals, insiders.get("by_ticker", []), congress.get("by_ticker", []), alerts)

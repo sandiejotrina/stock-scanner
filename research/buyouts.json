@@ -1,0 +1,7 @@
+{
+  "note": "Announced cash deals. Names here never become trade cards. Remove a name when its deal closes or breaks.",
+  "deals": [
+    {"ticker": "BILL", "price": 63.25, "buyer": "TPG with Corpay", "announced": "2026-11-23", "expected_close": "first half of 2027"},
+    {"ticker": "INSM", "price": 175, "buyer": "Sanofi", "announced": "2026-11-24"}
+  ]
+}

@@ -524,7 +524,7 @@ def build(buypoints: dict, gate: dict, verdicts: dict, market: dict, fundamental
             continue
         last_close[t] = price
         if row.get("buyout_flag"):  # a possible buyout never becomes a trade card: check the news first
-            if any(p.get("ready") or p["kind"] == "Long term" for p in row.get("points") or []):
+            if not row["buyout_flag"].startswith("Agreed buyout") and any(p.get("ready") or p["kind"] == "Long term" for p in row.get("points") or []):
                 check_news.append({"ticker": t, "price": price, "why": row["buyout_flag"]})
             watching += len(row.get("points") or [])
             continue
