@@ -374,3 +374,15 @@ def test_report_starts_with_the_todo_list():
     html = "".join(act_today_html(a, {"trade_cards": [{"ticker": "AAA", "decision": "Wait", "why": "Weak close."}]}))
     assert html.index("Today's to-do") < html.index("Market gate")
     assert "AAA: the desk check says Wait. Weak close." in html and "Breakouts holding" in html
+
+
+def test_lessons_load_newest_first_and_skip_bad_files(tmp_path):
+    import json as _j
+    from stockscan.site_data import load_lessons
+    (tmp_path / "2026-12-27-hammer.json").write_text(_j.dumps({"date": "2026-12-27", "title": "The hammer", "topic": "Candles"}))
+    (tmp_path / "2026-12-28-atr.json").write_text(_j.dumps({"date": "2026-12-28", "title": "ATR stops", "topic": "Nope"}))
+    (tmp_path / "broken.json").write_text("{not json")
+    (tmp_path / "untitled.json").write_text(_j.dumps({"date": "2026-12-29"}))
+    out = load_lessons(tmp_path)
+    assert [x["title"] for x in out] == ["ATR stops", "The hammer"]
+    assert out[0]["topic"] == "Setups" and out[0]["slug"] == "2026-12-28-atr"

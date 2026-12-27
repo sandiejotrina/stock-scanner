@@ -251,6 +251,37 @@ def void_hits(alerts: list, last_close: dict) -> list[dict]:
     return out
 
 
+RETEST_MAX = 25
+
+
+def retests(buypoints: dict, verdicts: dict, market: dict) -> list[dict]:
+    """Bottom retests: fell 20%+, bounced, retested the low, held and turning up. A watch list until the backtest
+    proves the setup; the trigger is a close over the neckline on 1.5x volume, the stop under the retest low."""
+    out = []
+    for t, row in (buypoints.get("by_ticker") or {}).items():
+        p, price = row.get("retest"), row.get("price")
+        if not p or not price or row.get("buyout_flag"):
+            continue
+        if price < MIN_PRICE or (row.get("avg_volume") or 0) < MIN_AVG_VOLUME:
+            continue
+        v = verdicts.get(t) or {}
+        if v.get("verdict") in ("Avoid", "Buyout pending"):
+            continue
+        q = v.get("quality") or {}
+        risk = round(100 * (price - p["stop"]) / price, 1)
+        state = ("Confirmed" if p.get("ready") else "Extended" if price > p["level"] * 1.05
+                 else "Over the neckline, light volume" if price > p["level"] else "Turning")
+        out.append({"ticker": t, "price": price, "state": state, "neckline": p["level"], "stop": p["stop"],
+                    "bottom": p["bottom"], "bottom_date": p["bottom_date"], "retest": p["retest"],
+                    "retest_date": p["retest_date"], "drop_pct": p["drop_pct"], "risk_pct": risk,
+                    "to_neckline_pct": round(100 * (p["level"] / price - 1), 1), "status": p["status"],
+                    "quality": f"{q.get('passed')} of {q.get('known')}" if q.get("known") else "",
+                    "verdict": v.get("verdict", ""), "rs": (market.get(t) or {}).get("vs_spy_3m")})
+    order = {"Confirmed": 0, "Turning": 1, "Over the neckline, light volume": 2, "Extended": 3}
+    out.sort(key=lambda r: (order[r["state"]], abs(r["to_neckline_pct"]), r["risk_pct"]))
+    return out[:RETEST_MAX]
+
+
 TURNING_PCT = 5.0
 TURNING_MAX = 12
 HEADS_UP_EARNINGS_DAYS = 7

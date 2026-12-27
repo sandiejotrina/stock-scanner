@@ -529,6 +529,15 @@
       <div class="table-wrap" style="margin-top:10px"><table><thead><tr><th>Ticker</th><th class="num">Price</th><th class="num">Level to clear</th><th class="num">Away</th><th>Blocked by</th><th>What turns it</th><th>Fundamentals</th><th>Verdict</th></tr></thead>
       <tbody>${t.map(r => `<tr><td>${tk(r.ticker)} ${tvLink(r.ticker)}</td><td class="num">${esc(r.price)}</td><td class="num">${r.level ?? ""}</td><td class="num">${r.dist_pct}%</td><td class="wrap small">${esc(r.blocked_by)}</td><td class="wrap small">${esc(r.needs)}</td><td>${esc(r.quality)}</td><td class="small">${esc(r.verdict || "")}</td></tr>`).join("")}</tbody></table></div></details>`;
   }
+  function retestBlock(a) {
+    const t = a?.retests || [];
+    if (!t.length) return "";
+    const bt = a?.retest_backtest?.all;
+    const proof = bt ? `5 year backtest: ${bt.trades} trades, ${Math.round(bt.win_rate * 100)}% winners, ${bt.avg_r}R average${bt.enough ? "" : " (too few to trust)"}.` : "Not backtested yet.";
+    return `<details class="ready-block"><summary><b>Bottom retests (${t.length})</b> <span class="muted small">fell 20% or more, bounced, came back to test the low, held it and are turning up. Buy a close over the neckline on 1.5x volume; stop under the retest low. Watch list, not trade cards. ${esc(proof)}</span></summary>
+      <div class="table-wrap" style="margin-top:10px"><table><thead><tr><th>Ticker</th><th>State</th><th class="num">Price</th><th class="num">Neckline</th><th class="num">Away</th><th class="num">Stop</th><th class="num">Risk</th><th>Bottom, then retest</th><th>Fundamentals</th><th>Verdict</th></tr></thead>
+      <tbody>${t.map(r => `<tr><td>${tk(r.ticker)} ${tvLink(r.ticker)}</td><td class="small">${esc(r.state)}</td><td class="num">${esc(r.price)}</td><td class="num">${esc(r.neckline)}</td><td class="num">${r.to_neckline_pct > 0 ? r.to_neckline_pct + "%" : "cleared"}</td><td class="num">${esc(r.stop)}</td><td class="num">${esc(r.risk_pct)}%</td><td class="wrap small">${esc(r.bottom)} (${esc(r.bottom_date)}), down ${esc(r.drop_pct)}%; ${esc(r.retest)} (${esc(r.retest_date)})</td><td>${esc(r.quality)}</td><td class="small">${esc(r.verdict || "")}</td></tr>`).join("")}</tbody></table></div></details>`;
+  }
 
   /* ---------- Candle chart for the Learn page ---------- */
   function candleChart(ex) {
@@ -557,17 +566,49 @@
     "Pullback to support": { what: "A stock in a clear uptrend dips back to its 21 day or 50 day average on light volume. The buy is the first day that closes over the prior day's high.", look: "Rising 50 and 200 day averages, a calm pullback (quiet volume), and a strong close that turns up.", fails: "Pullbacks on heavy selling volume, a third or fourth test of the 50 day, or a market that is not green.", hold: "1 to 3 weeks." },
     "Bull flag": { what: "A sharp run up (the pole, 15% or more) followed by a short, quiet drift down (the flag). The buy is a close over the flag's top.", look: "The flag gives back less than 12% on volume well under the pole's.", fails: "Most of them. In the 5 year backtest flags show no real edge (about breakeven), so the cards block them. Watch, do not trade.", hold: "1 to 4 weeks." },
     "Gap hold": { what: "A stock gaps up 4% or more on earnings with heavy volume and then holds the gap. Big buyers stepped in on news. The buy is a close over the highest high since the gap.", look: "The gap day closes in the upper half of its range on 2x volume, and no close under the gap day's low since.", fails: "A close under the gap day's low: the news is being sold. Also gaps that have already run far.", hold: "2 to 8 weeks." },
+    "Bottom retest": { what: "A stock falls 20% or more to a low, bounces at least 8%, then comes back down to test that low and holds it (no more than 3% under it). The high of the bounce is the neckline. A close over the neckline on 1.5x volume says the bottom is in.", look: "A retest on lighter selling than the first low, then rising closes back toward the neckline. Stronger when the 200 day is flat or rising.", fails: "A retest that breaks the first low, a bounce under a still falling 200 day, and buying far over the neckline, where the stop under the retest low is too far away.", hold: "2 to 6 weeks." },
     "Shakeout reclaim": { what: "In an uptrend, the price dips 1 to 8% under a clear prior low, scaring out weak holders, then closes back over that low on an up day with normal or better volume. The strongest setup in the backtest.", look: "A close in the top 40% of the day's range, back over the old low, on rising volume. The stop sits just under the shakeout low, so the risk is small.", fails: "A dip that keeps going (more than 8% is a break down, not a shakeout), or a weak close.", hold: "1 to 3 weeks." },
   };
 
+  function lessonCandles(bars, marks) {
+    if (!bars?.length) return "";
+    const n = bars.length, w = 320, h = 150, pad = 8, cw = w / n;
+    const lo = Math.min(...bars.map(b => b.l)), hi = Math.max(...bars.map(b => b.h)), span = hi - lo || 1;
+    const y = v => (h - pad - (v - lo) / span * (h - 2 * pad)).toFixed(1);
+    const body = bars.map((b, i) => {
+      const x = i * cw + cw / 2, col = b.c >= b.o ? "var(--up)" : "var(--down)";
+      return `<line x1="${x}" x2="${x}" y1="${y(b.h)}" y2="${y(b.l)}" stroke="${col}"/><rect x="${x - cw * 0.3}" y="${Math.min(y(b.o), y(b.c))}" width="${cw * 0.6}" height="${Math.max(1.5, Math.abs(y(b.o) - y(b.c)))}" fill="${col}"/>`;
+    }).join("");
+    const lab = (marks || []).filter(m => m.bar >= 0 && m.bar < n).map(m => `<text x="${m.bar * cw + cw / 2}" y="${Math.min(h + 14, +y(bars[m.bar].l) + 14)}" font-size="11" text-anchor="middle" fill="var(--accent)">${esc(m.label)}</text>`).join("");
+    return `<svg viewBox="0 0 ${w} ${h + 18}" style="width:100%;max-width:360px;height:auto" role="img" aria-label="Example chart">${body}${lab}</svg>`;
+  }
+  function lessonCard(x, open) {
+    const list = (t, xs) => xs?.length ? `<p class="small"><b>${t}</b></p><ul class="small">${xs.map(v => `<li>${esc(v)}</li>`).join("")}</ul>` : "";
+    return `<details class="card lesson" data-topic="${esc(x.topic)}" style="margin-bottom:10px" ${open ? "open" : ""}><summary><b>${esc(x.title)}</b> ${chip(x.topic, "accent")} ${x.level ? chip(x.level) : ""} <span class="muted small">${esc(x.date)} · ${esc(x.summary || "")}</span></summary>
+      <div class="grid g2" style="margin-top:10px"><div>${(x.body || []).map(t => `<p>${esc(t)}</p>`).join("")}</div>
+        <div>${lessonCandles(x.candles, x.marks)}${list("What to look for", x.look_for)}${list("Common mistakes", x.mistakes)}</div></div>
+      ${x.how_we_use_it ? `<p class="small"><b>How this dashboard uses it:</b> ${esc(x.how_we_use_it)}</p>` : ""}
+      ${x.sources?.length ? `<p class="small muted">Sources: ${x.sources.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>`).join(" · ")}</p>` : ""}</details>`;
+  }
+  function lessonsBlock(L) {
+    const ls = L?.lessons || [];
+    if (!ls.length) return "";
+    const topics = (L.topics || []).filter(t => ls.some(x => x.topic === t));
+    return `<div class="section-head"><div><h2>Today's lesson</h2><p class="muted">A new lesson every day. Older ones stay in the library below.</p></div></div>
+      ${lessonCard(ls[0], true)}
+      <div class="section-head" style="margin-top:20px"><div><h2>Lesson library (${ls.length})</h2></div></div>
+      <div class="filters" id="lesson-topics"><a href="#/learn" data-topic="" class="active">All</a>${topics.map(t => `<a href="#/learn" data-topic="${esc(t)}">${esc(t)} (${ls.filter(x => x.topic === t).length})</a>`).join("")}</div>
+      <div id="lesson-list">${ls.slice(1).map(x => lessonCard(x, false)).join("")}</div>`;
+  }
+
   async function renderLearn() {
-    const [bt, sc] = await Promise.all([load("setup_backtests.json", {}), load("scorecard.json", {})]);
+    const [bt, sc, L] = await Promise.all([load("setup_backtests.json", {}), load("scorecard.json", {}), load("lessons.json", {})]);
     const live = {};
     (sc.by_setup || []).forEach(r => { (live[r.setup] ||= []).push(r); });
     const stat = x => x ? `${x.trades} trades, ${Math.round(100 * x.win_rate)}% made money, average ${x.avg_r}R${x.profit_factor != null ? `, profit factor ${x.profit_factor}` : ""}${x.enough ? "" : " (too few to trust)"}` : "no trades";
     const setups = Object.keys(SETUP_GUIDE);
-    view.innerHTML = `
-      <div class="section-head"><div><h2>Learn the setups</h2>
+    view.innerHTML = `${lessonsBlock(L)}
+      <div class="section-head" style="margin-top:24px"><div><h2>Learn the setups</h2>
         <p class="muted">Every trade card names one of these setups. Here is what each one is, what to look for on the chart, how it fails, and how it has actually done: over 5 years of history (${esc(bt.universe || "?")} stocks, ${esc(bt.since || "")} to ${esc(bt.until || "")}) and live on this dashboard. A small edge, taken the same way every time with the stop respected, is how this works.</p>
         <p class="small muted">${esc(bt.rules || "")} ${esc(bt.caveats || "")} R is the result measured in units of risk: +2R means you made twice what you risked, -1R means the stop was hit.</p></div></div>
       <div class="filters" id="learn-nav">${setups.map(k => `<a href="#/learn" data-jump="${esc(k)}">${esc(k)}</a>`).join("")}</div>
@@ -584,6 +625,13 @@
             ${candleChart(e)}<div class="small muted">${esc(e.why || "")} Fill ${e.fill}, stop ${e.stop}, target ${e.target}.</div></div>`).join("")}</div>
         </section>`;
       }).join("")}`;
+    const lt = $("#lesson-topics");
+    if (lt) lt.onclick = ev => {
+      const a = ev.target.closest("[data-topic]"); if (!a) return;
+      ev.preventDefault();
+      lt.querySelectorAll("a").forEach(x => x.classList.toggle("active", x === a));
+      document.querySelectorAll("#lesson-list .lesson").forEach(d => { d.style.display = !a.dataset.topic || d.dataset.topic === a.dataset.topic ? "" : "none"; });
+    };
     $("#learn-nav").onclick = ev => {
       const a = ev.target.closest("[data-jump]"); if (!a) return;
       ev.preventDefault();
@@ -754,7 +802,7 @@
       ${acts && unlocked() ? riskBox(MARKET_NOW) : ""}
       ${acts && unlocked() ? topBlock(acts, b) : ""}
       ${acts && unlocked() ? `<details class="more-ideas"><summary><b>More: every list</b> <span class="muted small">Act today, Get ready, Breakouts holding, Turning, your screens, the volume tracker and group strength</span></summary>
-        ${actionsBlock(acts, b)}${holdingBlock(acts)}${turningBlock(acts)}${screensBlock(acts)}${volumeBlock(acts)}${groupsBlock(acts)}</details>` : ""}
+        ${actionsBlock(acts, b)}${holdingBlock(acts)}${turningBlock(acts)}${retestBlock(acts)}${screensBlock(acts)}${volumeBlock(acts)}${groupsBlock(acts)}</details>` : ""}
       <div class="section-head"><div><h2>Daily brief</h2><span class="muted small">${esc(d)}</span></div>
         <div class="filters">${dates.slice(0, 7).map(x => `<button data-date="${x}" class="${x === d ? "on" : ""}">${x.slice(5)}</button>`).join("")}</div></div>
       ${whatsNew(changes)}
@@ -1805,7 +1853,7 @@
         lineup: "See the stocks where the theme, smart money and the chart line up", smart: "See what insiders and Congress are buying",
         setups: "See today's swing and put setups with entries and stops", innovation: "See the Innovation radar across 12 industries",
         industry: "See every innovation and the stocks that ride it", method: "See how the buy zone verdicts work",
-        world: "See what is happening outside the US and which stocks feel it", learn: "Learn every setup with real examples", journal: "Your private trade journal", legends: "See what Buffett, Dalio and other great investors are buying", longterm: "See the long term buys where the price and the chart are both ready", scorecard: "See how the dashboard's calls actually did", country: "See which stocks this country's news hits" }[tab]);
+        world: "See what is happening outside the US and which stocks feel it", learn: "A new lesson every day, plus every setup with real examples", journal: "Your private trade journal", legends: "See what Buffett, Dalio and other great investors are buying", longterm: "See the long term buys where the price and the chart are both ready", scorecard: "See how the dashboard's calls actually did", country: "See which stocks this country's news hits" }[tab]);
     }
     $("#pdf-btn").style.display = open ? "" : "none";
     const names = { today: "Daily brief", themes: "Themes", theme: "Theme", innovation: "Innovation radar", industry: "Innovation", method: "How verdicts work", lineup: "Lineup", smart: "Smart money", setups: "Setups", world: "World", country: "Country", legends: "Great minds", longterm: "Long term", scorecard: "Scorecard", learn: "Learn", journal: "Journal" };

@@ -136,3 +136,52 @@ def test_breakout_needs_a_close_over_the_level_and_the_full_volume_ratio():
     df = frame(closes + [100.8], [1_000_000] * 259 + [1_495_000], spread=0.5)
     p = breakout_point(df)
     assert p and not p["ready"]  # a close at the level on 1.495x volume is neither over it nor 1.5x
+
+
+def _retest_frame(retest_low=101.0, last=112.0, neck=118.0):
+    import numpy as np
+    import pandas as pd
+    # a year near 150, a slide to a 100 bottom, a bounce to the neckline, a retest, then a turn up
+    closes = list(np.linspace(150, 148, 200)) + list(np.linspace(148, 100.5, 60))
+    closes += list(np.linspace(101, neck - 1, 20)) + list(np.linspace(neck - 1, retest_low + 0.5, 15))
+    closes += list(np.linspace(retest_low + 1, last, 8))
+    c = np.array(closes)
+    i = pd.bdate_range("2025-06-01", periods=len(c))
+    df = pd.DataFrame({"Open": c, "High": c + 0.5, "Low": c - 0.5, "Close": c, "Volume": [1e6] * len(c)}, index=i)
+    df.iloc[259, df.columns.get_loc("Low")] = 100.0                     # the bottom
+    df.iloc[279, df.columns.get_loc("High")] = neck                     # the neckline
+    df.iloc[294, df.columns.get_loc("Low")] = retest_low                # the retest
+    return df
+
+
+def test_bottom_retest_finds_the_neckline_and_stop():
+    from stockscan.retest import bottom_retest
+    p = bottom_retest(_retest_frame())
+    assert p and p["setup"] == "Bottom retest"
+    assert p["level"] == 118.0 and p["stop"] == 100.99 and p["bottom"] == 100.0
+    assert not p["ready"] and "Waiting" in p["status"]
+
+
+def test_bottom_retest_confirms_on_a_volume_close_over_the_neckline():
+    from stockscan.retest import bottom_retest
+    df = _retest_frame(last=119.0)
+    df.iloc[-1, df.columns.get_loc("Volume")] = 2e6
+    p = bottom_retest(df)
+    assert p["ready"] and "This is the setup" in p["status"]
+
+
+def test_a_break_under_the_first_low_is_not_a_retest():
+    from stockscan.retest import bottom_retest
+    assert bottom_retest(_retest_frame(retest_low=95.0)) is None   # 5% under the bottom: a new low, not a retest
+
+
+def test_retest_list_skips_buyouts_and_cheap_names():
+    from stockscan import actions as act
+    rt = {"level": 118.0, "stop": 100.99, "ready": False, "status": "Waiting", "bottom": 100.0, "bottom_date": "x",
+          "retest": 101.0, "retest_date": "y", "drop_pct": 33}
+    bp = {"by_ticker": {"AAA": {"price": 112.0, "avg_volume": 2e6, "retest": rt},
+                        "BBB": {"price": 112.0, "avg_volume": 2e6, "retest": rt, "buyout_flag": "Agreed buyout"},
+                        "CCC": {"price": 9.0, "avg_volume": 2e6, "retest": rt}}}
+    out = act.retests(bp, {}, {})
+    assert [r["ticker"] for r in out] == ["AAA"]
+    assert out[0]["state"] == "Turning" and out[0]["to_neckline_pct"] == 5.4 and out[0]["risk_pct"] == 9.8

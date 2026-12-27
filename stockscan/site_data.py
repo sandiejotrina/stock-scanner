@@ -92,6 +92,27 @@ def load_legends() -> list[dict]:
     return [lg for p in sorted((RESEARCH / "legends").glob("*.json")) if (lg := _read(p, None)) and lg.get("cik")]
 
 
+LESSON_TOPICS = ("Candles", "Chart patterns", "Setups", "Volume", "Risk and sizing", "Options", "Market timing")
+
+
+def load_lessons(folder: Path | None = None) -> list[dict]:
+    """Every lesson in research/lessons, newest first. Lessons are never deleted: one is added each day.
+    A file that is not valid JSON or lacks a title is skipped, so one bad lesson cannot break the page."""
+    out = []
+    for f in sorted((folder or RESEARCH / "lessons").glob("*.json")):
+        try:
+            x = json.loads(f.read_text())
+        except (OSError, ValueError):
+            continue
+        if not isinstance(x, dict) or not x.get("title") or not x.get("date"):
+            continue
+        x["slug"] = x.get("slug") or f.stem
+        x["topic"] = x.get("topic") if x.get("topic") in LESSON_TOPICS else "Setups"
+        out.append(x)
+    out.sort(key=lambda x: (x["date"], x["title"]), reverse=True)
+    return out
+
+
 def latest_legends(curated: list[dict], offline: bool, errors: list) -> list[dict]:
     """Curated files, replaced by a newer automatic 13F pull when there is one (fresh online, or from the last run)."""
     from . import legends as lg_src
@@ -236,6 +257,8 @@ def build_actions(bp, spy_df, qqq_df, vix, verdicts, market, fundamentals, insid
     earnings = {t: d for t, d in earnings.items() if (act._days(d, today) or -1) >= 0}
     out = act.build(bp, gate, *args, earnings, today, as_of, bt)
     out["turning"] = turn
+    out["retests"] = act.retests(bp, verdicts, market)
+    out["retest_backtest"] = (bt.get("by_setup") or {}).get("Bottom retest")
     out["heads_up"] = act.heads_up(gate, prev.get("gate"), earnings, watch, ranges, verdicts, today,
                                    out.get("check_news"))
     out["holding"] = act.holding_breakouts(ranges, bp, verdicts, market)
@@ -908,6 +931,7 @@ def build(offline: bool = False, quote_ideas: bool = False) -> dict:
     _write("countries.json", country_cards)
     _write("legends.json", legends)
     _write("longterm.json", longterm)
+    _write("lessons.json", {"topics": list(LESSON_TOPICS), "lessons": load_lessons()})
     _write("scorecard.json", score)
     _write("legend_signals.json", legend_by)
     model = _read(RESEARCH / "models" / "all-weather.json", None)

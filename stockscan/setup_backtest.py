@@ -29,6 +29,7 @@ import pandas as pd
 from .actions import MAX_STOP_PCT, plan_levels
 from .buypoints import buy_points
 from .gate import market_gate
+from .retest import bottom_retest
 
 ROOT = Path(__file__).resolve().parent.parent
 WINDOW = 260
@@ -51,8 +52,21 @@ def simulate(df: pd.DataFrame, i: int, fill: float, stop: float, target: float) 
     return {"result": "time", "r": round((c[end] - fill) / risk, 2), "days": end - i}
 
 
+def points_on(window: pd.DataFrame, only_retest: bool = False) -> tuple[list[dict], float | None]:
+    """The swing points a card would see on this chart: the buy point setups plus the bottom retest."""
+    if only_retest:
+        from .indicators import atr
+        a = float(atr(window).iloc[-1])
+        rt = bottom_retest(window)
+        return ([rt] if rt else []), (a if a == a else None)
+    bp = buy_points(window)
+    rt = bottom_retest(window)
+    return bp["points"] + ([rt] if rt else []), bp.get("atr14")
+
+
 def trades_for(args) -> list[dict]:
-    t, df, spy_ret63, gates = args
+    t, df, spy_ret63, gates, *rest = args
+    only_retest = bool(rest and rest[0])
     close = df["Close"]
     ret63 = close / close.shift(63) - 1
     busy_until: dict[str, int] = {}
@@ -63,17 +77,17 @@ def trades_for(args) -> list[dict]:
         if not rs > 0:
             continue
         try:
-            bp = buy_points(df.iloc[i - WINDOW:i + 1])
+            points, a = points_on(df.iloc[i - WINDOW:i + 1], only_retest)
         except Exception:
             continue
-        for p in bp["points"]:
+        for p in points:
             if p["kind"] == "Long term" or not p.get("ready"):
                 continue
             setup = p["setup"]
             if busy_until.get(setup, -1) >= i:
                 continue
             price = float(close.iloc[i])
-            trigger, stop, risk_pct, _ = plan_levels(p, price, bp.get("atr14"))
+            trigger, stop, risk_pct, _ = plan_levels(p, price, a)
             if risk_pct is None or risk_pct > MAX_STOP_PCT or price <= stop:
                 continue
             target = trigger + 2 * (trigger - stop)
@@ -153,10 +167,10 @@ def summarize(trades: list[dict], since: str, until: str, universe: int) -> dict
 
 
 def run(prices: dict[str, pd.DataFrame], spy: pd.DataFrame, qqq: pd.DataFrame | None, vix: pd.Series | None,
-        workers: int = 4) -> dict:
+        workers: int = 4, only_retest: bool = False) -> dict:
     gates = gate_series(spy, qqq, vix)
     spy_ret63 = (spy["Close"] / spy["Close"].shift(63) - 1).to_dict()
-    jobs = [(t, df, spy_ret63, gates) for t, df in prices.items() if len(df) > WINDOW + 50]
+    jobs = [(t, df, spy_ret63, gates, only_retest) for t, df in prices.items() if len(df) > WINDOW + 50]
     trades = []
     with ProcessPoolExecutor(workers) as ex:
         for res in ex.map(trades_for, jobs, chunksize=4):
