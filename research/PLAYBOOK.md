@@ -399,7 +399,10 @@ Basis: these are house thresholds built on standard ratio definitions (Investope
 
 ### 6.2 Max stop width
 - Swing: 8% below entry (10% for HTF with smaller size). Skip trades that need more.
-- Prefer stops <= 1.5 x ATR14 below entry, or <= 2 x ATR14 for volatile names.
+- Place the stop 2 to 3 x ATR14 below entry (her rule, 2026-12-02). Start from the setup's structure stop (under the
+  base, flag, gap or retest low). If it is closer than 2 ATR, move it down to 2 ATR, because normal daily noise would
+  hit it. If it is further than 3 ATR, move it up to 3 ATR. Size the position from that stop (6.1). This is what
+  `stockscan/actions.py` (`atr_stop`) does on every card. Updated 2026-12-27; it used to say 1.5 to 2 ATR.
 - Basis: O'Neil 7% to 8% loss rule. https://en.wikipedia.org/wiki/CAN_SLIM
 
 ### 6.3 Selling into strength
