@@ -206,6 +206,15 @@ def smart_money(ticker: str, insiders: dict, congress: dict, legends: dict) -> l
     return out
 
 
+def _without_charts(bp: dict) -> dict:
+    """buypoints.json without the retest price history (it is only for the dashboard's retest charts)."""
+    rows = {}
+    for t, row in (bp.get("by_ticker") or {}).items():
+        rt = row.get("retest")
+        rows[t] = {**row, "retest": {k: v for k, v in rt.items() if k != "chart"}} if rt else row
+    return {**bp, "by_ticker": rows}
+
+
 def build_actions(bp, spy_df, qqq_df, vix, verdicts, market, fundamentals, insiders, congress, today, as_of,
                   ranges=None, prices=None) -> dict:
     """Act today, Get ready, Turning, Heads up and the market gate. Earnings dates are looked up for the cards, the
@@ -856,7 +865,7 @@ def build(offline: bool = False, quote_ideas: bool = False) -> dict:
                                   setups.get("as_of"))
             for t, row in bp["by_ticker"].items():
                 row["themes"] = sorted({p["theme_name"] for p in idx.get(t, [])})
-            _write("buypoints.json", bp)
+            _write("buypoints.json", _without_charts(bp))
             try:
                 _write("actions.json", build_actions(bp, spy_df, qqq_df, vix, verdicts, market, fundamentals,
                                                      insiders, congress, today, setups.get("as_of"), ranges,

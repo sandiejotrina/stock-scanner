@@ -201,3 +201,29 @@ def test_a_recent_bottom_inside_the_retest_window_still_finds_the_retest():
     df.iloc[295, df.columns.get_loc("Low")] = 101.0
     p = bottom_retest(df)
     assert p and p["bottom"] == 100.0 and p["retest"] == 101.0 and p["level"] == 117.5
+
+
+def test_retest_chart_marks_the_first_low_and_retest_and_stays_out_of_buypoints_json():
+    from stockscan import actions as act
+    from stockscan.retest import bottom_retest
+    from stockscan.site_data import _without_charts
+    df = _retest_frame()
+    p = bottom_retest(df)
+    ch = p["chart"]
+    assert len(ch["c"]) == len(ch["t"]) <= 180 and ch["c"][-1] == round(float(df["Close"].iloc[-1]), 2)
+    assert ch["l"][ch["bottom_i"]] == p["bottom"] and ch["l"][ch["retest_i"]] == p["retest"]
+    bp = {"by_ticker": {"AAA": {"price": float(df["Close"].iloc[-1]), "avg_volume": 2e6, "retest": p}}}
+    assert act.retests(bp, {}, {})[0]["chart"] == ch          # the dashboard list carries the chart
+    assert "chart" not in _without_charts(bp)["by_ticker"]["AAA"]["retest"]
+    assert "chart" in bp["by_ticker"]["AAA"]["retest"]         # the original is untouched
+
+
+def test_retests_over_the_12_percent_stop_cap_are_marked_and_not_charted():
+    from stockscan import actions as act
+    base = {"level": 118.0, "ready": False, "status": "Waiting", "bottom": 100.0, "bottom_date": "x",
+            "retest": 101.0, "retest_date": "y", "drop_pct": 33, "chart": {"c": [1]}}
+    bp = {"by_ticker": {"WIDE": {"price": 117.0, "avg_volume": 2e6, "retest": {**base, "stop": 95.0}},
+                        "OK": {"price": 112.0, "avg_volume": 2e6, "retest": {**base, "stop": 100.99}}}}
+    out = act.retests(bp, {}, {})
+    assert [r["ticker"] for r in out] == ["OK", "WIDE"]   # names a stop can protect come first
+    assert out[1]["too_wide"] and "chart" not in out[1] and "chart" in out[0]

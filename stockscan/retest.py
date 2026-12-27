@@ -67,4 +67,19 @@ def bottom_retest(df: pd.DataFrame) -> dict | None:
                   f"{_r(retest)} on {df.index[i2].date()} ({held_txt} the first low) and held.",
                   f"A close over the neckline {_r(neck)} on 1.5x volume.", "2 to 6 weeks",
                   bottom=_r(bottom), bottom_date=str(df.index[i1].date()), retest=_r(retest),
-                  retest_date=str(df.index[i2].date()), drop_pct=drop)
+                  retest_date=str(df.index[i2].date()), drop_pct=drop, chart=_chart(df, i1, i2))
+
+
+CHART_BEFORE = 15   # sessions shown before the first low
+CHART_MAX = 180     # most sessions a dashboard chart shows
+
+
+def _chart(df: pd.DataFrame, i1: int, i2: int) -> dict:
+    """Daily bars from a little before the first low to today, for the dashboard's small chart. Only the top of the
+    retest list carries it into actions.json; buypoints.json drops it to stay small."""
+    n = len(df)
+    s = max(0, i1 - CHART_BEFORE, n - CHART_MAX)
+    part = df.iloc[s:]
+    col = lambda c: [round(float(x), 2) for x in part[c]]
+    return {"t": [str(d.date()) for d in part.index], "o": col("Open"), "h": col("High"), "l": col("Low"),
+            "c": col("Close"), "bottom_i": i1 - s, "retest_i": i2 - s}

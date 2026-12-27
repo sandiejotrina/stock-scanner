@@ -211,6 +211,14 @@ news, and write the brief.
    sources. Pick something not already in the folder; tie it to a chart on today's cards when you can. Never delete
    or rewrite an old lesson. Same writing rules as the brief.
 
+9d4. **Buy trigger alerts (TradingView).** On trading days, after the refresh, keep one price alert per name on
+   Get ready and on the top Bottom retests (stop 12% or less), up to 15 in all. Name each
+   "Money Trail: <TICKER> buy trigger <level> (<setup>)", condition cross up, at the card's trigger or the neckline.
+   The message says: not a buy yet, buy only on a close over the level with 1.5x the 50 day average volume (except
+   Pullback to support), the stop and risk %, the earnings date if within 30 days, and "check the market gate first".
+   Delete Money Trail alerts for names that left those lists. Only touch alerts whose name starts "Money Trail:".
+   Never store alert IDs in the repo. (2026-12-27)
+
 9e. **Weekends.** Saturday's brief is the week in review plus the scorecard (9d) and the week ahead. Sunday's
    brief is short: only new weekend news, then what matters Monday and this week. Do not repeat Saturday. Fewer
    signals is fine; never pad. (2026-10-17)

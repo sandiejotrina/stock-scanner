@@ -529,14 +529,46 @@
       <div class="table-wrap" style="margin-top:10px"><table><thead><tr><th>Ticker</th><th class="num">Price</th><th class="num">Level to clear</th><th class="num">Away</th><th>Blocked by</th><th>What turns it</th><th>Fundamentals</th><th>Verdict</th></tr></thead>
       <tbody>${t.map(r => `<tr><td>${tk(r.ticker)} ${tvLink(r.ticker)}</td><td class="num">${esc(r.price)}</td><td class="num">${r.level ?? ""}</td><td class="num">${r.dist_pct}%</td><td class="wrap small">${esc(r.blocked_by)}</td><td class="wrap small">${esc(r.needs)}</td><td>${esc(r.quality)}</td><td class="small">${esc(r.verdict || "")}</td></tr>`).join("")}</tbody></table></div></details>`;
   }
+  /* Small chart for a bottom retest: candles, the first low, the retest and the neckline. */
+  function retestChart(r) {
+    const ch = r.chart; if (!ch || !ch.c?.length) return "";
+    const n = ch.c.length, w = 320, h = 150, pad = 8;
+    const lo = Math.min(...ch.l, r.stop) * 0.99, hi = Math.max(...ch.h, r.neckline) * 1.01, span = hi - lo || 1;
+    const y = v => (h - pad - (v - lo) / span * (h - 2 * pad)).toFixed(1), cw = w / n;
+    const candles = ch.c.map((c, i) => {
+      const up = c >= ch.o[i], x = (i * cw + cw / 2).toFixed(1), col = up ? "var(--up)" : "var(--down)";
+      return `<line x1="${x}" x2="${x}" y1="${y(ch.h[i])}" y2="${y(ch.l[i])}" stroke="${col}" stroke-width="${Math.max(0.6, cw * 0.15).toFixed(1)}"/>` +
+        `<rect x="${(i * cw + cw * 0.15).toFixed(1)}" y="${Math.min(y(ch.o[i]), y(c))}" width="${(cw * 0.7).toFixed(1)}" height="${Math.max(0.8, Math.abs(y(ch.o[i]) - y(c))).toFixed(1)}" fill="${col}"/>`;
+    }).join("");
+    const dot = (i, v, label, anchor) => i >= 0 && i < n ? `<circle cx="${(i * cw + cw / 2).toFixed(1)}" cy="${y(v)}" r="4" fill="none" stroke="var(--accent)" stroke-width="2"/>` +
+      `<text x="${(i * cw + cw / 2).toFixed(1)}" y="${Math.min(h + 12, +y(v) + 16)}" font-size="10" text-anchor="${anchor}" fill="var(--accent)">${label}</text>` : "";
+    const hline = (v, color, label) => `<line x1="0" x2="${w}" y1="${y(v)}" y2="${y(v)}" stroke="${color}" stroke-dasharray="4 3"/><text x="2" y="${+y(v) - 3}" font-size="10" fill="${color}">${label} ${v}</text>`;
+    return `<svg viewBox="0 0 ${w} ${h + 16}" style="width:100%;height:auto" role="img" aria-label="${esc(r.ticker)} bottom retest chart">
+      ${candles}${hline(r.neckline, "var(--accent)", "Neckline")}${hline(r.stop, "var(--down)", "Stop")}
+      ${dot(ch.bottom_i, ch.l[ch.bottom_i], "First low", "start")}${dot(ch.retest_i, ch.l[ch.retest_i], "Retest", "middle")}</svg>`;
+  }
+  function bottomsSection(a) {
+    const t = a?.retests || [];
+    if (!t.length) return "";
+    const bt = a?.retest_backtest?.all;
+    const proof = bt ? `5 year backtest: ${bt.trades} trades, ${Math.round(bt.win_rate * 100)}% made money, ${bt.avg_r}R average.` : "";
+    const charted = t.filter(r => r.chart);
+    return `<div class="card" style="margin-bottom:16px"><h3 style="margin-top:0">Bottomed and turning (${t.length})</h3>
+      <p class="small muted" style="margin-top:0">Stocks that fell 20% or more, bounced, came back to test the low, held it, and are turning up. The buy is a close over the neckline (blue line) on 1.5x volume. The stop goes under the retest low (red line). Names whose stop would be more than 12% away are listed below but not charted: skip them or wait for a tighter base. ${esc(proof)} Check the market gate first.</p>
+      <div class="grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px">
+      ${charted.map(r => `<div class="card" style="padding:10px"><div><b>${tk(r.ticker)}</b> ${tvLink(r.ticker)} <span class="small muted">${esc(r.state)}</span></div>
+        ${retestChart(r)}
+        <div class="small">Price ${esc(r.price)}. Neckline ${esc(r.neckline)} (${r.to_neckline_pct > 0 ? r.to_neckline_pct + "% away" : "cleared"}). Stop ${esc(r.stop)} (${esc(r.risk_pct)}% risk). Down ${esc(r.drop_pct)}% at the low.${r.quality ? ` Business ${esc(r.quality)}.` : ""}</div></div>`).join("")}
+      </div>${retestBlock(a)}</div>`;
+  }
   function retestBlock(a) {
     const t = a?.retests || [];
     if (!t.length) return "";
     const bt = a?.retest_backtest?.all;
     const proof = bt ? `5 year backtest: ${bt.trades} trades, ${Math.round(bt.win_rate * 100)}% winners, ${bt.avg_r}R average${bt.enough ? "" : " (too few to trust)"}.` : "Not backtested yet.";
-    return `<details class="ready-block"><summary><b>Bottom retests (${t.length})</b> <span class="muted small">fell 20% or more, bounced, came back to test the low, held it and are turning up. Buy a close over the neckline on 1.5x volume; stop under the retest low. Watch list, not trade cards. ${esc(proof)}</span></summary>
+    return `<details class="ready-block" style="margin-top:12px"><summary><b>The full list (${t.length})</b> <span class="muted small">fell 20% or more, bounced, came back to test the low, held it and are turning up. Buy a close over the neckline on 1.5x volume; stop under the retest low. Watch list, not trade cards. ${esc(proof)}</span></summary>
       <div class="table-wrap" style="margin-top:10px"><table><thead><tr><th>Ticker</th><th>State</th><th class="num">Price</th><th class="num">Neckline</th><th class="num">Away</th><th class="num">Stop</th><th class="num">Risk</th><th>Bottom, then retest</th><th>Fundamentals</th><th>Verdict</th></tr></thead>
-      <tbody>${t.map(r => `<tr><td>${tk(r.ticker)} ${tvLink(r.ticker)}</td><td class="small">${esc(r.state)}</td><td class="num">${esc(r.price)}</td><td class="num">${esc(r.neckline)}</td><td class="num">${r.to_neckline_pct > 0 ? r.to_neckline_pct + "%" : "cleared"}</td><td class="num">${esc(r.stop)}</td><td class="num">${esc(r.risk_pct)}%</td><td class="wrap small">${esc(r.bottom)} (${esc(r.bottom_date)}), down ${esc(r.drop_pct)}%; ${esc(r.retest)} (${esc(r.retest_date)})</td><td>${esc(r.quality)}</td><td class="small">${esc(r.verdict || "")}</td></tr>`).join("")}</tbody></table></div></details>`;
+      <tbody>${t.map(r => `<tr><td>${tk(r.ticker)} ${tvLink(r.ticker)}</td><td class="small">${esc(r.state)}</td><td class="num">${esc(r.price)}</td><td class="num">${esc(r.neckline)}</td><td class="num">${r.to_neckline_pct > 0 ? r.to_neckline_pct + "%" : "cleared"}</td><td class="num">${esc(r.stop)}</td><td class="num">${esc(r.risk_pct)}%${r.too_wide ? ` <span class="small" style="color:var(--down)">too wide</span>` : ""}</td><td class="wrap small">${esc(r.bottom)} (${esc(r.bottom_date)}), down ${esc(r.drop_pct)}%; ${esc(r.retest)} (${esc(r.retest_date)})</td><td>${esc(r.quality)}</td><td class="small">${esc(r.verdict || "")}</td></tr>`).join("")}</tbody></table></div></details>`;
   }
 
   /* ---------- Candle chart for the Learn page ---------- */
@@ -804,8 +836,9 @@
       ${ownerMode && jctx ? journalSummary(loadJournal(), jctx) : ""}
       ${acts && unlocked() ? riskBox(MARKET_NOW) : ""}
       ${acts && unlocked() ? topBlock(acts, b) : ""}
+      ${acts && unlocked() ? bottomsSection(acts) : ""}
       ${acts && unlocked() ? `<details class="more-ideas"><summary><b>More: every list</b> <span class="muted small">Act today, Get ready, Breakouts holding, Turning, your screens, the volume tracker and group strength</span></summary>
-        ${actionsBlock(acts, b)}${holdingBlock(acts)}${turningBlock(acts)}${retestBlock(acts)}${screensBlock(acts)}${volumeBlock(acts)}${groupsBlock(acts)}</details>` : ""}
+        ${actionsBlock(acts, b)}${holdingBlock(acts)}${turningBlock(acts)}${screensBlock(acts)}${volumeBlock(acts)}${groupsBlock(acts)}</details>` : ""}
       <div class="section-head"><div><h2>Daily brief</h2><span class="muted small">${esc(d)}</span></div>
         <div class="filters">${dates.slice(0, 7).map(x => `<button data-date="${x}" class="${x === d ? "on" : ""}">${x.slice(5)}</button>`).join("")}</div></div>
       ${whatsNew(changes)}

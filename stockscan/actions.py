@@ -252,6 +252,7 @@ def void_hits(alerts: list, last_close: dict) -> list[dict]:
 
 
 RETEST_MAX = 25
+RETEST_CHARTS = 12  # charts on the dashboard for the top 12
 
 
 def retests(buypoints: dict, verdicts: dict, market: dict) -> list[dict]:
@@ -279,7 +280,14 @@ def retests(buypoints: dict, verdicts: dict, market: dict) -> list[dict]:
                     "verdict": v.get("verdict", ""), "rs": (market.get(t) or {}).get("vs_spy_3m")})
     order = {"Confirmed": 0, "Turning": 1, "Over the neckline, light volume": 2, "Extended": 3}
     out.sort(key=lambda r: (order[r["state"]], abs(r["to_neckline_pct"]), r["risk_pct"]))
-    return out[:RETEST_MAX]
+    for r in out:
+        r["too_wide"] = r["risk_pct"] > MAX_STOP_PCT  # the stop under the retest low breaks the 12% cap
+    out.sort(key=lambda r: r["too_wide"])  # stable: names a stop can protect come first
+    out = out[:RETEST_MAX]
+    for r in [r for r in out if not r["too_wide"]][:RETEST_CHARTS]:  # a small chart: first low, retest, neckline
+        if ch := ((buypoints["by_ticker"][r["ticker"]].get("retest") or {}).get("chart")):
+            r["chart"] = ch
+    return out
 
 
 TURNING_PCT = 5.0
