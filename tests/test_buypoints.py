@@ -185,3 +185,19 @@ def test_retest_list_skips_buyouts_and_cheap_names():
     out = act.retests(bp, {}, {})
     assert [r["ticker"] for r in out] == ["AAA"]
     assert out[0]["state"] == "Turning" and out[0]["to_neckline_pct"] == 5.4 and out[0]["risk_pct"] == 9.8
+
+
+def test_a_recent_bottom_inside_the_retest_window_still_finds_the_retest():
+    # ROK, Dec 2026: the bottom was 23 sessions ago, so it sat inside the 30 session retest window.
+    import numpy as np
+    import pandas as pd
+    from stockscan.retest import bottom_retest
+    closes = list(np.linspace(150, 149, 250)) + list(np.linspace(149, 100.5, 30))
+    closes += list(np.linspace(101, 117, 8)) + list(np.linspace(117, 102, 8)) + list(np.linspace(103, 112, 6))
+    c = np.array(closes)
+    df = pd.DataFrame({"Open": c, "High": c + 0.5, "Low": c - 0.5, "Close": c, "Volume": [1e6] * len(c)},
+                      index=pd.bdate_range("2025-06-01", periods=len(c)))
+    df.iloc[279, df.columns.get_loc("Low")] = 100.0
+    df.iloc[295, df.columns.get_loc("Low")] = 101.0
+    p = bottom_retest(df)
+    assert p and p["bottom"] == 100.0 and p["retest"] == 101.0 and p["level"] == 117.5

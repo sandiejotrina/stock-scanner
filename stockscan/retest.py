@@ -39,7 +39,9 @@ def bottom_retest(df: pd.DataFrame) -> dict | None:
     prior_high = float(high.iloc[max(0, i1 - 252):i1].max()) if i1 > 0 else None
     if not prior_high or bottom > prior_high * (1 - DROP_MIN):
         return None
-    r0, r1 = n - RETEST_WINDOW, n - 2
+    r0, r1 = max(n - RETEST_WINDOW, i1 + GAP_MIN_DAYS), n - 2  # the retest comes at least 10 sessions after the bottom
+    if r1 - r0 < 1:
+        return None
     i2 = r0 + int(low.iloc[r0:r1].to_numpy().argmin())
     retest = float(low.iloc[i2])
     if i2 - i1 < GAP_MIN_DAYS:
