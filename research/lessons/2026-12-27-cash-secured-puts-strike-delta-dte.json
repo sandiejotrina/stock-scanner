@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-27",
+ "slug": "cash-secured-puts-strike-delta-dte",
+ "topic": "Options",
+ "level": "Intermediate",
+ "title": "Cash secured puts: choosing strike, delta and days to expiry",
+ "summary": "Sell a put only at a price you would be glad to buy the stock, with cash set aside, and pick the strike, delta and expiry on purpose.",
+ "body": [
+  "A cash secured put means you sell a put and keep enough cash to buy 100 shares at the strike. You get paid a premium now. If the stock is below the strike at expiry, you will likely be assigned and buy the shares. The Options Industry Council calls the outlook neutral to moderately bullish.",
+  "The math, from Fidelity's example: sell a 100 strike put for 3.00. Max gain is the 3.00 premium (300 dollars per contract). Break even is strike minus premium: 97. Max loss is large, because the stock can fall to zero: 97 per share in that example. Time decay helps the seller as expiry nears.",
+  "Strike: pick a price you would truly be happy to pay, ideally at or below support such as the 50 day line or a recent swing low. Delta: delta is a rough guide to the chance the put ends in the money. A 0.25 delta put is roughly a 1 in 4 chance by that guide. A tastylive study found that the chance of price touching the strike before expiry runs higher than delta, so lower deltas give more room.",
+  "Days to expiry: many sellers start around 30 to 45 days out, where time decay is steady, and close or roll around 21 days left. Avoid holding through an earnings date, since earnings can gap a stock through any strike."
+ ],
+ "look_for": [
+  "A stock you would want to own for months, not just the premium.",
+  "A strike at or below support.",
+  "Delta around 0.20 to 0.30 in a healthy market, lower when the market is shaky.",
+  "30 to 45 days to expiry with no earnings date before expiry.",
+  "Enough open interest and a tight bid ask spread."
+ ],
+ "mistakes": [
+  "Chasing the highest premium. A rich premium usually means a bigger risk.",
+  "Selling puts on a stock you would not want to own.",
+  "Holding through earnings.",
+  "Selling too many puts at once and tying up cash you may need."
+ ],
+ "how_we_use_it": "The market gate sets the delta: 0.20 to 0.30 in green, 0.15 to 0.20 in yellow, no new puts in red. The playbook also asks for 30 to 45 days to expiry, a strike at or below support, no earnings before expiry, and closing at 50% of the credit or at 21 days left.",
+ "sources": [
+  {
+   "title": "Fidelity Learning Center: Cash-secured short put",
+   "url": "https://www.fidelity.com/learning-center/investment-products/options/options-strategy-guide/shortput-cashsecured"
+  },
+  {
+   "title": "Options Industry Council: Cash-secured put",
+   "url": "https://www.optionseducation.org/strategies/all-strategies/cash-secured-put"
+  },
+  {
+   "title": "tastylive: Exploring probability of touch at various deltas",
+   "url": "https://www.tastylive.com/news-insights/options-trading-exploring-probability-touch-various-deltas"
+  }
+ ]
+}

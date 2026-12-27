@@ -579,8 +579,11 @@
       const x = i * cw + cw / 2, col = b.c >= b.o ? "var(--up)" : "var(--down)";
       return `<line x1="${x}" x2="${x}" y1="${y(b.h)}" y2="${y(b.l)}" stroke="${col}"/><rect x="${x - cw * 0.3}" y="${Math.min(y(b.o), y(b.c))}" width="${cw * 0.6}" height="${Math.max(1.5, Math.abs(y(b.o) - y(b.c)))}" fill="${col}"/>`;
     }).join("");
-    const lab = (marks || []).filter(m => m.bar >= 0 && m.bar < n).map(m => `<text x="${m.bar * cw + cw / 2}" y="${Math.min(h + 14, +y(bars[m.bar].l) + 14)}" font-size="11" text-anchor="middle" fill="var(--accent)">${esc(m.label)}</text>`).join("");
-    return `<svg viewBox="0 0 ${w} ${h + 18}" style="width:100%;max-width:360px;height:auto" role="img" aria-label="Example chart">${body}${lab}</svg>`;
+    const lab = (marks || []).filter(m => m.bar >= 0 && m.bar < n).map((m, k) => {
+      const x = m.bar * cw + cw / 2, anchor = x < 50 ? "start" : x > w - 50 ? "end" : "middle";
+      return `<line x1="${x}" x2="${x}" y1="${h + 2}" y2="${y(bars[m.bar].l)}" stroke="var(--accent)" stroke-dasharray="2 2" opacity=".5"/><text x="${x}" y="${h + 14 + (k % 2) * 12}" font-size="11" text-anchor="${anchor}" fill="var(--accent)">${esc(m.label)}</text>`;
+    }).join("");
+    return `<svg viewBox="0 0 ${w} ${h + 32}" style="width:100%;max-width:360px;height:auto" role="img" aria-label="Example chart">${body}${lab}</svg>`;
   }
   function lessonCard(x, open) {
     const list = (t, xs) => xs?.length ? `<p class="small"><b>${t}</b></p><ul class="small">${xs.map(v => `<li>${esc(v)}</li>`).join("")}</ul>` : "";

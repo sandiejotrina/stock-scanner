@@ -1,0 +1,115 @@
+{
+ "date": "2026-12-27",
+ "slug": "hammer-and-shooting-star",
+ "topic": "Candles",
+ "level": "Beginner",
+ "title": "The hammer and the shooting star",
+ "summary": "Two one-candle warnings: a hammer hints a fall may be ending, a shooting star hints a rise may be tiring.",
+ "body": [
+  "A hammer shows up after a fall. Sellers push the price well down during the day, then buyers push it back up to close near the open. You see a small body at the top and a long lower tail, at least two times the body.",
+  "A shooting star is the mirror image after a rise. Buyers push the price up, sellers push it back down, and the close lands near the open. You see a small body at the bottom and a long upper tail.",
+  "Both are only hints. In Bulkowski's tests on past daily data, the hammer led to a bullish reversal 60% of the time and the shooting star led to a bearish reversal 59% of the time. He calls results like that close to random. The moves after them were also small.",
+  "So treat one candle as a reason to watch, not a reason to act. Wait for the next day to confirm: a close above the hammer's high, or a close below the shooting star's low."
+ ],
+ "look_for": [
+  "A clear trend before the candle: down before a hammer, up before a shooting star.",
+  "A tail at least 2 times the body, and little or no tail on the other side.",
+  "The candle sits at a level that matters, like a prior low, the 50 day line or old support.",
+  "A confirming close the next day beyond the candle's high (hammer) or low (shooting star).",
+  "Bulkowski found hammers near the yearly low did best in his data."
+ ],
+ "mistakes": [
+  "Calling any long-tailed candle a hammer, even when there was no fall before it.",
+  "Buying the hammer close without waiting for confirmation.",
+  "Expecting a big move. In the past data the follow-through after both candles was modest."
+ ],
+ "how_we_use_it": "The dashboard does not scan for these candles on their own. They can help you read the retest bar on the Bottom retest list, but the trigger is still a close over the neckline on 1.5x the 50 day volume.",
+ "candles": [
+  {
+   "o": 80,
+   "h": 82,
+   "l": 74,
+   "c": 75
+  },
+  {
+   "o": 75,
+   "h": 76,
+   "l": 68,
+   "c": 69
+  },
+  {
+   "o": 69,
+   "h": 70,
+   "l": 62,
+   "c": 63
+  },
+  {
+   "o": 63,
+   "h": 64,
+   "l": 57,
+   "c": 58
+  },
+  {
+   "o": 57,
+   "h": 59,
+   "l": 46,
+   "c": 58.5
+  },
+  {
+   "o": 59,
+   "h": 65,
+   "l": 58,
+   "c": 64
+  },
+  {
+   "o": 64,
+   "h": 70,
+   "l": 63,
+   "c": 69
+  },
+  {
+   "o": 69,
+   "h": 75,
+   "l": 68,
+   "c": 74
+  },
+  {
+   "o": 75,
+   "h": 86,
+   "l": 73.5,
+   "c": 74
+  },
+  {
+   "o": 73,
+   "h": 74,
+   "l": 66,
+   "c": 67
+  },
+  {
+   "o": 67,
+   "h": 68,
+   "l": 61,
+   "c": 62
+  }
+ ],
+ "marks": [
+  {
+   "bar": 4,
+   "label": "Hammer"
+  },
+  {
+   "bar": 8,
+   "label": "Shooting star"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Thomas Bulkowski, ThePatternSite: Hammer candlestick",
+   "url": "https://thepatternsite.com/Hammer.html"
+  },
+  {
+   "title": "Thomas Bulkowski, ThePatternSite: Shooting star candlestick",
+   "url": "https://thepatternsite.com/ShootingStar.html"
+  }
+ ]
+}

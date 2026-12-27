@@ -1,0 +1,103 @@
+{
+ "date": "2026-12-27",
+ "slug": "follow-through-day",
+ "topic": "Market timing",
+ "level": "Intermediate",
+ "title": "The follow through day and market corrections",
+ "summary": "After a correction, a strong up day on higher volume, on day 4 or later of a rally attempt, signals a new uptrend may be starting.",
+ "body": [
+  "Most stocks follow the market. When the major indexes are in a correction, even good breakouts fail more often. So the first question each day is: is the market in an uptrend?",
+  "William O'Neil of IBD built a simple test for when a correction may be over. After the index makes a new low, day 1 of a rally attempt is the first day it closes higher. The attempt stays alive as long as the index holds above day 1's low. If it undercuts that low, the count starts over.",
+  "On day 4 or later, look for the follow through day: a major index closes up well over 1% on volume higher than the day before. IBD says a real follow through day is often followed by more gains on strong volume.",
+  "Not every follow through day works. Some fail within days when the index falls back under the rally low. Treat it as a green light to start small, not to go all in."
+ ],
+ "look_for": [
+  "A clear correction first, with a new low in the index.",
+  "Day 1: the first up close after that low.",
+  "Day 4 or later: a gain of more than 1% (we use 1.2%) on higher volume than the prior day.",
+  "Leading stocks breaking out at the same time.",
+  "The index holding above the day 1 low in the weeks after."
+ ],
+ "mistakes": [
+  "Buying on day 1 or 2 of a bounce before any confirmation.",
+  "Going fully invested on the follow through day itself.",
+  "Ignoring a failed follow through day when the index breaks the rally low."
+ ],
+ "how_we_use_it": "The market gate uses this rule. A correction with no follow through day, or a failed one, keeps the gate red, which means no new swing buys and no new puts. A fresh follow through day in the last 15 sessions can lift the gate to yellow.",
+ "candles": [
+  {
+   "o": 80,
+   "h": 81,
+   "l": 74,
+   "c": 75
+  },
+  {
+   "o": 75,
+   "h": 76,
+   "l": 69,
+   "c": 70
+  },
+  {
+   "o": 70,
+   "h": 71,
+   "l": 64,
+   "c": 65
+  },
+  {
+   "o": 65,
+   "h": 66,
+   "l": 58,
+   "c": 60
+  },
+  {
+   "o": 59,
+   "h": 62,
+   "l": 57,
+   "c": 61.5
+  },
+  {
+   "o": 61.5,
+   "h": 63,
+   "l": 60,
+   "c": 62
+  },
+  {
+   "o": 62,
+   "h": 63.5,
+   "l": 60.5,
+   "c": 61.5
+  },
+  {
+   "o": 62,
+   "h": 66.5,
+   "l": 61.8,
+   "c": 66
+  },
+  {
+   "o": 66,
+   "h": 68,
+   "l": 65,
+   "c": 67.5
+  }
+ ],
+ "marks": [
+  {
+   "bar": 3,
+   "label": "New low"
+  },
+  {
+   "bar": 4,
+   "label": "Day 1"
+  },
+  {
+   "bar": 7,
+   "label": "Follow through day"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Investor's Business Daily: Follow-through day concept",
+   "url": "https://education.investors.com/financial-dictionary/ibd-terms/follow--through-day-concept"
+  }
+ ]
+}

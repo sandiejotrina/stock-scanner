@@ -1,0 +1,136 @@
+{
+ "date": "2026-12-27",
+ "slug": "head-and-shoulders-top",
+ "topic": "Chart patterns",
+ "level": "Intermediate",
+ "title": "The head and shoulders top",
+ "summary": "Three peaks with the middle one highest; a close below the neckline warns the uptrend may be over.",
+ "body": [
+  "After a rise, the stock makes a peak (left shoulder), a higher peak (the head), then a lower peak (right shoulder). The line that joins the two dips between the peaks is the neckline.",
+  "It only counts once price closes below the neckline. Before that it is just three bumps.",
+  "Bulkowski's bull market data, from more than 2,800 patterns, ranks it 9th of 36. Break even failure rate 19%, average decline 16%. Price came back up to the neckline 68% of the time after the break, which he calls a pullback, and those pullbacks hurt the decline that followed. Past data, not a promise.",
+  "For a long-only investor this pattern is a warning, not a trade. It says to tighten stops, take some profit, or hold off on selling puts on that name."
+ ],
+ "look_for": [
+  "A rise before the pattern. A small rise means a small decline.",
+  "Shoulders at roughly the same height and spacing.",
+  "Volume highest on the left shoulder, then the head, and fading on the right shoulder.",
+  "A close below the neckline, not just an intraday dip."
+ ],
+ "mistakes": [
+  "Seeing it everywhere. Without a prior uptrend there is nothing to reverse.",
+  "Acting before the neckline breaks.",
+  "Selling puts on a name right after a neckline break because the premium looks rich."
+ ],
+ "how_we_use_it": "The dashboard does not scan for this pattern. It is useful when reading a name on the Watching list: a broken neckline is a reason to skip new buys and new puts there.",
+ "candles": [
+  {
+   "o": 40,
+   "h": 48,
+   "l": 39,
+   "c": 47
+  },
+  {
+   "o": 47,
+   "h": 55,
+   "l": 46,
+   "c": 54
+  },
+  {
+   "o": 54,
+   "h": 62,
+   "l": 53,
+   "c": 60
+  },
+  {
+   "o": 60,
+   "h": 61,
+   "l": 51,
+   "c": 52
+  },
+  {
+   "o": 52,
+   "h": 60,
+   "l": 51,
+   "c": 59
+  },
+  {
+   "o": 59,
+   "h": 68,
+   "l": 58,
+   "c": 66
+  },
+  {
+   "o": 66,
+   "h": 74,
+   "l": 65,
+   "c": 70
+  },
+  {
+   "o": 70,
+   "h": 71,
+   "l": 55,
+   "c": 56
+  },
+  {
+   "o": 56,
+   "h": 57,
+   "l": 52,
+   "c": 55
+  },
+  {
+   "o": 55,
+   "h": 61,
+   "l": 54,
+   "c": 60
+  },
+  {
+   "o": 60,
+   "h": 63,
+   "l": 58,
+   "c": 59
+  },
+  {
+   "o": 59,
+   "h": 60,
+   "l": 53,
+   "c": 54
+  },
+  {
+   "o": 54,
+   "h": 55,
+   "l": 46,
+   "c": 47
+  },
+  {
+   "o": 47,
+   "h": 52,
+   "l": 46,
+   "c": 51
+  }
+ ],
+ "marks": [
+  {
+   "bar": 2,
+   "label": "Left shoulder"
+  },
+  {
+   "bar": 6,
+   "label": "Head"
+  },
+  {
+   "bar": 10,
+   "label": "Right shoulder"
+  },
+  {
+   "bar": 12,
+   "label": "Neckline break"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Thomas Bulkowski, ThePatternSite: Head and shoulders tops",
+   "url": "https://thepatternsite.com/hst.html"
+  }
+ ]
+}

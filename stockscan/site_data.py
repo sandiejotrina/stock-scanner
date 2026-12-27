@@ -109,7 +109,7 @@ def load_lessons(folder: Path | None = None) -> list[dict]:
         x["slug"] = x.get("slug") or f.stem
         x["topic"] = x.get("topic") if x.get("topic") in LESSON_TOPICS else "Setups"
         out.append(x)
-    out.sort(key=lambda x: (x["date"], x["title"]), reverse=True)
+    out.sort(key=lambda x: (x["date"], bool(x.get("featured")), x["title"]), reverse=True)
     return out
 
 

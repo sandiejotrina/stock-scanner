@@ -1,0 +1,103 @@
+{
+ "date": "2026-12-27",
+ "slug": "engulfing",
+ "topic": "Candles",
+ "level": "Beginner",
+ "title": "Bullish and bearish engulfing",
+ "summary": "A two-candle pattern where the second body fully covers the first, showing a sudden change in who is in control.",
+ "body": [
+  "A bullish engulfing comes after a fall. Day one is a down candle. Day two opens below day one's close and closes above day one's open. Its body swallows the whole body before it. Ignore the tails.",
+  "A bearish engulfing is the reverse after a rise. An up candle is followed by a bigger down candle whose body covers it.",
+  "Bulkowski's past data shows a split picture. The bearish engulfing led to a reversal 79% of the time, one of the highest rates he found, but the drop after it was short. The bullish engulfing reversed 63% of the time, but the rise after an upward break was weak.",
+  "His advice from the same data: trade a bullish engulfing when the bigger trend is up and the stock is pulling back. In a stock that is in a long downtrend, the bounce often fails."
+ ],
+ "look_for": [
+  "A trend into the pattern: down before a bullish engulfing, up before a bearish one.",
+  "The second body is taller than the first and covers it from open to close.",
+  "Tall candles. Bulkowski found taller ones did better.",
+  "For buys, a stock in a bigger uptrend that is pulling back, not one in a long fall.",
+  "Higher volume on the engulfing day adds weight."
+ ],
+ "mistakes": [
+  "Counting shadows. Only the bodies matter.",
+  "Buying a bullish engulfing in a stock that is still under a falling 200 day line.",
+  "Expecting a lasting reversal from one pair of candles."
+ ],
+ "how_we_use_it": "The dashboard does not scan for engulfing candles. Our swing setups first require the trend template, which matches Bulkowski's advice to favor pullbacks in an uptrend.",
+ "candles": [
+  {
+   "o": 70,
+   "h": 71,
+   "l": 64,
+   "c": 65
+  },
+  {
+   "o": 65,
+   "h": 66,
+   "l": 59,
+   "c": 60
+  },
+  {
+   "o": 60,
+   "h": 61,
+   "l": 55,
+   "c": 56
+  },
+  {
+   "o": 54,
+   "h": 64,
+   "l": 53,
+   "c": 63
+  },
+  {
+   "o": 63,
+   "h": 69,
+   "l": 62,
+   "c": 68
+  },
+  {
+   "o": 68,
+   "h": 74,
+   "l": 67,
+   "c": 73
+  },
+  {
+   "o": 73,
+   "h": 78,
+   "l": 72,
+   "c": 77
+  },
+  {
+   "o": 79,
+   "h": 80,
+   "l": 70,
+   "c": 71
+  },
+  {
+   "o": 71,
+   "h": 72,
+   "l": 65,
+   "c": 66
+  }
+ ],
+ "marks": [
+  {
+   "bar": 3,
+   "label": "Bullish engulfing"
+  },
+  {
+   "bar": 7,
+   "label": "Bearish engulfing"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Thomas Bulkowski, ThePatternSite: Bullish engulfing",
+   "url": "https://thepatternsite.com/BullEngulfing.html"
+  },
+  {
+   "title": "Thomas Bulkowski, ThePatternSite: Bearish engulfing",
+   "url": "https://thepatternsite.com/BearEngulfing.html"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-27",
+ "slug": "position-size-from-risk",
+ "topic": "Risk and sizing",
+ "level": "Beginner",
+ "title": "Position size from risk: 1R and a fixed percent",
+ "summary": "Decide how much to lose if the stop is hit, then let the stop distance set the number of shares.",
+ "body": [
+  "1R is the amount you lose per share if the stop is hit: entry price minus stop price. A trade that gains 2R made twice what it risked.",
+  "Fixed percent sizing means you risk the same small slice of the account on every trade, often 0.5% to 1%. Fidelity's learning center describes a 2% rule as an outer limit: do not let one position lose more than 2% of the whole portfolio. Smaller is safer.",
+  "Worked example with made-up round numbers. Account: 100,000 dollars. Risk per trade: 1%, so 1,000 dollars. Entry: 50 dollars. Stop: 46 dollars. 1R is 4 dollars per share. Shares = 1,000 / 4 = 250 shares. Position value = 250 x 50 = 12,500 dollars. If the stop is hit, the loss is about 1,000 dollars, plus any gap or slippage.",
+  "Notice what happens with a tighter stop at 48 dollars. 1R is 2 dollars, so the math says 500 shares, worth 25,000 dollars. That is why a cap on position size is also needed."
+ ],
+ "look_for": [
+  "The stop first, from the chart and ATR. Then the share count.",
+  "The dollar risk at the stop stays the same from trade to trade.",
+  "A cap on how big any one position can get, even with a tight stop.",
+  "Total open risk across all trades, not just one."
+ ],
+ "mistakes": [
+  "Picking a share count first, then fitting a stop around it.",
+  "Raising the risk percent after a loss to win it back.",
+  "Forgetting that a gap down can blow past the stop, so the real loss can be more than 1R."
+ ],
+ "how_we_use_it": "The dashboard shows each setup's entry, stop and risk in percent, so the share count is one division away. The playbook risks 0.5% to 1% per swing trade (0.5% in a yellow market) and caps one swing at 20% of the account.",
+ "sources": [
+  {
+   "title": "Fidelity Learning Center: Managing positions",
+   "url": "https://www.fidelity.com/learning-center/trading-investing/trading/managing-positions"
+  }
+ ]
+}

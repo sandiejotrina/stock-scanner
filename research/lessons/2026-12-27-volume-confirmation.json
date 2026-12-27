@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-27",
+ "slug": "volume-confirmation",
+ "topic": "Volume",
+ "level": "Beginner",
+ "title": "Volume confirmation: why 1.5x average matters",
+ "summary": "Big funds leave footprints in volume, so a breakout on heavy volume is more believable than one on light volume.",
+ "body": [
+  "Volume is the number of shares traded. Mutual funds, pensions and other big buyers trade in size, so heavy volume is a rough sign that they are involved. IBD calls volume a proxy for institutional investors.",
+  "That is why breakouts need volume. A stock that clears a buy point on light volume may just be drifting. A stock that clears it on volume far above normal shows real demand. IBD asks for breakout volume at least 40% above average.",
+  "Inside a base, IBD looks for at least as many up weeks on above average volume as down weeks. Down weeks on heavy volume are distribution, or big sellers leaving. A base with lots of heavy down weeks is a warning.",
+  "Volume also matters on the quiet side. Volume should dry up as a base or handle tightens. Low volume on a pullback means few sellers. High volume on a pullback means real selling."
+ ],
+ "look_for": [
+  "Breakout day volume of 1.5x the 50 day average or more.",
+  "Light volume in the handle or the last part of the base.",
+  "More heavy up days than heavy down days inside the base.",
+  "No big volume down days during a pullback."
+ ],
+ "mistakes": [
+  "Judging volume early in the day. Compare the full day, or use a pace estimate.",
+  "Ignoring volume on the way down. Heavy selling in a base matters.",
+  "Comparing to the wrong average. Use the 50 day average, not yesterday."
+ ],
+ "how_we_use_it": "Our volume rule asks for at least 1.5x the 50 day average volume on a breakout or trigger day, a bit stricter than IBD's 40%. The Bottom retest trigger uses the same 1.5x rule.",
+ "sources": [
+  {
+   "title": "Investor's Business Daily: Study volume in bases",
+   "url": "https://www.investors.com/how-to-invest/investors-corner/stock-chart-analysis-study-volume-in-bases/"
+  },
+  {
+   "title": "Investor's Business Daily: Cup-with-handle base harbors many winners",
+   "url": "https://www.investors.com/how-to-invest/investors-corner/cup-with-handle-base-harbors-many-winners-before-big-price-runs/"
+  }
+ ]
+}

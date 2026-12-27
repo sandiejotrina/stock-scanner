@@ -1,0 +1,91 @@
+{
+ "date": "2026-12-27",
+ "slug": "doji",
+ "topic": "Candles",
+ "level": "Beginner",
+ "title": "The doji and what indecision means",
+ "summary": "A doji opens and closes at almost the same price, which means buyers and sellers ended the day in a tie.",
+ "body": [
+  "A doji has almost no body. The open and close are within pennies of each other. The tails can be short or long. A long upper tail with no lower tail is called a gravestone doji. A long lower tail with no upper tail is called a dragonfly doji.",
+  "A doji means indecision. Neither side won the day. After a strong run, that can be the first sign the run is tiring. In the middle of a sideways range, it means very little.",
+  "Bulkowski tested the gravestone doji on past daily data. It led to a bearish reversal only 51% of the time, which he calls random. The move after it was also small.",
+  "The lesson: a doji is a question, not an answer. The next candle tells you which way the tie was broken."
+ ],
+ "look_for": [
+  "Open and close nearly equal.",
+  "A clear trend before it. A doji after a long run means more than one in a flat range.",
+  "Where it sits: at resistance after a rise, or at support after a fall.",
+  "The next day's close. A close below the doji's low after a rise, or above its high after a fall, is the signal.",
+  "Bulkowski's data suggests ignoring doji inside congestion areas."
+ ],
+ "mistakes": [
+  "Treating a doji as a sell signal by itself.",
+  "Reading doji in thin, low volume stocks where the open and close are often the same anyway.",
+  "Forgetting that a doji can also be a pause before the trend goes on."
+ ],
+ "how_we_use_it": "The dashboard does not scan for doji. Use one as a reason to look closer at a name on the Watching list, then follow the setup's own trigger and stop.",
+ "candles": [
+  {
+   "o": 40,
+   "h": 46,
+   "l": 39,
+   "c": 45
+  },
+  {
+   "o": 45,
+   "h": 51,
+   "l": 44,
+   "c": 50
+  },
+  {
+   "o": 50,
+   "h": 56,
+   "l": 49,
+   "c": 55
+  },
+  {
+   "o": 55,
+   "h": 61,
+   "l": 54,
+   "c": 60
+  },
+  {
+   "o": 60,
+   "h": 66,
+   "l": 54,
+   "c": 60
+  },
+  {
+   "o": 59,
+   "h": 60,
+   "l": 53,
+   "c": 54
+  },
+  {
+   "o": 54,
+   "h": 56,
+   "l": 50,
+   "c": 51
+  }
+ ],
+ "marks": [
+  {
+   "bar": 4,
+   "label": "Doji"
+  },
+  {
+   "bar": 5,
+   "label": "Confirmation"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Thomas Bulkowski, ThePatternSite: Gravestone doji",
+   "url": "https://thepatternsite.com/Gravestone.html"
+  },
+  {
+   "title": "Thomas Bulkowski, ThePatternSite: Hammer candlestick (doji as indecision in the example)",
+   "url": "https://thepatternsite.com/Hammer.html"
+  }
+ ]
+}

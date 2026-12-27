@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-27",
+  "slug": "double-bottom-neckline",
+  "topic": "Chart patterns",
+  "level": "Beginner",
+  "title": "The double bottom and the neckline",
+  "summary": "Two lows near the same price with a bounce between them; it only counts once price closes above the high between the lows.",
+  "body": [
+    "A double bottom forms when a stock falls, bounces, falls back to about the same low, and holds. The high of the bounce between the two lows is the neckline. The second low is the retest.",
+    "The pattern is not real until the stock closes above the neckline. Bulkowski is blunt about this. In his past data, if you buy before that close there is a 48% chance price keeps falling instead.",
+    "For one common type (two narrow lows, called Adam and Adam), his bull market data shows a 16% break even failure rate and an average rise of 39% after the breakout. Price came back down to the breakout level 67% of the time, which he calls a throwback. These numbers come from past data and are not a promise.",
+    "His stop idea is simple: just below the lower of the two lows. If that is too far below the entry, skip the trade."
+  ],
+  "look_for": [
+    "A real fall before the pattern. Price needs something to reverse.",
+    "Two lows within a few percent of each other, usually a few weeks apart.",
+    "A bounce of about 10% or more between the lows.",
+    "Lighter volume on the second low than the first.",
+    "A close above the neckline, ideally on strong volume."
+  ],
+  "mistakes": [
+    "Buying the second low and calling it a double bottom before the neckline breaks.",
+    "Panicking on a throwback to the neckline. It happens often. Let the stop decide.",
+    "Buying a double bottom inside a stock that is in a long downtrend. Bulkowski shows these often fail."
+  ],
+  "how_we_use_it": "This is the shape behind our Bottom retest list: a 20% or bigger fall, a bounce, a retest that holds near the low, then a turn up. The trigger is a close over the neckline on 1.5x the 50 day volume, with the stop under the retest low.",
+  "candles": [
+    {
+      "o": 90,
+      "h": 91,
+      "l": 83,
+      "c": 84
+    },
+    {
+      "o": 84,
+      "h": 85,
+      "l": 76,
+      "c": 77
+    },
+    {
+      "o": 77,
+      "h": 78,
+      "l": 68,
+      "c": 69
+    },
+    {
+      "o": 69,
+      "h": 70,
+      "l": 58,
+      "c": 60
+    },
+    {
+      "o": 60,
+      "h": 62,
+      "l": 50,
+      "c": 55
+    },
+    {
+      "o": 55,
+      "h": 63,
+      "l": 54,
+      "c": 62
+    },
+    {
+      "o": 62,
+      "h": 70,
+      "l": 61,
+      "c": 69
+    },
+    {
+      "o": 69,
+      "h": 74,
+      "l": 67,
+      "c": 70
+    },
+    {
+      "o": 70,
+      "h": 71,
+      "l": 62,
+      "c": 63
+    },
+    {
+      "o": 63,
+      "h": 64,
+      "l": 55,
+      "c": 57
+    },
+    {
+      "o": 57,
+      "h": 60,
+      "l": 51,
+      "c": 59
+    },
+    {
+      "o": 59,
+      "h": 66,
+      "l": 58,
+      "c": 65
+    },
+    {
+      "o": 65,
+      "h": 72,
+      "l": 64,
+      "c": 71
+    },
+    {
+      "o": 71,
+      "h": 79,
+      "l": 70,
+      "c": 78
+    }
+  ],
+  "marks": [
+    {
+      "bar": 4,
+      "label": "First low"
+    },
+    {
+      "bar": 7,
+      "label": "Neckline"
+    },
+    {
+      "bar": 10,
+      "label": "Retest"
+    },
+    {
+      "bar": 13,
+      "label": "Close over neckline"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Thomas Bulkowski, ThePatternSite: Adam and Adam double bottoms",
+      "url": "https://thepatternsite.com/aadb.html"
+    }
+  ],
+  "featured": true
+}

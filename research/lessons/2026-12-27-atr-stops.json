@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-27",
+ "slug": "atr-stops",
+ "topic": "Risk and sizing",
+ "level": "Intermediate",
+ "title": "ATR and where to put a stop",
+ "summary": "Average true range measures a stock's normal daily swing, so a stop can sit outside the everyday noise.",
+ "body": [
+  "True range for one day is the largest of three numbers: today's high minus today's low, today's high minus yesterday's close, or yesterday's close minus today's low. Using yesterday's close catches gaps. ATR is the average of that over a set number of days, usually 14.",
+  "ATR tells you how much a stock normally moves in a day. A stock with a 2 dollar ATR can move 2 dollars against you on an ordinary day without anything being wrong.",
+  "Fidelity calls ATR very useful for stops because the stop adjusts to each stock's volatility. A stop placed inside one ATR is likely to be hit by noise. A stop several ATRs away gives the trade room, but each share now risks more, so you buy fewer shares.",
+  "A good stop does two jobs. It sits below a real level on the chart, like a handle low or a retest low. And it sits far enough away that a normal day will not hit it."
+ ],
+ "look_for": [
+  "The stock's current ATR(14) in dollars and as a percent of price.",
+  "A chart level for the stop: the handle low, base low or retest low.",
+  "Whether that level is inside 2 ATR (too tight) or beyond 3 ATR (too loose).",
+  "Rising ATR, which means the stock is getting more volatile."
+ ],
+ "mistakes": [
+  "Using the same percent stop on every stock, whether it is calm or wild.",
+  "Setting a stop first and then picking a share count that feels good.",
+  "Moving a stop down after the trade goes against you."
+ ],
+ "how_we_use_it": "Our stops start at the setup's chart level, then move into a band of 2 to 3 ATR(14) under the entry: down to 2 ATR if the chart stop is inside normal noise, up to 3 ATR if it is too far. The share count then comes from the risk rule.",
+ "sources": [
+  {
+   "title": "Fidelity Learning Center: Average True Range (ATR)",
+   "url": "https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/atr"
+  }
+ ]
+}

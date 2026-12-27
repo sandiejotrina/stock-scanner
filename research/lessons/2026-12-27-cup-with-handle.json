@@ -1,0 +1,141 @@
+{
+ "date": "2026-12-27",
+ "slug": "cup-with-handle",
+ "topic": "Chart patterns",
+ "level": "Intermediate",
+ "title": "The cup with handle",
+ "summary": "A rounded dip and recovery, then a short, quiet pullback near the top, before a breakout to new highs.",
+ "body": [
+  "The cup with handle was made popular by William O'Neil of IBD. The stock runs up, pulls back in a rounded U shape, climbs back near the old high, then drifts down a little on light volume. That last small dip is the handle.",
+  "IBD's guide: the cup lasts 7 to 65 weeks, usually 3 to 6 months. It should follow a rise of at least 30%. The cup is usually less than 33% deep. The handle lasts at least a week, drops no more than about 12%, and forms in the upper half of the base. The buy point is the highest price in the handle, and volume should be at least 40% above average on the breakout.",
+  "Bulkowski's bull market data ranks it 3rd of 39 patterns: a 5% break even failure rate and an average rise of 54%. But 62% of breakouts came back to test the breakout level, and in a separate look at 300 cups he found 47% dropped a lot within two months. Past data, not a promise.",
+  "Both sources agree on the stop area: the handle low is a natural line."
+ ],
+ "look_for": [
+  "A prior uptrend into the cup.",
+  "A rounded U bottom, not a sharp V.",
+  "A handle in the upper half of the cup, drifting lower on light volume.",
+  "A close above the handle high on volume well above average.",
+  "Shorter handles. Bulkowski found handles under the median 22 days did better."
+ ],
+ "mistakes": [
+  "Buying a breakout on light volume.",
+  "Buying far above the buy point and setting a stop that is too wide.",
+  "Treating a handle that wedges up, or a deep handle, as normal."
+ ],
+ "how_we_use_it": "The cup with handle is one of our named swing setups. The breakout needs volume of at least 1.5x the 50 day average, the market gate must allow new buys, and the stop sits under the handle, 2 to 3 ATR below the entry.",
+ "candles": [
+  {
+   "o": 60,
+   "h": 72,
+   "l": 59,
+   "c": 71
+  },
+  {
+   "o": 71,
+   "h": 80,
+   "l": 70,
+   "c": 78
+  },
+  {
+   "o": 78,
+   "h": 79,
+   "l": 70,
+   "c": 71
+  },
+  {
+   "o": 71,
+   "h": 72,
+   "l": 64,
+   "c": 65
+  },
+  {
+   "o": 65,
+   "h": 66,
+   "l": 59,
+   "c": 60
+  },
+  {
+   "o": 60,
+   "h": 61,
+   "l": 56,
+   "c": 58
+  },
+  {
+   "o": 58,
+   "h": 60,
+   "l": 55,
+   "c": 59
+  },
+  {
+   "o": 59,
+   "h": 63,
+   "l": 58,
+   "c": 62
+  },
+  {
+   "o": 62,
+   "h": 68,
+   "l": 61,
+   "c": 67
+  },
+  {
+   "o": 67,
+   "h": 73,
+   "l": 66,
+   "c": 72
+  },
+  {
+   "o": 72,
+   "h": 79,
+   "l": 71,
+   "c": 78
+  },
+  {
+   "o": 78,
+   "h": 78.5,
+   "l": 73,
+   "c": 74
+  },
+  {
+   "o": 74,
+   "h": 76,
+   "l": 72,
+   "c": 75
+  },
+  {
+   "o": 75,
+   "h": 84,
+   "l": 74.5,
+   "c": 83
+  }
+ ],
+ "marks": [
+  {
+   "bar": 1,
+   "label": "Left lip"
+  },
+  {
+   "bar": 6,
+   "label": "Cup low"
+  },
+  {
+   "bar": 11,
+   "label": "Handle"
+  },
+  {
+   "bar": 13,
+   "label": "Breakout"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Investor's Business Daily: Cup-with-handle base harbors many winners",
+   "url": "https://www.investors.com/how-to-invest/investors-corner/cup-with-handle-base-harbors-many-winners-before-big-price-runs/"
+  },
+  {
+   "title": "Thomas Bulkowski, ThePatternSite: Cup with handle",
+   "url": "https://thepatternsite.com/cup.html"
+  }
+ ]
+}
