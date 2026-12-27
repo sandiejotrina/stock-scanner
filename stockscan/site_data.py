@@ -206,6 +206,24 @@ def smart_money(ticker: str, insiders: dict, congress: dict, legends: dict) -> l
     return out
 
 
+def drop_buyouts(setups: dict, deals: list[dict], bp_rows: dict) -> dict:
+    """The scanner's swing list without agreed buyouts (research/buyouts.json, or a buy point flagged "Agreed
+    buyout"): a deal price caps the upside (SGRY, 2026-12-27). A possible buyout (a pinned chart) stays, with a
+    check the news note in front, as on the cards."""
+    rows = bp_rows or {}
+    agreed = {d.get("ticker", "").upper() for d in deals or []}
+    agreed |= {t for t, r in rows.items() if str(r.get("buyout_flag") or "").startswith("Agreed buyout")}
+    swing = []
+    for r in setups.get("swing", []):
+        t = r.get("ticker", "").upper()
+        if t in agreed:
+            continue
+        if rows.get(t, {}).get("buyout_flag"):
+            r = {**r, "volume_note": "Possible buyout: check the news first. " + (r.get("volume_note") or "")}
+        swing.append(r)
+    return {**setups, "swing": swing}
+
+
 def _without_charts(bp: dict) -> dict:
     """buypoints.json without the retest price history (it is only for the dashboard's retest charts)."""
     rows = {}
@@ -930,7 +948,8 @@ def build(offline: bool = False, quote_ideas: bool = False) -> dict:
     _write("market.json", market)
     _write("insiders.json", insiders)
     _write("congress.json", congress)
-    _write("setups.json", setups)
+    _write("setups.json", drop_buyouts(setups, _read(RESEARCH / "buyouts.json", {}).get("deals", []),
+                                       (_read(OUT / "buypoints.json", {}) or {}).get("by_ticker", {})))
     _write("cards.json", {"as_of": setups.get("as_of"), "cards": cards})
     _write("vix.json", vix)
     _write("tickers.json", idx)

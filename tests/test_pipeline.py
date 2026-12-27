@@ -392,3 +392,11 @@ def test_backtest_rules_text_states_the_real_stop_limit():
     from stockscan.actions import MAX_STOP_PCT
     from stockscan.setup_backtest import summarize
     assert f"stops {MAX_STOP_PCT:g}% or less" in summarize([], "2023-01-01", "2026-12-24", 0)["rules"]
+
+
+def test_scanner_swing_list_drops_agreed_buyouts_and_marks_possible_ones():
+    from stockscan.site_data import drop_buyouts
+    setups = {"swing": [{"ticker": "SGRY"}, {"ticker": "BRZE"}, {"ticker": "IDXX"}], "csp": [], "as_of": "x"}
+    out = drop_buyouts(setups, [{"ticker": "SGRY", "price": 25.0}], {"BRZE": {"buyout_flag": "Possible buyout"}})
+    assert [r["ticker"] for r in out["swing"]] == ["BRZE", "IDXX"] and out["as_of"] == "x"
+    assert out["swing"][0]["volume_note"].startswith("Possible buyout")
