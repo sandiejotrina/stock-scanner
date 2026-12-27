@@ -1,0 +1,83 @@
+//@version=6
+// Money Trail: Chart Lessons. Draws what the Learn page teaches: the 21 EMA and 50 and 200 day averages,
+// the 2 to 3 ATR stop band, 1.5x volume days, the candle patterns and the Bottom retest neckline.
+// Labels are hints from simple rules, not signals. Check the whole chart.
+indicator("Money Trail: Chart Lessons", shorttitle="MT Lessons", overlay=true, max_labels_count=200)
+showMA   = input.bool(true, "21 EMA, 50 and 200 day")
+showATR  = input.bool(true, "ATR stop band (2 to 3 ATR under the close)")
+showC    = input.bool(true, "Candle patterns")
+showVol  = input.bool(true, "Color candles on 1.5x volume")
+showDB   = input.bool(true, "Bottom retest neckline")
+
+// Moving averages used by the gate and the setups
+plot(showMA ? ta.ema(close, 21) : na, "21 EMA", color.new(color.blue, 0))
+plot(showMA ? ta.sma(close, 50) : na, "50 day", color.new(color.orange, 0), 2)
+plot(showMA ? ta.sma(close, 200) : na, "200 day", color.new(color.purple, 0), 2)
+
+// ATR stop band: where a stop 2 to 3 ATR under today's close would sit
+a = ta.atr(14)
+s2 = plot(showATR ? close - 2 * a : na, "Stop at 2 ATR", color.new(color.red, 50))
+s3 = plot(showATR ? close - 3 * a : na, "Stop at 3 ATR", color.new(color.red, 50))
+fill(s2, s3, color.new(color.red, 92))
+
+// 1.5x volume days: lime on an up day, pink on a down day
+avgV = ta.sma(volume, 50)[1]
+bigV = volume >= 1.5 * avgV
+barcolor(showVol and bigV ? (close >= open ? color.lime : color.fuchsia) : na)
+
+// Candle patterns from the Learn page
+body  = math.abs(close - open)
+rng   = high - low
+lowW  = math.min(open, close) - low
+upW   = high - math.max(open, close)
+ma10  = ta.sma(close, 10)
+downT = close[1] < ma10[1]
+upT   = close[1] > ma10[1]
+hammer   = rng > 0 and lowW >= 2 * body and upW <= body and downT
+star     = rng > 0 and upW >= 2 * body and lowW <= body and upT
+bullEng  = close > open and close[1] < open[1] and close >= open[1] and open <= close[1] and downT
+bearEng  = close < open and close[1] > open[1] and close <= open[1] and open >= close[1] and upT
+doji     = rng > 0 and body <= 0.1 * rng
+mStar    = close[2] < open[2] and math.abs(close[1] - open[1]) <= 0.3 * math.abs(close[2] - open[2]) and close > open and close > (open[2] + close[2]) / 2 and downT
+eStar    = close[2] > open[2] and math.abs(close[1] - open[1]) <= 0.3 * math.abs(close[2] - open[2]) and close < open and close < (open[2] + close[2]) / 2 and upT
+plotshape(showC and hammer,  "Hammer", shape.labelup, location.belowbar, color.new(color.teal, 20), text="Hammer", textcolor=color.white, size=size.tiny)
+plotshape(showC and bullEng, "Bullish engulfing", shape.labelup, location.belowbar, color.new(color.teal, 20), text="Engulf", textcolor=color.white, size=size.tiny)
+plotshape(showC and mStar,   "Morning star", shape.labelup, location.belowbar, color.new(color.teal, 20), text="M star", textcolor=color.white, size=size.tiny)
+plotshape(showC and star,    "Shooting star", shape.labeldown, location.abovebar, color.new(color.red, 20), text="S star", textcolor=color.white, size=size.tiny)
+plotshape(showC and bearEng, "Bearish engulfing", shape.labeldown, location.abovebar, color.new(color.red, 20), text="Engulf", textcolor=color.white, size=size.tiny)
+plotshape(showC and eStar,   "Evening star", shape.labeldown, location.abovebar, color.new(color.red, 20), text="E star", textcolor=color.white, size=size.tiny)
+plotshape(showC and doji and not hammer and not star, "Doji", shape.xcross, location.abovebar, color.new(color.gray, 0), size=size.tiny)
+
+// Bottom retest, same rules as the dashboard: the 160 day low at least 20% under the prior year's high,
+// a bounce of 8% or more (the neckline), a retest 10+ sessions later from 3% under to 10% over the low, holding.
+var line neckLine = na
+if showDB and barstate.islast and bar_index > 420
+    int i1 = 0
+    float b = low
+    for k = 0 to 159
+        if low[k] <= b
+            b := low[k]
+            i1 := k
+    float prior = 0.0
+    for k = i1 + 1 to i1 + 252
+        prior := math.max(prior, high[k])
+    if b <= prior * 0.8 and i1 >= 12
+        int i2 = -1
+        float r = 1e12
+        for k = 2 to math.min(29, i1 - 10)
+            if low[k] < r
+                r := low[k]
+                i2 := k
+        if i2 > 0 and r >= b * 0.97 and r <= b * 1.10
+            float neck = 0.0
+            for k = i2 + 1 to i1 - 1
+                neck := math.max(neck, high[k])
+            float since = 1e12
+            for k = 0 to i2 - 1
+                since := math.min(since, low[k])
+            if neck >= b * 1.08 and r <= neck * 0.93 and since >= r
+                line.delete(neckLine)
+                neckLine := line.new(bar_index - i1, neck, bar_index + 5, neck, color=color.orange, width=2)
+                label.new(bar_index - i1, b, "First low", style=label.style_label_up, color=color.new(color.orange, 20), textcolor=color.white, size=size.small)
+                label.new(bar_index - i2, r, "Retest", style=label.style_label_up, color=color.new(color.orange, 20), textcolor=color.white, size=size.small)
+                label.new(bar_index + 5, neck, "Neckline " + str.tostring(neck, format.mintick) + ": buy a close over it on 1.5x volume", style=label.style_label_left, color=color.new(color.orange, 20), textcolor=color.white, size=size.small)

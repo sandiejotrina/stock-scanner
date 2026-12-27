@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-27",
+  "slug": "chart-studies",
+  "topic": "Chart tools",
+  "level": "Beginner",
+  "featured": true,
+  "title": "Studies that show the lessons on a real chart",
+  "summary": "Two Money Trail studies and four built-in TradingView studies that draw the 1.5x volume rule, the ATR stop band, the candle patterns and the bottom retest right on the chart.",
+  "body": [
+    "A study (TradingView calls it an indicator) draws a rule on the chart so you do not have to measure it by eye. Every setup on this dashboard asks for a close over the trigger on 1.5x the 50 day average volume. That is hard to judge from raw volume bars, so a study that colors those days does the math for you.",
+    "Money Trail: Volume 1.5x goes in its own pane under the price. Volume bars turn solid on days at 1.5x the 50 day average or more: teal on an up close, red on a down close. The gray line is the 50 day average and the orange line is 1.5x it. A breakout bar that pokes above the orange line passes the volume rule. A breakout under it is a light volume breakout, the kind that fails more often.",
+    "Money Trail: Chart Lessons sits on the price chart. It draws the 21 day EMA, the 50 day and the 200 day; shades the band 2 to 3 ATR under the close, which is where the cards put the stop; colors candles lime or pink on 1.5x volume days; labels hammers, shooting stars, engulfing candles, morning and evening stars and dojis; and on a stock that fits the Bottom retest rules it marks the first low, the retest and the neckline.",
+    "The built-in studies are worth knowing too. Volume, with its moving average turned on and set to 50, is the plain version of the volume study. Relative volume at time compares today's volume so far with the same time on past days, which helps during the day when the full day's volume is not in yet. Average true range shows ATR as a number, so you can check a stop distance. Moving average exponential set to 21, and moving average set to 50 and 200, give the same lines as the dashboard if you prefer to add them one by one."
+  ],
+  "look_for": [
+    "Breakout day: a volume bar above the orange 1.5x line on a close over the trigger.",
+    "Inside a base: volume bars mostly under the gray average line, quiet and drying up.",
+    "Pullback: light volume (pale bars) as the price drifts back to the 21 EMA or 50 day.",
+    "Stop check: the card's stop should sit inside the red 2 to 3 ATR band.",
+    "Bottom retest: the orange neckline. The buy is a close over it with a solid volume bar."
+  ],
+  "mistakes": [
+    "Judging volume before the close. A bar at noon is not the full day: use Relative volume at time during the day.",
+    "Treating a candle label as a buy. The labels mark shapes; the trade still needs the setup, the trigger and the market gate.",
+    "Turning on too many studies. Two or three you understand beat ten you do not."
+  ],
+  "how_we_use_it": "These studies use the same numbers as the dashboard: 1.5x the 50 day average volume (the average up to the day before, like the cards), stops 2 to 3 ATR(14) under the entry, and the Bottom retest rules. They are saved in TradingView under Indicators, then My scripts, and the code is in the repo under research/pine.",
+  "sources": [
+    {
+      "title": "Money Trail: Volume 1.5x (code)",
+      "url": "https://github.com/sandiejotrina/stock-scanner/blob/main/research/pine/money-trail-volume.pine"
+    },
+    {
+      "title": "Money Trail: Chart Lessons (code)",
+      "url": "https://github.com/sandiejotrina/stock-scanner/blob/main/research/pine/money-trail-chart-lessons.pine"
+    },
+    {
+      "title": "TradingView: Relative Volume at Time",
+      "url": "https://www.tradingview.com/support/solutions/43000705489-relative-volume-at-time/"
+    },
+    {
+      "title": "TradingView: Average True Range",
+      "url": "https://www.tradingview.com/support/solutions/43000501823-average-true-range-atr/"
+    }
+  ]
+}

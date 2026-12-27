@@ -92,7 +92,7 @@ def load_legends() -> list[dict]:
     return [lg for p in sorted((RESEARCH / "legends").glob("*.json")) if (lg := _read(p, None)) and lg.get("cik")]
 
 
-LESSON_TOPICS = ("Candles", "Chart patterns", "Setups", "Volume", "Risk and sizing", "Options", "Market timing")
+LESSON_TOPICS = ("Candles", "Chart patterns", "Setups", "Volume", "Risk and sizing", "Options", "Market timing", "Chart tools")
 
 
 def load_lessons(folder: Path | None = None) -> list[dict]:

@@ -207,7 +207,7 @@ news, and write the brief.
 
 9d3. **Daily lesson.** Add one new lesson to `research/lessons/` as `<date>-<slug>.json` (schema: date, slug, topic,
    level, title, summary, body, look_for, mistakes, how_we_use_it, optional candles and marks, sources). Topics rotate:
-   Candles, Chart patterns, Setups, Volume, Risk and sizing, Options, Market timing. Research it and cite 1 to 3
+   Candles, Chart patterns, Setups, Volume, Risk and sizing, Options, Market timing, Chart tools. Research it and cite 1 to 3
    sources. Pick something not already in the folder; tie it to a chart on today's cards when you can. Never delete
    or rewrite an old lesson. Same writing rules as the brief.
 

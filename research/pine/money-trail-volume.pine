@@ -1,0 +1,15 @@
+//@version=6
+// Money Trail: Volume 1.5x. Volume bars turn solid on days at 1.5x the 50 day average or more,
+// the breakout volume rule every setup on the dashboard uses. Gray line: the 50 day average. Orange line: 1.5x it.
+indicator("Money Trail: Volume 1.5x", shorttitle="MT Volume", format=format.volume)
+len  = input.int(50, "Average length (days)")
+mult = input.float(1.5, "Breakout volume multiple", step=0.1)
+avg  = ta.sma(volume, len)[1]          // the 50 day average before today, as the dashboard uses it
+big  = volume >= mult * avg
+up   = close >= close[1]
+col  = big ? (up ? color.new(color.teal, 0) : color.new(color.red, 0)) : (up ? color.new(color.teal, 70) : color.new(color.red, 70))
+plot(volume, "Volume", style=plot.style_columns, color=col)
+plot(avg, "50 day average", color=color.gray, linewidth=1)
+plot(mult * avg, "1.5x line", color=color.orange, linewidth=1, style=plot.style_stepline)
+plotshape(big and up, "1.5x up day", shape.triangleup, location.bottom, color.teal, size=size.tiny)
+alertcondition(big and up, "Money Trail: 1.5x volume up day", "Volume at 1.5x the 50 day average on an up close")
