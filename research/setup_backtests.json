@@ -3,7 +3,7 @@
  "since": "2022-12-16",
  "until": "2026-12-04",
  "universe": 390,
- "rules": "Fill at the trigger close; stop on a low through it; win on a close at 2R; out after 40 sessions. Stocks beating the S&P 500 over 3 months, stops 8% or less.",
+ "rules": "Fill at the trigger close; stop on a low through it; win on a close at 2R; out after 40 sessions. Stocks beating the S&P 500 over 3 months, stops 12% or less.",
  "caveats": "Today's stock list (survivorship bias flatters results). No earnings filter. No costs.",
  "by_setup": {
   "Base breakout": {

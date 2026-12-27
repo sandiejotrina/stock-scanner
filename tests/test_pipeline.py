@@ -386,3 +386,9 @@ def test_lessons_load_newest_first_and_skip_bad_files(tmp_path):
     out = load_lessons(tmp_path)
     assert [x["title"] for x in out] == ["ATR stops", "The hammer"]
     assert out[0]["topic"] == "Setups" and out[0]["slug"] == "2026-12-28-atr"
+
+
+def test_backtest_rules_text_states_the_real_stop_limit():
+    from stockscan.actions import MAX_STOP_PCT
+    from stockscan.setup_backtest import summarize
+    assert f"stops {MAX_STOP_PCT:g}% or less" in summarize([], "2023-01-01", "2026-12-24", 0)["rules"]

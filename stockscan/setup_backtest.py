@@ -2,7 +2,7 @@
 
 For each stock and each trading day, run the same buy point code on the chart as it stood that day (no look ahead).
 When a card would have said "Act today" (a ready trigger, the stock beating the S&P 500 over 3 months, a stop
-no wider than 8%), take the trade:
+no wider than MAX_STOP_PCT, 12%), take the trade:
 - fill at that day's close;
 - a loss when a later low touches the stop (a gap under it fills at the open);
 - a win when a later close reaches the 2R target (2 x the trigger minus the stop, over the trigger);
@@ -160,7 +160,7 @@ def summarize(trades: list[dict], since: str, until: str, universe: int) -> dict
                                         (x["gate"] == "yellow" and s in ("Base breakout", "Gap hold"))])}
     return {"as_of": date.today().isoformat(), "since": since, "until": until, "universe": universe,
             "rules": "Fill at the trigger close; stop on a low through it; win on a close at 2R; out after 40 sessions. "
-                     "Stocks beating the S&P 500 over 3 months, stops 8% or less.",
+                     f"Stocks beating the S&P 500 over 3 months, stops {MAX_STOP_PCT:g}% or less.",
             "caveats": "Today's stock list (survivorship bias flatters results). No earnings filter. No costs.",
             "by_setup": by, "overall": {"all": stats(trades), **{g: stats([x for x in trades if x["gate"] == g])
                                                                  for g in ("green", "yellow", "red")}}}
