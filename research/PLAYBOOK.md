@@ -128,7 +128,7 @@ Three base types. Code each one; a stock can match more than one.
 - If V is below 1.4 x at the close, keep the trade only if the next session also closes above the pivot with V >= AvgVol50. Otherwise exit at the next close.
 
 **Stop**
-- Initial stop = the lower of: entry x 0.93, or the low of the last contraction / handle low minus 0.5%. Never wider than 8% below entry. If the structural stop needs more than 8%, skip the trade.
+- Initial stop = the lower of: entry x 0.93, or the low of the last contraction / handle low minus 0.5%. Never wider than 12% below entry. If the structural stop needs more than 12%, skip the trade.
 - Basis: O'Neil cuts losses at 7% to 8% below the buy point. https://en.wikipedia.org/wiki/CAN_SLIM
 
 **Targets**
@@ -193,7 +193,7 @@ Three base types. Code each one; a stock can match more than one.
 - Flag slopes flat or down: linear regression slope of C over the flag <= 0.
 - Volume: average V in the flag < average V in the pole, and < AvgVol50.
 - Trigger: C > highest H of the flag, `CloseRange >= 0.6`, V >= 1.3 x AvgVol50.
-- Stop: flag low minus 0.5%. Max 8%.
+- Stop: flag low minus 0.5%. Max 12%.
 - Target: sell 1/2 at +2R; measured move (pole height added to the flag low) for the rest.
 - Hold: 5 to 20 sessions.
 - Published stats (Bulkowski, flags, upward breakout, bull market): failure rate 44%, average rise 9%, target met 46%. Volume falls in the flag 74% of the time. This is a weak pattern on its own. Take it only with the trend template and a GREEN market. https://thepatternsite.com/flags.html
@@ -226,7 +226,7 @@ Three base types. Code each one; a stock can match more than one.
 - Day 1 entry: buy near the close of the gap day if all the above hold.
 - Hold entry (preferred): wait 2 to 10 sessions. Buy when price trades above the gap day high, provided no close has been below the gap day low.
 
-**Stop**: the gap day low minus 0.5%. If that is more than 8% below entry, skip or use the mid point of the gap day bar as the stop.
+**Stop**: the gap day low minus 0.5%. If that is more than 12% below entry, skip or use the mid point of the gap day bar as the stop.
 
 **Targets**: sell 1/3 at +2R. Then trail with EMA(21). Post earnings drift can last weeks, so let the last part run.
 
@@ -257,7 +257,7 @@ Three base types. Code each one; a stock can match more than one.
 
 **Volume rule**: reclaim bar V > V of the undercut bar is better. A reclaim on V < 0.8 x AvgVol50 does not count.
 
-**Stop**: the undercut low minus 0.5%. Max 8%.
+**Stop**: the undercut low minus 0.5%. Max 12%.
 
 **Targets**: sell 1/2 at +2R or the last swing high, whichever comes first. Trail the rest with EMA(21).
 
@@ -398,12 +398,14 @@ Basis: these are house thresholds built on standard ratio definitions (Investope
 - Basis: standard fixed fractional sizing. Minervini and O'Neil both cap losses per trade far below the expected gain. House numbers.
 
 ### 6.2 Max stop width
-- Swing: 8% below entry (10% for HTF with smaller size). Skip trades that need more.
+- Swing: 12% below entry at most (her rule, 2026-12-02; it was 8%). Skip trades that need more. Over 6%, the
+  position is smaller, because size comes from risk (6.1): a wider stop means fewer shares, not a bigger loss.
+  This matches `MAX_STOP_PCT` and `WIDE_STOP_PCT` in `stockscan/actions.py`. Updated 2026-12-27.
 - Place the stop 2 to 3 x ATR14 below entry (her rule, 2026-12-02). Start from the setup's structure stop (under the
   base, flag, gap or retest low). If it is closer than 2 ATR, move it down to 2 ATR, because normal daily noise would
   hit it. If it is further than 3 ATR, move it up to 3 ATR. Size the position from that stop (6.1). This is what
   `stockscan/actions.py` (`atr_stop`) does on every card. Updated 2026-12-27; it used to say 1.5 to 2 ATR.
-- Basis: O'Neil 7% to 8% loss rule. https://en.wikipedia.org/wiki/CAN_SLIM
+- Basis: O'Neil's 7% to 8% loss rule, widened to 12% because the 2 to 3 ATR stop (below) and risk based sizing keep the dollar loss per trade fixed. https://en.wikipedia.org/wiki/CAN_SLIM
 
 ### 6.3 Selling into strength
 - At +2R: sell 1/3.
@@ -436,7 +438,7 @@ Run this on the daily chart, then the weekly chart, before entering a top candid
 - [ ] (must) Moving averages: EMA(21) > SMA(50) > SMA(200), all rising. Price above all three.
 - [ ] (must) Base or pattern matches section 2 numbers. Count the base length and depth with the measure tool.
 - [ ] (must) Pivot is marked. Price is within 0 to 5% above it.
-- [ ] (must) Stop is marked at a real level (handle low, contraction low, gap day low). Stop distance <= 8%.
+- [ ] (must) Stop is marked at a real level (handle low, contraction low, gap day low). Stop distance <= 12%, and the size is set from the stop.
 
 **Candles**
 - [ ] Closing range: last 3 up days closed in the top half of their range (`CloseRange >= 0.5`). Breakout day closed in the top third.
