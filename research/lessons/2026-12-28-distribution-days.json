@@ -1,0 +1,54 @@
+{
+ "date": "2026-12-28",
+ "slug": "distribution-days",
+ "topic": "Market timing",
+ "level": "Beginner",
+ "title": "Distribution days: counting the big sellers",
+ "summary": "A distribution day is a down day in a major index on more volume than the day before. Too many of them in five weeks warns that big funds are selling.",
+ "body": [
+  "Big funds cannot sell a large stake in one day. They sell a piece at a time, and that shows up in the index as down days on rising volume. Those days are called distribution days.",
+  "The common rule: a major index closes down 0.2% or more from the prior close, on volume higher than the day before. A drop of 0.19% does not count. A down day on lighter volume does not count either.",
+  "Count them over the last 25 sessions, about five weeks. A day drops out after 25 sessions, or sooner once the index closes 5% or more above that day's close. That rally means the market has absorbed the selling.",
+  "One or two are normal in any uptrend. Four to six in five weeks is a warning: uptrends often end with a cluster of them. The count is a gauge of risk. On its own it does not tell you to sell.",
+  "Watch volume around holidays. A half day has low volume, so a normal day after it can look like 'higher volume' and turn a small drop into a distribution day. Count it, but give it less weight."
+ ],
+ "look_for": [
+  "An index close down 0.2% or more.",
+  "Volume above the prior session's volume.",
+  "How many have piled up in the last 25 sessions.",
+  "Old ones dropping out after 25 sessions or a 5% rally.",
+  "Leading stocks also closing down on heavy volume on the same days."
+ ],
+ "mistakes": [
+  "Counting a down day on lighter volume.",
+  "Selling everything after one distribution day.",
+  "Forgetting to drop old days, so the count looks worse than it is.",
+  "Reading a day after a half session as heavy selling without checking the full day volume."
+ ],
+ "how_we_use_it": "The market gate counts distribution days on SPY and QQQ over 25 sessions. Four or fewer is allowed for green; six or more turns the gate red. As of the Dec 24 close SPY had three (Nov 19, Nov 25, Dec 4) and QQQ one (Dec 4). Thursday Dec 24 was a half day on 28.0 million SPY shares (TradingView), so if SPY closes down 0.2% or more on Monday Dec 28 on any normal volume, it will count as a new one. The Nov 19 day drops out of the 25 session window today, so a new one would keep the count at three, well under six.",
+ "candles": [
+  {"o": 100, "h": 102, "l": 99.5, "c": 101.5},
+  {"o": 101.5, "h": 102.5, "l": 100.5, "c": 100.8},
+  {"o": 100.8, "h": 101.5, "l": 100, "c": 101.2},
+  {"o": 101.2, "h": 101.6, "l": 99.6, "c": 99.9},
+  {"o": 100, "h": 101, "l": 99.5, "c": 100.7},
+  {"o": 100.7, "h": 101, "l": 98.8, "c": 99.0},
+  {"o": 99.0, "h": 99.8, "l": 98.4, "c": 99.5},
+  {"o": 99.5, "h": 99.7, "l": 97.4, "c": 97.6}
+ ],
+ "marks": [
+  {"bar": 3, "label": "Distribution day"},
+  {"bar": 5, "label": "Distribution day"},
+  {"bar": 7, "label": "Distribution day"}
+ ],
+ "sources": [
+  {
+   "title": "Investor's Business Daily: How distribution days warn of institutional selling",
+   "url": "https://www.investors.com/how-to-invest/investors-corner/stock-market-distribution-days-nasdaq-sp500-institutional-selling/"
+  },
+  {
+   "title": "LuxAlgo Library: Distribution Days",
+   "url": "https://www.luxalgo.com/library/concept/distribution-days/"
+  }
+ ]
+}
