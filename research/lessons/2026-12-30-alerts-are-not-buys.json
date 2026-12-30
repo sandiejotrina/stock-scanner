@@ -1,0 +1,49 @@
+{
+ "date": "2026-12-30",
+ "slug": "alerts-are-not-buys",
+ "topic": "Risk and sizing",
+ "level": "Beginner",
+ "title": "Why a price alert is not a buy: wait for the close",
+ "summary": "A phone alert fires the moment price touches a level. That only tells you to look. The trade counts on the close, and only if volume shows big buyers came in.",
+ "body": [
+  "A price alert is a cross: price traded through a level for a moment. It says nothing about where the day will end or how many shares changed hands. A stock can poke over a pivot at 10am and close under it by 4pm.",
+  "The close is the price buyers and sellers agreed on after a full day. If a breakout cannot hold to the close, sellers were waiting at that level. A close over the line is the first sign it may hold.",
+  "Volume is the second check. Our rule needs the day's volume at least 1.5 times the 50 day average. Heavy volume means funds are buying, not a few traders pushing price for an hour. A close over the line on light volume is weak, so wait.",
+  "Intraday volume is easy to misread. Volume is heavy near the open and near the close, so a stock can look busy at noon and still end the day under its average. Judge the full day, after the bell.",
+  "Waiting costs a little. You may pay a bit more the next morning than the best intraday price. In return, most fake breaks weed themselves out before you put money in."
+ ],
+ "look_for": [
+  "The close over the trigger, not just the high of the day.",
+  "Full day volume at or above 1.5 times the 50 day average.",
+  "A close in the upper part of the day's range, not near the low.",
+  "A market gate that allows new trades.",
+  "The stop and risk still under the 12% cap at the next day's price."
+ ],
+ "mistakes": [
+  "Buying the moment a phone alert fires.",
+  "Treating an intraday high over the pivot as a breakout.",
+  "Reading noon volume as if it were the full day.",
+  "Calling a close over the line on light volume confirmed.",
+  "Chasing the next day when the stock has already run far past the trigger."
+ ],
+ "how_we_use_it": "Money Trail price alerts on TradingView say this in every message: not a buy yet, buy only on a close over the level with 1.5x the 50 day average volume. On Monday Dec 28, nine of our price alerts fired during the day. None of the nine closed over its trigger on 1.5x volume. ASML, CON and EQIX did close over their levels, but on only 0.6x to 0.9x normal volume, so they stayed Wait. The gate was red that day as well, so no new swings either way.",
+ "candles": [
+  {"o": 100, "h": 101.2, "l": 99.4, "c": 100.8},
+  {"o": 100.8, "h": 101.6, "l": 100.1, "c": 101.1},
+  {"o": 101.1, "h": 101.8, "l": 100.5, "c": 100.9},
+  {"o": 100.9, "h": 103.1, "l": 100.6, "c": 101.3},
+  {"o": 101.3, "h": 101.7, "l": 99.8, "c": 100.2},
+  {"o": 100.2, "h": 102.9, "l": 100.0, "c": 102.7}
+ ],
+ "marks": [
+  {"bar": 2, "label": "Trigger at 102.00"},
+  {"bar": 3, "label": "Alert fires intraday, close back under 102"},
+  {"bar": 5, "label": "Close over 102 on 1.5x volume: the real signal"}
+ ],
+ "sources": [
+  {
+   "title": "IG: What is a false breakout and how can you avoid it?",
+   "url": "https://www.ig.com/en/trading-strategies/what-is-a-false-breakout-and-how-can-you-avoid-it--230130"
+  }
+ ]
+}
