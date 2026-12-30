@@ -19,6 +19,8 @@ a covered call strike at the 2R target), and a fundamentals check. Pure function
 """
 from __future__ import annotations
 
+import re
+
 import math
 from datetime import date
 
@@ -150,6 +152,17 @@ def history_line(setup: str, ctx: dict) -> str | None:
     return line
 
 
+_CEILING_NOTE = re.compile(r"\s*The stop is [\d.]+% away, past the 12% ceiling\.")
+
+
+def _status_for_stop(status: str, risk_pct: float | None) -> str:
+    """buypoints.py judges the structure stop. The card uses the 2 to 3 ATR stop, which can pull it back inside the
+    12% cap (EOG, 2026-12-29: structure 12.2%, card 6.8%). Drop the ceiling sentence then, so the text matches."""
+    if risk_pct is not None and risk_pct <= MAX_STOP_PCT:
+        return _CEILING_NOTE.sub("", status)
+    return status
+
+
 def swing_card(t: str, p: dict, price: float, ctx: dict, a: float | None = None) -> dict:
     trigger, stop, risk_pct, dist = plan_levels(p, price, a)
     _, stop_atr, stop_note = atr_stop(trigger, p["stop"], a)
@@ -178,7 +191,8 @@ def swing_card(t: str, p: dict, price: float, ctx: dict, a: float | None = None)
               else f"Set an alert at {trigger}. Buy only on {p.get('confirm', 'a close over it').rstrip('.').lower()}.")
     return {
         "ticker": t, "setup": p["setup"], "kind": "swing", "price": round(price, 2), "action": action,
-        "status": p["status"], "evidence": p.get("why"), "confirm": p.get("confirm"), "hold": p.get("hold"),
+        "status": _status_for_stop(p["status"], risk_pct), "evidence": p.get("why"), "confirm": p.get("confirm"),
+        "hold": p.get("hold"),
         "trigger": trigger, "stop": stop, "risk_pct": p.get("risk_pct"), "stop_atr": stop_atr, "stop_note": stop_note,
         "structure_stop": p["stop"],
         "target_2r": round(trigger + 2 * risk, 2), "target_3r": round(trigger + 3 * risk, 2),

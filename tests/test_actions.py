@@ -208,3 +208,11 @@ def test_heads_up_skips_a_break_down_that_closed_back_inside_the_range():
     v = {"BACK": {"verdict": "Buy zone now"}, "STILL": {"verdict": "Buy zone now"}}
     h = actions.heads_up(GREEN, {"color": "green"}, {}, {}, downs, v, date(2026, 12, 4))
     assert [x["tickers"] for x in h if x["kind"] == "breakdown"] == [["STILL"]]
+
+
+def test_card_text_drops_the_ceiling_note_when_the_atr_stop_is_inside_the_cap():
+    from stockscan.actions import _status_for_stop
+    s = "In the zone. This is the setup. The stop is 12.2% away, past the 12% ceiling."
+    assert _status_for_stop(s, 6.8) == "In the zone. This is the setup."  # EOG 2026-12-29: 3 ATR stop pulled it in
+    assert _status_for_stop(s, 12.5) == s  # still past the cap: keep the warning
+    assert _status_for_stop(s, None) == s
