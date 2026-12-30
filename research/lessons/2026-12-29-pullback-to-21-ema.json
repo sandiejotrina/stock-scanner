@@ -1,0 +1,59 @@
+{
+ "date": "2026-12-29",
+ "slug": "pullback-to-21-ema",
+ "topic": "Setups",
+ "level": "Beginner",
+ "title": "Pullback to the 21 day line: buying a dip in an uptrend",
+ "summary": "Strong stocks often rest at their 21 day exponential moving average after a run. A quiet dip to that line that turns back up is a lower risk place to buy than a chase.",
+ "body": [
+  "The 21 day exponential moving average (21 EMA) is the average close of about the last month, with more weight on recent days. In a strong uptrend, price tends to stay above it, and dips often stop near it.",
+  "The setup has three parts. First, the stock is already in an uptrend: price over a rising 50 day, and the 50 day over a rising 200 day. Second, it pulls back 5% to 15% from a recent high over 3 to 15 sessions and touches the 21 EMA or sits between it and the 50 day. Third, a day closes over the prior day's high inside that zone. That last day is the trigger.",
+  "Volume tells you whether the dip is a rest or the start of selling. A healthy pullback comes on lighter volume than normal. A drop through the 21 EMA on heavy volume is big funds selling, not a dip to buy.",
+  "The stop goes under the low of the touch day or under the 50 day. Because the line is close, the risk is often smaller than on a breakout. If the stop has to be very far away to give the stock room, the setup is not clean.",
+  "The first one or two pullbacks after a breakout work best. A stock that keeps falling back to its 50 day for the third or fourth time is getting tired."
+ ],
+ "look_for": [
+  "Price over a rising 50 day, and the 21 EMA still pointing up.",
+  "A dip of 5% to 15% from the recent high, over 3 to 15 days.",
+  "Volume drying up on the way down, under the 50 day average.",
+  "A close over the prior day's high inside the 21 EMA to 50 day zone.",
+  "A market that is in an uptrend, not a correction."
+ ],
+ "mistakes": [
+  "Buying a stock that is under a falling 21 EMA and calling it a pullback.",
+  "Ignoring a heavy volume down day inside the pullback.",
+  "Buying the third or fourth test of the 50 day as if it were the first.",
+  "Taking the trigger while the market gate is red.",
+  "Setting the stop so far away that the risk is bigger than the reward."
+ ],
+ "how_we_use_it": "This is the Pullback to support setup on the trade desk. The zone runs from the 21 day average down to the 50 day, and the trigger is a close over the prior day's high in that zone. On Monday Dec 28, five names triggered: WWW, CCEP, PAYC, COP and LIN. All five did it on light volume (CCEP traded about a quarter of its average), and the market gate is red after SPY logged a distribution day on rally day 8. So they are Pass for now. If a follow through day comes while they still hold their zones, they move to the front of the line.",
+ "candles": [
+  {"o": 100, "h": 103, "l": 99.5, "c": 102.6},
+  {"o": 102.6, "h": 105.5, "l": 102.2, "c": 105.1},
+  {"o": 105.1, "h": 107.8, "l": 104.8, "c": 107.4},
+  {"o": 107.4, "h": 107.9, "l": 105.6, "c": 105.9},
+  {"o": 105.9, "h": 106.3, "l": 104.1, "c": 104.4},
+  {"o": 104.4, "h": 104.8, "l": 102.9, "c": 103.3},
+  {"o": 103.3, "h": 103.9, "l": 102.2, "c": 103.0},
+  {"o": 103.0, "h": 104.9, "l": 102.8, "c": 104.6}
+ ],
+ "marks": [
+  {"bar": 2, "label": "Swing high"},
+  {"bar": 6, "label": "Touch of the 21 EMA on light volume"},
+  {"bar": 7, "label": "Trigger: close over the prior high"}
+ ],
+ "sources": [
+  {
+   "title": "Investor's Business Daily: How to trade stocks using the 21 day exponential moving average",
+   "url": "https://www.investors.com/how-to-invest/investors-corner/how-to-trade-stocks-using-21-day-exponential-moving-average/"
+  },
+  {
+   "title": "StockCharts: Pullback or pitfall? Let the 21 day EMA be your guide",
+   "url": "https://articles.stockcharts.com/article/stock-market-pullback-or-pitfall-21-day-moving-average-guide/"
+  },
+  {
+   "title": "Investor's Business Daily: Buying early but buying smart with stock reversals",
+   "url": "https://www.investors.com/research/swing-trading/buying-early-but-buying-smart-with-stock-reversals/"
+  }
+ ]
+}

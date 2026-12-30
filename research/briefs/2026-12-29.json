@@ -1,0 +1,602 @@
+{
+ "date": "2026-12-29",
+ "headline": "SPY logged a distribution day on rally day 8, not a follow through day. The 2 year auction cleared at its highest yield since May 2024 and the 10 year sits near 5.06%. Act today: small long term pieces at BN and SO; no new swings or puts.",
+ "gate": {
+  "color": "red",
+  "text": "Correction. No new swings and no new puts. Long term buys only in small pieces at buy points. Tighten stops on open swings to the 21 day minus 1 ATR.",
+  "agree": "yes, red. Monday was SPY rally day 8 and it closed 738.58, down 0.22%, on 38.2 million shares against 28.0 million on Thursday's half day (TradingView). That is a distribution day, not a follow through day. SPY now has three (Nov 25, Dec 4, Dec 28) and QQQ two (Dec 4, Dec 28) (dashboard). The S&P 500 fell as much as 0.70% to 7,379.10 before cutting the loss to 0.16% at 7,418.97 (AP; Swingfolio). Today is rally day 9; the 686.33 correction low still holds, so a follow through day (a 1.2% gain on more shares than Monday) is still possible, but futures were flat at about 8:50am ET (SPY premarket 738.66). QQQ's Dec 16 follow through day still holds, 8 sessions old, with QQQ under its 200 day (687.05)."
+ },
+ "trade_cards": [
+  {
+   "ticker": "BN",
+   "setup": "Long term buy point",
+   "tier": "act",
+   "decision": "Take it",
+   "why": "Top long term card (score 48), Buy zone now. Closed 42.75, right on the 42.73 buy point, where the buy zone (39.29 to 42.90) meets a swing low. Small first piece near 42.73. Add only near 39.29. Stop 37.33.",
+   "chart_read": "Premarket 42.74 (TradingView). Monday volume 1.27 million, light (dashboard average 4.34 million). It is also 1.8% under the 43.50 neckline of a bottom retest, so a close over 43.50 on 1.5x volume would be a second, stronger signal. Not a chip or Cuba name.",
+   "earnings": "2027-02-11 (dashboard)",
+   "option": "No new puts while the gate is red.",
+   "sources": [
+    {
+     "title": "Money Trail dashboard: site/data/actions.json (prices to the Dec 28, 2026 close)",
+     "url": "https://github.com/sandiejotrina/stock-scanner"
+    },
+    {
+     "title": "TradingView via the Finviz connector: closes, volume and premarket quotes, Dec 29, 2026 (about 8 to 9am ET)",
+     "url": "https://www.tradingview.com/symbols/AMEX-SPY/"
+    }
+   ]
+  },
+  {
+   "ticker": "SO",
+   "setup": "Long term buy point",
+   "tier": "act",
+   "decision": "Take it",
+   "why": "Same call as Monday. Closed 94.43, 1.5% over the 93.00 buy point, inside the 88.69 to 95.79 zone; Buy zone now; one member of Congress bought (dashboard). Small first piece near 93.00, not over 95.79. Stop 84.26.",
+   "chart_read": "No premarket trade yet (TradingView). Monday +0.05% on 3.2 million shares, a quiet day. Rising yields are the risk for a utility: the 10 year was 5.056% at about 8:50am ET (TradingView).",
+   "earnings": "2027-02-25 (dashboard)",
+   "option": "No new puts while the gate is red.",
+   "sources": [
+    {
+     "title": "Money Trail dashboard: site/data/actions.json (prices to the Dec 28, 2026 close)",
+     "url": "https://github.com/sandiejotrina/stock-scanner"
+    },
+    {
+     "title": "TradingView via the Finviz connector: closes, volume and premarket quotes, Dec 29, 2026 (about 8 to 9am ET)",
+     "url": "https://www.tradingview.com/symbols/AMEX-SPY/"
+    },
+    {
+     "title": "Stock Titan: The 10 year Treasury yield is above 5%, and stocks are slipping (Dec 29, 2026)",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+    }
+   ]
+  },
+  {
+   "ticker": "APD",
+   "setup": "Long term buy point",
+   "tier": "act",
+   "decision": "Wait",
+   "why": "Buy zone now, and it closed 296.69, 0.1% over the 296.32 buy point. But it trades under its 50 day, which now acts as a ceiling, and earnings are Jan 29, about a month out. Wait for one of two things: a close back over the 50 day, or a dip toward 292.13 to 296.32 that holds. Stop 277.52.",
+   "chart_read": "No premarket trade yet (TradingView). Monday +0.18% on 482,000 shares, about half its average (dashboard 1.02 million). No company news since Monday (TradingView news).",
+   "earnings": "2027-01-29 (dashboard)",
+   "option": "No new puts while the gate is red.",
+   "sources": [
+    {
+     "title": "Money Trail dashboard: site/data/actions.json (prices to the Dec 28, 2026 close)",
+     "url": "https://github.com/sandiejotrina/stock-scanner"
+    },
+    {
+     "title": "TradingView via the Finviz connector: closes, volume and premarket quotes, Dec 29, 2026 (about 8 to 9am ET)",
+     "url": "https://www.tradingview.com/symbols/AMEX-SPY/"
+    }
+   ]
+  },
+  {
+   "ticker": "WWW",
+   "setup": "Pullback to support",
+   "tier": "act",
+   "decision": "Pass",
+   "why": "Triggered Monday: closed 23.47 over 23.46. Gate red, so no new swings. Stop 21.07, risk 10.2%, close to the 12% ceiling.",
+   "chart_read": "No premarket trade yet. Monday volume 1.15 million, about its average (dashboard 1.17 million), not heavy.",
+   "earnings": "2027-02-25 (dashboard)",
+   "option": "No new puts while the gate is red.",
+   "sources": [
+    {
+     "title": "Money Trail dashboard: site/data/actions.json (prices to the Dec 28, 2026 close)",
+     "url": "https://github.com/sandiejotrina/stock-scanner"
+    },
+    {
+     "title": "TradingView via the Finviz connector: closes, volume and premarket quotes, Dec 29, 2026 (about 8 to 9am ET)",
+     "url": "https://www.tradingview.com/symbols/AMEX-SPY/"
+    }
+   ]
+  },
+  {
+   "ticker": "CCEP",
+   "setup": "Pullback to support",
+   "tier": "act",
+   "decision": "Pass",
+   "why": "Triggered Monday: closed 116.60 over 116.41. Gate red. Stop 112.27, risk 3.6%: the tightest stop of the five. First in line after a follow through day.",
+   "chart_read": "Monday volume 0.42 million against a 1.75 million average (dashboard): a quiet trigger day. TradingView had no premarket quote this morning.",
+   "earnings": "2027-02-18 (dashboard)",
+   "option": "No new puts while the gate is red.",
+   "sources": [
+    {
+     "title": "Money Trail dashboard: site/data/actions.json (prices to the Dec 28, 2026 close)",
+     "url": "https://github.com/sandiejotrina/stock-scanner"
+    },
+    {
+     "title": "TradingView via the Finviz connector: closes, volume and premarket quotes, Dec 29, 2026 (about 8 to 9am ET)",
+     "url": "https://www.tradingview.com/symbols/AMEX-SPY/"
+    }
+   ]
+  },
+  {
+   "ticker": "PAYC",
+   "setup": "Pullback to support",
+   "tier": "act",
+   "decision": "Pass",
+   "why": "Triggered Monday: closed 248.78 over 246.85. Gate red. Stop 231.57, risk 6.2%.",
+   "chart_read": "Premarket 249.20, up 0.2% (TradingView). Monday volume 346,000 against an 865,000 average (dashboard): light.",
+   "earnings": "2027-02-10 (dashboard)",
+   "option": "No new puts while the gate is red.",
+   "sources": [
+    {
+     "title": "Money Trail dashboard: site/data/actions.json (prices to the Dec 28, 2026 close)",
+     "url": "https://github.com/sandiejotrina/stock-scanner"
+    },
+    {
+     "title": "TradingView via the Finviz connector: closes, volume and premarket quotes, Dec 29, 2026 (about 8 to 9am ET)",
+     "url": "https://www.tradingview.com/symbols/AMEX-SPY/"
+    }
+   ]
+  },
+  {
+   "ticker": "COP",
+   "setup": "Pullback to support",
+   "tier": "act",
+   "decision": "Pass",
+   "why": "Triggered Monday: closed 137.63 over 136.89. Pass for two reasons: the gate is red, and the card says the stop is 12.5% away, past the 12% ceiling. The 127.54 stop on the card (risk 6.8%) is a 3 ATR stop moved up from a 120.78 structure stop, so the two numbers disagree; until that is fixed, treat it as too wide.",
+   "chart_read": "Premarket 138.35, up 0.5% (TradingView), with Brent near $90 on the Hormuz attacks (Reuters). Monday volume 3.57 million against a 6.91 million average: light.",
+   "earnings": "2027-02-04 (dashboard)",
+   "option": "No new puts while the gate is red.",
+   "sources": [
+    {
+     "title": "Money Trail dashboard: site/data/actions.json (prices to the Dec 28, 2026 close)",
+     "url": "https://github.com/sandiejotrina/stock-scanner"
+    },
+    {
+     "title": "TradingView via the Finviz connector: closes, volume and premarket quotes, Dec 29, 2026 (about 8 to 9am ET)",
+     "url": "https://www.tradingview.com/symbols/AMEX-SPY/"
+    }
+   ]
+  },
+  {
+   "ticker": "LIN",
+   "setup": "Pullback to support",
+   "tier": "act",
+   "decision": "Pass",
+   "why": "Triggered Monday: closed 510.27 over 508.73. Gate red. Fundamentals only 2 of 5 and the long term verdict is Wait (dashboard). Stop 485.75, risk 4.5%.",
+   "chart_read": "Premarket 509.84, down 0.1% (TradingView), just over the trigger. Monday volume 853,000 against a 2.11 million average: light.",
+   "earnings": "2027-02-04 (dashboard)",
+   "option": "No new puts while the gate is red.",
+   "sources": [
+    {
+     "title": "Money Trail dashboard: site/data/actions.json (prices to the Dec 28, 2026 close)",
+     "url": "https://github.com/sandiejotrina/stock-scanner"
+    },
+    {
+     "title": "TradingView via the Finviz connector: closes, volume and premarket quotes, Dec 29, 2026 (about 8 to 9am ET)",
+     "url": "https://www.tradingview.com/symbols/AMEX-SPY/"
+    }
+   ]
+  },
+  {
+   "ticker": "TMO",
+   "setup": "Base breakout",
+   "tier": "ready",
+   "decision": "Wait",
+   "why": "Get ready. Closed 727.25, 0.1% under 728.27. Needs a close over 728.27 on 3,049,000+ shares. Stop 692.59. Blocked by the gate.",
+   "chart_read": "Premarket 727.02 (TradingView). It presents at the J.P. Morgan Healthcare Conference in January (Business Wire).",
+   "earnings": "2027-01-28 (dashboard)",
+   "option": "",
+   "sources": [
+    {
+     "title": "Money Trail dashboard: site/data/actions.json (prices to the Dec 28, 2026 close)",
+     "url": "https://github.com/sandiejotrina/stock-scanner"
+    },
+    {
+     "title": "TradingView via the Finviz connector: closes, volume and premarket quotes, Dec 29, 2026 (about 8 to 9am ET)",
+     "url": "https://www.tradingview.com/symbols/AMEX-SPY/"
+    },
+    {
+     "title": "Business Wire via TradingView: Thermo Fisher Scientific to present at the J.P. Morgan 2027 Healthcare Conference",
+     "url": "https://www.tradingview.com/news/business_wire:c6d283db3c86f:0-thermo-fisher-scientific-to-present-at-the-j-p-morgan-2027-healthcare-conference/"
+    }
+   ]
+  },
+  {
+   "ticker": "V",
+   "setup": "Base breakout",
+   "tier": "ready",
+   "decision": "Wait",
+   "why": "Get ready. Closed 447.08, under the 447.54 pivot. Needs a close over 447.54 on 10,158,000+ shares. Stop 433.48. Blocked by the gate.",
+   "chart_read": "Premarket 446.03 (TradingView).",
+   "earnings": "2027-01-26 (dashboard)",
+   "option": "",
+   "sources": [
+    {
+     "title": "Money Trail dashboard: site/data/actions.json (prices to the Dec 28, 2026 close)",
+     "url": "https://github.com/sandiejotrina/stock-scanner"
+    },
+    {
+     "title": "TradingView via the Finviz connector: closes, volume and premarket quotes, Dec 29, 2026 (about 8 to 9am ET)",
+     "url": "https://www.tradingview.com/symbols/AMEX-SPY/"
+    }
+   ]
+  },
+  {
+   "ticker": "DHR",
+   "setup": "Base breakout",
+   "tier": "ready",
+   "decision": "Wait",
+   "why": "Get ready. Closed 239.10, 0.4% under 240.01. Needs a close over 240.01 on 5,399,000+ shares. Blocked by the gate.",
+   "chart_read": "",
+   "earnings": "2027-01-27 (dashboard)",
+   "option": "",
+   "sources": [
+    {
+     "title": "Money Trail dashboard: site/data/actions.json (prices to the Dec 28, 2026 close)",
+     "url": "https://github.com/sandiejotrina/stock-scanner"
+    },
+    {
+     "title": "TradingView via the Finviz connector: closes, volume and premarket quotes, Dec 29, 2026 (about 8 to 9am ET)",
+     "url": "https://www.tradingview.com/symbols/AMEX-SPY/"
+    }
+   ]
+  }
+ ],
+ "summary": "Dashboard levels are from the Monday Dec 28 close (prices_as_of 2026-12-28); premarket numbers are labeled. Act today: small first pieces at BN (near 42.73) and SO (near 93.00). APD is Wait: under its 50 day with earnings Jan 29. WWW, CCEP, PAYC, COP and LIN triggered pullback entries Monday, all on light volume, and are Pass while the gate is red; COP's stop is also past the 12% ceiling. Monday: S&P 500 -0.16%, Nasdaq -0.4%, a distribution day for SPY and QQQ (AP; TradingView). New since Monday morning: the 2 year auction cleared at 4.864%, the highest since May 2024, with the weakest demand since March (MarketWatch; StockAnalysis); the 5 year cleared at 4.888%. The 10 year touched 5.105% early Tuesday (Stock Titan). Cuba cut diplomatic ties after the Havana strike and Trump called it \"phase one\" (AP; Bloomberg). The US destroyed an Iranian sea drone and two tankers were struck near Oman (Reuters). The Pentagon removed CXMT from its Chinese military list; Micron fell 1.8% while chip tool makers rose (Reuters; Swingfolio). $44 billion of 7 year notes sell at 1pm ET today.",
+ "regime": {
+  "stance": "risk off",
+  "why": "The gate is red and rally day 8 turned into a distribution day. Yields are the pressure point: the 10 year closed at 5.036% Monday and traded near 5.06% this morning, and traders price about an 83% chance of a January hike (FXEmpire). VIX is still low at 15.43, so the market is calm about a hawkish setup. That can change at Wednesday's Fed minutes.",
+  "levels": [
+   {
+    "name": "S&P 500 ETF (SPY) $",
+    "value": 738.58,
+    "change_1w": "-0.22% Monday; premarket 738.66, flat (TradingView)",
+    "as_of": "2026-12-28 close"
+   },
+   {
+    "name": "Nasdaq 100 ETF (QQQ) $",
+    "value": 678.67,
+    "change_1w": "-0.32% Monday; premarket 677.36, -0.19%; under its 200 day at 687.05 (TradingView; dashboard)",
+    "as_of": "2026-12-28 close"
+   },
+   {
+    "name": "10 year Treasury yield %",
+    "value": 5.056,
+    "change_1w": "Closed 5.036% Monday; high 5.105% early Tuesday (Stock Titan; TradingView)",
+    "as_of": "2026-12-29, about 8:50am ET"
+   },
+   {
+    "name": "2 year auction high yield %",
+    "value": 4.864,
+    "change_1w": "Highest since May 2024; bid to cover 2.47 vs 2.65 in November (StockAnalysis)",
+    "as_of": "2026-12-28"
+   },
+   {
+    "name": "Brent crude $",
+    "value": 90.07,
+    "change_1w": "Settled $90.15 Monday, -0.7% (Reuters)",
+    "as_of": "2026-12-29, 11:38am GMT"
+   },
+   {
+    "name": "VIX",
+    "value": 15.43,
+    "change_1w": "+4.1% Monday; intraday high 17.29 (Swingfolio)",
+    "as_of": "2026-12-28 close"
+   }
+  ]
+ },
+ "signals": [
+  {
+   "title": "Weak 2 year auction; the 10 year tests 5.1% before the 7 year sale",
+   "is_new": true,
+   "category": "Rates",
+   "what_happened": "The Treasury sold $69 billion of 2 year notes Monday at 4.864%, the highest 2 year auction yield since May 2024. Bid to cover fell to 2.47 from 2.65, the lowest since March (StockAnalysis; MarketWatch; TreasuryDirect). The $70 billion 5 year cleared at 4.888%, up from 4.719% in November, with bid to cover 2.26 against 2.37 (StockAnalysis). The 10 year closed at 5.036% and hit 5.105% early Tuesday (Stock Titan). $44 billion of 7 year notes sell at 1pm ET today; the last 7 year sale cleared at 4.708% and the 7 year traded near 4.97% this morning (TipRanks).",
+   "so_what": "Buyers want more yield to hold US debt into a Fed that is still hiking. A 10 year over 5% raises the hurdle for long duration stocks: software, unprofitable tech and utilities. It also makes a follow through day harder this week. What would make this wrong: a strong 7 year auction today (yield under the 1pm when issued level and a higher bid to cover) that pulls the 10 year back under 5%.",
+   "for_you": "No new swings or puts either way. SO is a long term card and is rate sensitive: keep the first piece small, near 93.00, and do not add over 95.79. Watch the 1pm ET result before acting on any rate sensitive name.",
+   "beneficiaries": [],
+   "hurt": [
+    "SO",
+    "PAYC"
+   ],
+   "timeframe": "days",
+   "confidence": "high",
+   "sources": [
+    {
+     "title": "StockAnalysis: 2 year Treasury auction, December 2026",
+     "url": "https://stockanalysis.com/news/two-year-treasury-auction-december-2026/"
+    },
+    {
+     "title": "MarketWatch: 2 year Treasury auction draws slightly weaker than expected demand (Dec 28, 2026)",
+     "url": "https://www.marketwatch.com/story/u-s-2-year-treasury-auction-draws-slightly-weaker-than-expected-demand-68e037c3"
+    },
+    {
+     "title": "TreasuryDirect: 2 year note auction results, Dec 28, 2026 (PDF)",
+     "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261228_1.pdf"
+    },
+    {
+     "title": "Stock Titan: The 10 year Treasury yield is above 5%, and stocks are slipping (Dec 29, 2026)",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+    },
+    {
+     "title": "TipRanks: Case Shiller home prices, Treasury auction and API oil data lead Tuesday's calendar",
+     "url": "https://www.tipranks.com/news/sp-case-shiller-home-prices-treasury-auction-and-api-oil-data-lead-tuesdays-u-s-economic-calendar"
+    }
+   ]
+  },
+  {
+   "title": "Cuba cuts ties and Trump calls the strike \"phase one\"; travel stocks fall again",
+   "is_new": false,
+   "since_yesterday": "Monday's brief said US officials signaled no more strikes were planned. New: Trump called the Havana shipyard strike \"phase one\" and warned the US may go \"all the way\". Cuba broke diplomatic ties and ordered US diplomats out. The UN Security Council meets at 10am ET today.",
+   "category": "Geopolitics",
+   "what_happened": "Cuba severed diplomatic relations with the US after the airstrike on the Havana naval shipyard (Bloomberg). President Diaz Canel said one person was injured (AP). Trump called it \"phase one\" (NBC). American Airlines paused Cuba flights through Jan 1 (Stock Titan). Monday closes: NCLH -2.98%, RCL -2.30%, CCL -1.93% (Swingfolio). The UN Security Council holds an emergency meeting at 10am ET today (Stock Titan).",
+   "so_what": "\"Phase one\" means the market cannot treat this as a one day strike yet. Cuba has no oil supply that matters, so the risk is to travel and to sentiment, not to prices. What would make this wrong: talks through the UN, or no new strikes this week.",
+   "for_you": "No action. No card is a travel name today. Cruise lines are not setups while they fall on news.",
+   "beneficiaries": [],
+   "hurt": [
+    "NCLH",
+    "RCL",
+    "CCL"
+   ],
+   "timeframe": "weeks",
+   "confidence": "medium",
+   "sources": [
+    {
+     "title": "Bloomberg: Cuba severs diplomatic ties with US after airstrike on Havana (Dec 28, 2026)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-28/cuba-severs-diplomatic-ties-with-us-after-airstrike-on-havana"
+    },
+    {
+     "title": "AP: Cuba news after the US attack (Dec 28, 2026)",
+     "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1"
+    },
+    {
+     "title": "NBC News live updates: Trump Cuba attack, scrutiny in Congress (Dec 28, 2026)",
+     "url": "https://www.nbcnews.com/world/latin-america/live-blog/live-updates-trump-cuba-attack-scrutiny-congress-world-havana-strikes-rcna616873"
+    },
+    {
+     "title": "Stock Titan: The 10 year Treasury yield is above 5%, and stocks are slipping (Dec 29, 2026)",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+    },
+    {
+     "title": "Swingfolio: US market close, Dec 28, 2026",
+     "url": "https://swingfolio.com/daily/us/2026-12-28/afternoon"
+    }
+   ]
+  },
+  {
+   "title": "Chip toolmakers rallied through the chip bill; Micron fell as the Pentagon cleared CXMT",
+   "is_new": false,
+   "since_yesterday": "Monday's brief had chip tool makers down about 3% premarket on the bill. New: they reversed and closed higher (LRCX +3.84%, AMAT +2.17%, ASML +4.3%), and the Pentagon removed China's top DRAM maker CXMT from its military companies list, which hit Micron.",
+   "category": "Policy",
+   "what_happened": "The S&P 500 chip index SOX closed +0.84% after being down 1.8% in the morning (Swingfolio). The Pentagon dropped CXMT from its list of Chinese military companies, citing an August court ruling in a case brought by Hesai (Reuters; IBD). MU closed -1.83% at 746.26 and was -1.1% premarket at 737.77 (TradingView). China's commerce ministry said it will take countermeasures if the US goes ahead with the chip bill (Reuters via Yahoo). The bill still becomes law around Jan 1 without a signature.",
+   "so_what": "The market sold the chip bill headline and then bought it back, a sign that the China sales risk was mostly priced in. The CXMT move is a different risk: Western buyers may feel freer to buy Chinese memory, which pressures memory prices. What would make this wrong: a concrete China reply, such as rare earth export curbs, after Jan 1.",
+   "for_you": "No action. LIN is on the AI compute theme list and is a Pass today on the gate, not on this news. No chip swings or puts while the gate is red.",
+   "beneficiaries": [
+    "LRCX",
+    "AMAT",
+    "ASML"
+   ],
+   "hurt": [
+    "MU"
+   ],
+   "timeframe": "weeks",
+   "confidence": "medium",
+   "sources": [
+    {
+     "title": "Swingfolio: US market close, Dec 28, 2026",
+     "url": "https://swingfolio.com/daily/us/2026-12-28/afternoon"
+    },
+    {
+     "title": "Reuters: US removes CXMT from Pentagon's list of Chinese military companies, notice shows (Dec 28, 2026)",
+     "url": "https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/"
+    },
+    {
+     "title": "Investor's Business Daily: Micron stock drops as China's CXMT is removed from Pentagon restricted list",
+     "url": "https://www.investors.com/news/technology/micron-stock-drops-pentagon-lifts-china-cxmt-ban/"
+    },
+    {
+     "title": "Yahoo Finance (Reuters): Trump won't sign chip export control bill; China's commerce ministry vows countermeasures",
+     "url": "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html"
+    },
+    {
+     "title": "TradingView via the Finviz connector: closes, volume and premarket quotes, Dec 29, 2026 (about 8 to 9am ET)",
+     "url": "https://www.tradingview.com/symbols/AMEX-SPY/"
+    }
+   ]
+  }
+ ],
+ "smart_money": [
+  {
+   "who": "Insiders and Congress",
+   "what": "Nothing new to act on. The insider and Congress feeds were last refreshed with the Dec 28 close; SO still shows one member of Congress buying (dashboard). The 13F pull failed on the last refresh (site/data/meta.json).",
+   "when": "n/a",
+   "why_it_matters": "No new edge today. The 13F data is stale until the next refresh succeeds.",
+   "source": {
+    "title": "Money Trail: site/data/insiders.json and site/data/meta.json (as of Dec 28, 2026)",
+    "url": "https://github.com/sandiejotrina/stock-scanner"
+   }
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-29",
+   "event": "Case Shiller home prices 9am ET (forecast +2.4% a year, prior +2.6%). $44B 7 year note auction 1pm ET. API oil inventories 4:30pm ET (forecast -2.1 million barrels). UN Security Council on Cuba 10am ET (TradingView calendar; Stock Titan).",
+   "why_it_matters": "The 7 year is the last test of demand this week after a weak 2 year."
+  },
+  {
+   "date": "2026-12-30",
+   "event": "Fed minutes 2pm ET; Chicago PMI 9:45am ET (forecast 56, prior 57.4); EIA oil inventories 10:30am ET (TradingView calendar).",
+   "why_it_matters": "How many officials lean toward a January hike; markets price about 83% (FXEmpire)."
+  },
+  {
+   "date": "2026-12-31",
+   "event": "Jobless claims 8:30am ET (forecast 190,000, prior 181,000) (TradingView calendar). Last session of the year.",
+   "why_it_matters": "Thin volume; any follow through day here deserves less trust."
+  },
+  {
+   "date": "2027-01-01",
+   "event": "Markets closed. The chip export bill becomes law around now without a signature (Reuters via Yahoo).",
+   "why_it_matters": "Watch China's reply and chip toolmakers on Monday Jan 4."
+  }
+ ],
+ "inbox": {
+  "scanned": 30,
+  "kept": 2,
+  "items": [
+   {
+    "priority": "watch",
+    "source": "IBD Tech Report (Dec 28)",
+    "tickers": [
+     "MU"
+    ],
+    "impact": "bearish",
+    "what": "Micron slipped after the Pentagon removed Chinese memory maker CXMT from its military companies list. Confirmed by Reuters; MU closed -1.83% (TradingView).",
+    "action": "Do: nothing. MU is not a card. Note the memory price risk for the AI compute theme."
+   },
+   {
+    "priority": "watch",
+    "source": "IBD Big Picture (Dec 28)",
+    "tickers": [
+     "TMO"
+    ],
+    "impact": "neutral",
+    "what": "IBD listed Thermo Fisher among stocks in focus. TMO is on Get ready, 0.1% under its 728.27 pivot (dashboard). The only company news found is that it presents at the J.P. Morgan Healthcare Conference in January (Business Wire).",
+    "action": "Do: wait for a close over 728.27 on 3,049,000+ shares and a better gate."
+   }
+  ],
+  "skipped": "Skipped stock promotions and teaser pitches, newsletters with nothing for the lists, and mail that is not about markets."
+ },
+ "cycle": {
+  "quadrant": "Inflation high, growth steady",
+  "quadrant_why": "Core PCE 3.4% a year in November (Reuters via Kitco, last week). The Fed is still hiking and the bond market now asks more to fund the Treasury: the 2 year auction cleared at its highest yield since May 2024 (StockAnalysis).",
+  "short_term_debt_cycle": "Late and tightening. Fed funds 4.00% to 4.25% after December's hike, about an 83% chance of another in January (Stock Titan; FXEmpire).",
+  "long_term_debt_cycle": "Late. $183 billion of 2, 5 and 7 year notes this week with the 10 year over 5% (Stock Titan).",
+  "big_cycle": "External order is the active force: Cuba cut ties after a US strike, tankers hit near Hormuz, and China promises countermeasures to the chip law (Bloomberg; Reuters).",
+  "tailwinds": [
+   "SPY over its 50 day (735.83) and 200 day (733.25) (dashboard)",
+   "Breadth: 53.1% of stocks over their 50 day; 21 new highs vs 6 new lows (dashboard)",
+   "Chip stocks shrugged off the chip bill (Swingfolio)",
+   "VIX only 15.43 (dashboard)"
+  ],
+  "headwinds": [
+   "A distribution day on rally day 8 (TradingView)",
+   "10 year near 5.06% and weak 2 year demand (Stock Titan; StockAnalysis)",
+   "Cuba \"phase one\" and Hormuz attacks (NBC; Reuters)",
+   "January hike priced near 83% (FXEmpire)"
+  ],
+  "history": [
+   {
+    "when": "1979 to 1982",
+    "what": "Under Paul Volcker the Fed raised rates hard to break inflation, and long Treasury yields rose into the teens. Stocks went sideways for years in real terms until inflation and rates turned down.",
+    "lesson": "When inflation stays high and the Fed keeps hiking, rising bond yields cap stock prices. The turn in stocks tends to come after the turn in yields, not before.",
+    "source": {
+     "title": "Federal Reserve History: The Great Inflation (1965 to 1982)",
+     "url": "https://www.federalreservehistory.org/essays/great-inflation"
+    }
+   }
+  ],
+  "differences": "Inflation today is far lower than in 1980 and the Fed is hiking in quarter points, not by several points at once. The lesson is direction, not size: watch the 10 year. A turn down from 5% would matter more for the gate than any single headline.",
+  "for_you": "Swings: cash. Puts: none. Long term: small first pieces at BN and SO; APD waits for its 50 day or a dip that holds.",
+  "principle": {
+   "text": "Don't confuse what you wish were true with what is true.",
+   "applied": "Five pullback cards triggered Monday and it is tempting to call the bottom. The index logged a distribution day, not a follow through day, and the triggers came on light volume. Let the gate decide."
+  }
+ },
+ "actions": {
+  "swing": "Gate red: no new swings. WWW (stop 21.07, risk 10.2%), CCEP (stop 112.27, risk 3.6%), PAYC (stop 231.57, risk 6.2%) and LIN (stop 485.75, risk 4.5%) are Pass and first in line after a follow through day; all triggered on light volume, so want a better day. COP is Pass: its stop reads past the 12% ceiling. Get ready: TMO (0.1% under 728.27, 3,049,000+ shares), V (under 447.54, 10,158,000+ shares), DHR (0.4% under 240.01, 5,399,000+ shares), VRSN (under 343.88, 1,520,000+ shares). Bottom retests nearest the neckline (stop 12% or less): TKR (0.2% under 111.00, risk 7.1%), ROK (1.2% under 410.00, risk 9.0%), BHP (1.5% under 77.46, risk 8.3%), TMUS (1.8% under 174.36, risk 11.0%), DTE (1.9% under 139.99, risk 5.4%). Each needs a close over the neckline on 1.5x volume and a better gate.",
+  "options": "No new puts while the gate is red. No PMCC candidates.",
+  "long_term": "Small first pieces: BN near 42.73 (stop 37.33) and SO near 93.00 (stop 84.26). APD: Wait, under its 50 day with earnings Jan 29; buy point 296.32, stop 277.52."
+ },
+ "sources": [
+  {
+   "title": "Money Trail dashboard: site/data/actions.json (prices to the Dec 28, 2026 close)",
+   "url": "https://github.com/sandiejotrina/stock-scanner"
+  },
+  {
+   "title": "TradingView via the Finviz connector: closes, volume and premarket quotes, Dec 29, 2026 (about 8 to 9am ET)",
+   "url": "https://www.tradingview.com/symbols/AMEX-SPY/"
+  },
+  {
+   "title": "AP via Yahoo Finance: How major US stock indexes fared Monday, Dec 28, 2026",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html"
+  },
+  {
+   "title": "Swingfolio: US market close, Dec 28, 2026",
+   "url": "https://swingfolio.com/daily/us/2026-12-28/afternoon"
+  },
+  {
+   "title": "Traders & Quants: What $4.86 couldn't buy, who shrugged off the chip bill (Dec 29, 2026)",
+   "url": "https://theedge.tradersandquants.com/p/what-4-86-couldnt-buy-who-shrugged-off-the-chip-bill-the-takeovers-bigger-check"
+  },
+  {
+   "title": "StockAnalysis: 2 year Treasury auction, December 2026",
+   "url": "https://stockanalysis.com/news/two-year-treasury-auction-december-2026/"
+  },
+  {
+   "title": "MarketWatch: 2 year Treasury auction draws slightly weaker than expected demand (Dec 28, 2026)",
+   "url": "https://www.marketwatch.com/story/u-s-2-year-treasury-auction-draws-slightly-weaker-than-expected-demand-68e037c3"
+  },
+  {
+   "title": "TreasuryDirect: 2 year note auction results, Dec 28, 2026 (PDF)",
+   "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261228_1.pdf"
+  },
+  {
+   "title": "Stock Titan: The 10 year Treasury yield is above 5%, and stocks are slipping (Dec 29, 2026)",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+  },
+  {
+   "title": "TipRanks: Case Shiller home prices, Treasury auction and API oil data lead Tuesday's calendar",
+   "url": "https://www.tipranks.com/news/sp-case-shiller-home-prices-treasury-auction-and-api-oil-data-lead-tuesdays-u-s-economic-calendar"
+  },
+  {
+   "title": "FXEmpire: Gold and silver forecast, January hike odds ease to 83% (Dec 29, 2026)",
+   "url": "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-price-forecast-hike-odds-ease-to-83-silver-eyes-43-02-1655892"
+  },
+  {
+   "title": "AP: Cuba news after the US attack (Dec 28, 2026)",
+   "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1"
+  },
+  {
+   "title": "Bloomberg: Cuba severs diplomatic ties with US after airstrike on Havana (Dec 28, 2026)",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-28/cuba-severs-diplomatic-ties-with-us-after-airstrike-on-havana"
+  },
+  {
+   "title": "NBC News live updates: Trump Cuba attack, scrutiny in Congress (Dec 28, 2026)",
+   "url": "https://www.nbcnews.com/world/latin-america/live-blog/live-updates-trump-cuba-attack-scrutiny-congress-world-havana-strikes-rcna616873"
+  },
+  {
+   "title": "Reuters: Oil edges up as Hormuz attacks stoke supply concern (Dec 29, 2026)",
+   "url": "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/"
+  },
+  {
+   "title": "Reuters: Oil falls as US push for direct talks with Iran reduces Middle East tensions (Dec 28, 2026)",
+   "url": "https://www.reuters.com/business/energy/oil-falls-us-push-direct-talks-with-iran-reduces-middle-east-tensions-2026-12-28/"
+  },
+  {
+   "title": "Quartz: Oil prices rise as Iran rejects US direct talks (Dec 29, 2026)",
+   "url": "https://qz.com/oil-prices-iran-rejects-us-direct-talks-122926"
+  },
+  {
+   "title": "Reuters: US removes CXMT from Pentagon's list of Chinese military companies, notice shows (Dec 28, 2026)",
+   "url": "https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/"
+  },
+  {
+   "title": "Investor's Business Daily: Micron stock drops as China's CXMT is removed from Pentagon restricted list",
+   "url": "https://www.investors.com/news/technology/micron-stock-drops-pentagon-lifts-china-cxmt-ban/"
+  },
+  {
+   "title": "Yahoo Finance (Reuters): Trump won't sign chip export control bill; China's commerce ministry vows countermeasures",
+   "url": "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html"
+  },
+  {
+   "title": "TradingView economic calendar via the Finviz connector (US, Dec 29 to 31, 2026)",
+   "url": "https://www.tradingview.com/economic-calendar/"
+  },
+  {
+   "title": "Business Times: US Fed minutes in focus as Wall Street weighs another rate hike in January 2027",
+   "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-fed-minutes-focus-wall-street-weighs-another-rate-hike-january-2027"
+  },
+  {
+   "title": "Business Wire via TradingView: Thermo Fisher Scientific to present at the J.P. Morgan 2027 Healthcare Conference",
+   "url": "https://www.tradingview.com/news/business_wire:c6d283db3c86f:0-thermo-fisher-scientific-to-present-at-the-j-p-morgan-2027-healthcare-conference/"
+  },
+  {
+   "title": "Federal Reserve History: The Great Inflation (1965 to 1982)",
+   "url": "https://www.federalreservehistory.org/essays/great-inflation"
+  }
+ ],
+ "alerts_fired": []
+}
