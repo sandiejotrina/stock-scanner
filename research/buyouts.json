@@ -20,6 +20,13 @@
       "buyer": "HealthSpan Partners (Bon Secours Mercy Health)",
       "announced": "2026-10",
       "note": "Raised to $25 in Nov. Rival $28 cash bid reported to be from UnitedHealth; vote Jan 25, 2027. Trades above the deal on bid hopes, still not a chart setup."
+    },
+    {
+      "ticker": "BWIN",
+      "price": 32.5,
+      "buyer": "Sequence Holdings with DFO Management (Michael Dell's family office)",
+      "announced": "2026-09-14",
+      "expected_close": "first quarter of 2027"
     }
   ]
 }

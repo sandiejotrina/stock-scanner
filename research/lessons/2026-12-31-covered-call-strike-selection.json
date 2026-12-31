@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-31",
+ "slug": "covered-call-strike-selection",
+ "topic": "Options",
+ "level": "Beginner",
+ "title": "Picking the strike on a covered call",
+ "summary": "A covered call trades upside for cash today. The strike decides how much of each you get. Pick a price you would be glad to sell at, above resistance, with no earnings before expiry.",
+ "body": [
+  "A covered call means the seller holds 100 shares and sells someone the right to buy them at the strike, by the expiry date. The seller keeps the premium either way.",
+  "The strike is the real decision. A low strike pays more cash but is likely to take the shares away. A high strike pays less cash but leaves room for the stock to rise. There is no free lunch: more premium always means less upside.",
+  "Your best case is fixed the day you sell. It is the strike, plus the premium, minus what the shares cost you. So only pick a strike you would be happy to sell at. If that price would upset you, the strike is too low.",
+  "Delta gives a rough guide to the odds. A call with a delta of 0.30 has very roughly a 30% chance of ending in the money. At the money calls are close to a coin flip. Delta is a rule of thumb, not a promise; a sharp move can push any strike into the money.",
+  "The premium is also your cushion. The trade only loses money if the stock falls by more than the premium you took in. A far out of the money call gives a thinner cushion because it pays less.",
+  "Two dates matter. An earnings report can gap the stock far past your strike, so the gain above it is lost. And the day before an ex-dividend date, a call in the money can be exercised early so the buyer gets the dividend instead of you."
+ ],
+ "look_for": [
+  "A strike at or above resistance: the 52 week high or the last swing high, whichever is higher.",
+  "A price you would gladly sell at, and never under what the shares cost you unless you have decided to sell.",
+  "Delta 0.20 to 0.30 for shares you want to keep; 0.35 to 0.50 when you are fine to let them go.",
+  "30 to 45 days to expiry, with no earnings report before that date.",
+  "Any ex-dividend date before expiry, and whether the call could be in the money the day before."
+ ],
+ "mistakes": [
+  "Choosing the strike with the biggest premium and forgetting it caps the upside.",
+  "Picking a strike under the cost of the shares, which can lock in a loss on assignment.",
+  "Selling a call that expires after earnings on a stock you want to keep.",
+  "Ignoring the ex-dividend date and losing the dividend to an early exercise.",
+  "Buying the call back at a big loss just to keep a stock that ran through the strike."
+ ],
+ "how_we_use_it": "The PLAYBOOK (4.2) sets the rules: delta 0.20 to 0.30 for shares you want to keep, 30 to 45 days out, strike at or above the 52 week high or the last 60 session swing high, no expiry past the next earnings date, and a check the day before any ex-dividend date. While the market gate is red, as it is today, covered calls follow the same rules, and a delta of 0.30 to 0.40 buys more cover against a drop. The dashboard does not price call options yet, so always check the live bid and the chain before selling.",
+ "candles": [
+  {"o": 50, "h": 51.5, "l": 49.6, "c": 51.2},
+  {"o": 51.2, "h": 53.4, "l": 51.0, "c": 53.1},
+  {"o": 53.1, "h": 55.0, "l": 52.6, "c": 54.6},
+  {"o": 54.6, "h": 55.2, "l": 52.8, "c": 53.2},
+  {"o": 53.2, "h": 53.9, "l": 51.9, "c": 52.4},
+  {"o": 52.4, "h": 53.6, "l": 52.0, "c": 53.3}
+ ],
+ "marks": [
+  {"bar": 2, "label": "Swing high 55.00: resistance"},
+  {"bar": 5, "label": "Sell the call at the 55 strike or higher, not at 53"}
+ ],
+ "sources": [
+  {
+   "title": "Options Industry Council: Covered call (buy write)",
+   "url": "https://www.optionseducation.org/strategies/all-strategies/covered-call-buy-write"
+  },
+  {
+   "title": "Fidelity: Selecting a strike price and expiration date",
+   "url": "https://www.fidelity.com/learning-center/investment-products/options/selecting-strike-price-expiration-date"
+  }
+ ]
+}

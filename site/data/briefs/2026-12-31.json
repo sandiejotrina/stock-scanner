@@ -1,0 +1,599 @@
+{
+  "date": "2026-12-31",
+  "headline": "Act today: small long term pieces at SO near 93.17 and APH near 77.21; DAL waits for oil and its Jan 12 report; no new swings or puts. Rally day 10 was a distribution day after the Fed minutes pointed to more hikes. A new 15% tariff on refined copper starts Jan 1.",
+  "gate": {
+    "color": "red",
+    "text": "Correction. No new swings and no new puts. Long term buys only in small pieces at buy points. Tighten stops on open swings to the 21 day minus 1 ATR.",
+    "agree": "yes, red. Wednesday was SPY rally day 10 and it was a distribution day, not a follow through day. SPY fell 0.90% to 729.61 on 50.4 million shares against 32.7 million Tuesday (Massive; TradingView). The S&P 500 fell 0.84% to 7,331.44, its third loss in a row (Stock Titan). QQQ fell 0.75% to 669.63 on 30.1 million shares against 25.1 million, also a distribution day (Massive). SPY now has four distribution days (Nov 25, Dec 4, Dec 28, Dec 30) and closed under both its 50 day (734.66) and 200 day (733.99) (dashboard). The 686.33 correction low still holds, so the rally attempt is alive, but a follow through day now needs a gain of about 1.2% or more on more than 50.4 million shares. Premarket at about 9am ET: SPY 727.61 (-0.27%), QQQ 667.07 (-0.38%) (TradingView). Breadth: 47.4% of stocks over their 50 day, 31 new highs against 14 new lows (dashboard). Today is the last session of 2026; the bond market closes at 2pm ET."
+  },
+  "trade_cards": [
+    {
+      "ticker": "SO",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Take it",
+      "why": "Same call as Wednesday, smaller is fine. Closed 93.27, 0.1% over the 93.17 buy point, inside the 88.66 to 95.97 zone; Buy zone now; 3 of 5 quality checks; one member of Congress bought (dashboard). One small first piece near 93.17, not over 95.97. Stop 84.23, 9.6% under the buy point. Add only near 88.66.",
+      "chart_read": "Wednesday -0.87% on 3.66 million shares against a 5.89 million average (0.6x): a quiet loss, not heavy selling. Range 93.12 to 94.12, so it held the buy point. It sits a hair under its 50 day (93.45). The risk is rates: the minutes pointed to more hikes and the 10 year is 5.13% this morning (TradingView; Stock Titan).",
+      "earnings": "2027-02-25 (dashboard). The company has not announced the date yet; last year it reported Feb 19.",
+      "option": "No new puts while the gate is red.",
+      "sources": [
+        {
+          "title": "Money Trail dashboard: site/data/actions.json (prices to the Dec 30, 2026 close)",
+          "url": "https://github.com/sandiejotrina/stock-scanner"
+        },
+        {
+          "title": "TradingView via the Finviz connector: Dec 30 closes, volume and premarket quotes, Dec 31, 2026 (about 9am ET)",
+          "url": "https://www.tradingview.com/symbols/AMEX-SPY/"
+        },
+        {
+          "title": "Federal Reserve: Minutes of the FOMC meeting, December 8 and 9, 2026",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+        }
+      ]
+    },
+    {
+      "ticker": "APH",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Take it",
+      "why": "New on Act today and the top score (56). Closed 77.75, 0.7% over the 77.21 buy point, inside the 73.94 to 79.53 zone; 5 of 5 quality checks (dashboard). One small first piece near 77.21, not over 79.53. Stop 70.24, 9.0% under the buy point. Add only near 73.94. Relative strength is weak (minus 3.6 over 3 months), so keep it small.",
+      "chart_read": "Wednesday -0.80% on 5.95 million shares against a 14.4 million average (0.4x): a quiet pullback. It is over its 50 day (77.34). December was choppy: a low of 70.30 on Dec 16, then a climb back to 79. Premarket 77.30, right on the buy point (TradingView).",
+      "earnings": "2027-01-27 (dashboard), 27 days out. A first piece now has room before the report; no adds into it.",
+      "option": "No new puts while the gate is red.",
+      "sources": [
+        {
+          "title": "Money Trail dashboard: site/data/actions.json (prices to the Dec 30, 2026 close)",
+          "url": "https://github.com/sandiejotrina/stock-scanner"
+        },
+        {
+          "title": "TradingView via the Finviz connector: Dec 30 closes, volume and premarket quotes, Dec 31, 2026 (about 9am ET)",
+          "url": "https://www.tradingview.com/symbols/AMEX-SPY/"
+        }
+      ]
+    },
+    {
+      "ticker": "DAL",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "New on Act today. Closed 84.47 in the 77.49 to 85.63 zone, over the 83.14 buy point; one insider buy, last on Dec 16 (dashboard). Two problems today. Brent is up about 5% on Iran news, and jet fuel is an airline's biggest cost; DAL is 82.73 premarket, -2.1%, back under the buy point (TradingView; Stock Titan). Earnings are Jan 12, 12 days out. Stop 73.62 is 11.5% under the buy point. Wait for the report.",
+      "chart_read": "Wednesday +1.60% on 6.02 million shares against 5.32 million (1.1x), a close near the low of an 84.12 to 85.65 range. It is over its 50 day (83.14). Premarket 82.73.",
+      "earnings": "2027-01-12 (dashboard)",
+      "option": "No new puts while the gate is red.",
+      "sources": [
+        {
+          "title": "Money Trail dashboard: site/data/actions.json (prices to the Dec 30, 2026 close)",
+          "url": "https://github.com/sandiejotrina/stock-scanner"
+        },
+        {
+          "title": "TradingView via the Finviz connector: Dec 30 closes, volume and premarket quotes, Dec 31, 2026 (about 9am ET)",
+          "url": "https://www.tradingview.com/symbols/AMEX-SPY/"
+        },
+        {
+          "title": "Stock Titan: Stock market today, December 31, 2026 (7:18am ET)",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+        },
+        {
+          "title": "Al Jazeera: Oil prices spike after reports Trump considering new strikes on Iran (Dec 31, 2026)",
+          "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran"
+        }
+      ]
+    },
+    {
+      "ticker": "EVER",
+      "setup": "Pullback to support",
+      "tier": "act",
+      "decision": "Pass",
+      "why": "Triggered: closed 27.44 over the 27.37 trigger. The gate is red, so no new swings. Stop 25.12, risk 8.2%. Fundamentals: 0 of 1 known.",
+      "chart_read": "Wednesday +0.55% on 259,000 shares against 517,000 (0.5x). A day earlier it rose on 2.3x volume (dashboard volume events). Over its 50 day (27.29).",
+      "earnings": "2027-02-22 (dashboard)",
+      "option": "No new puts while the gate is red.",
+      "sources": [
+        {
+          "title": "Money Trail dashboard: site/data/actions.json (prices to the Dec 30, 2026 close)",
+          "url": "https://github.com/sandiejotrina/stock-scanner"
+        },
+        {
+          "title": "TradingView via the Finviz connector: Dec 30 closes, volume and premarket quotes, Dec 31, 2026 (about 9am ET)",
+          "url": "https://www.tradingview.com/symbols/AMEX-SPY/"
+        }
+      ]
+    },
+    {
+      "ticker": "MANH",
+      "setup": "Pullback to support",
+      "tier": "act",
+      "decision": "Pass",
+      "why": "Triggered: closed 240.16 over the 237.12 trigger. Pass for the red gate. Stop 222.09, risk 6.3%.",
+      "chart_read": "Wednesday +1.36% on 434,000 shares against 596,000 (0.7x). Still under its 50 day (246.21).",
+      "earnings": "2027-02-02 (dashboard), 33 days out",
+      "option": "No new puts while the gate is red.",
+      "sources": [
+        {
+          "title": "Money Trail dashboard: site/data/actions.json (prices to the Dec 30, 2026 close)",
+          "url": "https://github.com/sandiejotrina/stock-scanner"
+        },
+        {
+          "title": "TradingView via the Finviz connector: Dec 30 closes, volume and premarket quotes, Dec 31, 2026 (about 9am ET)",
+          "url": "https://www.tradingview.com/symbols/AMEX-SPY/"
+        }
+      ]
+    },
+    {
+      "ticker": "CXT",
+      "setup": "Pullback to support",
+      "tier": "act",
+      "decision": "Pass",
+      "why": "Moved up from Get ready: closed 54.14, just over the 54.09 trigger. Pass for the red gate. Stop 49.65, risk 8.2%.",
+      "chart_read": "Wednesday +0.15% on 514,000 shares against 580,000 (0.9x). Under its 50 day (55.75). Premarket 55.00 (TradingView).",
+      "earnings": "2027-02-10 (dashboard)",
+      "option": "No new puts while the gate is red.",
+      "sources": [
+        {
+          "title": "Money Trail dashboard: site/data/actions.json (prices to the Dec 30, 2026 close)",
+          "url": "https://github.com/sandiejotrina/stock-scanner"
+        },
+        {
+          "title": "TradingView via the Finviz connector: Dec 30 closes, volume and premarket quotes, Dec 31, 2026 (about 9am ET)",
+          "url": "https://www.tradingview.com/symbols/AMEX-SPY/"
+        }
+      ]
+    },
+    {
+      "ticker": "DBX",
+      "setup": "Pullback to support",
+      "tier": "act",
+      "decision": "Pass",
+      "why": "Triggered: closed 35.96 over the 35.92 trigger. Pass for the red gate. Stop 34.25, risk 4.6%.",
+      "chart_read": "Wednesday +0.67% on 1.80 million shares against 4.47 million (0.4x). Right on its 50 day (35.89). Premarket 35.74, back under the trigger.",
+      "earnings": "2027-02-18 (dashboard)",
+      "option": "No new puts while the gate is red.",
+      "sources": [
+        {
+          "title": "Money Trail dashboard: site/data/actions.json (prices to the Dec 30, 2026 close)",
+          "url": "https://github.com/sandiejotrina/stock-scanner"
+        },
+        {
+          "title": "TradingView via the Finviz connector: Dec 30 closes, volume and premarket quotes, Dec 31, 2026 (about 9am ET)",
+          "url": "https://www.tradingview.com/symbols/AMEX-SPY/"
+        }
+      ]
+    },
+    {
+      "ticker": "CME",
+      "setup": "Base breakout",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Closed 324.22, 0.1% under the 324.54 trigger; needs 2,947,000 or more shares. Stop 315.99, risk 2.6%. It also holds 0.2% over its old 323.58 ceiling (5 of 5 quality). Blocked by the gate.",
+      "chart_read": "Wednesday +0.17% on 867,000 shares against 1.88 million (0.5x): still no volume behind it.",
+      "earnings": "2027-02-03 (dashboard)",
+      "option": "",
+      "sources": [
+        {
+          "title": "Money Trail dashboard: site/data/actions.json (prices to the Dec 30, 2026 close)",
+          "url": "https://github.com/sandiejotrina/stock-scanner"
+        },
+        {
+          "title": "TradingView via the Finviz connector: Dec 30 closes, volume and premarket quotes, Dec 31, 2026 (about 9am ET)",
+          "url": "https://www.tradingview.com/symbols/AMEX-SPY/"
+        }
+      ]
+    },
+    {
+      "ticker": "MSI",
+      "setup": "Base breakout",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Closed 573.65, 0.1% under the 574.12 trigger; needs 1,664,000 or more shares. Stop 555.38, risk 3.3%. Blocked by the gate.",
+      "chart_read": "Flat Wednesday on 497,000 shares against 1.04 million (0.5x). Well over its 50 day (530.48).",
+      "earnings": "2027-02-09 (dashboard)",
+      "option": "",
+      "sources": [
+        {
+          "title": "Money Trail dashboard: site/data/actions.json (prices to the Dec 30, 2026 close)",
+          "url": "https://github.com/sandiejotrina/stock-scanner"
+        },
+        {
+          "title": "TradingView via the Finviz connector: Dec 30 closes, volume and premarket quotes, Dec 31, 2026 (about 9am ET)",
+          "url": "https://www.tradingview.com/symbols/AMEX-SPY/"
+        }
+      ]
+    },
+    {
+      "ticker": "APPN",
+      "setup": "Base breakout",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Closed 58.58, 0.3% under the 58.76 trigger; needs 1,423,000 or more shares. Stop 54.26, risk 7.7%. Blocked by the gate.",
+      "chart_read": "Wednesday +1.21% on 1.26 million shares against 821,000 (1.5x). Over its 50 day (53.77). Premarket 58.50.",
+      "earnings": "2027-02-18 (dashboard)",
+      "option": "",
+      "sources": [
+        {
+          "title": "Money Trail dashboard: site/data/actions.json (prices to the Dec 30, 2026 close)",
+          "url": "https://github.com/sandiejotrina/stock-scanner"
+        },
+        {
+          "title": "TradingView via the Finviz connector: Dec 30 closes, volume and premarket quotes, Dec 31, 2026 (about 9am ET)",
+          "url": "https://www.tradingview.com/symbols/AMEX-SPY/"
+        }
+      ]
+    },
+    {
+      "ticker": "BOBS",
+      "setup": "Shakeout reclaim",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Closed 18.29, 0.1% under the 18.31 trigger. Stop 16.76, risk 8.5%. Blocked by the gate.",
+      "chart_read": "Wednesday -1.08% on 1.09 million shares against 859,000 (1.3x). Under its 50 day (19.01).",
+      "earnings": "2027-03-17 (dashboard)",
+      "option": "",
+      "sources": [
+        {
+          "title": "Money Trail dashboard: site/data/actions.json (prices to the Dec 30, 2026 close)",
+          "url": "https://github.com/sandiejotrina/stock-scanner"
+        },
+        {
+          "title": "TradingView via the Finviz connector: Dec 30 closes, volume and premarket quotes, Dec 31, 2026 (about 9am ET)",
+          "url": "https://www.tradingview.com/symbols/AMEX-SPY/"
+        }
+      ]
+    },
+    {
+      "ticker": "CHYM",
+      "setup": "Pullback to support",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Closed 32.97, 0.1% under the 33.00 trigger. Stop 30.44, risk 7.8%. Blocked by the gate.",
+      "chart_read": "Wednesday +2.23% on 3.28 million shares against 7.63 million (0.4x). Over its 50 day (32.41). The dashboard range scan lists it as a break down, so the signals disagree.",
+      "earnings": "2027-02-24 (dashboard)",
+      "option": "",
+      "sources": [
+        {
+          "title": "Money Trail dashboard: site/data/actions.json (prices to the Dec 30, 2026 close)",
+          "url": "https://github.com/sandiejotrina/stock-scanner"
+        },
+        {
+          "title": "TradingView via the Finviz connector: Dec 30 closes, volume and premarket quotes, Dec 31, 2026 (about 9am ET)",
+          "url": "https://www.tradingview.com/symbols/AMEX-SPY/"
+        }
+      ]
+    }
+  ],
+  "summary": "Dashboard levels are from the Wednesday Dec 30 close (actions as_of 2026-12-30). Act today: small long term pieces at SO near 93.17 (stop 84.23) and APH near 77.21 (stop 70.24). DAL is Wait: oil is jumping and earnings are Jan 12. EVER, MANH, CXT and DBX triggered pullback entries on light volume and are Pass while the gate is red. APD and NDSN left Act today. Wednesday: S&P 500 -0.84% to 7,331.44, Nasdaq -0.83%, Dow -0.98% (Stock Titan). SPY fell on higher volume, so rally day 10 was a distribution day. The Fed minutes said more hikes would likely be appropriate and almost all officials saw inflation risks tilted up (Federal Reserve). Late Wednesday the White House set a 15% tariff on refined copper from Jan 1, rising to 30% in 2028; US copper futures jumped about 11% overnight (CNBC). Brent rose about 5% to near 89 on reports Trump is weighing new strikes on Iran (Al Jazeera; Stock Titan). Jobless claims were 188,000, a bit under the 190,000 forecast (The Company Chronicle). The 10 year is 5.13%. BWIN, flagged by the dashboard as a possible buyout, has an agreed $32.50 cash deal from September; it was added to the buyout list.",
+  "regime": {
+    "stance": "risk off",
+    "why": "The gate is red and rally day 10 turned into a distribution day. The Fed minutes leaned toward more hikes, traders price about an 85% chance of a January hike (Stock Titan), and the 10 year rose to 5.13%. Oil and copper both jumped overnight, which adds to inflation worries. VIX is still calm at 16.82 (dashboard).",
+    "levels": [
+      {
+        "name": "S&P 500 ETF (SPY) $",
+        "value": 729.61,
+        "change_1w": "-0.90% Wednesday on higher volume, a distribution day; premarket 727.61 (Massive; TradingView)",
+        "as_of": "2026-12-30 close"
+      },
+      {
+        "name": "Nasdaq 100 ETF (QQQ) $",
+        "value": 669.63,
+        "change_1w": "-0.75% Wednesday on higher volume; under its 200 day at 687.83; premarket 667.07 (Massive; TradingView; dashboard)",
+        "as_of": "2026-12-30 close"
+      },
+      {
+        "name": "10 year Treasury yield %",
+        "value": 5.134,
+        "change_1w": "Up from 5.056% at Wednesday's close (Stock Titan)",
+        "as_of": "2026-12-31, about 7am ET"
+      },
+      {
+        "name": "Brent crude (March) $",
+        "value": 89.29,
+        "change_1w": "+5.9% from an 84.32 settle Wednesday on Iran strike reports and mine hits (Stock Titan)",
+        "as_of": "2026-12-31, about 7am ET"
+      },
+      {
+        "name": "US copper futures $/lb",
+        "value": 6.097,
+        "change_1w": "+11.3% overnight on the refined copper tariff, then about +8% (CNBC)",
+        "as_of": "2026-12-31, about 7:45am ET"
+      },
+      {
+        "name": "VIX",
+        "value": 16.82,
+        "change_1w": "Dashboard reading at the Dec 30 refresh",
+        "as_of": "2026-12-30 close"
+      }
+    ]
+  },
+  "signals": [
+    {
+      "title": "Fed minutes point to more hikes; rally day 10 was a distribution day",
+      "is_new": false,
+      "since_yesterday": "Wednesday's brief said the minutes would decide the January hike odds and the 10 year. They leaned hawkish, stocks fell on higher volume, and the 10 year is up to 5.13%.",
+      "category": "Macro",
+      "what_happened": "The minutes of the Dec 8 and 9 meeting said further increases in the rate range would likely be appropriate under officials' baseline outlooks. Almost all saw inflation risks as elevated and tilted up, and many worried that high inflation may be becoming entrenched. The vote to raise rates to 4% to 4.25% was 12 to 0 (Federal Reserve). The S&P 500 fell 0.84% and is on track for a fourth straight losing month unless it closes over 7,344.73 today (Stock Titan). CME FedWatch shows about 85% odds of a hike at the Jan 26 and 27 meeting (Stock Titan). Jobless claims this morning were 188,000 against 190,000 expected, so the job market gives the Fed no reason to wait (The Company Chronicle). Note: at least 17 states' claims systems were hit by cyberattacks and 5 states' numbers were estimates (same source).",
+      "so_what": "A Fed that still plans to hike keeps long rates high. That caps rate sensitive stocks such as utilities and keeps pressure on the market's leaders. It also makes this rally attempt weaker: SPY is back under its 50 and 200 day. What would make this wrong: a follow through day next week, and the 10 year falling back under 5%.",
+      "for_you": "The gate stays red. SO is rate sensitive, so keep its piece small and do not add until it nears 88.66. No new swings or puts.",
+      "beneficiaries": [],
+      "hurt": [
+        "SO"
+      ],
+      "timeframe": "weeks",
+      "confidence": "high",
+      "sources": [
+        {
+          "title": "Federal Reserve: Minutes of the FOMC meeting, December 8 and 9, 2026",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+        },
+        {
+          "title": "Stock Titan: Stock market today, December 30, 2026",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026"
+        },
+        {
+          "title": "Stock Titan: Stock market today, December 31, 2026 (7:18am ET)",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+        },
+        {
+          "title": "The Company Chronicle: Jobless claims 188,000, continuing 1,637,000 (Dec 31, 2026)",
+          "url": "https://thecompanychronicle.com/story/jobless-claims-188000-continuing-1637000-december-31-2026"
+        },
+        {
+          "title": "Massive: SPY and QQQ daily bars, Dec 29 and 30, 2026",
+          "url": "https://massive.com/"
+        }
+      ]
+    },
+    {
+      "title": "New 15% tariff on refined copper from Jan 1; copper miners jump",
+      "is_new": true,
+      "since_yesterday": "New. Refined copper was left out of the 2025 copper tariffs; now it is in.",
+      "category": "Policy",
+      "what_happened": "Late Wednesday the White House set a 15% tariff on imports of refined copper such as cathodes and wire rod, starting Jan 1, 2027 and rising to 30% on Jan 1, 2028. Commerce will propose more copper products in the coming weeks (CNBC). Ores and concentrates stay out (Stock Titan). US copper futures rose 11.3% overnight to $6.097 a pound (CNBC). Before the open FCX was up about 10.5% to 55.29 from a 50.03 close, SCCO about 5.6% and TECK about 5.0% (TradingView); Stock Titan had HBM up 12.3%.",
+      "so_what": "A tariff on imported metal raises the US price, which helps the miners that produce copper inside the US, FCX most of all. It raises costs for wire, cable and connector makers that buy refined copper. In July 2025 the US copper price fell about 20% in minutes when refined metal was left out (ING), so the price can swing hard on the fine print. What would make this wrong: exemptions or a delay in the coming weeks.",
+      "for_you": "No action. FCX is on the critical materials theme, not on a card. It closed Wednesday under its 50 day (55.72) and 200 day (63.35), so one gap up is not a base. Watch whether it holds the gap for a week. The theme map was updated.",
+      "beneficiaries": [
+        "FCX",
+        "SCCO",
+        "HBM"
+      ],
+      "hurt": [],
+      "timeframe": "months",
+      "confidence": "high",
+      "sources": [
+        {
+          "title": "CNBC: Copper prices jump after Trump sets tariff on refined copper imports (Dec 31, 2026)",
+          "url": "https://cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
+        },
+        {
+          "title": "Investing.com (Reuters): Copper miners rise as Trump announces tariffs on refined copper imports",
+          "url": "https://www.investing.com/news/stock-market-news/copper-miners-rise-as-trump-announces-tariffs-on-refined-copper-imports-5108582"
+        },
+        {
+          "title": "Stock Titan: Stock market today, December 31, 2026 (7:18am ET)",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+        },
+        {
+          "title": "TradingView via the Finviz connector: Dec 30 closes, volume and premarket quotes, Dec 31, 2026 (about 9am ET)",
+          "url": "https://www.tradingview.com/symbols/AMEX-SPY/"
+        },
+        {
+          "title": "ING Think: Comex copper plunges as Trump's tariff excludes refined metal (July 2025)",
+          "url": "https://think.ing.com/articles/comex-copper-plunges-as-trumps-tariff-exclude-refined-metal/"
+        }
+      ]
+    },
+    {
+      "title": "Oil jumps on Iran strike reports and more ship mine hits",
+      "is_new": true,
+      "since_yesterday": "Tuesday oil fell despite tanker attacks. This morning it is up about 5%.",
+      "category": "Geopolitics",
+      "what_happened": "The New York Times and Axios report Trump is seriously weighing new strikes on Iran and met officials Wednesday; there is no final decision (Al Jazeera). Iran's army says 7 ships hit naval mines overnight; the shipping center JMIC says projectiles, mines not confirmed, and counts 22 vessels struck in December (Stock Titan). Brent for March was 89.29, up 5.9% from an 84.32 settle; WTI 80.86 (Stock Titan). Before the open XOM was up about 1.5% and EOG about 4.5%, while DAL was down 2.1% (TradingView).",
+      "so_what": "Higher oil feeds inflation, which the Fed already worries about. It helps oil producers and hurts airlines, whose biggest cost is fuel. What would make this wrong: no strike over the long weekend and fewer ship hits.",
+      "for_you": "DAL moves from a buy point to Wait until oil calms and its Jan 12 report is out. EOG had a pullback card on Tuesday that was Pass; it is still blocked by the gate.",
+      "beneficiaries": [
+        "XOM",
+        "EOG"
+      ],
+      "hurt": [
+        "DAL"
+      ],
+      "timeframe": "days",
+      "confidence": "medium",
+      "sources": [
+        {
+          "title": "Al Jazeera: Oil prices spike after reports Trump considering new strikes on Iran (Dec 31, 2026)",
+          "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran"
+        },
+        {
+          "title": "Stock Titan: Stock market today, December 31, 2026 (7:18am ET)",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+        },
+        {
+          "title": "TradingView via the Finviz connector: Dec 30 closes, volume and premarket quotes, Dec 31, 2026 (about 9am ET)",
+          "url": "https://www.tradingview.com/symbols/AMEX-SPY/"
+        }
+      ]
+    }
+  ],
+  "smart_money": [
+    {
+      "who": "Insiders, Congress and great investors",
+      "what": "SO still shows one member of Congress buying, and DAL one insider buy (last Dec 16) (dashboard). ARK bought Rocket Lab (RKLB) and sold Intuitive Machines (LUNR) in two space funds on Dec 30 (ARK trade email).",
+      "when": "Dec 30 refresh and ARK trades",
+      "why_it_matters": "No new edge for a card today. Both RKLB and LUNR sit on the space theme; ARK is moving from one to the other.",
+      "source": {
+        "title": "Money Trail dashboard: site/data/actions.json (prices to the Dec 30, 2026 close)",
+        "url": "https://github.com/sandiejotrina/stock-scanner"
+      }
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-31",
+      "event": "Last session of 2026. Stocks trade normal hours. SIFMA recommends a 2pm ET bond market close (Finance Calendar). Jobless claims came in at 188,000 (The Company Chronicle).",
+      "why_it_matters": "Thin trading after 2pm. A follow through day on the last day of the year deserves less trust."
+    },
+    {
+      "date": "2027-01-01",
+      "event": "Markets closed. The 15% refined copper tariff starts (CNBC). The chip export bill becomes law around now (Stock Titan). China said on Dec 22 it will take countermeasures and named no step (Global Times).",
+      "why_it_matters": "Watch for China's reply and copper fine print over the long weekend."
+    },
+    {
+      "date": "2027-01-04",
+      "event": "First session of 2027. IonQ joins the S&P MidCap 400 (from Tuesday's brief).",
+      "why_it_matters": "Rally day 13 if the low holds. A follow through day needs a 1.2% gain on higher volume."
+    },
+    {
+      "date": "2027-01-08",
+      "event": "December jobs report (forecast 67,000, unemployment 4.1%) (The Company Chronicle).",
+      "why_it_matters": "A strong report adds to January hike odds."
+    },
+    {
+      "date": "2027-01-12",
+      "event": "DAL earnings (dashboard).",
+      "why_it_matters": "DAL stays on Wait until after the report."
+    },
+    {
+      "date": "2027-01-26",
+      "event": "FOMC meeting Jan 26 and 27; about 85% odds of a hike (Stock Titan).",
+      "why_it_matters": "Sets the path for long rates and the gate."
+    }
+  ],
+  "inbox": {
+    "scanned": 18,
+    "kept": 3,
+    "items": [
+      {
+        "priority": "watch",
+        "source": "IBD Market Prep and Tech Report (Dec 30)",
+        "tickers": [
+          "OKTA",
+          "CRWD"
+        ],
+        "impact": "bullish",
+        "what": "IBD said security stocks rose after cyberattacks on banks and added OKTA to its watch lists. OKTA closed 254.05, +4.76%, on 5.83 million shares against 3.76 million; CRWD +3.41% (Stock Titan; TradingView).",
+        "action": "Do: nothing today. Neither is on a card and the gate is red. OKTA is on the cyber theme; watch for a proper base."
+      },
+      {
+        "priority": "watch",
+        "source": "ARK daily trades (Dec 30)",
+        "tickers": [
+          "RKLB",
+          "LUNR"
+        ],
+        "impact": "neutral",
+        "what": "ARKQ and ARKX bought 58,572 and 23,108 Rocket Lab shares and sold 370,317 and 146,101 Intuitive Machines shares.",
+        "action": "Do: nothing. Both are space theme names, not cards. Note the shift."
+      },
+      {
+        "priority": "watch",
+        "source": "Simply Wall St (Dec 30)",
+        "tickers": [
+          "META"
+        ],
+        "impact": "neutral",
+        "what": "A community narrative puts META's fair value at $651 against a $705 price, about 11% over value. It is one contributor's estimate, not the company's.",
+        "action": "Do: nothing. META is on the AI compute theme, not a card. Earnings Jan 27."
+      }
+    ],
+    "skipped": "Skipped promotions, teaser pitches and sales offers, general year end lists with nothing for the cards, and mail that is not about markets."
+  },
+  "cycle": {
+    "quadrant": "Inflation high, growth steady",
+    "quadrant_why": "The Fed minutes say almost all officials see inflation risks tilted up (Federal Reserve). Growth is slowing but positive: the Chicago PMI fell 3.5 points to 53.9 in December (Stock Titan). Jobless claims stay low at 188,000 (The Company Chronicle).",
+    "short_term_debt_cycle": "Late and tightening. Fed funds 4.00% to 4.25%; the minutes point to more hikes; about 85% odds of a January hike (Federal Reserve; Stock Titan).",
+    "long_term_debt_cycle": "Late. The 10 year is 5.13% after weak note sales this week (Stock Titan).",
+    "big_cycle": "External order is the active force today: new tariffs on refined copper, a chip export law taking effect, and talk of new strikes on Iran with ships hitting mines (CNBC; Stock Titan; Al Jazeera).",
+    "tailwinds": [
+      "The 686.33 correction low holds, so the rally attempt is alive (dashboard)",
+      "31 new highs against 14 new lows (dashboard)",
+      "VIX 16.82 (dashboard)",
+      "Jobless claims low at 188,000 (The Company Chronicle)"
+    ],
+    "headwinds": [
+      "Distribution day on rally day 10; four for SPY (dashboard)",
+      "SPY under its 50 and 200 day (dashboard)",
+      "Fed minutes point to more hikes; 10 year 5.13% (Federal Reserve; Stock Titan)",
+      "Brent up about 5% on Iran (Stock Titan)"
+    ],
+    "history": [
+      {
+        "when": "July 2025",
+        "what": "The US set a 50% tariff on copper products but left out refined copper. US copper had been priced near 28% over London on bets that refined metal would be taxed. When the fine print came out, Comex copper fell about 19% in minutes, its biggest intraday fall on record.",
+        "lesson": "Tariff news moves metal prices fast, and the details decide the winners. Prices that run on a headline can give it all back when the rules are published.",
+        "source": {
+          "title": "ING Think: Comex copper plunges as Trump's tariff excludes refined metal (July 2025)",
+          "url": "https://think.ing.com/articles/comex-copper-plunges-as-trumps-tariff-exclude-refined-metal/"
+        }
+      }
+    ],
+    "differences": "In 2025 the market bet on a tax that did not come. This time refined copper is named, the rate and start date are set, and it rises to 30% in 2028. Still, Commerce plans to add more products in the coming weeks, so the details are not final.",
+    "for_you": "Swings: cash. Puts: none. Long term: small first pieces at SO near 93.17 and APH near 77.21. DAL waits for oil and its Jan 12 report.",
+    "principle": {
+      "text": "Don't confuse the headline with the rule.",
+      "applied": "Copper miners gapped up on one statement. Wait for the details and for the stock to hold the gap before treating it as a new trend."
+    }
+  },
+  "actions": {
+    "swing": "Gate red: no new swings. Wednesday's triggers, all Pass: EVER (stop 25.12, risk 8.2%), MANH (stop 222.09, risk 6.3%), CXT (stop 49.65, risk 8.2%) and DBX (stop 34.25, risk 4.6%). KN also triggered. Get ready, all within 0.3% of the trigger: CME 324.54 (2,947,000+ shares), MSI 574.12 (1,664,000+), APPN 58.76 (1,423,000+), BOBS 18.31, CHYM 33.00, plus OSW 30.09, FLYW 21.99, PRVA 26.10, the CRTO bull flag at 26.70 and DGX 274.88. Breakouts holding, none confirmed: DXCM 0.1% over 81.95 (0.36x volume), CME 0.2% over 323.58 (0.61x), ABT 2.4% over 108.88 (1.25x). Bottom retests nearest the neckline, none too wide: NFLX (0.7% under 62.71, risk 7.0%), ASML (0.8% under 1379.17, risk 8.9%), PCAR (0.9% under 106.95, risk 6.4%), STM (1.4% under 44.88, risk 11.1%), IBKR (1.6% under 81.49, risk 6.4%). Each needs a close over the neckline on 1.5x volume and a better gate. BWIN is a pending $32.50 cash buyout, not a setup.",
+    "options": "No new puts while the gate is red. No PMCC candidates.",
+    "long_term": "Small first pieces at SO near 93.17 (stop 84.23, 9.6% away) and APH near 77.21 (stop 70.24, 9.0% away). DAL: Wait for its Jan 12 report and calmer oil (stop 73.62, 11.5% away). APD and NDSN are off Act today."
+  },
+  "sources": [
+    {
+      "title": "Money Trail dashboard: site/data/actions.json (prices to the Dec 30, 2026 close)",
+      "url": "https://github.com/sandiejotrina/stock-scanner"
+    },
+    {
+      "title": "TradingView via the Finviz connector: Dec 30 closes, volume and premarket quotes, Dec 31, 2026 (about 9am ET)",
+      "url": "https://www.tradingview.com/symbols/AMEX-SPY/"
+    },
+    {
+      "title": "Massive: SPY and QQQ daily bars, Dec 29 and 30, 2026",
+      "url": "https://massive.com/"
+    },
+    {
+      "title": "Stock Titan: Stock market today, December 30, 2026",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026"
+    },
+    {
+      "title": "Stock Titan: Stock market today, December 31, 2026 (7:18am ET)",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+    },
+    {
+      "title": "Federal Reserve: Minutes of the FOMC meeting, December 8 and 9, 2026",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+    },
+    {
+      "title": "The Company Chronicle: Jobless claims 188,000, continuing 1,637,000 (Dec 31, 2026)",
+      "url": "https://thecompanychronicle.com/story/jobless-claims-188000-continuing-1637000-december-31-2026"
+    },
+    {
+      "title": "CNBC: Copper prices jump after Trump sets tariff on refined copper imports (Dec 31, 2026)",
+      "url": "https://cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
+    },
+    {
+      "title": "Investing.com (Reuters): Copper miners rise as Trump announces tariffs on refined copper imports",
+      "url": "https://www.investing.com/news/stock-market-news/copper-miners-rise-as-trump-announces-tariffs-on-refined-copper-imports-5108582"
+    },
+    {
+      "title": "Al Jazeera: Oil prices spike after reports Trump considering new strikes on Iran (Dec 31, 2026)",
+      "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran"
+    },
+    {
+      "title": "Global Times: MOFCOM says China will resolutely take countermeasures (Dec 22, 2026)",
+      "url": "https://www.globaltimes.cn/page/202612/1376690.shtml"
+    },
+    {
+      "title": "Finance Calendar: SIFMA New Year's Eve early close, Thursday Dec 31, 2026",
+      "url": "https://www.financecalendar.com/event/bond-market-new-year-s-eve-2026-early-close/"
+    },
+    {
+      "title": "ING Think: Comex copper plunges as Trump's tariff excludes refined metal (July 2025)",
+      "url": "https://think.ing.com/articles/comex-copper-plunges-as-trumps-tariff-exclude-refined-metal/"
+    },
+    {
+      "title": "Finviz (Business Wire): The Baldwin Group to go private through majority investment by Sequence Holdings and Dell Family Office (Sep 14, 2026)",
+      "url": "https://finviz.com/news/391608/the-baldwin-group-to-go-private-through-majority-investment-by-sequence-holdings-and-dell-family-office"
+    }
+  ],
+  "alerts_fired": []
+}
