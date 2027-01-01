@@ -1,0 +1,40 @@
+{
+ "date": "2027-01-01",
+ "slug": "january-effect",
+ "topic": "Market timing",
+ "level": "Beginner",
+ "title": "The January effect: what the evidence says",
+ "summary": "Two old ideas come back every New Year. The January effect says small stocks do well in January. The January barometer says January sets the tone for the year. The first has decent evidence in small caps. The second adds little to what the long upward drift already tells you. Neither replaces the gate.",
+ "body": [
+  "The January effect is the idea that stocks, mainly small ones, rise more in January than in other months. A common story is that investors sell losers in December to cut their taxes, then buy back in January.",
+  "The long record supports a small cap version. A 2006 study in the Financial Analysts Journal looked at returns back to 1802. It found a steady January premium in small company stocks and little sign of one in large companies. It did not go away after the 1986 tax law changed, so taxes are not the whole story.",
+  "That does not make January a buy signal. The premium shows up as an average over many years and many stocks. In any one year it can be swamped by the Fed, oil or earnings. It is also a small cap effect, and most names on our cards are mid or large caps.",
+  "The January barometer is a different idea: as goes January, so goes the year. It sounds strong because the market rises in most years anyway. Wealthfront checked US stocks from 1927 to 2023. Simply betting on a rise from February to December every year was right about 75% of the time. Following the January barometer was right just under 62% of the time.",
+  "So a red January is not a reason to sell, and a green January is not a reason to buy. The year's path is set by earnings, rates and the economy, not the calendar.",
+  "Seasonal facts are best used as context. They can explain why a week feels strong or weak. They should never override the close, the volume and the stop."
+ ],
+ "look_for": [
+  "Whether small caps (the Russell 2000 or IWM) beat large caps (SPY) in the first weeks of January. That is the effect in action.",
+  "Whether any strength comes with higher volume. A seasonal bounce on light volume is not a follow through day.",
+  "Tax loss selling in December: stocks that fell hard into year end can bounce in early January, then roll over again.",
+  "The gate. It already counts distribution days, the 50 and 200 day lines and breadth. Seasonality does not change those counts."
+ ],
+ "mistakes": [
+  "Buying a small cap in early January only because the calendar says so.",
+  "Treating the January barometer as a forecast and selling after a weak January.",
+  "Reading a headline win rate without asking how often the market rose anyway.",
+  "Loosening a stop or skipping the volume rule because of a good seasonal record.",
+  "Mixing up averages over 100 years with what will happen this month."
+ ],
+ "how_we_use_it": "We do not trade the calendar. The gate, the trade cards and the 1.5x volume rule decide every entry. Today the gate is red and 2026 ended on a string of distribution days, so a January bounce would be rally day evidence only if it comes with a follow through day: a gain of about 1.2% or more on higher volume. If small caps lead in the first weeks of January, note it as context in the brief, not as a signal.",
+ "sources": [
+  {
+   "title": "Haug and Hirschey, The January Effect, Financial Analysts Journal, 2006 (CFA Institute)",
+   "url": "https://rpc.cfainstitute.org/research/financial-analysts-journal/2006/the-january-effect"
+  },
+  {
+   "title": "Wealthfront: Is the January barometer a good predictor? (Jan 30, 2024)",
+   "url": "https://www.wealthfront.com/blog/january-barometer"
+  }
+ ]
+}

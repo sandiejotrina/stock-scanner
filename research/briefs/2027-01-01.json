@@ -1,0 +1,440 @@
+{
+  "date": "2027-01-01",
+  "headline": "Markets are closed today. Act today, for Monday's open: nothing to buy. MA and BLK reached long term buy points but both closed weak; wait for a strong close. TGTX triggered and is Pass for the red gate. Rally day 11 was another distribution day. 2026 ended with the S&P 500 up 6.1% and the Nasdaq up 5.4%.",
+  "gate": {
+    "color": "red",
+    "text": "Correction. No new swings and no new puts. Long term buys only in small pieces at buy points. Tighten stops on open swings to the 21 day minus 1 ATR.",
+    "agree": "Yes, red. Thursday Dec 31 was SPY rally day 11 and it was a distribution day, not a follow through day. SPY fell 0.85% to 723.41 on 65.5 million shares against 50.4 million Wednesday (Massive). It closed near the low of a 718.71 to 729.18 range and under its 21 day (725.77), 50 day (733.79) and 200 day (734.29) (dashboard). SPY now has five distribution days: Nov 25, Dec 4, Dec 28, Dec 30 and Dec 31 (dashboard). IBD also counted a third straight distribution day on the S&P 500. QQQ fell 1.06% to 662.52 on 34.3 million shares against 30.1 million, another distribution day, and closed under its 21 day (663.96) and 50 day (668.10) (Massive; dashboard). Breadth got worse: 42.2% of stocks over their 50 day, down from 47.1%, and 6 new highs against 12 new lows (dashboard). The 686.33 correction low still holds, so the rally attempt is alive. Monday is rally day 12. A follow through day needs a gain of about 1.2% or more on more than 65.5 million SPY shares."
+  },
+  "trade_cards": [
+    {
+      "ticker": "MA",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "New on Act today and the top score (64). Closed 663.60, 1.5% over the 653.87 buy point (the 50 day), inside the 546.10 to 671.85 zone; Buy zone now; 5 of 5 quality checks; relative strength 76 (dashboard). The last candle failed the checklist: it closed at the low of the day on higher volume. Do not buy at Monday's open. If it dips to about 653.87 and a day closes in the upper half of its range, take one small first piece. The stop is 518.79, 20.7% under the buy point. That is wide, so the piece must be small. Long term cards use their own stop, so this is not a pass on its own.",
+      "chart_read": "Thursday -1.91% to 663.60 on 3.81 million shares against a 3.02 million 50 day average (1.26x). Range 663.00 to 676.11, so it closed at the low. Third down day in a row from 683.18. Still over its 50 day (653.87). Sellers had the last word into year end.",
+      "earnings": "2027-01-28 (dashboard), 27 days out. The company has not announced the date; one tracker lists Jan 27 and last year it reported Jan 29. A first piece has room before the report; no adds into it.",
+      "option": "No new puts while the gate is red. The 650 put would also cross earnings.",
+      "sources": [
+        {
+          "title": "Money Trail dashboard: site/data/actions.json (prices to the Dec 31, 2026 close)",
+          "url": "https://github.com/sandiejotrina/stock-scanner"
+        },
+        {
+          "title": "Massive: daily bars for SPY, QQQ and the card names, Dec 28 to 31, 2026",
+          "url": "https://massive.com/"
+        }
+      ]
+    },
+    {
+      "ticker": "BLK",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "New on Act today. Closed 1104.59, 1.4% over the 1089.56 buy point (the last swing low), inside the 1039.23 to 1177.58 zone; Buy zone now; 5 of 5 quality checks (dashboard). Three problems. It is under its 50 day (1147.17), which now acts as a ceiling. Relative strength is weak (9.3 over 3 months). Earnings are about two weeks out. Stop 987.27 is 9.4% under the buy point. Wait for the report and a close back over the 50 day.",
+      "chart_read": "Thursday -1.55% to 1104.59 on 478,000 shares against 692,000 (0.69x). Range 1099.50 to 1118.08, a close near the low. Four quiet down days from 1141.53. Light volume, so not heavy selling, but no buyers either.",
+      "earnings": "2027-01-14 (dashboard). Not confirmed by the company; other calendars show Jan 13 or Jan 21. Treat it as about two weeks out.",
+      "option": "No new puts while the gate is red.",
+      "sources": [
+        {
+          "title": "Money Trail dashboard: site/data/actions.json (prices to the Dec 31, 2026 close)",
+          "url": "https://github.com/sandiejotrina/stock-scanner"
+        },
+        {
+          "title": "Massive: daily bars for SPY, QQQ and the card names, Dec 28 to 31, 2026",
+          "url": "https://massive.com/"
+        },
+        {
+          "title": "MarketScreener: BlackRock calendar (projected Q4 2026 date)",
+          "url": "https://in.marketscreener.com/quote/stock/BLACKROCK-INC-176512022/calendar/"
+        }
+      ]
+    },
+    {
+      "ticker": "TGTX",
+      "setup": "Pullback to support",
+      "tier": "act",
+      "decision": "Pass",
+      "why": "Triggered: closed 65.01 over the 64.80 trigger. The gate is red, so no new swings. Stop 60.53, risk 6.6%, under the 12% cap. Relative strength is good (26.2). Fundamentals: 0 of 1 known.",
+      "chart_read": "Thursday +1.85% on 1.55 million shares against 2.37 million (0.65x). It closed near the high of a 63.18 to 65.20 range and over its 50 day (63.76). A clean candle on light volume. It would be a swing to consider only after a follow through day.",
+      "earnings": "2027-03-01 (dashboard)",
+      "option": "No new puts while the gate is red.",
+      "sources": [
+        {
+          "title": "Money Trail dashboard: site/data/actions.json (prices to the Dec 31, 2026 close)",
+          "url": "https://github.com/sandiejotrina/stock-scanner"
+        },
+        {
+          "title": "Massive: daily bars for SPY, QQQ and the card names, Dec 28 to 31, 2026",
+          "url": "https://massive.com/"
+        }
+      ]
+    },
+    {
+      "ticker": "WRB",
+      "setup": "Pullback to support",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Closed 74.60, 0.1% under the 74.66 trigger. Stop 70.90, risk 5.0%. Earnings 2027-01-25, inside a 1 to 3 week hold. Blocked by the gate.",
+      "chart_read": "From the dashboard only; no chart check on a holiday.",
+      "earnings": "2027-01-25 (dashboard)",
+      "option": "",
+      "sources": [
+        {
+          "title": "Money Trail dashboard: site/data/actions.json (prices to the Dec 31, 2026 close)",
+          "url": "https://github.com/sandiejotrina/stock-scanner"
+        }
+      ]
+    },
+    {
+      "ticker": "LIVN",
+      "setup": "Pullback to support",
+      "tier": "ready",
+      "decision": "Wait",
+      "why": "Closed 94.90, 0.2% under the 95.11 trigger. Stop 91.06, risk 4.3%. Blocked by the gate.",
+      "chart_read": "From the dashboard only; no chart check on a holiday.",
+      "earnings": "2027-02-24 (dashboard)",
+      "option": "",
+      "sources": [
+        {
+          "title": "Money Trail dashboard: site/data/actions.json (prices to the Dec 31, 2026 close)",
+          "url": "https://github.com/sandiejotrina/stock-scanner"
+        }
+      ]
+    }
+  ],
+  "summary": "Markets are closed for New Year's Day; the next session is Monday Jan 4 (NYSE). Dashboard levels are from the Thursday Dec 31 close (actions as_of 2026-12-31). Nothing can be done today. Act today, for Monday: nothing to buy at the open. MA (buy point 653.87, stop 518.79) and BLK (buy point 1089.56, stop 987.27) are new long term buy points, but both closed at the low of the day; MA is Wait for a strong close near 653.87, BLK is Wait for its mid January report. TGTX triggered a pullback entry and is Pass for the red gate. SO, APH and DAL left Act today: each closed back under its support point (SO 93.22, APH 77.15, DAL 83.24), so wait for a close back over. Of Thursday's Pass swings, EVER, CXT and DBX closed back under their triggers; no stop was hit. Thursday: S&P 500 -0.90% to 7,265.61, Nasdaq -0.96% to 24,493.17, Dow -0.88% (Stock Titan). For 2026 the S&P 500 rose 6.14% and the Nasdaq 5.38%, price only (Stock Titan; checked against the 2025 closes). The S&P 500 fell for a fourth month in a row. Brent settled at 90.33, up 7.1%, and the 10 year ended at 5.21%, its highest year end since 1999 (Stock Titan). On New Year's Eve Trump said new strikes on Iran are not imminent and no decision is made (The Week). The chip export law takes effect today without his signature; China has named no step (CBS). Four more agreed buyouts were added to the buyout list: OPCH, PTC, BRZE and LIND.",
+  "regime": {
+    "stance": "risk off",
+    "why": "The gate is red and rally day 11 was a fifth SPY distribution day. QQQ slipped under its 21 and 50 day. Breadth fell to 42.2% of stocks over their 50 day. Oil and the 10 year both jumped on the last day of the year. VIX is still normal at 17.69 (dashboard).",
+    "levels": [
+      {
+        "name": "S&P 500 ETF (SPY) $",
+        "value": 723.41,
+        "change_1w": "-0.85% Thursday on higher volume, a distribution day (Massive)",
+        "as_of": "2026-12-31 close"
+      },
+      {
+        "name": "Nasdaq 100 ETF (QQQ) $",
+        "value": 662.52,
+        "change_1w": "-1.06% Thursday on higher volume; under its 21 and 50 day (Massive; dashboard)",
+        "as_of": "2026-12-31 close"
+      },
+      {
+        "name": "10 year Treasury yield %",
+        "value": 5.21,
+        "change_1w": "Up from 5.06%; highest year end since 1999 (Stock Titan)",
+        "as_of": "2026-12-31 close"
+      },
+      {
+        "name": "Brent crude (March) $",
+        "value": 90.33,
+        "change_1w": "+7.13% Thursday; up 48% in 2026 (Stock Titan)",
+        "as_of": "2026-12-31 settle"
+      },
+      {
+        "name": "Comex copper (March) $/lb",
+        "value": 6.031,
+        "change_1w": "+10.06% Thursday on the refined copper tariff (Stock Titan)",
+        "as_of": "2026-12-31 settle"
+      },
+      {
+        "name": "VIX",
+        "value": 17.69,
+        "change_1w": "Up 12.8% in a week; normal zone (dashboard)",
+        "as_of": "2026-12-31 close"
+      }
+    ]
+  },
+  "signals": [
+    {
+      "title": "2026 ends with the S&P 500 up 6.1%; rally day 11 is another distribution day",
+      "is_new": true,
+      "since_yesterday": "New: the year's final numbers and Thursday's close.",
+      "category": "Macro",
+      "what_happened": "On Thursday Dec 31 the S&P 500 fell 0.90% to 7,265.61, the Nasdaq 0.96% to 24,493.17 and the Dow 0.88% to 49,520.78 (Stock Titan). For 2026 the S&P 500 rose 6.14%, the Nasdaq 5.38% and the Dow 3.03%, price only (Stock Titan). That matches the 2025 closes of 6,845.50 and 23,241.99 (Gotrade citing AP; FXLeaders). The S&P 500 fell 1.08% in December, its fourth monthly loss in a row, the longest run since 2011 (Stock Titan). Energy was the only sector up; industrials, tech and real estate fell most. Chips fell: MU -2.61%, NVDA -1.33%, AVGO -1.74% (Stock Titan). SPY fell on higher volume for the third time in four days (Massive).",
+      "so_what": "A single digit year, with the last three months down, and a rally attempt that keeps taking hits. Five distribution days on SPY is heavy for a rally that is only 11 days old. The correction low at 686.33 is the line: a close under it ends this attempt and the count starts again. What would make this wrong: a follow through day next week, of about 1.2% or more on higher volume.",
+      "for_you": "The gate stays red. No new swings or puts. Long term buys only in small pieces, and only on a strong close at a buy point. MA and BLK are the two to watch.",
+      "beneficiaries": [],
+      "hurt": [],
+      "timeframe": "weeks",
+      "confidence": "high",
+      "sources": [
+        {
+          "title": "Stock Titan: Stock market today, December 31, 2026 (closing update, 8:23pm ET)",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+        },
+        {
+          "title": "Massive: daily bars for SPY, QQQ and the card names, Dec 28 to 31, 2026",
+          "url": "https://massive.com/"
+        },
+        {
+          "title": "Gotrade (citing AP): S&P 500 up 8% in 2026; 2025 close 6,845.50",
+          "url": "https://www.heygotrade.com/en/news/sp-500-2026-return-vs-average/"
+        },
+        {
+          "title": "FXLeaders: Dec 31, 2025 closes (S&P 500 6,845.77, Nasdaq 23,241.99), used to check the 2026 returns",
+          "url": "https://www.fxleaders.com/?p=428836"
+        },
+        {
+          "title": "Money Trail dashboard: site/data/actions.json (prices to the Dec 31, 2026 close)",
+          "url": "https://github.com/sandiejotrina/stock-scanner"
+        }
+      ]
+    },
+    {
+      "title": "Oil jumps 7% and the 10 year hits 5.21% to close the year; Trump says no Iran strike is imminent",
+      "is_new": false,
+      "since_yesterday": "Thursday's brief had Brent up about 5% premarket. It settled up 7.1%, and on New Year's Eve Trump said strikes are not imminent.",
+      "category": "Geopolitics",
+      "what_happened": "Brent for March settled at 90.33, up 7.13%, and gained 48% in 2026; US crude settled at 80.87, up 5.91% (Stock Titan). The 10 year yield ended at 5.21%, up from 5.06%, its highest year end since 1999 (Stock Titan). Airlines and cruise lines fell: JBLU -13.13%, UAL -4.21%, CCL -4.00% (Stock Titan); DAL fell 3.27% to 81.71 (Massive). On New Year's Eve at Mar-a-Lago, Trump said new strikes on Iran are not imminent and no decision is made; he expects to decide in January (The Week; Seoul Economic Daily). Iran's foreign minister said Iran is ready and warned another attack would undermine talks on the Strait of Hormuz (The Week).",
+      "so_what": "Oil near 90 and a 5.2% 10 year both feed the Fed's worry about inflation, with the FOMC on Jan 26 and 27. Fuel heavy groups pay first. Oil producers rose far less than oil (XOM +1.19%), so the market does not trust the spike yet. What would make this wrong: no strike, calmer shipping, and Brent back in the low 80s.",
+      "for_you": "DAL closed under its support point (83.24) and reports Jan 12; keep it on Wait. Rate sensitive names such as SO stay small. No action today.",
+      "beneficiaries": [
+        "XOM"
+      ],
+      "hurt": [
+        "DAL",
+        "UAL",
+        "JBLU"
+      ],
+      "timeframe": "days",
+      "confidence": "medium",
+      "sources": [
+        {
+          "title": "Stock Titan: Stock market today, December 31, 2026 (closing update, 8:23pm ET)",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+        },
+        {
+          "title": "The Week: Trump says fresh strikes on Iran are not imminent but keeps military option open (Jan 1, 2027)",
+          "url": "https://www.theweek.in/news/middle-east/2027/01/01/trump-says-fresh-strikes-on-iran-are-not-imminent-but-keeps-military-option-open.html"
+        },
+        {
+          "title": "Seoul Economic Daily: Trump says no decision yet on renewed Iran strikes (Jan 1, 2027)",
+          "url": "https://en.sedaily.com/world/2027/01/01/trump-says-no-decision-yet-on-renewed-iran-strikes"
+        },
+        {
+          "title": "Massive: daily bars for SPY, QQQ and the card names, Dec 28 to 31, 2026",
+          "url": "https://massive.com/"
+        }
+      ]
+    },
+    {
+      "title": "Chip export law and refined copper tariff start today; China has named no step",
+      "is_new": false,
+      "since_yesterday": "Both start Jan 1 as expected. Copper settled up 10%, FCX closed up 12.5% on heavy volume, and China has still named no countermeasure.",
+      "category": "Policy",
+      "what_happened": "The Export Controls Modernization Act becomes law Jan 1 without the president's signature. It bars licenses for the most advanced AI chips to China and other countries of concern; less advanced chips such as Nvidia's H200 stay eligible. It raises penalties to $1.2 million per violation (CBS). China has made no formal move yet; Reuters reported on Dec 23 that Beijing was weighing new rare earth export limits (as cited by CBS). The 15% tariff on refined copper also starts today (Stock Titan). Comex copper settled up 10.06% at 6.031 a pound. FCX closed up 12.53% at 56.30 on 42.5 million shares (Stock Titan; Massive).",
+      "so_what": "The chip law was priced in over the last two weeks; the open question is China's reply, and rare earths are its strongest card. The copper tariff lifts the US price, which helps US miners and raises costs for wire and cable makers. What would make this wrong: tariff exemptions, or a China reply that hits the miners' or chipmakers' supply chains.",
+      "for_you": "No action. FCX is on the critical materials theme, not a card. It closed over its 50 day but is still under its 200 day (63.35 on the Dec 30 dashboard), so one big day is not a base.",
+      "beneficiaries": [
+        "FCX"
+      ],
+      "hurt": [
+        "NVDA"
+      ],
+      "timeframe": "months",
+      "confidence": "high",
+      "sources": [
+        {
+          "title": "CBS News: A new law will bar advanced AI chip sales to China starting Jan. 1 (updated Dec 31, 2026)",
+          "url": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/"
+        },
+        {
+          "title": "Stock Titan: Stock market today, December 31, 2026 (closing update, 8:23pm ET)",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+        },
+        {
+          "title": "Massive: daily bars for SPY, QQQ and the card names, Dec 28 to 31, 2026",
+          "url": "https://massive.com/"
+        }
+      ]
+    }
+  ],
+  "smart_money": [
+    {
+      "who": "ARK (daily trades)",
+      "what": "On Dec 31 ARK bought COIN, CRCL and BLSH in three funds and sold AMZN, SHOP, PLTR, NET, TXG and VCYT in small amounts. It kept adding RKLB and trimming LUNR in its space funds (ARK trade email).",
+      "when": "Dec 31 trades",
+      "why_it_matters": "A tilt toward crypto names into the new year. None of these is on a card today.",
+      "source": {
+        "title": "ARK Invest: daily trade information, Dec 31, 2026",
+        "url": "https://www.ark-funds.com/"
+      }
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2027-01-01",
+      "event": "Markets closed for New Year's Day (NYSE). The chip export law and the refined copper tariff start (CBS; Stock Titan). Trump expects to decide on Iran in January (The Week).",
+      "why_it_matters": "Nothing can be done today. Watch for China's reply and any Iran strike over the weekend; a strike would likely lift oil at Monday's open."
+    },
+    {
+      "date": "2027-01-04",
+      "event": "First session of 2027; SPY rally day 12. ISM manufacturing for December, 10am ET, forecast 55.0 against 55.4 (TradingView). Calendars disagree on the day: some list Monday Jan 4, TradingView lists Tuesday Jan 5.",
+      "why_it_matters": "A follow through day needs about a 1.2% SPY gain on more than 65.5 million shares."
+    },
+    {
+      "date": "2027-01-05",
+      "event": "JOLTS job openings for November, forecast 7.74 million (TradingView).",
+      "why_it_matters": "A tight job market adds to hike odds."
+    },
+    {
+      "date": "2027-01-07",
+      "event": "ISM services for December, forecast 55.0 against 55.8 (TradingView).",
+      "why_it_matters": "Watch the prices paid part for inflation."
+    },
+    {
+      "date": "2027-01-08",
+      "event": "December jobs report, 8:30am ET: forecast 67,000 jobs against minus 6,000 in November; unemployment 4.1% against 4.0% (TradingView; Stock Titan). Michigan sentiment, 10am ET.",
+      "why_it_matters": "A strong report adds to the odds of a January hike."
+    },
+    {
+      "date": "2027-01-12",
+      "event": "DAL earnings (dashboard).",
+      "why_it_matters": "DAL stays on Wait until after the report."
+    },
+    {
+      "date": "2027-01-14",
+      "event": "Earnings season starts with JPMorgan, results about 7am ET (company). BLK reports mid January (dashboard Jan 14; not confirmed).",
+      "why_it_matters": "Bank results set the tone for the season and for BLK's card."
+    },
+    {
+      "date": "2027-01-18",
+      "event": "Markets closed for Martin Luther King Jr. Day (NYSE).",
+      "why_it_matters": "A four day week."
+    },
+    {
+      "date": "2027-01-26",
+      "event": "FOMC meeting Jan 26 and 27 (Federal Reserve).",
+      "why_it_matters": "Sets the path for long rates and the gate."
+    }
+  ],
+  "inbox": {
+    "scanned": 17,
+    "kept": 2,
+    "items": [
+      {
+        "priority": "watch",
+        "source": "IBD Market Prep, The Big Picture (Dec 31 evening)",
+        "tickers": [
+          "SPY",
+          "QQQ"
+        ],
+        "impact": "bearish",
+        "what": "IBD said the S&P 500 logged a third straight distribution day on the last day of 2026 and the Nasdaq slipped under its 21 day line. That matches the dashboard: SPY now has five distribution days and QQQ closed under its 21 day at 663.96.",
+        "action": "Do: nothing today. It confirms the red gate. Watch Monday for a follow through day or a break of 686.33."
+      },
+      {
+        "priority": "watch",
+        "source": "ARK daily trades (Dec 31)",
+        "tickers": [
+          "COIN",
+          "CRCL",
+          "RKLB",
+          "LUNR"
+        ],
+        "impact": "neutral",
+        "what": "ARK bought COIN, CRCL and BLSH across ARKK, ARKW and ARKF, and again bought RKLB and sold LUNR in ARKQ and ARKX.",
+        "action": "Do: nothing. None is on a card. RKLB and LUNR are on the space theme; ARK keeps moving from one to the other."
+      }
+    ],
+    "skipped": "Skipped promotions, teaser pitches and sales offers, year end opinion pieces and lists with nothing for the cards, and mail that is not about markets."
+  },
+  "cycle": {
+    "quadrant": "Inflation high, growth steady",
+    "quadrant_why": "Oil rose 48% in 2026 and jumped again Thursday; the Fed minutes saw inflation risks tilted up (Stock Titan; Federal Reserve). Growth is slowing but positive: ISM manufacturing is expected near 55 (TradingView).",
+    "short_term_debt_cycle": "Late and tightening. Fed funds 4.00% to 4.25%; the next meeting is Jan 26 and 27 (Federal Reserve).",
+    "long_term_debt_cycle": "Late. The 10 year ended 2026 at 5.21%, the highest year end since 1999 (Stock Titan).",
+    "big_cycle": "External order is the active force: a chip export law and a copper tariff start today, and a decision on new Iran strikes is pending (CBS; The Week).",
+    "tailwinds": [
+      "The 686.33 correction low holds (dashboard)",
+      "VIX normal at 17.69 (dashboard)",
+      "Strong quality names such as MA are reaching buy points (dashboard)"
+    ],
+    "headwinds": [
+      "Five SPY distribution days; QQQ under its 21 and 50 day (dashboard)",
+      "Breadth down to 42.2% over the 50 day; 6 new highs against 12 new lows (dashboard)",
+      "10 year 5.21% and Brent 90.33 (Stock Titan)"
+    ],
+    "history": [
+      {
+        "when": "1999 year end",
+        "what": "The 10 year ended 1999 near today's level, the last time a year closed this high (Stock Titan). The Fed kept hiking into 2000.",
+        "lesson": "High long rates and a Fed still hiking weigh on the highest valued stocks first.",
+        "different_now": "Stocks today are in a correction already, not at a peak of a long boom."
+      }
+    ],
+    "for_you": {
+      "swing": "No new swings. TGTX, WRB and LIVN are the names to watch after a follow through day.",
+      "puts": "No new puts while the gate is red.",
+      "long_term": "Small first pieces only on a strong close at a buy point. MA near 653.87 is first in line; BLK waits for its report."
+    },
+    "principle": "Pain plus reflection equals progress. A weak year end is a reason to review the rules, not to break them."
+  },
+  "actions": {
+    "swing": "Gate red: no new swings. TGTX triggered (64.80, stop 60.53, risk 6.6%): Pass. Thursday's Pass swings: EVER (26.84), CXT (53.12) and DBX (35.57) closed back under their triggers; MANH (238.90) held over 237.12; no stop was hit (Massive). Get ready, within 0.2% of the trigger: WRB 74.66 (stop 70.90, 5.0%; earnings Jan 25), LIVN 95.11 (4.3%), REPL 23.40 (10.5%), RYAN 47.02 (6.8%), TAK 21.60 (4.4%). Breakouts holding, none confirmed: CME 0.1% over 323.58 (0.61x), ABT 1.0% over 108.88 (1.25x). Bottom retests nearest the neckline, none over the 12% cap: NFLX (0.6% under 62.71, risk 7.1%), GE (0.6% under 343.14, risk 10.4%), STM (1.5% under 44.88, risk 11.0%), PCAR (1.8% under 106.95, risk 5.5%), ASML (1.8% under 1379.17, risk 8.0%). Each needs a close over the neckline on 1.5x volume and a better gate.",
+    "options": "No new puts while the gate is red. No PMCC candidates.",
+    "long_term": "MA: Wait for a strong close near 653.87 (stop 518.79, 20.7% away, so keep it small). BLK: Wait for its mid January report and a close over the 50 day at 1147.17 (stop 987.27, 9.4% away). SO, APH and DAL closed under their support points; wait for closes back over 93.22, 77.15 and 83.24. Turning: APH and BSY are in their zones with one chart check left (not sliding)."
+  },
+  "sources": [
+    {
+      "title": "Money Trail dashboard: site/data/actions.json (prices to the Dec 31, 2026 close)",
+      "url": "https://github.com/sandiejotrina/stock-scanner"
+    },
+    {
+      "title": "Massive: daily bars for SPY, QQQ and the card names, Dec 28 to 31, 2026",
+      "url": "https://massive.com/"
+    },
+    {
+      "title": "Stock Titan: Stock market today, December 31, 2026 (closing update, 8:23pm ET)",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+    },
+    {
+      "title": "IBD Market Prep email, The Big Picture (Dec 31, 2026 evening)",
+      "url": "https://www.investors.com/"
+    },
+    {
+      "title": "The Week: Trump says fresh strikes on Iran are not imminent but keeps military option open (Jan 1, 2027)",
+      "url": "https://www.theweek.in/news/middle-east/2027/01/01/trump-says-fresh-strikes-on-iran-are-not-imminent-but-keeps-military-option-open.html"
+    },
+    {
+      "title": "Seoul Economic Daily: Trump says no decision yet on renewed Iran strikes (Jan 1, 2027)",
+      "url": "https://en.sedaily.com/world/2027/01/01/trump-says-no-decision-yet-on-renewed-iran-strikes"
+    },
+    {
+      "title": "CBS News: A new law will bar advanced AI chip sales to China starting Jan. 1 (updated Dec 31, 2026)",
+      "url": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/"
+    },
+    {
+      "title": "Gotrade (citing AP): S&P 500 up 8% in 2026; 2025 close 6,845.50",
+      "url": "https://www.heygotrade.com/en/news/sp-500-2026-return-vs-average/"
+    },
+    {
+      "title": "FXLeaders: Dec 31, 2025 closes (S&P 500 6,845.77, Nasdaq 23,241.99), used to check the 2026 returns",
+      "url": "https://www.fxleaders.com/?p=428836"
+    },
+    {
+      "title": "TradingView economic calendar via the Finviz connector (Jan 4 to 8, 2027)",
+      "url": "https://www.tradingview.com/economic-calendar/"
+    },
+    {
+      "title": "Federal Reserve: FOMC meeting calendars (2027)",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "title": "NYSE: Holidays and trading hours (2027)",
+      "url": "https://www.nyse.com/markets/hours-calendars"
+    },
+    {
+      "title": "JPMorganChase to host fourth quarter and full year 2026 earnings call (Jan 14, 2027)",
+      "url": "https://finviz.com/news/435358/jpmorganchase-to-host-fourth-quarter-and-full-year-2026-earnings-call"
+    },
+    {
+      "title": "MarketScreener: BlackRock calendar (projected Q4 2026 date)",
+      "url": "https://in.marketscreener.com/quote/stock/BLACKROCK-INC-176512022/calendar/"
+    }
+  ],
+  "alerts_fired": []
+}

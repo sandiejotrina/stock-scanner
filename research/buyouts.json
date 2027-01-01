@@ -27,6 +27,34 @@
       "buyer": "Sequence Holdings with DFO Management (Michael Dell's family office)",
       "announced": "2026-09-14",
       "expected_close": "first quarter of 2027"
+    },
+    {
+      "ticker": "OPCH",
+      "price": 32.05,
+      "buyer": "Clayton, Dubilier & Rice with McKesson",
+      "announced": "2026-10-06",
+      "expected_close": "first half of 2027"
+    },
+    {
+      "ticker": "PTC",
+      "price": 205.0,
+      "buyer": "Schneider Electric",
+      "announced": "2026-10-06",
+      "expected_close": "by the third quarter of 2027"
+    },
+    {
+      "ticker": "BRZE",
+      "price": 47.5,
+      "buyer": "Salesforce",
+      "announced": "2026-10-20",
+      "expected_close": "Salesforce fiscal 2028 (starts February 2027)"
+    },
+    {
+      "ticker": "LIND",
+      "price": 41.0,
+      "buyer": "Advance (Newhouse family)",
+      "announced": "2026-11-30",
+      "expected_close": "spring 2027"
     }
   ]
 }
