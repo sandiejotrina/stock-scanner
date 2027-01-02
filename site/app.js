@@ -1666,8 +1666,9 @@
   const host = u => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return "source"; } };
   const srcs = arr => (arr || []).length ? `<span class="muted small">Sources: ${arr.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(host(u))}</a>`).join(" · ")}</span>` : "";
   const ODDS_TONE = { "most likely": "warn", possible: "", "tail risk": "down", likely: "down", unlikely: "up" };
-  const watchRows = (rows, dir) => (rows || []).length ? `<table class="small macro-watch"><thead><tr><th>${dir === "up" ? "Likely helped" : "Likely hurt"}</th><th>Why</th><th>1 mo</th><th>3 mo</th><th>Verdict</th></tr></thead><tbody>${rows.map(w => `
-      <tr><td>${tk(w.ticker)}</td><td>${esc(w.why)}${w.scenarios?.length ? ` <span class="muted">(${esc(w.scenarios.join(", "))})</span>` : ""}</td><td>${pct(w.chg_1m)}</td><td>${pct(w.chg_3m)}</td><td>${esc(w.verdict || "")}</td></tr>`).join("")}</tbody></table>` : "";
+  const watchRows = (rows, dir) => (rows || []).length ? `<div class="macro-list"><h4>${impact(dir === "up" ? "helped" : "hurt")} ${dir === "up" ? "Likely helped" : "Likely hurt"}</h4>${rows.map(w => `
+      <div class="macro-item">${tk(w.ticker)} <span class="muted">1 mo ${pct(w.chg_1m)} · 3 mo ${pct(w.chg_3m)}${w.verdict ? ` · ${esc(w.verdict)}` : ""}</span>
+        <div>${esc(w.why)}${w.scenarios?.length ? ` <span class="muted">(${esc(w.scenarios.join(", "))})</span>` : ""}</div></div>`).join("")}</div>` : "";
   const groups = gs => (gs || []).map(g => `${esc(g.group)}${g.move ? ` (${esc(g.move)})` : ""}${g.tickers?.length ? ` ${tkList(g.tickers)}` : ""}`).join("; ");
   const macroSection = m => {
     if (!m || !(m.drivers || []).length) return "";
@@ -1679,8 +1680,9 @@
         ${m.frame ? `<details class="small"><summary><b>The frame: Dalio's big cycle</b></summary><p>${esc(m.frame.dalio)}</p>${m.frame.fourth_turning ? `<p class="muted">${esc(m.frame.fourth_turning)}</p>` : ""}${srcs(m.frame.sources)}</details>` : ""}</div>
       ${r ? `<div class="card"><div class="chips">${chip(`Recession in 12 months: ${r.call}`, ODDS_TONE[r.call] || "warn")}</div>
         <p class="small">${esc(r.why)}</p>
-        ${(r.evidence || []).length ? `<table class="small"><thead><tr><th>Signal</th><th>Now</th><th>What it meant before</th><th>Reads</th></tr></thead><tbody>${r.evidence.map(e => `
-          <tr><td>${esc(e.signal)}${e.source ? ` <a class="muted" href="${esc(e.source)}" target="_blank" rel="noopener">src</a>` : ""}</td><td>${esc(e.now)}</td><td>${esc(e.history)}</td><td>${esc(e.reads)}</td></tr>`).join("")}</tbody></table>` : ""}
+        ${(r.evidence || []).length ? `<div class="macro-list">${r.evidence.map(e => `
+          <div class="macro-item"><b>${esc(e.signal)}</b> ${chip(e.reads || "", /up/.test(e.reads || "") ? "down" : /down/.test(e.reads || "") ? "up" : "warn")}
+            <div>${esc(e.now)}</div><div class="muted">${esc(e.history)}${e.source ? ` <a href="${esc(e.source)}" target="_blank" rel="noopener">${esc(host(e.source))}</a>` : ""}</div></div>`).join("")}</div>` : ""}
         ${r.base_rates ? `<p class="small"><b>Base rates:</b> ${esc(r.base_rates)}</p>` : ""}</div>` : ""}
       ${syn ? `<div class="card"><h3>Putting it together</h3><p class="small">${esc(syn.big_picture)}</p>
         ${(syn.scenarios || []).map(sc => `<div class="wn-row"><div class="wn-label small">${chip(sc.odds, ODDS_TONE[sc.odds] || "")}</div><div class="small"><b>${esc(sc.name)}.</b> ${esc(sc.what_happens)}

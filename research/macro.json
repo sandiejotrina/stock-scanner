@@ -1,0 +1,1138 @@
+{
+  "updated": "2027-01-02",
+  "summary": "Three forces are pushing on markets at once: a renewed US war on Iran that keeps oil near $90, a Fed still raising rates with the 10 year over 5.2%, and new walls around trade and chips. A huge AI building wave is the main force pushing the other way. History says war shocks alone pass in weeks, but shocks that land on a weak economy turn into bear markets, so the recession question matters more than the headlines.",
+  "frame": {
+    "dalio": "Ray Dalio says the world is in stage 5 of his big cycle, the stage just before great disorder, and that it looks more like the years before 1945 than the calm after. He names five forces: debt and money, internal order (wealth and values gaps that feed populism), external order (a rising power challenging the top power), acts of nature, and technology. All five are active now: record US debt and 5% long rates, a split Congress fighting over war powers, the US at war with Iran and in a chip and tariff fight with China, and AI reshaping jobs and wealth. In this stage he expects money to move out of government bonds and cash and into gold and real assets, and wars to bring capital controls and state control of key industries. It is a map of risks, not a timing tool.",
+    "fourth_turning": "Strauss and Howe's The Fourth Turning (1997) and Howe's The Fourth Turning Is Here (2023) say the US is in a crisis era that began with the 2008 crash and peaks around the early 2030s. It is a generational theory with no timing or price signal, so it is background only.",
+    "sources": [
+      "https://fortune.com/2026/03/14/ray-dalio-big-cycle-debt-crisis-political-disorder-world-order/",
+      "https://fortune.com/2026/03/16/bridgewater-ray-dalio-thinks-world-looks-like-pre-1945-big-cycle/",
+      "https://www.weforum.org/stories/2024/08/ray-dalio-global-economic-trends/",
+      "https://www.economicprinciples.org/",
+      "https://www.simonandschuster.com/books/The-Fourth-Turning-Is-Here/Neil-Howe/9781982173746",
+      "https://www.advisorperspectives.com/commentaries/2023/08/13/turning-time-part-3-mauldin"
+    ]
+  },
+  "recession": {
+    "call": "possible",
+    "why": "The hard data still say expansion: jobless claims near 188,000, unemployment 4.0%, ISM manufacturing 55.4, a positive yield curve and narrow credit spreads. The pressure is in prices and policy: oil up 48% in 2026, CPI at 3.7%, a Fed that expects more hikes and a 10 year at 5.21%. History says oil spikes and Fed hiking cycles are the two most common roads into recession, and we have both at once, plus tariffs. But recessions usually show first in claims, jobs and credit, and none of those has turned yet. So the risk is real and rising, not yet likely.",
+    "evidence": [
+      {
+        "signal": "Yield curve (10y minus 3m)",
+        "now": "+0.62 points, week to Jan 1, 2027",
+        "history": "The curve was inverted for much of late 2022 to 2024. Before past recessions the curve often turned positive again shortly before the downturn began, so a positive curve is not an all clear.",
+        "reads": "mixed",
+        "source": "https://fred.stlouisfed.org/series/T10Y3M"
+      },
+      {
+        "signal": "Jobless claims trend",
+        "now": "188,000 in the week to Dec 26, 2026; 180,000 to 207,000 since September",
+        "history": "Claims usually climb for months before a recession. They are flat to lower here.",
+        "reads": "recession risk down",
+        "source": "https://fred.stlouisfed.org/series/ICSA"
+      },
+      {
+        "signal": "ISM manufacturing",
+        "now": "55.4 in November 2026, the 11th month of growth; prices index 70.2",
+        "history": "Readings over 50 mean factories are growing. The high prices index points to inflation, not a slump.",
+        "reads": "recession risk down",
+        "source": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/pmi/november/"
+      },
+      {
+        "signal": "Sahm rule and unemployment",
+        "now": "Sahm reading minus 0.03 in November 2026 (trigger is 0.50); unemployment 4.0%",
+        "history": "The Sahm rule has flagged recessions when the 3 month average jobless rate rises 0.5 points over its low of the past year. We are far from that.",
+        "reads": "recession risk down",
+        "source": "https://fred.stlouisfed.org/series/SAHMREALTIME"
+      },
+      {
+        "signal": "High yield credit spreads",
+        "now": "3.56 points on Dec 25, 2026",
+        "history": "Spreads widen sharply as recessions begin, as in 2008 and 2020. They are narrow now, so lenders are calm.",
+        "reads": "recession risk down",
+        "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+      },
+      {
+        "signal": "Oil price shock",
+        "now": "Brent 90.33 on Dec 31, 2026, up 48% in 2026; renewed US strikes on Iran from Jan 1, 2027",
+        "history": "James Hamilton found that 10 of 11 US recessions after World War II came after a sharp rise in oil prices.",
+        "reads": "recession risk up",
+        "source": "https://www.nber.org/reporter/2011number2/oil-price-shocks"
+      },
+      {
+        "signal": "S&P 500 monthly losses",
+        "now": "Four losing months in a row through December 2026, the longest run since 2011; 2026 still ended up 6.1%",
+        "history": "The 2011 run of losses came without a recession. A slow bleed is a warning, not proof.",
+        "reads": "mixed",
+        "source": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+      },
+      {
+        "signal": "Fed stance",
+        "now": "Fed funds 4.00% to 4.25%; December minutes say more hikes likely; about 85% odds of a January hike",
+        "history": "Alan Blinder counts 11 Fed tightening cycles since 1965. Only 1994 was a clean soft landing, though several others ended with only small damage.",
+        "reads": "recession risk up",
+        "source": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+      }
+    ],
+    "base_rates": "Oil: 10 of 11 postwar US recessions followed a sharp oil price rise (Hamilton, NBER, 2011). Fed: of 11 tightening cycles since 1965, only 1994 was a textbook soft landing (Blinder, Journal of Economic Perspectives, 2023). Tariff waves: no clean base rate found; number not confirmed. Forecasts: Axios Macro readers put 2027 recession odds at 35% (Dec 23, 2026), a reader survey, not economists.",
+    "sources": [
+      "https://www.nber.org/reporter/2011number2/oil-price-shocks",
+      "https://www.aeaweb.org/doi/10.1257/jep.37.1.101",
+      "https://conversableeconomist.com/2023/02/08/hard-and-soft-landings-the-federal-reserves-record/",
+      "https://www.axios.com/2026/12/23/macro-readers-economic-projections-2027"
+    ]
+  },
+  "synthesis": {
+    "big_picture": "Oil, rates and tariffs all push costs up at the same time, and the Fed is fighting that with hikes, which squeezes profit margins and the price investors pay for future earnings. AI spending, about $1.2 trillion expected from the five biggest tech spenders in 2027, is the one big force pushing growth up, and it pulls along power, grid, copper and chip makers. The war is the swing factor: it decides where oil goes, and oil decides how far the Fed goes. History is clear that a war shock during a healthy economy fades in weeks (LPL: average 12 month gain of 9.8% when no recession), while the same shock near a recession does lasting damage (average 12 month loss of 9.8%). So the whole picture comes down to whether jobs and credit hold.",
+    "scenarios": [
+      {
+        "name": "Base case: hot war, no recession",
+        "odds": "most likely",
+        "what_happens": "Strikes on Iran go on for weeks with Hormuz partly open, and Brent stays roughly $85 to $100. The Fed hikes once or twice, growth slows but jobs hold, and stocks chop inside a range. AI spending keeps going.",
+        "history_like": "2022 without the deep bear market: energy led while most of the market lagged.",
+        "does_well": [
+          {
+            "group": "Oil and gas producers",
+            "tickers": [
+              "XOM",
+              "CVX",
+              "OXY"
+            ]
+          },
+          {
+            "group": "Defense",
+            "tickers": [
+              "LMT",
+              "NOC",
+              "LHX"
+            ]
+          },
+          {
+            "group": "Power and grid for AI",
+            "tickers": [
+              "GEV",
+              "PWR",
+              "VST"
+            ]
+          },
+          {
+            "group": "US copper",
+            "tickers": [
+              "FCX"
+            ]
+          }
+        ],
+        "does_badly": [
+          {
+            "group": "Airlines and cruise lines",
+            "tickers": [
+              "DAL",
+              "UAL",
+              "CCL"
+            ]
+          },
+          {
+            "group": "Rate sensitive stocks",
+            "tickers": [
+              "SO",
+              "DLR"
+            ]
+          },
+          {
+            "group": "Unprofitable growth",
+            "tickers": [
+              "RGTI",
+              "IONQ"
+            ]
+          }
+        ],
+        "signposts": "Claims stay under about 220,000, Brent holds under $100, the Fed hikes but signals a pause, and hyperscalers confirm 2027 spending plans in late January reports."
+      },
+      {
+        "name": "Better case: ceasefire and oil relief",
+        "odds": "possible",
+        "what_happens": "A deal or ceasefire reopens Hormuz and Brent falls back toward the low $80s or below. Inflation fears ease, the 10 year drops under 5% and the market leaders recover.",
+        "history_like": "January 17, 1991: oil fell 33% in one day and the S&P 500 rose 3.7%, then gained 20% by June.",
+        "does_well": [
+          {
+            "group": "Airlines and cruise lines",
+            "tickers": [
+              "DAL",
+              "UAL",
+              "CCL",
+              "RCL"
+            ]
+          },
+          {
+            "group": "Chips and big tech",
+            "tickers": [
+              "NVDA",
+              "AVGO",
+              "MSFT"
+            ]
+          },
+          {
+            "group": "Rate sensitive stocks",
+            "tickers": [
+              "SO",
+              "DLR"
+            ]
+          }
+        ],
+        "does_badly": [
+          {
+            "group": "Oil producers and tankers",
+            "tickers": [
+              "OXY",
+              "FRO"
+            ]
+          },
+          {
+            "group": "Defense, relative to the market",
+            "tickers": [
+              "LMT"
+            ]
+          }
+        ],
+        "signposts": "A signed ceasefire, tanker traffic through Hormuz rising toward prewar levels, Brent under $80, and a Congress war powers vote that ends the strikes."
+      },
+      {
+        "name": "Worse case: energy war and recession",
+        "odds": "tail risk",
+        "what_happens": "Iran or its allies hit Gulf oil and gas plants and Brent spikes toward $130, a level one energy analyst warned of on Jan 2. The Fed cannot cut with inflation rising, jobs roll over and credit spreads blow out.",
+        "history_like": "1973 to 1974: oil nearly quadrupled and the S&P 500 fell 48.2%.",
+        "does_well": [
+          {
+            "group": "Oil, gas and LNG",
+            "tickers": [
+              "XOM",
+              "CVX",
+              "LNG"
+            ]
+          },
+          {
+            "group": "Defense",
+            "tickers": [
+              "LMT",
+              "NOC",
+              "RTX"
+            ]
+          },
+          {
+            "group": "Staples",
+            "tickers": [
+              "PEP",
+              "MDLZ"
+            ]
+          }
+        ],
+        "does_badly": [
+          {
+            "group": "Travel",
+            "tickers": [
+              "DAL",
+              "UAL",
+              "JBLU",
+              "NCLH"
+            ]
+          },
+          {
+            "group": "Debt funded AI builders",
+            "tickers": [
+              "CRWV",
+              "NBIS",
+              "ORCL"
+            ]
+          },
+          {
+            "group": "Small caps and cyclicals",
+            "tickers": []
+          }
+        ],
+        "signposts": "Strikes on Saudi, UAE or Qatar energy sites, claims rising for several weeks, a negative jobs report, high yield spreads over 5 points."
+      }
+    ],
+    "what_is_new_in_2027": "History cannot tell us three things. First, AI: a $1 trillion plus building wave gives the economy a spending floor that past oil shocks did not have, but much of it is now funded with debt, which is how the 2000 telecom bust started. Second, the US is a large oil and LNG exporter now, so high oil moves money from drivers to US producers instead of out of the country, which softens the hit compared with 1973 or 1990. Third, the US is the one striking first, with Congress changing hands on Jan 3 and public debt near records; that raises the odds of a political end to the war, but also of higher long rates as lenders to the Treasury ask for more. Net: less recession risk than the oil price alone suggests, more risk of a long period of high rates.",
+    "watch_list": [
+      {
+        "ticker": "XOM",
+        "why": "Wins in the base and worse cases; energy led in 1973, 1990 and 2022 (sector +65.7% in 2022).",
+        "scenarios": [
+          "Base case",
+          "Worse case"
+        ]
+      },
+      {
+        "ticker": "CVX",
+        "why": "Same oil exposure as XOM with a big US shale base.",
+        "scenarios": [
+          "Base case",
+          "Worse case"
+        ]
+      },
+      {
+        "ticker": "LNG",
+        "why": "US LNG exporter; Gulf gas at risk makes US supply more valuable.",
+        "scenarios": [
+          "Base case",
+          "Worse case"
+        ]
+      },
+      {
+        "ticker": "LMT",
+        "why": "Munitions and missile defense demand rises as the war drags on.",
+        "scenarios": [
+          "Base case",
+          "Worse case"
+        ]
+      },
+      {
+        "ticker": "NOC",
+        "why": "Bombers and missile defense; long contracts that do not depend on the economy.",
+        "scenarios": [
+          "Base case",
+          "Worse case"
+        ]
+      },
+      {
+        "ticker": "RTX",
+        "why": "Air defense interceptors used up in every Gulf exchange.",
+        "scenarios": [
+          "Base case",
+          "Worse case"
+        ]
+      },
+      {
+        "ticker": "LHX",
+        "why": "Munitions and rocket motors; defense theme chokepoint.",
+        "scenarios": [
+          "Base case",
+          "Worse case"
+        ]
+      },
+      {
+        "ticker": "GEV",
+        "why": "Gas turbines and grid gear for AI data centers; demand holds unless AI spending breaks.",
+        "scenarios": [
+          "Base case",
+          "Better case"
+        ]
+      },
+      {
+        "ticker": "PWR",
+        "why": "Builds the power lines AI and reshoring need; backlog carries it through a slowdown.",
+        "scenarios": [
+          "Base case",
+          "Better case"
+        ]
+      },
+      {
+        "ticker": "FCX",
+        "why": "US copper producer helped by the refined copper tariff and AI wiring demand.",
+        "scenarios": [
+          "Base case",
+          "Better case"
+        ]
+      },
+      {
+        "ticker": "MP",
+        "why": "US rare earth magnets with a Pentagon price floor; China curbs help it.",
+        "scenarios": [
+          "Base case",
+          "Worse case"
+        ]
+      },
+      {
+        "ticker": "VST",
+        "why": "Sells power into tight grids; gains from high gas prices and AI demand.",
+        "scenarios": [
+          "Base case",
+          "Better case"
+        ]
+      }
+    ],
+    "sources": [
+      "https://www.lpl.com/research/blog/iran-escalation-how-markets-have-reacted-to-geopolitical-events.html",
+      "https://stockanalysis.com/news/big-tech-capex-2027-outspend-sp-500/",
+      "https://www.benzinga.com/general/education/18/01/11034581/this-day-in-market-history-operation-desert-storm",
+      "https://www.wsbtv.com/news/every-major-stock/ZBTBORLZTA3D7EWPTJEG7HUNV4/",
+      "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+      "https://www.trefis.com/stock/nvda/articles/626552/cisco-fell-89-is-nvidia-stock-next/2026-11-20",
+      "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+    ]
+  },
+  "drivers": [
+    {
+      "id": "gulf-war-oil",
+      "title": "War in the Gulf and the oil shock (and Cuba)",
+      "force": "External order",
+      "stage": "Renewed air war from Jan 1, 2027; no ground war; Hormuz partly open; oil high but not rationed.",
+      "now": "The US war on Iran began Feb 28, 2026. After months of tanker attacks, the US and Israel launched major new strikes on Jan 1, 2027, and Iran fired missiles at Israel with threats across the Gulf. Brent settled at 90.33 on Dec 31, up 48% in 2026, and December had more attacks on ships than any month of the war. Cuba: US jets struck a Havana naval shipyard on Dec 28 and Cuba cut ties; the market hit was small and limited to travel stocks (NCLH -2.98%, RCL -2.30%, CCL -1.93% on Dec 28).",
+      "now_sources": [
+        "https://cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+        "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+        "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+        "https://gcaptain.com/u-s-strikes-cuban-naval-shipyard-in-major-escalation-against-havana/",
+        "https://swingfolio.com/daily/us/2026-12-28/afternoon",
+        "https://www.lpl.com/research/blog/iran-escalation-how-markets-have-reacted-to-geopolitical-events.html"
+      ],
+      "history": [
+        {
+          "episode": "1973 Arab oil embargo",
+          "dates": "Oct 1973 to Mar 1974",
+          "what_happened": "Arab producers cut supply to the US. Oil nearly quadrupled, from $2.90 to $11.65 a barrel by January 1974.",
+          "market": "The S&P 500 fell 48.2% from Jan 11, 1973 to Oct 3, 1974, with a recession from Nov 1973 to Mar 1975. It was 35.2% lower 12 months after the embargo began.",
+          "winners": [
+            {
+              "group": "Energy",
+              "move": "Outperformed; number not confirmed",
+              "tickers": [
+                "XOM",
+                "CVX"
+              ]
+            }
+          ],
+          "losers": [
+            {
+              "group": "Whole market, led by cyclicals",
+              "move": "S&P 500 -48.2%, Jan 1973 to Oct 1974",
+              "tickers": []
+            }
+          ],
+          "lesson": "An oil shock on top of high inflation and a tightening Fed is the worst mix.",
+          "sources": [
+            "https://www.federalreservehistory.org/essays/oil-shock-of-1973-74",
+            "https://www.wsbtv.com/news/every-major-stock/ZBTBORLZTA3D7EWPTJEG7HUNV4/",
+            "https://www.lpl.com/research/blog/iran-escalation-how-markets-have-reacted-to-geopolitical-events.html",
+            "https://www.nber.org/research/data/us-business-cycle-expansions-and-contractions"
+          ]
+        },
+        {
+          "episode": "1990 to 1991 Gulf War",
+          "dates": "Aug 1990 to Feb 1991",
+          "what_happened": "Iraq invaded Kuwait on Aug 2, 1990. Oil rose from about $17 in July to a $46 peak in mid October; a recession ran from Jul 1990 to Mar 1991.",
+          "market": "The S&P 500 fell 16.9% and bottomed about 71 days after the invasion, in October 1990, not at the air war. When the air war began on Jan 17, 1991, oil fell 33% and the S&P 500 rose 3.7% in a day, then gained 20% by June 8.",
+          "winners": [
+            {
+              "group": "Whole market after the air war began",
+              "move": "S&P 500 +20%, Jan 16 to Jun 8, 1991",
+              "tickers": []
+            },
+            {
+              "group": "Energy, before the air war",
+              "move": "Direction up with oil; number not confirmed",
+              "tickers": [
+                "XOM"
+              ]
+            }
+          ],
+          "losers": [
+            {
+              "group": "Airlines",
+              "move": "Direction down; number not confirmed",
+              "tickers": []
+            }
+          ],
+          "lesson": "Stocks bottom on fear, before the fighting; oil drops fast once supply looks safe.",
+          "sources": [
+            "https://www.lpl.com/research/blog/iran-escalation-how-markets-have-reacted-to-geopolitical-events.html",
+            "https://en.wikipedia.org/wiki/1990_oil_price_shock",
+            "https://www.benzinga.com/general/education/18/01/11034581/this-day-in-market-history-operation-desert-storm",
+            "https://www.nber.org/research/data/us-business-cycle-expansions-and-contractions"
+          ]
+        },
+        {
+          "episode": "2022 Russia and Ukraine",
+          "dates": "Feb 2022 to Dec 2022",
+          "what_happened": "Russia invaded Ukraine as inflation peaked at 9.1% and the Fed hiked hard.",
+          "market": "The S&P 500 returned -18.1% in 2022. After the Feb 2022 escalation it fell 6.8% and recovered in 23 days, but the rate hikes kept the bear market going.",
+          "winners": [
+            {
+              "group": "Energy",
+              "move": "+65.7% total return in 2022",
+              "tickers": [
+                "OXY",
+                "XOM"
+              ]
+            },
+            {
+              "group": "Utilities",
+              "move": "+1.6% in 2022",
+              "tickers": []
+            }
+          ],
+          "losers": [
+            {
+              "group": "Communication services",
+              "move": "-39.9% in 2022",
+              "tickers": []
+            },
+            {
+              "group": "Consumer discretionary",
+              "move": "-37.0% in 2022",
+              "tickers": []
+            }
+          ],
+          "lesson": "War plus a hiking Fed rewards energy and punishes long duration growth.",
+          "sources": [
+            "https://www.spglobal.com/market-intelligence/en/news-insights/articles/2023/1/s-p-500-logs-its-worst-annual-performance-since-2008-73687583",
+            "https://www.lpl.com/research/blog/iran-escalation-how-markets-have-reacted-to-geopolitical-events.html"
+          ]
+        }
+      ],
+      "different_now": "The US is a big oil and LNG exporter now, so high prices help US producers more than in 1973 or 1990. The US is also the one striking, and it struck Iran and Cuba within days; a new Congress from Jan 3 may move to end both. The closest Cuba analog, the 1962 missile crisis, cost the S&P 500 6.6% and was recovered in 18 days; the 2003 Iraq invasion was followed by a 26.7% gain in 12 months.",
+      "watch_up": [
+        {
+          "ticker": "XOM",
+          "why": "Energy was the top sector in 1973, 1990 and 2022; biggest US producer."
+        },
+        {
+          "ticker": "CVX",
+          "why": "Same oil exposure, large US shale output that is far from Hormuz."
+        },
+        {
+          "ticker": "OXY",
+          "why": "Best S&P 500 stock of 2022 at +119.1%; high leverage to oil."
+        },
+        {
+          "ticker": "LNG",
+          "why": "US LNG exporter; Gulf gas risk raises the value of US supply."
+        },
+        {
+          "ticker": "FRO",
+          "why": "Tanker rates jump when ships must avoid or insure Hormuz routes."
+        },
+        {
+          "ticker": "LMT",
+          "why": "LPL notes defense leads during shock windows; missiles and interceptors are used up."
+        },
+        {
+          "ticker": "NOC",
+          "why": "Bombers and missile defense; demand tied to the war, not the economy."
+        },
+        {
+          "ticker": "LHX",
+          "why": "Rocket motors and munitions; a defense theme chokepoint."
+        }
+      ],
+      "watch_down": [
+        {
+          "ticker": "DAL",
+          "why": "Jet fuel is the biggest cost; fell 3.27% on Dec 31 as Brent jumped 7%."
+        },
+        {
+          "ticker": "UAL",
+          "why": "Fell 4.21% on Dec 31; more fuel and long haul risk than peers."
+        },
+        {
+          "ticker": "JBLU",
+          "why": "Weakest balance sheet of the group; fell 13.13% on Dec 31."
+        },
+        {
+          "ticker": "CCL",
+          "why": "Fuel costs plus Caribbean routes near Cuba; fell 4.00% on Dec 31."
+        },
+        {
+          "ticker": "RCL",
+          "why": "Fell 2.30% on the Cuba strike; Caribbean exposure."
+        },
+        {
+          "ticker": "NCLH",
+          "why": "Fell 2.98% on the Cuba strike; most debt among cruise lines."
+        }
+      ],
+      "wrong_if": "A ceasefire reopens Hormuz and Brent falls under $80; then the 1991 playbook (oil down, travel up) takes over.",
+      "changes": [
+        {
+          "date": "2027-01-02",
+          "what": "Added."
+        }
+      ]
+    },
+    {
+      "id": "fed-rates",
+      "title": "The Fed hiking with the 10 year over 5.2%",
+      "force": "Debt and money",
+      "stage": "Late in a hiking cycle: funds 4.00% to 4.25%, more hikes signaled, long rates at a 27 year year end high.",
+      "now": "The 10 year ended 2026 at 5.21%, its highest year end since 1999. The Fed's December 8 and 9 minutes said more hikes would likely be appropriate, and traders price about an 85% chance of a hike on Jan 27. Treasury auctions in late December drew weak demand. CPI inflation was 3.7% in November.",
+      "now_sources": [
+        "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+        "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+        "https://fred.stlouisfed.org/series/CPIAUCSL",
+        "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261229_2.pdf"
+      ],
+      "history": [
+        {
+          "episode": "1994 bond massacre",
+          "dates": "Feb 1994 to Feb 1995",
+          "what_happened": "The Fed doubled its rate from 3% to 6%. The 10 year rose from about 5.2% in Oct 1993 to about 8.0% in Nov 1994.",
+          "market": "Stocks ended 1994 about flat after a drop of more than 9% from February to April; sources differ on the exact figure. US bonds lost about $600 billion through the third quarter, per Fortune.",
+          "winners": [
+            {
+              "group": "Stocks that grew earnings through the hikes",
+              "move": "Number not confirmed",
+              "tickers": []
+            }
+          ],
+          "losers": [
+            {
+              "group": "Bonds and bond like stocks",
+              "move": "About $600 billion of bond losses, Jan to Sep 1994",
+              "tickers": []
+            }
+          ],
+          "lesson": "The only clean soft landing: growth held, so stocks went flat, not down, and 1995 was strong.",
+          "sources": [
+            "https://money.cnn.com/2003/08/12/commentary/bidask/bidask/index.htm",
+            "https://www.fool.com/investing/general/2013/02/04/the-bond-market-massacre-began-on-this-day.aspx",
+            "https://www.aeaweb.org/doi/10.1257/jep.37.1.101"
+          ]
+        },
+        {
+          "episode": "1999 to 2000 hikes into a bubble",
+          "dates": "Jun 1999 to May 2000",
+          "what_happened": "The Fed raised its rate from 4.75% to 6.5% while tech valuations were extreme.",
+          "market": "The Nasdaq peaked at 5,048 on Mar 10, 2000. The S&P 500 fell 49.1% from Mar 24, 2000 to Oct 9, 2002, with a recession from Mar to Nov 2001.",
+          "winners": [
+            {
+              "group": "Value, small caps and real assets",
+              "move": "Outperformed growth; number not confirmed",
+              "tickers": []
+            }
+          ],
+          "losers": [
+            {
+              "group": "Tech and telecom",
+              "move": "Cisco -89%, Corning -99%, peak to Oct 2002",
+              "tickers": [
+                "CSCO",
+                "GLW"
+              ]
+            }
+          ],
+          "lesson": "Hikes hurt most where prices assume years of fast growth.",
+          "sources": [
+            "https://www.federalreserve.gov/monetarypolicy/openmarket_archive.htm",
+            "https://www.npr.org/2010/03/10/124537450/a-decade-later-nasdaq-is-half-its-all-time-high",
+            "https://www.wsbtv.com/news/every-major-stock/ZBTBORLZTA3D7EWPTJEG7HUNV4/",
+            "https://www.trefis.com/stock/nvda/articles/626552/cisco-fell-89-is-nvidia-stock-next/2026-11-20",
+            "https://www.nber.org/research/data/us-business-cycle-expansions-and-contractions"
+          ]
+        },
+        {
+          "episode": "2022 fastest hikes in 40 years",
+          "dates": "Mar 2022 to Dec 2022",
+          "what_happened": "The Fed went from near zero to 4.25% to 4.5% in 2022 as inflation hit 9.1%.",
+          "market": "The S&P 500 fell 25.4% from Jan 3 to Oct 12, 2022 and returned -18.1% for the year. No recession followed.",
+          "winners": [
+            {
+              "group": "Energy",
+              "move": "+65.7% in 2022",
+              "tickers": [
+                "XOM",
+                "OXY"
+              ]
+            },
+            {
+              "group": "Utilities",
+              "move": "+1.6% in 2022",
+              "tickers": []
+            }
+          ],
+          "losers": [
+            {
+              "group": "Communication services",
+              "move": "-39.9% in 2022",
+              "tickers": [
+                "GOOGL",
+                "META"
+              ]
+            },
+            {
+              "group": "Consumer discretionary",
+              "move": "-37.0% in 2022",
+              "tickers": [
+                "AMZN"
+              ]
+            }
+          ],
+          "lesson": "A bear market can come from rates alone, even without a recession.",
+          "sources": [
+            "https://www.spglobal.com/market-intelligence/en/news-insights/articles/2023/1/s-p-500-logs-its-worst-annual-performance-since-2008-73687583",
+            "https://www.wsbtv.com/news/every-major-stock/ZBTBORLZTA3D7EWPTJEG7HUNV4/",
+            "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
+          ]
+        }
+      ],
+      "different_now": "Rates are already high, so this is a hike late in a cycle, closer to 2000 than to 2022. Government debt is far larger, and weak auctions say lenders want more yield, which Dalio flags as a stage 5 sign. Stocks are in a correction already, not at a bubble peak.",
+      "watch_up": [
+        {
+          "ticker": "JPM",
+          "why": "Big banks earn more on loans when short rates rise, if credit stays sound."
+        },
+        {
+          "ticker": "SCHW",
+          "why": "Earns more on client cash when rates are high."
+        },
+        {
+          "ticker": "CME",
+          "why": "Rate swings drive futures trading volume."
+        },
+        {
+          "ticker": "WRB",
+          "why": "Insurers earn more on their float as yields rise."
+        }
+      ],
+      "watch_down": [
+        {
+          "ticker": "SO",
+          "why": "Utilities trade like bonds; a 5%+ 10 year competes with their dividend."
+        },
+        {
+          "ticker": "DLR",
+          "why": "Data center REIT; borrowing costs rise with every hike."
+        },
+        {
+          "ticker": "EQIX",
+          "why": "Same rate risk as DLR, heavy building plans."
+        },
+        {
+          "ticker": "IONQ",
+          "why": "Unprofitable growth; 2000 and 2022 show these fall most when rates rise."
+        },
+        {
+          "ticker": "RGTI",
+          "why": "Same as IONQ: value rests on profits far in the future."
+        }
+      ],
+      "wrong_if": "The Jan 27 Fed skips the hike and the 10 year falls back under 5%.",
+      "changes": [
+        {
+          "date": "2027-01-02",
+          "what": "Added."
+        }
+      ]
+    },
+    {
+      "id": "tariffs-trade",
+      "title": "Tariffs and the trade war",
+      "force": "External order",
+      "stage": "New tariffs still being added: 15% on refined copper from Jan 1, 2027, rising to 30% in 2028, more products under review.",
+      "now": "A 15% tariff on refined copper began Jan 1, 2027 and rises to 30% on Jan 1, 2028; Commerce plans to add more copper products. Comex copper rose 10.06% to 6.031 a pound on Dec 31 and FCX rose 12.53%. In July 2025 US copper fell about 19% in minutes when refined metal was left out of that tariff.",
+      "now_sources": [
+        "https://cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+        "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+        "https://think.ing.com/articles/comex-copper-plunges-as-trumps-tariff-exclude-refined-metal/"
+      ],
+      "history": [
+        {
+          "episode": "1930 Smoot Hawley tariff",
+          "dates": "Jun 1930 to 1934",
+          "what_happened": "The US raised tariffs on thousands of imports and other countries answered with their own.",
+          "market": "World trade fell about 66% from 1929 to 1934. Scholars disagree on how much the tariff caused versus the Depression itself.",
+          "winners": [
+            {
+              "group": "None clear",
+              "move": "Number not confirmed",
+              "tickers": []
+            }
+          ],
+          "losers": [
+            {
+              "group": "Exporters and farm goods",
+              "move": "Direction down; number not confirmed",
+              "tickers": []
+            }
+          ],
+          "lesson": "Tariff wars shrink the pie; retaliation is the real risk.",
+          "sources": [
+            "https://history.state.gov/milestones/1921-1936/protectionism"
+          ]
+        },
+        {
+          "episode": "2002 steel tariffs",
+          "dates": "Mar 2002 to Dec 2003",
+          "what_happened": "The US put 8% to 30% tariffs on steel imports and removed them early.",
+          "market": "US steel prices rose. A study for steel users estimated 200,000 jobs lost in steel using industries; the ITC disputed how much came from the tariff. Later research found no gain in steel jobs and lasting losses in steel users.",
+          "winners": [
+            {
+              "group": "US steel producers",
+              "move": "Higher prices; stock moves not confirmed",
+              "tickers": []
+            }
+          ],
+          "losers": [
+            {
+              "group": "Steel users (autos, machinery)",
+              "move": "About 200,000 jobs, a contested estimate",
+              "tickers": []
+            }
+          ],
+          "lesson": "A tariff on a metal helps the few who make it and hurts the many who use it.",
+          "sources": [
+            "https://taxfoundation.org/blog/lessons-2002-bush-steel-tariffs/",
+            "https://www.aeaweb.org/doi/10.1257/pol.20220472"
+          ]
+        },
+        {
+          "episode": "2018 to 2019 US and China tariffs",
+          "dates": "Mar 2018 to Dec 2019",
+          "what_happened": "Rounds of tariffs and counter tariffs between the US and China, plus steel and aluminum tariffs.",
+          "market": "The S&P 500 fell 6.2% in 2018 and 19.8% from Sep 20 to Dec 24, 2018, on trade war and Fed fears. The New York Fed estimated the trade war cut the value of US listed firms by $1.7 trillion.",
+          "winners": [
+            {
+              "group": "Firms with little China exposure",
+              "move": "Outperformed; number not confirmed",
+              "tickers": []
+            }
+          ],
+          "losers": [
+            {
+              "group": "Firms most exposed to tariffs",
+              "move": "Sample stocks fell 8.9% across trade war news days",
+              "tickers": []
+            }
+          ],
+          "lesson": "Markets punish exposure firm by firm, not whole sectors.",
+          "sources": [
+            "https://www.cbsnews.com/news/stocks-down-end-of-year-2018-worst-year-since-2008-recession",
+            "https://libertystreeteconomics.newyorkfed.org/2020/05/the-investment-cost-of-the-us-china-trade-war.html"
+          ]
+        }
+      ],
+      "different_now": "This round targets inputs for the AI and grid build (copper), so it raises costs for the one part of the economy that is growing fast. The 2025 copper flip shows the fine print can erase a rally in minutes.",
+      "watch_up": [
+        {
+          "ticker": "FCX",
+          "why": "Largest US copper miner; a tariff raises the US price it sells at, as with steel in 2002."
+        },
+        {
+          "ticker": "AA",
+          "why": "US aluminum maker; past metal tariffs lifted domestic prices."
+        },
+        {
+          "ticker": "EME",
+          "why": "Builds US factories; reshoring work grows behind tariff walls."
+        },
+        {
+          "ticker": "FIX",
+          "why": "Mechanical contractor for US plants and data centers."
+        }
+      ],
+      "watch_down": [
+        {
+          "ticker": "APH",
+          "why": "Connector maker that uses copper; like 2002 steel users, input costs rise."
+        },
+        {
+          "ticker": "TEL",
+          "why": "Same copper cost squeeze on connectors and sensors."
+        },
+        {
+          "ticker": "HUBB",
+          "why": "Electrical gear made with copper; margin risk if it cannot pass costs on."
+        },
+        {
+          "ticker": "GM",
+          "why": "Autos were among the biggest losers from 2002 and 2018 metal tariffs."
+        }
+      ],
+      "wrong_if": "Commerce grants wide exemptions or delays, as the July 2025 copper rules did, and copper gives back its gain.",
+      "changes": [
+        {
+          "date": "2027-01-02",
+          "what": "Added."
+        }
+      ]
+    },
+    {
+      "id": "us-china-tech",
+      "title": "US and China tech cold war",
+      "force": "External order and technology",
+      "stage": "New US chip export law in force Jan 1, 2027; China has promised countermeasures but named none yet.",
+      "now": "The Export Controls Modernization Act became law on Jan 1, 2027 without the president's signature. It bars licenses for the most advanced AI chips to China; less advanced chips stay eligible. China said it will answer, and Reuters reported it is weighing new rare earth limits. Rare earth stocks rose on Dec 29 (CRML +19%, USAR +5%) while chip stocks fell.",
+      "now_sources": [
+        "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/",
+        "https://www.taipeitimes.com/News/biz/archives/2026/12/24/2003869994",
+        "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+      ],
+      "history": [
+        {
+          "episode": "1980s US and Japan chip war",
+          "dates": "1985 to 1991",
+          "what_happened": "Japan took the memory chip market, and the US answered with the 1986 chip agreement on prices and market share.",
+          "market": "US share of DRAM memory fell from 70% to 20% from 1978 to 1986, and six of eight US DRAM makers quit in 1985 and 1986. Stock moves not confirmed.",
+          "winners": [
+            {
+              "group": "US makers that moved to new products",
+              "move": "Number not confirmed",
+              "tickers": [
+                "INTC"
+              ]
+            }
+          ],
+          "losers": [
+            {
+              "group": "US commodity memory makers",
+              "move": "Six of eight left DRAM",
+              "tickers": []
+            }
+          ],
+          "lesson": "Trade deals did not save the losers; the winners moved up the value chain.",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1986_U.S.%E2%80%93Japan_Semiconductor_Agreement",
+            "https://www.finance.senate.gov/imo/media/doc/hrg102-155.pdf",
+            "https://www.nber.org/chapters/c8717.pdf"
+          ]
+        },
+        {
+          "episode": "2019 Huawei ban",
+          "dates": "May 2019 to 2020",
+          "what_happened": "The US put Huawei on the entity list on May 16, 2019, cutting off US chip sales.",
+          "market": "Suppliers fell and cut guidance: Huawei was about 15% of Qorvo's revenue, and Qorvo and Skyworks lowered forecasts. Exact share moves not confirmed.",
+          "winners": [
+            {
+              "group": "None clear in the short run",
+              "move": "Number not confirmed",
+              "tickers": []
+            }
+          ],
+          "losers": [
+            {
+              "group": "Chip suppliers with big Huawei sales",
+              "move": "Guidance cuts; price moves not confirmed",
+              "tickers": []
+            }
+          ],
+          "lesson": "The hit lands on firms with the most China revenue, fast.",
+          "sources": [
+            "https://www.qorvo.com/newsroom/news/2019/qorvo-updates-financial-guidance-due-to-us-department-of-commerce-action-against-huawei",
+            "https://www.cnbc.com/2019/06/04/huawei-blacklist-by-trump-hammering-skyworks-and-other-manufacturers.html"
+          ]
+        },
+        {
+          "episode": "Oct 2022 export rules and 2025 rare earth curbs",
+          "dates": "Oct 2022; Apr to Jul 2025",
+          "what_happened": "The US barred advanced chips and tools to China in Oct 2022. In Apr 2025 China curbed rare earth exports, and in Jul 2025 the Pentagon took a stake in MP Materials with a price floor.",
+          "market": "Applied Materials cut its quarter forecast by about $400 million on Oct 12, 2022. MP Materials rose nearly 50% on Jul 10, 2025 on the Pentagon deal.",
+          "winners": [
+            {
+              "group": "US rare earth producers",
+              "move": "MP nearly +50% on Jul 10, 2025",
+              "tickers": [
+                "MP"
+              ]
+            }
+          ],
+          "losers": [
+            {
+              "group": "Chip toolmakers with China sales",
+              "move": "About $400 million cut to AMAT's quarter forecast, Oct 2022",
+              "tickers": [
+                "AMAT",
+                "LRCX",
+                "KLAC"
+              ]
+            }
+          ],
+          "lesson": "Each US curb brings a Chinese answer in a chokepoint China controls.",
+          "sources": [
+            "https://www.bloomberg.com/news/articles/2022-10-12/applied-materials-cuts-forecast-blaming-export-curbs-to-china",
+            "https://www.bnnbloomberg.ca/business/company-news/2025/07/10/mp-materials-shares-surge-on-mega-deal-with-defense-department-to-boost-us-magnet-supply/"
+          ]
+        }
+      ],
+      "different_now": "This time it is law, not an agency rule, so it is harder to undo. China's strongest lever is rare earths, where it dominates supply, which is why US magnet and mining names move on every headline.",
+      "watch_up": [
+        {
+          "ticker": "MP",
+          "why": "Only scaled US rare earth magnet maker; rose nearly 50% on the 2025 Pentagon deal."
+        },
+        {
+          "ticker": "USAR",
+          "why": "US rare earth developer; rose on Dec 29 on China curb fears."
+        },
+        {
+          "ticker": "UUUU",
+          "why": "US rare earth processing; gains if China limits exports."
+        },
+        {
+          "ticker": "INTC",
+          "why": "Main US chip factory owner; favored by reshoring policy, as in the 1980s fight."
+        }
+      ],
+      "watch_down": [
+        {
+          "ticker": "NVDA",
+          "why": "Top AI chips barred from China under the new law."
+        },
+        {
+          "ticker": "AMAT",
+          "why": "Cut its forecast by about $400 million after the 2022 rules; big China sales."
+        },
+        {
+          "ticker": "LRCX",
+          "why": "Same China tool exposure as AMAT."
+        },
+        {
+          "ticker": "KLAC",
+          "why": "Same China tool exposure as AMAT."
+        },
+        {
+          "ticker": "ASML",
+          "why": "Dutch toolmaker caught in US rules; fell with chips on Dec 29 (ADR)."
+        }
+      ],
+      "wrong_if": "A US and China deal trades chip access for rare earth supply, as the 2025 truce did for a time.",
+      "changes": [
+        {
+          "date": "2027-01-02",
+          "what": "Added."
+        }
+      ]
+    },
+    {
+      "id": "ai-capex",
+      "title": "The AI building boom",
+      "force": "Technology",
+      "stage": "Still growing: about $1.2 trillion of 2027 spending expected from five companies, more of it funded with debt.",
+      "now": "Analysts expect Amazon, Alphabet, Meta, Microsoft and Oracle to spend about $1.2 trillion on capital in 2027, more than all other S&P 500 companies combined. Trefis counts Amazon spending $1.28 and Oracle $1.61 of capital for each $1 of cash their business brings in. Chip stocks fell into year end (NVDA -1.33%, MU -2.61% on Dec 31).",
+      "now_sources": [
+        "https://stockanalysis.com/news/big-tech-capex-2027-outspend-sp-500/",
+        "https://www.trefis.com/stock/nvda/articles/626552/cisco-fell-89-is-nvidia-stock-next/2026-11-20",
+        "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+      ],
+      "history": [
+        {
+          "episode": "1997 to 2000 telecom and internet build out",
+          "dates": "1997 to Mar 2000",
+          "what_happened": "Telecom firms spent about $90 billion laying some 39 million miles of fiber from 1997 to 2001. Verizon spent $1.11 of capital for each $1 of cash in 2000.",
+          "market": "The Nasdaq peaked at 5,048 on Mar 10, 2000 after a long run led by network makers.",
+          "winners": [
+            {
+              "group": "Network gear and fiber makers, until 2000",
+              "move": "Led the boom; number not confirmed",
+              "tickers": [
+                "CSCO",
+                "GLW"
+              ]
+            }
+          ],
+          "losers": [
+            {
+              "group": "Old economy value stocks",
+              "move": "Lagged; number not confirmed",
+              "tickers": []
+            }
+          ],
+          "lesson": "The sellers of picks and shovels win the build, as long as the building lasts.",
+          "sources": [
+            "https://www.dallasfed.org/~/media/documents/research/swe/2002/swe0201c.pdf",
+            "https://www.trefis.com/stock/nvda/articles/626552/cisco-fell-89-is-nvidia-stock-next/2026-11-20",
+            "https://www.npr.org/2010/03/10/124537450/a-decade-later-nasdaq-is-half-its-all-time-high"
+          ]
+        },
+        {
+          "episode": "2000 to 2002 bust",
+          "dates": "Mar 2000 to Oct 2002",
+          "what_happened": "Demand came in far below the capacity built; fiber laid in the 1990s ran at about 5% of capacity. Verizon cut spending 31% and SBC 39% in 2002.",
+          "market": "The S&P 500 fell 49.1% from Mar 24, 2000 to Oct 9, 2002. Corning fell 99%, Juniper 98% and Cisco 89% from their highs.",
+          "winners": [
+            {
+              "group": "Value and defensives",
+              "move": "Outperformed; number not confirmed",
+              "tickers": []
+            }
+          ],
+          "losers": [
+            {
+              "group": "Suppliers to the build",
+              "move": "Corning -99%, Juniper -98%, Cisco -89%",
+              "tickers": [
+                "GLW",
+                "JNPR",
+                "CSCO"
+              ]
+            },
+            {
+              "group": "The big spenders",
+              "move": "Verizon -54%, SBC -64%",
+              "tickers": [
+                "VZ",
+                "T"
+              ]
+            }
+          ],
+          "lesson": "When spending outruns cash and demand, the suppliers fall hardest.",
+          "sources": [
+            "https://www.trefis.com/stock/nvda/articles/626552/cisco-fell-89-is-nvidia-stock-next/2026-11-20",
+            "https://www.bls.gov/opub/mlr/2006/07/art3full.pdf",
+            "https://www.wsbtv.com/news/every-major-stock/ZBTBORLZTA3D7EWPTJEG7HUNV4/"
+          ]
+        }
+      ],
+      "different_now": "Today's spenders are far richer than 2000's telecoms, and AI use is growing, so a bust needs a real demand shortfall. But capital now runs ahead of cash at several spenders, and high rates make debt funded building costlier. Power and grid limits are a new bottleneck that did not exist in 2000.",
+      "watch_up": [
+        {
+          "ticker": "GEV",
+          "why": "Gas turbines and grid gear; power is the new bottleneck for data centers."
+        },
+        {
+          "ticker": "PWR",
+          "why": "Builds grid links for data centers; large backlog."
+        },
+        {
+          "ticker": "VST",
+          "why": "Sells power to data centers in tight markets."
+        },
+        {
+          "ticker": "CEG",
+          "why": "Nuclear power under long contracts with hyperscalers."
+        },
+        {
+          "ticker": "ETN",
+          "why": "Electrical gear for data centers, a picks and shovels seller."
+        },
+        {
+          "ticker": "TSM",
+          "why": "Makes nearly all leading AI chips; wins whoever designs them (ADR)."
+        }
+      ],
+      "watch_down": [
+        {
+          "ticker": "ORCL",
+          "why": "Spends $1.61 of capital per $1 of cash, more than Verizon's $1.11 in 2000."
+        },
+        {
+          "ticker": "CRWV",
+          "why": "AI cloud funded with debt; the first to feel a spending slowdown."
+        },
+        {
+          "ticker": "NBIS",
+          "why": "Same debt funded AI cloud model as CRWV."
+        },
+        {
+          "ticker": "APLD",
+          "why": "Data center builder that depends on a few tenants."
+        },
+        {
+          "ticker": "GLW",
+          "why": "Fiber again; fell 99% in the last build out bust."
+        }
+      ],
+      "wrong_if": "Late January reports show AI revenue growing fast enough to cover the spending, or spenders cut plans sharply.",
+      "changes": [
+        {
+          "date": "2027-01-02",
+          "what": "Added."
+        }
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "date": "2027-01-02",
+      "what": "Macro view started."
+    }
+  ]
+}

@@ -397,5 +397,6 @@ ul.plain li { margin: 4px 0; }
 /* Macro view (World tab) */
 .macro-driver > summary { cursor: pointer; list-style: revert; }
 .macro-driver[open] > summary { margin-bottom: 8px; }
-.macro-watch { width: 100%; margin-top: 8px; display: block; overflow-x: auto; }
-.macro-watch td:nth-child(2) { min-width: 180px; }
+.macro-list { margin-top: 10px; font-size: 0.9em; }
+.macro-item { padding: 6px 0; border-top: 1px solid var(--line, #e5e5e5); overflow-wrap: anywhere; }
+.macro-driver, .macro-driver * { overflow-wrap: anywhere; }
