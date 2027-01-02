@@ -1,6 +1,6 @@
 {
   "updated": "2027-01-02",
-  "summary": "Three forces are pushing on markets at once: a renewed US war on Iran that keeps oil near $90, a Fed still raising rates with the 10 year over 5.2%, and new walls around trade and chips. A huge AI building wave is the main force pushing the other way. History says war shocks alone pass in weeks, but shocks that land on a weak economy turn into bear markets, so the recession question matters more than the headlines.",
+  "summary": "Three forces are pushing on markets at once: a US war on Iran that widened on Jan 1 and is likely to push Brent above $100 when oil trades again Sunday evening, a Fed still raising rates with the 10 year over 5.2%, and new walls around trade and chips. A huge AI building wave is the main force pushing the other way. History says war shocks alone pass in weeks, but shocks that land on a weak economy turn into bear markets, so the recession question matters more than the headlines.",
   "frame": {
     "dalio": "Ray Dalio says the world is in stage 5 of his big cycle, the stage just before great disorder, and that it looks more like the years before 1945 than the calm after. He names five forces: debt and money, internal order (wealth and values gaps that feed populism), external order (a rising power challenging the top power), acts of nature, and technology. All five are active now: record US debt and 5% long rates, a split Congress fighting over war powers, the US at war with Iran and in a chip and tariff fight with China, and AI reshaping jobs and wealth. In this stage he expects money to move out of government bonds and cash and into gold and real assets, and wars to bring capital controls and state control of key industries. It is a map of risks, not a timing tool.",
     "fourth_turning": "Strauss and Howe's The Fourth Turning (1997) and Howe's The Fourth Turning Is Here (2023) say the US is in a crisis era that began with the 2008 crash and peaks around the early 2030s. It is a generational theory with no timing or price signal, so it is background only.",
@@ -15,7 +15,7 @@
   },
   "recession": {
     "call": "possible",
-    "why": "The hard data still say expansion: jobless claims near 188,000, unemployment 4.0%, ISM manufacturing 55.4, a positive yield curve and narrow credit spreads. The pressure is in prices and policy: oil up 48% in 2026, CPI at 3.7%, a Fed that expects more hikes and a 10 year at 5.21%. History says oil spikes and Fed hiking cycles are the two most common roads into recession, and we have both at once, plus tariffs. But recessions usually show first in claims, jobs and credit, and none of those has turned yet. So the risk is real and rising, not yet likely.",
+    "why": "The hard data still say expansion: jobless claims near 188,000, unemployment 4.0%, ISM manufacturing 55.4, a positive yield curve and narrow credit spreads. The pressure is in prices and policy: oil up 48% in 2026, CPI at 3.7%, a Fed that expects more hikes and a 10 year at 5.21%. History says oil spikes and Fed hiking cycles are the two most common roads into recession, and we have both at once, plus tariffs. But recessions usually show first in claims, jobs and credit, and none of those has turned yet. So the risk is real and rising, not yet likely. Reviewed Jan 2 after the new strikes: oil is the one input that jumped, and it is the input history ties most closely to recessions. But claims, jobs and credit are unchanged, so the call stays possible. It moves to likely if claims rise for several weeks, or Brent holds over $100 while the jobs report turns negative.",
     "evidence": [
       {
         "signal": "Yield curve (10y minus 3m)",
@@ -54,7 +54,7 @@
       },
       {
         "signal": "Oil price shock",
-        "now": "Brent 90.33 on Dec 31, 2026, up 48% in 2026; renewed US strikes on Iran from Jan 1, 2027",
+        "now": "Brent 90.33 on Dec 31, 2026, up 48% in 2026; futures closed until Jan 3 evening, with Brent expected above $100 after Iran banned tankers from Gulf terminals on Jan 2",
         "history": "James Hamilton found that 10 of 11 US recessions after World War II came after a sharp rise in oil prices.",
         "reads": "recession risk up",
         "source": "https://www.nber.org/reporter/2011number2/oil-price-shocks"
@@ -88,7 +88,7 @@
       {
         "name": "Base case: hot war, no recession",
         "odds": "most likely",
-        "what_happens": "Strikes on Iran go on for weeks with Hormuz partly open, and Brent stays roughly $85 to $100. The Fed hikes once or twice, growth slows but jobs hold, and stocks chop inside a range. AI spending keeps going.",
+        "what_happens": "Strikes on Iran go on for weeks with Hormuz partly open, and Brent stays roughly $85 to $105 after a spike on Monday. The Fed hikes once or twice, growth slows but jobs hold, and stocks chop inside a range. AI spending keeps going.",
         "history_like": "2022 without the deep bear market: energy led while most of the market lagged.",
         "does_well": [
           {
@@ -146,7 +146,7 @@
             ]
           }
         ],
-        "signposts": "Claims stay under about 220,000, Brent holds under $100, the Fed hikes but signals a pause, and hyperscalers confirm 2027 spending plans in late January reports."
+        "signposts": "Claims stay under about 220,000, Brent falls back under $100 within about two weeks of Monday, Qatar and Oman resume loadings, the Fed hikes but signals a pause, and hyperscalers confirm 2027 spending plans in late January reports."
       },
       {
         "name": "Better case: ceasefire and oil relief",
@@ -255,6 +255,14 @@
     "what_is_new_in_2027": "History cannot tell us three things. First, AI: a $1 trillion plus building wave gives the economy a spending floor that past oil shocks did not have, but much of it is now funded with debt, which is how the 2000 telecom bust started. Second, the US is a large oil and LNG exporter now, so high oil moves money from drivers to US producers instead of out of the country, which softens the hit compared with 1973 or 1990. Third, the US is the one striking first, with Congress changing hands on Jan 3 and public debt near records; that raises the odds of a political end to the war, but also of higher long rates as lenders to the Treasury ask for more. Net: less recession risk than the oil price alone suggests, more risk of a long period of high rates.",
     "watch_list": [
       {
+        "ticker": "LNG",
+        "why": "US LNG exporter; Qatar halted port work on Jan 2, so US supply is the one buyers can count on.",
+        "scenarios": [
+          "Base case",
+          "Worse case"
+        ]
+      },
+      {
         "ticker": "XOM",
         "why": "Wins in the base and worse cases; energy led in 1973, 1990 and 2022 (sector +65.7% in 2022).",
         "scenarios": [
@@ -271,8 +279,8 @@
         ]
       },
       {
-        "ticker": "LNG",
-        "why": "US LNG exporter; Gulf gas at risk makes US supply more valuable.",
+        "ticker": "RTX",
+        "why": "Air defense interceptors used up in every Gulf exchange; Saudi, UAE and Kuwait all fired them on Jan 2.",
         "scenarios": [
           "Base case",
           "Worse case"
@@ -295,16 +303,24 @@
         ]
       },
       {
-        "ticker": "RTX",
-        "why": "Air defense interceptors used up in every Gulf exchange.",
+        "ticker": "LHX",
+        "why": "Munitions and rocket motors; defense theme chokepoint.",
         "scenarios": [
           "Base case",
           "Worse case"
         ]
       },
       {
-        "ticker": "LHX",
-        "why": "Munitions and rocket motors; defense theme chokepoint.",
+        "ticker": "FCX",
+        "why": "US copper producer helped by the refined copper tariff and AI wiring demand.",
+        "scenarios": [
+          "Base case",
+          "Better case"
+        ]
+      },
+      {
+        "ticker": "MP",
+        "why": "US rare earth magnets with a Pentagon price floor; China curbs help it.",
         "scenarios": [
           "Base case",
           "Worse case"
@@ -324,22 +340,6 @@
         "scenarios": [
           "Base case",
           "Better case"
-        ]
-      },
-      {
-        "ticker": "FCX",
-        "why": "US copper producer helped by the refined copper tariff and AI wiring demand.",
-        "scenarios": [
-          "Base case",
-          "Better case"
-        ]
-      },
-      {
-        "ticker": "MP",
-        "why": "US rare earth magnets with a Pentagon price floor; China curbs help it.",
-        "scenarios": [
-          "Base case",
-          "Worse case"
         ]
       },
       {
@@ -366,15 +366,17 @@
       "id": "gulf-war-oil",
       "title": "War in the Gulf and the oil shock (and Cuba)",
       "force": "External order",
-      "stage": "Renewed air war from Jan 1, 2027; no ground war; Hormuz partly open; oil high but not rationed.",
-      "now": "The US war on Iran began Feb 28, 2026. After months of tanker attacks, the US and Israel launched major new strikes on Jan 1, 2027, and Iran fired missiles at Israel with threats across the Gulf. Brent settled at 90.33 on Dec 31, up 48% in 2026, and December had more attacks on ships than any month of the war. Cuba: US jets struck a Havana naval shipyard on Dec 28 and Cuba cut ties; the market hit was small and limited to travel stocks (NCLH -2.98%, RCL -2.30%, CCL -1.93% on Dec 28).",
+      "stage": "Widest air war since June: US and Israeli strikes across Iran from the night of Jan 1, 2027; Iran is firing at Israel and Gulf states and has banned tankers from Gulf oil terminals. No ground war. Oil futures closed until Sunday evening.",
+      "now": "The US war on Iran began Feb 28, 2026. On the night of Jan 1, 2027 (US time) the US and Israel hit 159 sites in 27 Iranian provinces, including Fordow and the IRGC base on Farsi Island; Iran's health ministry counts 97 dead. Iran fired missiles and drones at Israel and Gulf states: falling debris killed 12 near Riyadh, and deaths were also reported in the UAE and Kuwait. On Saturday the IRGC banned tankers from docking at Gulf and Gulf of Oman oil terminals and called them targets. QatarEnergy suspended port operations at Ras Laffan and Mesaieed, Oman halted loadings at Mina Al Fahal, and Iraq paused a Basra loading platform. Oil futures do not trade until Sunday evening; an over the counter US oil market was up nearly 8% Saturday and analysts expect Brent above $100 on Monday, from 90.33 on Dec 31. Trump said he is not looking for a deal and warned Iran's energy sector would be destroyed if it hits Gulf energy sites. Saudi Arabia asked Qatar and Pakistan to restart mediation, and House Democrats plan a binding bill to end the war once they take control Jan 3. Cuba: US jets struck a Havana naval shipyard on Dec 28; the market hit was small and limited to travel stocks.",
       "now_sources": [
-        "https://cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-        "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+        "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/",
+        "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far",
+        "https://www.bloomberg.com/news/articles/2027-01-02/qatarenergy-suspends-port-operations-after-iranian-threat",
+        "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
+        "https://www.nytimes.com/2027/01/02/business/oil-prices-iran-war-hormuz.html",
+        "https://www.theguardian.com/world/2027/jan/02/us-israel-airstrikes-missile-attacks-iran-donald-trump",
         "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
-        "https://gcaptain.com/u-s-strikes-cuban-naval-shipyard-in-major-escalation-against-havana/",
-        "https://swingfolio.com/daily/us/2026-12-28/afternoon",
-        "https://www.lpl.com/research/blog/iran-escalation-how-markets-have-reacted-to-geopolitical-events.html"
+        "https://gcaptain.com/u-s-strikes-cuban-naval-shipyard-in-major-escalation-against-havana/"
       ],
       "history": [
         {
@@ -483,6 +485,10 @@
       "different_now": "The US is a big oil and LNG exporter now, so high prices help US producers more than in 1973 or 1990. The US is also the one striking, and it struck Iran and Cuba within days; a new Congress from Jan 3 may move to end both. The closest Cuba analog, the 1962 missile crisis, cost the S&P 500 6.6% and was recovered in 18 days; the 2003 Iraq invasion was followed by a 26.7% gain in 12 months.",
       "watch_up": [
         {
+          "ticker": "LNG",
+          "why": "Qatar, the largest Gulf LNG seller, stopped port work on Jan 2, so US cargoes are worth more."
+        },
+        {
           "ticker": "XOM",
           "why": "Energy was the top sector in 1973, 1990 and 2022; biggest US producer."
         },
@@ -493,10 +499,6 @@
         {
           "ticker": "OXY",
           "why": "Best S&P 500 stock of 2022 at +119.1%; high leverage to oil."
-        },
-        {
-          "ticker": "LNG",
-          "why": "US LNG exporter; Gulf gas risk raises the value of US supply."
         },
         {
           "ticker": "FRO",
@@ -546,6 +548,10 @@
         {
           "date": "2027-01-02",
           "what": "Added."
+        },
+        {
+          "date": "2027-01-02",
+          "what": "Saturday review. Stage moved up: the strikes are the widest since the war began, Iran hit Gulf states, banned tankers from Gulf oil terminals, and Qatar and Oman stopped loadings. Oil is expected above $100 when futures reopen Sunday evening. Still no ground war and no confirmed hit on a Gulf oil or gas plant."
         }
       ]
     },
@@ -1133,6 +1139,10 @@
     {
       "date": "2027-01-02",
       "what": "Macro view started."
+    },
+    {
+      "date": "2027-01-02",
+      "what": "First Saturday review. Updated the Gulf war driver for the Jan 1 strikes, Iran's tanker ban and the Qatar and Oman loading halts. Recession call stays possible. Base case stays hot war, no recession, with the Brent range widened to $85 to $105 and a new signpost: loadings resume and Brent is back under $100 within about two weeks. Watch list re-ranked: LNG and RTX moved up. No driver dropped; all five are current."
     }
   ]
 }

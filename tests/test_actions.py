@@ -216,3 +216,13 @@ def test_card_text_drops_the_ceiling_note_when_the_atr_stop_is_inside_the_cap():
     assert _status_for_stop(s, 6.8) == "In the zone. This is the setup."  # EOG 2026-12-29: 3 ATR stop pulled it in
     assert _status_for_stop(s, 12.5) == s  # still past the cap: keep the warning
     assert _status_for_stop(s, None) == s
+
+
+def test_backtest_line_names_the_real_window_not_5_years():
+    from stockscan.actions import backtest_label, history_line
+    ctx = {"gate": {"color": "red"}, "backtest_since": "2023-01-17", "backtest_until": "2026-12-31",
+           "backtests": {"Bull flag": {"all": {"trades": 52, "win_rate": 0.4, "avg_r": 0.1, "profit_factor": 1.15, "enough": True}}}}
+    assert backtest_label(ctx) == "Backtest 2023 to 2026"
+    line = history_line("Bull flag", ctx)
+    assert line.startswith("Backtest 2023 to 2026: 52 trades") and "5 year" not in line
+    assert backtest_label({}) == "Backtest"

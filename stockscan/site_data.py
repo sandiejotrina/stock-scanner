@@ -345,7 +345,7 @@ def build_actions(bp, spy_df, qqq_df, vix, verdicts, market, fundamentals, insid
                                       "rule": "Stage 2 names with a 2x+ volume up day, followed 50 sessions vs the S&P 500."})
         out["volume_events"] = [e for e in events if e.get("status") == "open"]
         out["volume_summary"] = screens.volume_summary(events)
-    ctx = {"market": market, "verdicts": verdicts, "gate": gate, "backtests": bt.get("by_setup", {}),
+    ctx = {"market": market, "verdicts": verdicts, "gate": gate, "backtests": bt.get("by_setup", {}), "backtest_since": bt.get("since"), "backtest_until": bt.get("until"),
            "insiders": {r["ticker"]: r for r in insiders.get("by_ticker", [])},
            "congress": {r["ticker"]: r for r in congress.get("by_ticker", [])}}
     out.update(act.top_ideas(out, ctx))

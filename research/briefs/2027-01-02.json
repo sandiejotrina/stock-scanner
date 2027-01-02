@@ -1,0 +1,512 @@
+{
+  "date": "2027-01-02",
+  "headline": "The Iran war widened over the holiday and oil reopens Sunday night, likely above $100, into a red gate; nothing to act on Monday until the first hour shows how the market takes it.",
+  "gate": {
+    "color": "red",
+    "text": "Correction. No new swings and no new puts. Long term buys only in small pieces at buy points.",
+    "agree": "yes, red. SPY fell 2.27% this week to 723.41 and lost its 50 day (733.79) and 200 day (734.29). Rally day 11 came and went with no follow through day, and Dec 28, 30 and 31 were distribution days, 5 in all. SPY is 7.1% under its high; the low to hold is 686.33 (Dec 15). QQQ is yellow: its Dec 16 follow through day still stands, but it closed 662.52, under its 21 day (663.96) and 50 day (668.10), 13.0% off its high. Monday Jan 4 is rally day 12: a follow through day needs SPY up 1.2% or more on more than Thursday's 65.5 million shares, which is unlikely on a day oil jumps (dashboard; Massive)."
+  },
+  "trade_cards": [
+    {
+      "ticker": "TGTX",
+      "setup": "Pullback to support",
+      "tier": "act",
+      "decision": "Pass",
+      "why": "Pullback to support. Triggered at 64.80 with a stop at 60.53 (6.6% risk), but the gate is red, so no new swings. Earnings Mar 1.",
+      "chart_read": "",
+      "earnings": "2027-03-01",
+      "option": "No new puts while the gate is red.",
+      "sources": [
+        {
+          "title": "Money Trail dashboard: site/data/actions.json, longterm.json and scorecard.json (prices to the Dec 31 close; scorecard graded Jan 1)",
+          "url": "https://sandiejotrina.github.io/stock-scanner/"
+        }
+      ]
+    },
+    {
+      "ticker": "MA",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "Long term buy point. Closed 663.60, over the 653.87 buy point and inside the 546.10 to 671.85 zone, after falling 3.19% this week. Verdict Buy zone now. Thesis stop 518.79. Wait for a Monday close that holds over 653.87 after the oil open; a first small piece only then. Earnings Jan 28.",
+      "chart_read": "",
+      "earnings": "2027-01-28",
+      "option": "No new puts while the gate is red. The 650 put would cross the Jan 28 report.",
+      "sources": [
+        {
+          "title": "Money Trail dashboard: site/data/actions.json, longterm.json and scorecard.json (prices to the Dec 31 close; scorecard graded Jan 1)",
+          "url": "https://sandiejotrina.github.io/stock-scanner/"
+        },
+        {
+          "title": "Massive: SPY and QQQ daily bars Dec 24 to Dec 31, 2026, and grouped daily bars for Dec 24 and Dec 31",
+          "url": "https://massive.com/"
+        }
+      ]
+    },
+    {
+      "ticker": "BLK",
+      "setup": "Long term buy point",
+      "tier": "act",
+      "decision": "Wait",
+      "why": "Long term buy point. Closed 1104.59, over the 1089.56 buy point, down 3.28% this week and under its 50 day (1147.17). Verdict Buy zone now. Thesis stop 987.27. Earnings Jan 14 are close and the trend is down, so wait for the report.",
+      "chart_read": "",
+      "earnings": "2027-01-14",
+      "option": "No new puts while the gate is red.",
+      "sources": [
+        {
+          "title": "Money Trail dashboard: site/data/actions.json, longterm.json and scorecard.json (prices to the Dec 31 close; scorecard graded Jan 1)",
+          "url": "https://sandiejotrina.github.io/stock-scanner/"
+        },
+        {
+          "title": "Massive: SPY and QQQ daily bars Dec 24 to Dec 31, 2026, and grouped daily bars for Dec 24 and Dec 31",
+          "url": "https://massive.com/"
+        }
+      ]
+    }
+  ],
+  "summary": "Act today: none. TGTX triggered a pullback buy but the red gate blocks it. MA and BLK sit at long term buy points, but Monday opens on a war shock, so wait for a close that holds. The week: SPY fell 2.27% with three distribution days and lost its 50 and 200 day; QQQ fell 2.69%. Then on the night of Jan 1 the US and Israel struck 159 sites in Iran, Iran hit back at Israel and Gulf states, and on Saturday it banned tankers from Gulf oil terminals. Qatar and Oman stopped loadings. Oil futures reopen Sunday evening and analysts expect Brent over $100, from 90.33. The macro view keeps recession at possible and the base case at hot war, no recession, but the base case is under strain. The week brings ISM, JOLTS, ADP and the December jobs report on Friday. There are no Fed minutes this week; they came out Dec 30.",
+  "regime": {
+    "stance": "risk off",
+    "why": "The gate is red: SPY lost its 50 and 200 day with 5 distribution days and no follow through day after 11 rally days (dashboard). Breadth is weak at 42.2% of stocks over their 50 day. The war widened on Jan 1 and Iran threatened Gulf oil terminals on Jan 2, so oil should open sharply higher Sunday evening (Reuters). The 10 year ended 2026 at 5.21%, and futures price about 85% odds of a January hike (Stock Titan; macro view).",
+    "levels": [
+      {
+        "name": "S&P 500 ETF (SPY) $",
+        "value": 723.41,
+        "change_1w": "-2.27% from 740.23. Mon 738.58 (-0.22%, 38.2M), Tue 736.27 (-0.31%, 32.7M), Wed 729.61 (-0.90%, 50.4M), Thu 723.41 (-0.85%, 65.5M) (Massive)",
+        "as_of": "2026-12-31 close"
+      },
+      {
+        "name": "Nasdaq 100 ETF (QQQ) $",
+        "value": 662.52,
+        "change_1w": "-2.69% from 680.84; closed under its 21 and 50 day (Massive; dashboard)",
+        "as_of": "2026-12-31 close"
+      },
+      {
+        "name": "Russell 2000 ETF (IWM) $",
+        "value": 259.94,
+        "change_1w": "-3.03% from 268.07 (Massive)",
+        "as_of": "2026-12-31 close"
+      },
+      {
+        "name": "10 year Treasury yield %",
+        "value": 5.21,
+        "change_1w": "Up from about 5.06%; highest year end since 1999 (Stock Titan)",
+        "as_of": "2026-12-31 close"
+      },
+      {
+        "name": "Brent crude (March) $",
+        "value": 90.33,
+        "change_1w": "+7.13% on Dec 31; futures closed until Sunday evening Jan 3; over the counter US oil up nearly 8% Saturday (Stock Titan; Reuters)",
+        "as_of": "2026-12-31 settle"
+      },
+      {
+        "name": "VIX",
+        "value": 17.69,
+        "change_1w": "Up 12.8% in a week (dashboard)",
+        "as_of": "2026-12-31 close"
+      }
+    ]
+  },
+  "signals": [
+    {
+      "title": "Week in review: SPY loses its 50 and 200 day on three distribution days",
+      "is_new": false,
+      "since_yesterday": "Weekly wrap. No trading since Thursday; Monday Jan 4 is rally day 12.",
+      "category": "Market",
+      "what_happened": "SPY fell all four days of the week, 2.27% in all, to 723.41, and QQQ fell 2.69% to 662.52; IWM fell 3.03% (Massive). Volume rose as prices fell: 38.2M Monday, 32.7M Tuesday, 50.4M Wednesday and 65.5M Thursday, the heaviest day of the week. That added distribution days on Dec 28, 30 and 31, for 5 in the count. SPY closed under its 50 day (733.79) and 200 day (734.29) on Thursday; QQQ closed under its 21 and 50 day (dashboard). Breadth fell to 42.2% of stocks over their 50 day, with 6 new highs and 12 new lows. What drove it: the Fed minutes on Dec 30 said more hikes are likely, the 10 year ended the year at 5.21%, Brent jumped 7.13% on Dec 31 on Iran strike reports, and a 15% refined copper tariff and the chip export law started Jan 1 (Stock Titan; Federal Reserve). Energy and copper held up: FCX rose 10.0% for the week, CVX 2.93% and XOM 2.23% (Massive). For 2026 as a whole the S&P 500 still rose 6.1%, with energy the top sector at about 40% (Stock Titan; MarketBeat email).",
+      "so_what": "The rally attempt from the Dec 15 low has failed its test so far: 11 days with no follow through day, and now selling on rising volume. The attempt is still alive while SPY holds 686.33. Monday starts with a fresh war shock, which history says usually fades in weeks when the economy is healthy (LPL). What would make this wrong: a strong up day on heavy volume early next week, which would be a follow through day and turn the gate.",
+      "for_you": "Swings and puts: none while the gate is red. Long term: small first pieces only, and only on a close that holds a buy point. Let Monday's first hour pass before judging anything.",
+      "beneficiaries": [
+        "XOM",
+        "CVX",
+        "FCX"
+      ],
+      "hurt": [
+        "DAL",
+        "UAL"
+      ],
+      "timeframe": "weeks",
+      "confidence": "high",
+      "sources": [
+        {
+          "title": "Massive: SPY and QQQ daily bars Dec 24 to Dec 31, 2026, and grouped daily bars for Dec 24 and Dec 31",
+          "url": "https://massive.com/"
+        },
+        {
+          "title": "Money Trail dashboard: site/data/actions.json, longterm.json and scorecard.json (prices to the Dec 31 close; scorecard graded Jan 1)",
+          "url": "https://sandiejotrina.github.io/stock-scanner/"
+        },
+        {
+          "title": "Stock Titan: Stock market today, Dec 31, 2026",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+        },
+        {
+          "title": "Federal Reserve: FOMC minutes of Dec 8 to 9, 2026 (released Dec 30)",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+        },
+        {
+          "title": "LPL Research: Iran escalation, how markets have reacted to geopolitical events",
+          "url": "https://www.lpl.com/research/blog/iran-escalation-how-markets-have-reacted-to-geopolitical-events.html"
+        }
+      ]
+    },
+    {
+      "title": "US and Israel widen strikes on Iran; Iran bans tankers from Gulf oil terminals and Qatar stops loading",
+      "is_new": true,
+      "since_yesterday": "New since yesterday's brief: the strikes hit 159 sites, Iran struck back at Gulf states, and on Saturday it threatened tankers at Gulf terminals. Qatar, Oman and Iraq paused loadings.",
+      "category": "Geopolitics",
+      "what_happened": "On the night of Jan 1 (US time) the US and Israel hit 159 sites in 27 Iranian provinces, including Fordow and an IRGC base on Farsi Island; Iran's health ministry counts 97 dead (Al Jazeera; CNN). Iran fired missiles and drones at Israel and Gulf states: debris from intercepted missiles killed 12 near Riyadh, and deaths were also reported in the UAE and Kuwait (CNN; Reuters). On Saturday the IRGC banned tankers from docking at Gulf and Gulf of Oman oil terminals from 13:30 GMT and called them targets. QatarEnergy suspended port operations at Ras Laffan and Mesaieed, Oman halted loadings at Mina Al Fahal, and Iraq paused a Basra loading platform (Bloomberg; Reuters). Oil futures are closed until Sunday evening. An over the counter US oil market was up nearly 8% Saturday, and analysts quoted by Reuters expect Brent above $100 on Monday for the first time since November. Trump told the New York Times he is not looking for a deal and warned Iran's energy sector would be destroyed if it hits Gulf energy sites. Saudi Arabia asked Qatar and Pakistan to restart mediation, and House Democrats, who take control Jan 3, plan a binding bill to end the war (Guardian). Trump was holding a news conference Saturday morning as this was written (NPR).",
+      "so_what": "This is the biggest oil supply threat since the spring. Qatar is one of the two largest LNG sellers, and Gulf terminals carry much of the world's oil exports, so even a few days of halted loadings matters because global stocks never refilled after 2026 (Reuters, citing the IEA). The worse case signpost in the macro view is strikes on Gulf energy sites; so far Iran has threatened terminals and Gulf states paused them, but no plant has been confirmed hit. Markets usually price the first shock fast. The bigger question is how long loadings stay shut.",
+      "for_you": "No trades from this. Monday may gap: airlines, cruise lines and chemical users down, oil, LNG, tankers and defense up. Do not chase a gap in either direction; the gate is red and the first hour often reverses. DAL sits on the long term list and reports Jan 12; jet fuel is its biggest cost, so it stays a wait.",
+      "beneficiaries": [
+        "XOM",
+        "CVX",
+        "LNG",
+        "FRO",
+        "LMT",
+        "RTX"
+      ],
+      "hurt": [
+        "DAL",
+        "UAL",
+        "CCL",
+        "NCLH"
+      ],
+      "timeframe": "days",
+      "confidence": "medium",
+      "sources": [
+        {
+          "title": "Al Jazeera: US and Israel attack Iran again, what we know so far (Jan 2, 2027)",
+          "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+        },
+        {
+          "title": "CNN live: US strikes on Iran (Jan 1 to 2, 2027)",
+          "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
+        },
+        {
+          "title": "Reuters: Renewed attacks on Iran put fresh upward pressure on oil prices (Jan 2, 2027)",
+          "url": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/"
+        },
+        {
+          "title": "Bloomberg: QatarEnergy suspends port operations after Iranian threat (Jan 2, 2027)",
+          "url": "https://www.bloomberg.com/news/articles/2027-01-02/qatarenergy-suspends-port-operations-after-iranian-threat"
+        },
+        {
+          "title": "New York Times: Oil prices, the Iran war and Hormuz (Jan 2, 2027)",
+          "url": "https://www.nytimes.com/2027/01/02/business/oil-prices-iran-war-hormuz.html"
+        },
+        {
+          "title": "Guardian: US and Israel airstrikes and Iran missile attacks (Jan 2, 2027)",
+          "url": "https://www.theguardian.com/world/2027/jan/02/us-israel-airstrikes-missile-attacks-iran-donald-trump"
+        },
+        {
+          "title": "NPR: Trump to hold news conference on renewed attacks on Iran (Jan 2, 2027)",
+          "url": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference"
+        }
+      ]
+    },
+    {
+      "title": "Scorecard: how the calls did",
+      "is_new": false,
+      "since_yesterday": "Weekly review, graded Jan 1. Five blocked setup cards finished this week: FTNT won +1.21R; CALY, NCLH, TGLS and EPC hit their stops.",
+      "category": "Scorecard",
+      "what_happened": "Scanner swings: 86 calls, 61 never triggered, 3 finished: 2 wins and 1 stop, average +0.04R, 2 open (unchanged). Setup cards, all blocked by the red gate: 18 finished, 5 wins and 13 stops, about -0.41R on average, down from 4 wins and 9 stops (-0.36R) last week. This week FTNT (Gap hold) won +1.21R; CALY (Range breakout), NCLH and TGLS (Bull flag) and EPC (Shakeout reclaim) were stopped. By setup: Base breakout 0 of 3, Pullback to support 1 of 5, Shakeout reclaim 1 of 3, Bull flag 1 of 3, Range breakout 1 of 2, Gap hold 1 of 1, Drop base 0 of 1. Puts: 37 ideas, 25 finished, 13 kept the full premium, average -5.57%, 12 open. Long term buys: 146 calls, 2.17% behind the S&P 500 after 5 days and 2.86% behind after 20 days, but 1.18% ahead after 60 days, beating it 29 of 50 times. Signals: 371 calls, 0.17% behind after 5 days and 1.21% ahead after 20 days; right 182 of 351 and 146 of 284 times (dashboard scorecard).",
+      "so_what": "The red gate did its job this week: it kept you out of four losers and one winner. The first 60 day long term numbers are in and lean positive (29 of 50), but 50 calls is a small sample. Signals still look better at 20 days than at 5, so give a signal a few weeks before judging it. Puts are still dragged down by the October ideas sold just before the correction.",
+      "for_you": "Keep the gate rule. Keep long term buys to small first pieces in a red market. Do not drop any setup until it has 20 finished trades; none has more than 5.",
+      "beneficiaries": [],
+      "hurt": [],
+      "timeframe": "weeks",
+      "confidence": "medium",
+      "sources": [
+        {
+          "title": "Money Trail dashboard: site/data/actions.json, longterm.json and scorecard.json (prices to the Dec 31 close; scorecard graded Jan 1)",
+          "url": "https://sandiejotrina.github.io/stock-scanner/"
+        }
+      ]
+    },
+    {
+      "title": "Monthly review: what worked",
+      "is_new": true,
+      "since_yesterday": "First Saturday of the month. Backtest re-run today with data to Dec 31.",
+      "category": "Smart money",
+      "what_happened": "The setup backtest was re-run today (2023-01-17 to 2026-12-31, 2783 trades). All setups together: 47% winners, profit factor 1.24, average 0.13R. By setup: Base breakout: 1171 trades, 50% winners, profit factor 1.3; when the gate allowed it, 657 trades at 1.39; Bull flag: 110 trades, 47% winners, profit factor 1.15; when the gate allowed it, 52 trades at 1.05; Drop base breakout: 23 trades, 44% winners, profit factor 1.02; when the gate allowed it, 6 trades at 0.41; Gap hold: 145 trades, 49% winners, profit factor 1.31; when the gate allowed it, 88 trades at 1.32; Pullback to support: 804 trades, 40% winners, profit factor 1.15; when the gate allowed it, 176 trades at 1.33; Range breakout: 94 trades, 44% winners, profit factor 1.14; when the gate allowed it, 46 trades at 0.67; Shakeout reclaim: 325 trades, 47% winners, profit factor 1.24; when the gate allowed it, 38 trades at 1.59; Bottom retest: 111 trades, 54% winners, profit factor 1.68; when the gate allowed it, 41 trades at 1.41. By gate color: green 1.33, yellow 1.11, red 1.22. Live, the setup cards (all blocked by the red gate) finished 18 trades in December: 5 wins and 13 stops, about -0.41R on average. By setup: Base breakout 0 of 3, Pullback to support 1 of 5, Shakeout reclaim 1 of 3, Bull flag 1 of 3, Range breakout 1 of 2, Gap hold 1 of 1, Drop base 0 of 1 (dashboard scorecard).",
+      "so_what": "Did the gate keep you out of losers? Yes, this month. Every card was blocked, and those blocked cards lost about 7.5R in total, so sitting out saved real money. The backtest is kinder to red markets (profit factor 1.22) than December was, which is a reminder that the test has no costs, uses today's stock list and does not see gaps like this weekend's. Little changed from last month's run: Base breakout is still the workhorse (657 gate-allowed trades at 1.39), and Pullback to support and Shakeout reclaim hold up when the gate allows them. Range breakout (0.67 over 46 allowed trades) and Bull flag (1.05 over 52) still fail when the gate is open, even though they pass on all markets. Best live trade of the month: THC, a pullback that hit its 2R target on Dec 23 for +2.03R. Worst: CBC, a pullback stopped the day after it triggered on Dec 3. The lesson: in a red market, fresh triggers fail fast, which is what the gate is for.",
+      "for_you": "One rule change to consider, the same as last month because it was not built: judge each setup's edge on the trades the gate would have allowed, not on all markets. Today the no edge block looks at all markets, so Range breakout (1.14) and Bull flag (1.15) pass it. On allowed trades they are 0.67 and 1.05, under the 1.1 bar, and would show as watch only until they earn it. Drop base breakout has only 6 allowed trades, too few to judge. Say the word and it gets built with a test. The high volume tracker has 102 open names and none has finished its 50 sessions yet, so there is no verdict.",
+      "beneficiaries": [],
+      "hurt": [],
+      "timeframe": "months",
+      "confidence": "medium",
+      "sources": [
+        {
+          "title": "Money Trail setup backtest (research/setup_backtests.json), re-run Jan 2, 2027",
+          "url": "https://github.com/sandiejotrina/stock-scanner/blob/main/research/setup_backtests.json"
+        },
+        {
+          "title": "Money Trail dashboard: scorecard.json graded Jan 1 and volume_events.json",
+          "url": "https://sandiejotrina.github.io/stock-scanner/"
+        }
+      ]
+    },
+    {
+      "title": "Long term list: PWR, T, V and MA move into the buy zone; APH, SO and BN move out",
+      "is_new": true,
+      "since_yesterday": "Saturday review of the long term buy list.",
+      "category": "Long term",
+      "what_happened": "Buy list on the Jan 2 refresh: KN 33.59 (zone 32.24 to 35.58), NDSN 317.18 (293.32 to 333.34), PWR 659.30 (594.26 to 665.58), T 24.27 (21.84 to 24.49), BLK 1104.59 (1039.23 to 1177.58), DAL 81.71 (77.57 to 85.74), V 434.24 (352.69 to 436.79) and MA 663.60 (546.10 to 671.85). New this week: PWR, T, V and MA, mostly because they fell into their zones in a down week (V -2.94%, MA -3.19%, PWR -1.28%, T -0.70%). Moved out: APH (down 3.10% for the week and 9.1% for the month, now wait), SO (sellers outweigh buyers and the trend is not rising, now wait), BN (under a falling 200 day, now wait), and APD and XYZ dropped off the lists. KN, NDSN, DAL and BLK stayed in (dashboard; Massive). Puts: the gate is red, so no new puts next week. If the gate turns green, the listed strikes are KN 32, NDSN 293, PWR 594, T 22, BLK 1039, DAL 78, V 353 and MA 546. NDSN (reports Feb 17) and PWR (Feb 18) are the only ones whose reports fall after a late January expiry; T (Jan 27), V (Jan 26), MA (Jan 28), BLK (Jan 14), DAL (Jan 12) and KN (Feb 4) report sooner.",
+      "so_what": "Falling into a zone is not the same as showing strength. Of the new names, MA and PWR sit near the top of their zones, closer to their buy points, while V and T are at the very top edge. This is a value list, so a down week adds names; the buy point and the close still decide the entry.",
+      "for_you": "MA and BLK are the two at a buy point with a Buy zone now verdict. Small first pieces only, after a close that holds. No puts while the gate is red; if it turns, NDSN at 293 and PWR at 594 are the cleanest strikes because their reports come after a January expiry.",
+      "beneficiaries": [],
+      "hurt": [],
+      "timeframe": "months",
+      "confidence": "medium",
+      "sources": [
+        {
+          "title": "Money Trail dashboard: site/data/actions.json, longterm.json and scorecard.json (prices to the Dec 31 close; scorecard graded Jan 1)",
+          "url": "https://sandiejotrina.github.io/stock-scanner/"
+        },
+        {
+          "title": "Massive: SPY and QQQ daily bars Dec 24 to Dec 31, 2026, and grouped daily bars for Dec 24 and Dec 31",
+          "url": "https://massive.com/"
+        }
+      ]
+    },
+    {
+      "title": "Week ahead: oil's first trade, then ISM, JOLTS and the December jobs report",
+      "is_new": true,
+      "since_yesterday": "Saturday look at the coming week.",
+      "category": "Calendar",
+      "what_happened": "Sunday evening: oil futures reopen, the first market price on the weekend's strikes and tanker ban (Reuters). Monday Jan 4: first session of 2027 and SPY rally day 12. ISM manufacturing for December, forecast 55.0 against 55.4 (calendars differ on Monday or Tuesday; TradingView lists Tuesday). Tuesday: JOLTS job openings for November, forecast 7.74 million. Wednesday: ADP private payrolls, forecast 43,000 against 76,000, and weekly oil stocks. Thursday: ISM services, forecast 55.0 against 55.8, and jobless claims (last 188,000). Friday Jan 8, 8:30am ET: the December jobs report, forecast 67,000 jobs against minus 6,000 in November, unemployment 4.1% against 4.0%, wages +0.3% for the month; Michigan sentiment at 10am (TradingView). There are no Fed minutes this week: the December minutes came out Dec 30. The next Fed meeting is Jan 26 and 27.",
+      "so_what": "Two things decide the week: how far oil runs and whether jobs hold. A strong jobs report plus $100 oil would lift January hike odds and long rates. A second negative jobs report in a row would be the first crack in the data the recession call rests on. Either way, the gate needs a follow through day on heavy volume, and war weeks rarely give one early.",
+      "for_you": "Plan nothing new until Monday's close. Watch Friday's jobs number and Thursday's claims; those two are on the macro view's recession checklist.",
+      "beneficiaries": [],
+      "hurt": [],
+      "timeframe": "days",
+      "confidence": "high",
+      "sources": [
+        {
+          "title": "TradingView economic calendar, week of Jan 4, 2027",
+          "url": "https://www.tradingview.com/economic-calendar/"
+        },
+        {
+          "title": "Reuters: Renewed attacks on Iran put fresh upward pressure on oil prices (Jan 2, 2027)",
+          "url": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/"
+        },
+        {
+          "title": "Federal Reserve: FOMC minutes of Dec 8 to 9, 2026 (released Dec 30)",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+        }
+      ]
+    }
+  ],
+  "smart_money": [
+    {
+      "who": "Insider, Form 4: Meta Platforms (META)",
+      "what": "Chief operating officer Javier Olivan sold about 1,000 shares at about $726 on Dec 28, about $1.1 million and 1.6% of his direct holding. He has been a net seller over the past year (Simply Wall St email). META last traded at 703.13.",
+      "when": "Traded Dec 28, reported Jan 1",
+      "why_it_matters": "A small, routine sale. Insider selling says little on its own; buying is the signal that matters. META is on the long term watch list, not the buy list.",
+      "source": {
+        "title": "Simply Wall St watchlist update, Jan 1, 2027",
+        "url": "https://simplywall.st/"
+      }
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2027-01-03",
+      "event": "Oil futures reopen Sunday evening (Reuters). The new Congress is sworn in; Democrats control both houses (Guardian).",
+      "why_it_matters": "The first market price on the weekend's strikes and tanker ban. A war powers bill could follow early in the week."
+    },
+    {
+      "date": "2027-01-04",
+      "event": "First session of 2027; SPY rally day 12. ISM manufacturing for December, 10am ET, forecast 55.0 against 55.4 (TradingView lists Tuesday Jan 5).",
+      "why_it_matters": "A follow through day needs SPY up 1.2% or more on more than 65.5 million shares."
+    },
+    {
+      "date": "2027-01-05",
+      "event": "JOLTS job openings for November, forecast 7.74 million (TradingView).",
+      "why_it_matters": "A tight job market adds to hike odds."
+    },
+    {
+      "date": "2027-01-06",
+      "event": "ADP private payrolls for December, forecast 43,000 against 76,000; EIA weekly oil stocks (TradingView).",
+      "why_it_matters": "An early read on Friday's jobs report, and the first oil stock data since the strikes."
+    },
+    {
+      "date": "2027-01-07",
+      "event": "ISM services for December, forecast 55.0 against 55.8; jobless claims, last 188,000 (TradingView).",
+      "why_it_matters": "Claims are on the recession checklist; over about 220,000 would be a warning."
+    },
+    {
+      "date": "2027-01-08",
+      "event": "December jobs report, 8:30am ET: forecast 67,000 against minus 6,000; unemployment 4.1% against 4.0%. Michigan sentiment, 10am ET (TradingView).",
+      "why_it_matters": "A second negative month would be the first crack in the jobs data. A strong month adds to January hike odds."
+    },
+    {
+      "date": "2027-01-12",
+      "event": "DAL earnings (dashboard).",
+      "why_it_matters": "DAL stays a wait until after the report, with jet fuel rising."
+    },
+    {
+      "date": "2027-01-14",
+      "event": "Earnings season starts with JPMorgan; BLK reports (dashboard).",
+      "why_it_matters": "BLK's card waits for this report."
+    },
+    {
+      "date": "2027-01-18",
+      "event": "Markets closed for Martin Luther King Jr. Day (NYSE).",
+      "why_it_matters": "A four day week."
+    },
+    {
+      "date": "2027-01-26",
+      "event": "FOMC meeting Jan 26 and 27 (Federal Reserve).",
+      "why_it_matters": "Futures priced about 85% odds of a hike before the weekend's oil shock."
+    }
+  ],
+  "inbox": {
+    "scanned": 11,
+    "kept": 4,
+    "items": [
+      {
+        "priority": "watch",
+        "source": "MarketBeat Early Bird, Week in Review (Jan 2)",
+        "tickers": [
+          "MP"
+        ],
+        "impact": "Critical materials, defense suppliers",
+        "what": "From Jan 1 the Pentagon's ban on Chinese magnets, tantalum and tungsten reaches back to where the ore was mined and refined. The same email notes energy was the top S&P 500 sector of 2026, up about 40%.",
+        "action": "Do: no trade. MP is logged in the critical materials theme; check it for a buy point when the gate opens."
+      },
+      {
+        "priority": "watch",
+        "source": "Markets Digest (Jan 1)",
+        "tickers": [],
+        "impact": "Private credit",
+        "what": "Private credit funds paid out less than half of what holders asked to withdraw at year end.",
+        "action": "Do: no trade. A second month of limited withdrawals is a credit warning; it is on the macro view's credit watch."
+      },
+      {
+        "priority": "watch",
+        "source": "The Navigator (Jan 1)",
+        "tickers": [],
+        "impact": "Consumer credit",
+        "what": "Late payments on car loans are at a 30 year high.",
+        "action": "Do: no trade. Consumer strain plus $100 oil is a risk for travel and retail names."
+      },
+      {
+        "priority": "watch",
+        "source": "Simply Wall St (Jan 1)",
+        "tickers": [
+          "META"
+        ],
+        "impact": "One stock",
+        "what": "Meta's chief operating officer sold about $1.1 million of stock on Dec 28, 1.6% of his holding.",
+        "action": "Do: nothing. A small routine sale; see smart money."
+      }
+    ],
+    "skipped": "Skipped stock promotions and paid teasers, broker upgrade lists, and opinion pieces. The Wall Street Breakfast and Traders & Quants weekly recaps repeat the week in review above. No ARK trade email arrived over the holiday. TrendSpider emails were not counted."
+  },
+  "cycle": {
+    "quadrant": "Inflation high, growth steady",
+    "quadrant_why": "CPI 3.7% and oil up 48% in 2026 keep inflation high, while claims at 188,000, ISM manufacturing at 55.4 and unemployment at 4.0% say growth holds (macro view, Jan 2). The new Iran strikes push the inflation side harder.",
+    "short_term_debt_cycle": "Late and tightening. The Fed's December minutes say more hikes are likely, futures priced about 85% odds of a January hike, and the 10 year ended 2026 at 5.21%, the highest year end since 1999 (Federal Reserve; Stock Titan).",
+    "long_term_debt_cycle": "Late. Government funding runs only to Mar 19 on a stopgap, the war funding request is not passed, and long rates sit above 5% as lenders ask for more pay to hold Treasuries (macro view; Stock Titan).",
+    "big_cycle": "External order is the active force: the widest US and Israeli strikes on Iran of the war, Iranian fire on Gulf states, and a threat to Gulf oil terminals, days after US strikes on Cuba. Internal order enters too: a new Congress from Jan 3 plans to vote on ending the war (Al Jazeera; Guardian).",
+    "tailwinds": [
+      "VIX still normal at 17.69 (dashboard)",
+      "QQQ's Dec 16 follow through day still stands (dashboard)",
+      "Claims near 188,000 and credit spreads narrow (macro view)",
+      "US is a large oil and LNG exporter, so high prices help US producers (macro view)"
+    ],
+    "headwinds": [
+      "SPY under its 50 and 200 day with 5 distribution days (dashboard)",
+      "Iran's tanker ban; Qatar and Oman halted loadings (Bloomberg; Reuters)",
+      "10 year at 5.21% and about 85% January hike odds (Stock Titan)",
+      "Breadth 42.2% over the 50 day (dashboard)"
+    ],
+    "history": [
+      {
+        "when": "January 3, 2020",
+        "what": "A US strike killed Iranian general Qassem Soleimani. Oil rose about 3.5% that day and the S&P 500 fell about 0.7%, but the market made new highs within days once Iran's reply proved limited.",
+        "lesson": "A war shock in a healthy economy is usually bought within days to weeks. The damage comes when the shock lasts or hits a weak economy.",
+        "source": {
+          "title": "LPL Research: Iran escalation, how markets have reacted to geopolitical events",
+          "url": "https://www.lpl.com/research/blog/iran-escalation-how-markets-have-reacted-to-geopolitical-events.html"
+        }
+      }
+    ],
+    "differences": "In 2020 the market was in an uptrend, rates were falling and oil supply was never cut. Now the market is in a correction, rates are rising, and Gulf loadings have actually stopped. So a fast recovery like 2020 needs loadings to restart quickly.",
+    "for_you": "Swings and puts: none while the gate is red. Long term: MA and BLK are at buy points; wait for a close that holds, and keep first pieces small.",
+    "principle": {
+      "text": "He who lives by the crystal ball will eat shattered glass.",
+      "applied": "No one knows where oil opens Sunday or how long the tanker ban lasts. The plan does not need to know: the gate decides swings and puts, and long term buys wait for a close that holds the buy point."
+    }
+  },
+  "actions": {
+    "swing": "Gate red: no new swings Monday. TGTX triggered a pullback buy on Thursday's close and is first in line if the gate opens. Getting ready: WRB, LIVN, REPL, RYAN, TAK, CDNA, CHYM, ROIV, DUOL and GCT.",
+    "options": "No new puts while the gate is red.",
+    "long_term": "Monday: nothing before the close. MA (buy point 653.87, closed 663.60) and BLK (1089.56, closed 1104.59) are at buy points; a small first piece only after a close that holds, and BLK better after its Jan 14 report. New in the buy zone this week: PWR, T, V."
+  },
+  "sources": [
+    {
+      "title": "Money Trail dashboard: site/data/actions.json, longterm.json and scorecard.json (prices to the Dec 31 close; scorecard graded Jan 1)",
+      "url": "https://sandiejotrina.github.io/stock-scanner/"
+    },
+    {
+      "title": "Massive: SPY and QQQ daily bars Dec 24 to Dec 31, 2026, and grouped daily bars for Dec 24 and Dec 31",
+      "url": "https://massive.com/"
+    },
+    {
+      "title": "Reuters: Renewed attacks on Iran put fresh upward pressure on oil prices (Jan 2, 2027)",
+      "url": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/"
+    },
+    {
+      "title": "Al Jazeera: US and Israel attack Iran again, what we know so far (Jan 2, 2027)",
+      "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+    },
+    {
+      "title": "Bloomberg: QatarEnergy suspends port operations after Iranian threat (Jan 2, 2027)",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-02/qatarenergy-suspends-port-operations-after-iranian-threat"
+    },
+    {
+      "title": "CNN live: US strikes on Iran (Jan 1 to 2, 2027)",
+      "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
+    },
+    {
+      "title": "New York Times: Oil prices, the Iran war and Hormuz (Jan 2, 2027)",
+      "url": "https://www.nytimes.com/2027/01/02/business/oil-prices-iran-war-hormuz.html"
+    },
+    {
+      "title": "Guardian: US and Israel airstrikes and Iran missile attacks (Jan 2, 2027)",
+      "url": "https://www.theguardian.com/world/2027/jan/02/us-israel-airstrikes-missile-attacks-iran-donald-trump"
+    },
+    {
+      "title": "NPR: Trump to hold news conference on renewed attacks on Iran (Jan 2, 2027)",
+      "url": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference"
+    },
+    {
+      "title": "Stock Titan: Stock market today, Dec 31, 2026",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+    },
+    {
+      "title": "Federal Reserve: FOMC minutes of Dec 8 to 9, 2026 (released Dec 30)",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+    },
+    {
+      "title": "TradingView economic calendar, week of Jan 4, 2027",
+      "url": "https://www.tradingview.com/economic-calendar/"
+    },
+    {
+      "title": "LPL Research: Iran escalation, how markets have reacted to geopolitical events",
+      "url": "https://www.lpl.com/research/blog/iran-escalation-how-markets-have-reacted-to-geopolitical-events.html"
+    },
+    {
+      "title": "Critical Minerals Factbook: the Pentagon's Jan 1 restriction on Chinese-mined magnet material",
+      "url": "https://criticalmineralsfactbook.com/briefings/dod-magnet-restriction-2027"
+    },
+    {
+      "title": "Money Trail setup backtest (research/setup_backtests.json)",
+      "url": "https://github.com/sandiejotrina/stock-scanner/blob/main/research/setup_backtests.json"
+    }
+  ],
+  "alerts_fired": []
+}

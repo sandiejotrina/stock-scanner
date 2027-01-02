@@ -136,14 +136,21 @@ def plan_levels(p: dict, price: float, a: float | None = None) -> tuple[float, f
     return trigger, stop, risk_pct, dist
 
 
+def backtest_label(ctx: dict) -> str:
+    """'Backtest 2023 to 2026' from the file's own dates. The download is 5 years, but the first year only warms up
+    the averages, so calling it a 5 year backtest overstated it."""
+    since, until = str(ctx.get("backtest_since") or ""), str(ctx.get("backtest_until") or "")
+    return f"Backtest {since[:4]} to {until[:4]}" if since[:4] and until[:4] else "Backtest"
+
+
 def history_line(setup: str, ctx: dict) -> str | None:
-    """The setup's 5 year backtest in one plain line: overall, and in markets with today's gate color."""
+    """The setup's backtest in one plain line: overall, and in markets with today's gate color."""
     h = (ctx.get("backtests") or {}).get(setup)
     if not h or not h.get("all"):
         return None
     a, color = h["all"], ctx["gate"].get("color")
     g = h.get(color) or {}
-    line = (f"5 year backtest: {a['trades']} trades, {round(100 * a['win_rate'])}% made money, average {a['avg_r']}R, "
+    line = (f"{backtest_label(ctx)}: {a['trades']} trades, {round(100 * a['win_rate'])}% made money, average {a['avg_r']}R, "
             f"profit factor {a.get('profit_factor')}.")
     if g.get("trades"):
         line += f" In {color} markets: {g['trades']} trades, average {g['avg_r']}R."
@@ -179,7 +186,7 @@ def swing_card(t: str, p: dict, price: float, ctx: dict, a: float | None = None)
     hist = (ctx.get("backtests") or {}).get(p["setup"]) or {}
     allh = hist.get("all") or {}
     if allh.get("enough") and ((allh.get("avg_r") or 0) <= 0 or (allh.get("profit_factor") or 0) < NO_EDGE_PF):
-        blocks.append(f"This setup has no real edge in the 5 year backtest ({allh['trades']} trades, average "
+        blocks.append(f"This setup has no real edge in the {backtest_label(ctx).lower()} ({allh['trades']} trades, average "
                       f"{allh['avg_r']}R, profit factor {allh.get('profit_factor')}). Watch it, do not trade it.")
     if (p.get("risk_pct") or 99) > MAX_STOP_PCT:
         blocks.append(f"Stop is {p['risk_pct']}% away, past the 12% ceiling: too volatile to swing.")
@@ -458,7 +465,7 @@ def _clamp(x: float) -> float:
 
 def idea_score(t: str, setup: str | None, distance: float, ctx: dict) -> tuple[int, dict]:
     """One score from 0 to 100 that ranks every idea the same way. Parts, each 0 to 100:
-    setup edge (its 5 year backtest), strength (RS rating), group rank, buyers' volume, fundamentals, smart money,
+    setup edge (its backtest), strength (RS rating), group rank, buyers' volume, fundamentals, smart money,
     and how close it is to a buy (100 = triggered)."""
     m = ctx["market"].get(t) or {}
     bt = ((ctx.get("backtests") or {}).get(setup) or {}).get("all") or {}
@@ -564,7 +571,8 @@ def summary_line(act: list, ready: list) -> str:
 def build(buypoints: dict, gate: dict, verdicts: dict, market: dict, fundamentals: dict, insiders: list,
           congress: list, alerts: list, earnings: dict, today: date, as_of: str | None = None,
           backtests: dict | None = None) -> dict:
-    ctx = {"gate": gate, "backtests": (backtests or {}).get("by_setup", {}), "verdicts": verdicts, "market": market, "fundamentals": fundamentals, "today": today,
+    ctx = {"gate": gate, "backtests": (backtests or {}).get("by_setup", {}),
+           "backtest_since": (backtests or {}).get("since"), "backtest_until": (backtests or {}).get("until"), "verdicts": verdicts, "market": market, "fundamentals": fundamentals, "today": today,
            "earnings": earnings or {}, "insiders": {r["ticker"]: r for r in insiders or []},
            "congress": {r["ticker"]: r for r in congress or []}}
     act_sw, ready, act_lt = [], [], []

@@ -1,0 +1,49 @@
+{
+  "date": "2027-01-02",
+  "slug": "weekend-gap-risk",
+  "topic": "Risk",
+  "level": "Beginner",
+  "title": "Weekend gap risk: when a stop cannot protect you",
+  "summary": "A stop order limits a loss only while the market trades through its price. When big news lands while the market is closed, the next open can be far past the stop, and the order fills there. Size every trade so a gap is survivable, and be most careful before weekends and scheduled events.",
+  "body": [
+    "A stop order waits at a price you choose. When the stock trades at or through that price, it turns into a market order and sells at the next price available.",
+    "That works while the stock trades in small steps. It fails when the price jumps. A jump between one close and the next open is called a gap.",
+    "Gaps happen when news lands while the market is shut: overnight, on weekends and on holidays. Earnings reports after the close are the most common cause for one stock. Wars, central bank surprises and other world events can gap the whole market at once.",
+    "If a stock closes at 50 with a stop at 47 and opens at 42 after bad news, the stop sells near 42, not 47. A planned loss of 3 dollars a share becomes 8. The stop still gets you out. It just cannot pick the price.",
+    "A stop limit order does not fix this. It caps the price you accept, so in a gap it may not fill at all, and you are left holding the loss.",
+    "Studies of overnight gaps in large US stocks find that roughly one stop out in eight happens through a gap, and those losses average about one and a half to two and a half times the planned risk.",
+    "This weekend is a live example. Oil futures were closed when the US and Israel struck Iran and Iran banned tankers from Gulf terminals. Oil will reopen Sunday evening and stocks Monday morning at whatever price the news sets."
+  ],
+  "look_for": [
+    "News that breaks after Friday's close or before a holiday. The longer the market is shut, the bigger the possible gap.",
+    "Scheduled events inside a hold: earnings dates, the jobs report, a Fed meeting. Each trade card lists the next earnings date for this reason.",
+    "Stocks most exposed to the news. This weekend that means airlines and cruise lines on the downside and oil, tankers and defense on the upside.",
+    "Several stops that all depend on the same thing. In a market wide gap they all fill at once."
+  ],
+  "mistakes": [
+    "Treating the stop price as the worst case.",
+    "Using a stop limit for protection and finding it never filled.",
+    "Sizing a trade only from the stop distance when an earnings date or weekend sits inside the hold.",
+    "Chasing a gap at Monday's open before the first hour shows whether buyers or sellers control it.",
+    "Selling a put just before a known event without counting a gap through the strike."
+  ],
+  "how_we_use_it": "The playbook sizes every swing so the loss to the stop is a fixed share of the account. On top of that, the cards flag earnings inside the hold and we avoid new trades just before a report. The gate is red, so no new swings or puts start Monday anyway. For long term buys, which use a wider thesis stop, the same idea means small first pieces, so a bad open costs little. On Monday, let the first hour settle before judging any card.",
+  "sources": [
+    {
+      "title": "Finabase: Gap risk, how often stocks open through a stop, and what it costs",
+      "url": "https://finabase.io/learn/trading/gap-risk"
+    },
+    {
+      "title": "Signaltrack: Gap risk and stop losses",
+      "url": "https://signaltrack.io/learn/risk-and-trade-management/gap-risk-and-stop-losses"
+    },
+    {
+      "title": "Trading Defined: Gap risk explained (updated Nov 2, 2026)",
+      "url": "https://tradingdefined.com/gap-risk"
+    },
+    {
+      "title": "Reuters: Renewed attacks on Iran put fresh upward pressure on oil prices (Jan 2, 2027)",
+      "url": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/"
+    }
+  ]
+}
