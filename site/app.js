@@ -220,6 +220,7 @@
         <div class="wn-row"><div class="wn-label small">${esc(h.when)}</div><div class="small">${esc(h.what)} <b>Lesson:</b> ${esc(h.lesson)}${h.source ? ` <a class="muted" href="${esc(h.source.url)}" target="_blank" rel="noopener">source</a>` : ""}</div></div>`).join("")}` : ""}
       ${c.differences ? `<p class="small"><b>What is different this time:</b> ${esc(c.differences)}</p>` : ""}
       ${c.for_you ? `<div class="for-you"><b>Why it matters to you:</b> ${esc(c.for_you)}</div>` : ""}
+      <p class="small" style="margin-top:8px"><a href="#/macro">Full macro view: history, recession odds and what likely does well →</a></p>
       ${c.principle ? `<div class="principle"><b>Principle of the day:</b> "${esc(c.principle.text ?? c.principle)}" <span class="muted">Ray Dalio</span><div class="small">${esc(c.principle.applied ?? "")}</div></div>` : ""}
     </div>`;
 
@@ -1661,6 +1662,48 @@
       ${sources(m.sources)}
     </div>`;
 
+  /* ---------- Macro view (news cycle, history, recession odds, scenarios) ---------- */
+  const host = u => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return "source"; } };
+  const srcs = arr => (arr || []).length ? `<span class="muted small">Sources: ${arr.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(host(u))}</a>`).join(" · ")}</span>` : "";
+  const ODDS_TONE = { "most likely": "warn", possible: "", "tail risk": "down", likely: "down", unlikely: "up" };
+  const watchRows = (rows, dir) => (rows || []).length ? `<table class="small macro-watch"><thead><tr><th>${dir === "up" ? "Likely helped" : "Likely hurt"}</th><th>Why</th><th>1 mo</th><th>3 mo</th><th>Verdict</th></tr></thead><tbody>${rows.map(w => `
+      <tr><td>${tk(w.ticker)}</td><td>${esc(w.why)}${w.scenarios?.length ? ` <span class="muted">(${esc(w.scenarios.join(", "))})</span>` : ""}</td><td>${pct(w.chg_1m)}</td><td>${pct(w.chg_3m)}</td><td>${esc(w.verdict || "")}</td></tr>`).join("")}</tbody></table>` : "";
+  const groups = gs => (gs || []).map(g => `${esc(g.group)}${g.move ? ` (${esc(g.move)})` : ""}${g.tickers?.length ? ` ${tkList(g.tickers)}` : ""}`).join("; ");
+  const macroSection = m => {
+    if (!m || !(m.drivers || []).length) return "";
+    const r = m.recession, syn = m.synthesis;
+    return `
+      <div class="section-head" id="macro"><div><h2>Macro view</h2>
+        <p class="muted">The news cycle read through history: what is moving markets, what happened the last times, the odds of a recession and what likely does well next. Updated ${esc(m.updated)}. A watch list, not buy signals: the market gate and chart rules still decide trades.</p></div></div>
+      <div class="card hero"><p>${esc(m.summary)}</p>
+        ${m.frame ? `<details class="small"><summary><b>The frame: Dalio's big cycle</b></summary><p>${esc(m.frame.dalio)}</p>${m.frame.fourth_turning ? `<p class="muted">${esc(m.frame.fourth_turning)}</p>` : ""}${srcs(m.frame.sources)}</details>` : ""}</div>
+      ${r ? `<div class="card"><div class="chips">${chip(`Recession in 12 months: ${r.call}`, ODDS_TONE[r.call] || "warn")}</div>
+        <p class="small">${esc(r.why)}</p>
+        ${(r.evidence || []).length ? `<table class="small"><thead><tr><th>Signal</th><th>Now</th><th>What it meant before</th><th>Reads</th></tr></thead><tbody>${r.evidence.map(e => `
+          <tr><td>${esc(e.signal)}${e.source ? ` <a class="muted" href="${esc(e.source)}" target="_blank" rel="noopener">src</a>` : ""}</td><td>${esc(e.now)}</td><td>${esc(e.history)}</td><td>${esc(e.reads)}</td></tr>`).join("")}</tbody></table>` : ""}
+        ${r.base_rates ? `<p class="small"><b>Base rates:</b> ${esc(r.base_rates)}</p>` : ""}</div>` : ""}
+      ${syn ? `<div class="card"><h3>Putting it together</h3><p class="small">${esc(syn.big_picture)}</p>
+        ${(syn.scenarios || []).map(sc => `<div class="wn-row"><div class="wn-label small">${chip(sc.odds, ODDS_TONE[sc.odds] || "")}</div><div class="small"><b>${esc(sc.name)}.</b> ${esc(sc.what_happens)}
+          ${sc.history_like ? ` <span class="muted">Like: ${esc(sc.history_like)}.</span>` : ""}
+          ${sc.does_well?.length ? `<div>${impact("helped")} ${groups(sc.does_well)}</div>` : ""}${sc.does_badly?.length ? `<div>${impact("hurt")} ${groups(sc.does_badly)}</div>` : ""}
+          ${sc.signposts ? `<div class="muted">Signposts: ${esc(sc.signposts)}</div>` : ""}</div></div>`).join("")}
+        ${syn.what_is_new_in_2027 ? `<p class="small"><b>What history cannot tell us in 2027:</b> ${esc(syn.what_is_new_in_2027)}</p>` : ""}
+        ${watchRows(syn.watch_list, "up")}</div>` : ""}
+      ${m.drivers.map(d => `<details class="card macro-driver"><summary><b>${esc(d.title)}</b> ${chip(d.force || "")} <span class="muted small">${esc(d.stage || "")}</span></summary>
+        <p class="small"><b>Now:</b> ${esc(d.now)} ${srcs(d.now_sources)}</p>
+        ${(d.history || []).map(h => `<div class="wn-row"><div class="wn-label small">${esc(h.episode)}<br><span class="muted">${esc(h.dates)}</span></div><div class="small">${esc(h.what_happened)} ${esc(h.market)}
+          ${h.winners?.length ? `<div>${impact("helped")} ${groups(h.winners)}</div>` : ""}${h.losers?.length ? `<div>${impact("hurt")} ${groups(h.losers)}</div>` : ""}
+          <div><b>Lesson:</b> ${esc(h.lesson)} ${srcs(h.sources)}</div></div></div>`).join("")}
+        ${d.different_now ? `<p class="small"><b>What is different now:</b> ${esc(d.different_now)}</p>` : ""}
+        ${watchRows(d.watch_up, "up")}${watchRows(d.watch_down, "down")}
+        ${d.wrong_if ? `<p class="small"><b>This view is wrong if:</b> ${esc(d.wrong_if)}</p>` : ""}</details>`).join("")}`;
+  };
+
+  async function renderMacro() {
+    const m = await load("macro.json", {});
+    view.innerHTML = macroSection(m) || `<div class="empty">The macro view is being researched. Check back after the next refresh.</div>`;
+  }
+
   /* ---------- World ---------- */
   const DIR_TONE = { hurt: "down", helped: "up", mixed: "warn" };
   async function renderWorld() {
@@ -1881,7 +1924,7 @@
     document.querySelectorAll(".tabs a").forEach(a => a.classList.toggle("active", a.dataset.tab === active));
     view.onclick = null;  // page handlers (the journal's buttons) never leak into other pages
     view.innerHTML = `<div class="empty">Loading…</div>`;
-    const pages = { today: () => renderToday(arg), themes: renderThemes, theme: () => renderTheme(arg), innovation: renderInnovation, industry: () => renderIndustry(arg), method: async () => renderMethod(), lineup: renderLineup, smart: renderSmart, setups: renderSetups, world: renderWorld, country: () => renderCountry(arg), legends: renderLegends, longterm: renderLongterm, scorecard: renderScorecard, learn: renderLearn, journal: renderJournal };
+    const pages = { today: () => renderToday(arg), themes: renderThemes, theme: () => renderTheme(arg), innovation: renderInnovation, industry: () => renderIndustry(arg), method: async () => renderMethod(), lineup: renderLineup, smart: renderSmart, setups: renderSetups, macro: renderMacro, world: renderWorld, country: () => renderCountry(arg), legends: renderLegends, longterm: renderLongterm, scorecard: renderScorecard, learn: renderLearn, journal: renderJournal };
     await (pages[tab] || pages.today)();
     const open = unlocked();
     if (!open && tab in pages && tab !== "today") {
@@ -1889,10 +1932,10 @@
         lineup: "See the stocks where the theme, smart money and the chart line up", smart: "See what insiders and Congress are buying",
         setups: "See today's swing and put setups with entries and stops", innovation: "See the Innovation radar across 12 industries",
         industry: "See every innovation and the stocks that ride it", method: "See how the buy zone verdicts work",
-        world: "See what is happening outside the US and which stocks feel it", learn: "A new lesson every day, plus every setup with real examples", journal: "Your private trade journal", legends: "See what Buffett, Dalio and other great investors are buying", longterm: "See the long term buys where the price and the chart are both ready", scorecard: "See how the dashboard's calls actually did", country: "See which stocks this country's news hits" }[tab]);
+        macro: "The news cycle read through history: recession odds and what likely does well", world: "See what is happening outside the US and which stocks feel it", learn: "A new lesson every day, plus every setup with real examples", journal: "Your private trade journal", legends: "See what Buffett, Dalio and other great investors are buying", longterm: "See the long term buys where the price and the chart are both ready", scorecard: "See how the dashboard's calls actually did", country: "See which stocks this country's news hits" }[tab]);
     }
     $("#pdf-btn").style.display = open ? "" : "none";
-    const names = { today: "Daily brief", themes: "Themes", theme: "Theme", innovation: "Innovation radar", industry: "Innovation", method: "How verdicts work", lineup: "Lineup", smart: "Smart money", setups: "Setups", world: "World", country: "Country", legends: "Great minds", longterm: "Long term", scorecard: "Scorecard", learn: "Learn", journal: "Journal" };
+    const names = { today: "Daily brief", themes: "Themes", theme: "Theme", innovation: "Innovation radar", industry: "Innovation", method: "How verdicts work", lineup: "Lineup", smart: "Smart money", setups: "Setups", macro: "Macro", world: "World", country: "Country", legends: "Great minds", longterm: "Long term", scorecard: "Scorecard", learn: "Learn", journal: "Journal" };
     const title = (tab === "theme" || tab === "industry" || tab === "country") ? ($("#view h2")?.textContent || "Theme") : (names[tab] || "Daily brief");
     currentPage = { tab: tab in pages ? tab : "today", title, arg };
     $("#page-title").textContent = `${title} · ${new Date().toLocaleDateString([], { dateStyle: "medium" })}`;

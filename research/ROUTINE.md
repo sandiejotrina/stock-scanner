@@ -153,6 +153,18 @@ news, and write the brief.
    changes; don't repeat the same three every day. End with `for_you` (swing, puts, long term) and one principle
    from Dalio's *Principles* applied to today. Sources for his framework: *How the Economic Machine Works*,
    *Big Debt Crises*, *The Changing World Order*, *Principles: Life and Work*.
+4e. **Macro view (`research/macro.json`, Macro tab, added 2027-01-02).** The news cycle read through history: 4 to 6
+   drivers moving markets now (war and oil, the Fed and rates, tariffs, the US and China tech fight, the AI spending
+   boom, or whatever replaces them), each with 2 to 3 past episodes and what sectors and stocks did then (real numbers,
+   dated, with sources), what is different now, names likely helped or hurt, and what would prove the view wrong. On
+   top: the recession call for the next 12 months with the evidence, and the synthesis (base, better and worse
+   scenarios in words, not fake percentages; what history cannot tell us in 2027; a watch list of names that win
+   across the likely scenarios). Daily: when a driver's news changes, update its `now`, `stage` and `changes`, and
+   re-check the recession call if a signal moves (claims, ISM, the curve, credit spreads, payrolls). Saturday: review
+   the whole file, drop stale drivers, re-rank the watch list. Dalio's big cycle is the frame; the Fourth Turning is
+   background only (a generational theory with no timing). It is a watch list, never a buy signal: names still need
+   the gate, a chart setup and the stop rules. Never say "buy" in it. Say in the brief when the recession call or the
+   base case changes.
 5. Write `research/briefs/YYYY-MM-DD.json` (today's Pacific date) in the schema below.
 6. Update theme files in `research/themes/` when the facts change: a new contract, a capacity
    change, a policy move, an earnings number. Change `updated` to today, and append to the theme's

@@ -400,3 +400,18 @@ def test_scanner_swing_list_drops_agreed_buyouts_and_marks_possible_ones():
     out = drop_buyouts(setups, [{"ticker": "SGRY", "price": 25.0}], {"BRZE": {"buyout_flag": "Possible buyout"}})
     assert [r["ticker"] for r in out["swing"]] == ["BRZE", "IDXX"] and out["as_of"] == "x"
     assert out["swing"][0]["volume_note"].startswith("Possible buyout")
+
+
+def test_macro_view_prices_its_names_and_adds_live_numbers():
+    from stockscan.site_data import build_macro, macro_tickers
+    m = {"updated": "2027-01-02", "drivers": [{"id": "oil", "title": "Oil shock",
+         "watch_up": [{"ticker": "xom", "why": "Oil up"}], "watch_down": [{"ticker": "DAL", "why": "Fuel costs"}]}],
+         "synthesis": {"scenarios": [{"name": "Base", "does_well": [{"group": "Energy", "tickers": ["CVX"]}]}],
+                       "watch_list": [{"ticker": "LMT", "why": "Defense", "scenarios": ["Base"]}]}}
+    assert macro_tickers(m) == {"XOM", "DAL", "CVX", "LMT"}
+    out = build_macro(m, {"XOM": {"chg_1m": 4.2, "chg_3m": 9.1, "trend": "uptrend"}}, {"XOM": {"verdict": "Wait"}})
+    up = out["drivers"][0]["watch_up"][0]
+    assert up["ticker"] == "XOM" and up["chg_3m"] == 9.1 and up["verdict"] == "Wait"
+    assert out["drivers"][0]["watch_down"][0]["chg_1m"] is None  # no price yet: shows n/a, does not break
+    assert out["synthesis"]["watch_list"][0]["ticker"] == "LMT"
+    assert build_macro(None, {}, {}) == {} and macro_tickers(None) == set()

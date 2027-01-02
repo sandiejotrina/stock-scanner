@@ -5,6 +5,7 @@ Method: follow the money, find chokepoints, confirm with insider and Congress bu
 
 - `research/themes/*.json`: supply chain maps per theme. `research/briefs/*.json`: daily briefs.
 - `research/ROUTINE.md`: what the daily 6am Pacific research run does. Follow it when asked for a brief.
+- `research/macro.json`: the Macro tab (news cycle, history, recession odds, scenarios; ROUTINE 4e). (2027-01-02)
 - `stockscan/`: Python. `update.py` builds `site/data/` (`--offline` skips the network).
 - Trade desk (2026-12-02): `research/PLAYBOOK.md` holds the trading rules. `stockscan/gate.py` (market gate),
   `patterns.py` and `buypoints.py` (named setup types), `actions.py` (Act today, Get ready, Watching, written to

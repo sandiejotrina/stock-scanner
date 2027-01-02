@@ -146,6 +146,48 @@ def load_countries() -> list[dict]:
     return out
 
 
+def load_macro() -> dict | None:
+    """research/macro.json: the Macro view (news cycle, history, recession odds, scenarios). None until written."""
+    m = _read(RESEARCH / "macro.json", None)
+    return m if isinstance(m, dict) and m.get("drivers") is not None else None
+
+
+def macro_tickers(m: dict | None) -> set[str]:
+    """Every ticker the Macro view names, so the online refresh prices them."""
+    if not m:
+        return set()
+    out = set()
+    for d in m.get("drivers", []):
+        for key in ("watch_up", "watch_down"):
+            out |= {(w.get("ticker") or "").upper() for w in d.get(key, [])}
+    syn = m.get("synthesis") or {}
+    out |= {(w.get("ticker") or "").upper() for w in syn.get("watch_list", [])}
+    for sc in syn.get("scenarios", []):
+        for key in ("does_well", "does_badly"):
+            out |= {str(t).upper() for g in sc.get(key, []) for t in g.get("tickers", [])}
+    return {t for t in out if re.fullmatch(r"[A-Z][A-Z.]{0,5}", t)}
+
+
+def build_macro(m: dict | None, market: dict, verdicts: dict) -> dict:
+    """The Macro view with live numbers on each named stock: 1 and 3 month change, trend and the long term verdict.
+    A watch line, never a buy signal: the gate and chart rules still decide trades."""
+    if not m:
+        return {}
+
+    def live(w: dict) -> dict:
+        t = (w.get("ticker") or "").upper()
+        mk, v = market.get(t) or {}, verdicts.get(t) or {}
+        return {**w, "ticker": t, "chg_1m": mk.get("chg_1m"), "chg_3m": mk.get("chg_3m"), "trend": mk.get("trend") or "",
+                "verdict": v.get("verdict") or ""}
+
+    drivers = [{**d, "watch_up": [live(w) for w in d.get("watch_up", [])],
+                "watch_down": [live(w) for w in d.get("watch_down", [])]} for d in m.get("drivers", [])]
+    syn = m.get("synthesis")
+    if syn:
+        syn = {**syn, "watch_list": [live(w) for w in syn.get("watch_list", [])]}
+    return {**m, "drivers": drivers, **({"synthesis": syn} if syn else {})}
+
+
 def country_tickers(countries: list[dict]) -> set[str]:
     """US tradable names on the World tab (exposed stocks and country ETFs), so they get prices too."""
     return ({(e.get("ticker") or "").upper() for c in countries for e in c.get("exposed", []) if e.get("ticker")}
@@ -688,6 +730,7 @@ def build(offline: bool = False, quote_ideas: bool = False) -> dict:
     themes = load_themes()
     industries = load_innovations()
     countries = load_countries()
+    macro = load_macro()
     idx = theme_index(themes)
     add_innovations(idx, industries)
     market = _read(OUT / "market.json", {})
@@ -713,7 +756,7 @@ def build(offline: bool = False, quote_ideas: bool = False) -> dict:
         hit_names = {t.split(":")[-1].upper() for ts in screen_hits.values() for t in ts
                      if re.fullmatch(r"[A-Z]{1,5}", t.split(":")[-1].upper())}
         us = sorted(set(load_universe()) | {t for t, places in idx.items() if tradable(t, places)} | hit_names
-                    | {i["ticker"].upper() for i in ideas} | {t for t in country_tickers(countries) if priceable(t)})
+                    | {i["ticker"].upper() for i in ideas} | {t for t in country_tickers(countries) if priceable(t)} | macro_tickers(macro))
         foreign = sorted(t for t in idx if priceable(t) and t not in us)
         sym = {t: yahoo_symbol(t) for t in us + foreign + ["SPY", "QQQ"]}
         sym["^VIX"] = "^VIX"
@@ -957,6 +1000,7 @@ def build(offline: bool = False, quote_ideas: bool = False) -> dict:
     _write("fundamentals.json", fundamentals)
     _write("innovations.json", industry_cards)
     _write("countries.json", country_cards)
+    _write("macro.json", build_macro(macro, market, verdicts))
     _write("legends.json", legends)
     _write("longterm.json", longterm)
     _write("lessons.json", {"topics": list(LESSON_TOPICS), "lessons": load_lessons()})

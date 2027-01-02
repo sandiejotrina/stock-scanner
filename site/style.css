@@ -393,3 +393,9 @@ ul.plain li { margin: 4px 0; }
 
 .more-ideas { margin: 18px 0 8px; }
 .more-ideas > summary { cursor: pointer; padding: 10px 0; font-size: 16px; }
+
+/* Macro view (World tab) */
+.macro-driver > summary { cursor: pointer; list-style: revert; }
+.macro-driver[open] > summary { margin-bottom: 8px; }
+.macro-watch { width: 100%; margin-top: 8px; display: block; overflow-x: auto; }
+.macro-watch td:nth-child(2) { min-width: 180px; }
